@@ -1,0 +1,116 @@
+{
+  "id": 366720,
+  "name": "JONES v. OPELIKA",
+  "name_abbreviation": "Jones v. Opelika",
+  "decision_date": "1943-05-03",
+  "docket_number": "No. 280",
+  "first_page": "103",
+  "last_page": "104",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "319 U.S. 103"
+    },
+    {
+      "type": "parallel",
+      "cite": "87 L. Ed. 1290"
+    },
+    {
+      "type": "parallel",
+      "cite": "63 S. Ct. 890"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1942-153"
+    },
+    {
+      "type": "vendor",
+      "cite": "1943 U.S. LEXIS 710"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "315 U. S. 793",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        374762,
+        374699,
+        374766,
+        374780,
+        374687
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/315/0793-04",
+        "/us/315/0793-02",
+        "/us/315/0793-01",
+        "/us/315/0793-03",
+        "/us/315/0793-05"
+      ]
+    },
+    {
+      "cite": "316 U. S. 584",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        368295
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/316/0584-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 152,
+    "char_count": 1689,
+    "ocr_confidence": 0.565,
+    "pagerank": {
+      "raw": 9.553476076181977e-07,
+      "percentile": 0.9811624152605036
+    },
+    "sha256": "e1fe254dc38057e5938a8843161243a86edfd6a7002d5bddc815dc79ab03c8f4",
+    "simhash": "1:50e101b0446484cf",
+    "word_count": 288
+  },
+  "last_updated": "2024-02-27T22:27:33.671647+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "JONES v. OPELIKA."
+    ],
+    "opinions": [
+      {
+        "text": "Pee Curiam\n(announced by Me. Justice Douglas) :\nThe judgments in these cases were affirmed at the October Term, 1941. 316 U. S. 584. Because the issues in all three cases were of the same character as those brought before us in other cases by applications for certiorari at the present term, we ordered a reargument and heard these cases together with Murdock v. Pennsylvania, post, p. 105. For the reasons stated in the opinion of the Court in the Murdock case, and in the dissenting opinions filed in the present cases after the argument last term, the Court is of opinion that the judgment in each case should be reversed. The judgments of this Court heretofore entered in these cases are therefore vacated, and the judgments of the state courts are reversed.\nSo ordered.\nFor dissenting opinions, see post, pp. 117-140.",
+        "type": "majority",
+        "author": "Pee Curiam"
+      }
+    ],
+    "attorneys": [
+      "Mr. Hayden C. Covington for petitioners.",
+      "No appearance for respondents in Nos. 280 and 314, and appellee in No. 966.",
+      "Briefs of amici curiae were filed by Mr. Osmond K. Fraenkel, on behalf of the American Civil Liberties Union, in support of the petition for rehearing; and by Mr. Elisha Hanson, on behalf of the American Newspaper Publishers Association, and Messrs. Homer Cummings and Millward C. Taft, on behalf of the General Conference of Seventh-Day Adventists, in support of the petition for rehearing and urging reversal."
+    ],
+    "corrections": "",
+    "head_matter": "JONES v. OPELIKA.\nNo. 280,\nOctober Term, 1941.\nReargued March 10, 11, 1943.\nDecided May 3, 1943.\nMr. Hayden C. Covington for petitioners.\nNo appearance for respondents in Nos. 280 and 314, and appellee in No. 966.\nBriefs of amici curiae were filed by Mr. Osmond K. Fraenkel, on behalf of the American Civil Liberties Union, in support of the petition for rehearing; and by Mr. Elisha Hanson, on behalf of the American Newspaper Publishers Association, and Messrs. Homer Cummings and Millward C. Taft, on behalf of the General Conference of Seventh-Day Adventists, in support of the petition for rehearing and urging reversal.\nTogether with No. 314, October Term, 1941, Bowden et al. v. Fort Smith, on writ of certiorari, 315 U. S. 793, to the Supreme Court of Arkansas, and No. 966, October Term, 1941, Jobin v. Arizona, on appeal from the Supreme Court of Arizona."
+  },
+  "file_name": "0103-01",
+  "first_page_order": 157,
+  "last_page_order": 158
+}

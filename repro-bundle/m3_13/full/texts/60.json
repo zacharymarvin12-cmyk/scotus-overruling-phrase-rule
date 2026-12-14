@@ -1,0 +1,1443 @@
+{
+  "id": 13336,
+  "name": "GULFSTREAM AEROSPACE CORP. v. MAYACAMAS CORP.",
+  "name_abbreviation": "Gulfstream Aerospace Corp. v. Mayacamas Corp.",
+  "decision_date": "1988-03-22",
+  "docket_number": "No. 86-1329",
+  "first_page": "271",
+  "last_page": "292",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "485 U.S. 271"
+    },
+    {
+      "type": "parallel",
+      "cite": "99 L. Ed. 2d 296"
+    },
+    {
+      "type": "parallel",
+      "cite": "108 S. Ct. 1133"
+    },
+    {
+      "type": "vendor",
+      "cite": "1988 U.S. LEXIS 1444"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1987-049"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "484 F. 2d 969",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        238267
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "parenthetical": "treating a notice of appeal as a petition for mandamus"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/484/0969-01"
+      ]
+    },
+    {
+      "cite": "425 F. 2d 916",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        3682582
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "parenthetical": "treating a notice of appeal as a request for permission to file a petition for mandamus"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/425/0916-01"
+      ]
+    },
+    {
+      "cite": "359 U. S. 500",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6167389
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "510-511"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/359/0500-01"
+      ]
+    },
+    {
+      "cite": "791 F. 2d 850",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10550591
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "853, n. 3",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/791/0850-01"
+      ]
+    },
+    {
+      "cite": "708 F. 2d 1458",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1123306
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "1462, n. 3"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/708/1458-01"
+      ]
+    },
+    {
+      "cite": "651 F. 2d 1244",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1245341
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "1247-1248"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/651/1244-01"
+      ]
+    },
+    {
+      "cite": "763 F. 2d 866",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        373078
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "870-871"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/763/0866-01"
+      ]
+    },
+    {
+      "cite": "598 F. 2d 1017",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        494242
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "1022-1023"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/598/1017-01"
+      ]
+    },
+    {
+      "cite": "467 F. 2d 824",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        252670
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "827"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/467/0824-01"
+      ]
+    },
+    {
+      "cite": "735 F. 2d 763",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        581169
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "767-770"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/735/0763-01"
+      ]
+    },
+    {
+      "cite": "384 F. 2d 304",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        2082398
+      ],
+      "year": 1967,
+      "pin_cites": [
+        {
+          "page": "307-309"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/384/0304-01"
+      ]
+    },
+    {
+      "cite": "707 F. 2d 1",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1862010
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "2, n. 2, 5"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/707/0001-01"
+      ]
+    },
+    {
+      "cite": "386 U. S. 912",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6195656,
+        6196233,
+        6196040,
+        6195824,
+        6195444,
+        6196442
+      ],
+      "year": 1967,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/386/0912-02",
+        "/us/386/0912-05",
+        "/us/386/0912-04",
+        "/us/386/0912-03",
+        "/us/386/0912-01",
+        "/us/386/0912-06"
+      ]
+    },
+    {
+      "cite": "367 F. 2d 334",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        3656637,
+        2060230
+      ],
+      "year": 1966,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/367/0334-01"
+      ]
+    },
+    {
+      "cite": "125 U. S. App. D. C. 108",
+      "category": "reporters:state",
+      "reporter": "U.S. App. D.C.",
+      "case_ids": [
+        3656637
+      ],
+      "year": 1966,
+      "opinion_index": 0,
+      "case_paths": []
+    },
+    {
+      "cite": "371 U. S. 891",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        451009,
+        451370,
+        450669,
+        450773,
+        450491
+      ],
+      "year": 1962,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/371/0891-02",
+        "/us/371/0891-04",
+        "/us/371/0891-01",
+        "/us/371/0891-05",
+        "/us/371/0891-03"
+      ]
+    },
+    {
+      "cite": "303 F. 2d 844",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        250730
+      ],
+      "pin_cites": [
+        {
+          "page": "846"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/303/0844-01"
+      ]
+    },
+    {
+      "cite": "662 F. 2d 722",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1185464
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "724",
+          "parenthetical": "same"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/662/0722-01"
+      ]
+    },
+    {
+      "cite": "723 F. 2d 1068",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        6128890,
+        1914565
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "1073",
+          "parenthetical": "holding that stays issued to avoid duplicative litigation are not based on equitable defenses and therefore are not appealable under \u00a7 1292(a)(1)"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/br/35/1068-01",
+        "/f2d/723/1068-01"
+      ]
+    },
+    {
+      "cite": "309 U. S. 323",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6140552
+      ],
+      "year": 1940,
+      "pin_cites": [
+        {
+          "page": "325"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/309/0323-01"
+      ]
+    },
+    {
+      "cite": "463 U. S. 545",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6197434
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "570"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/463/0545-01"
+      ]
+    },
+    {
+      "cite": "172 U. S. 576",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3604967
+      ],
+      "year": 1899,
+      "pin_cites": [
+        {
+          "page": "582"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/172/0576-01"
+      ]
+    },
+    {
+      "cite": "346 U. S. 379",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931372
+      ],
+      "year": 1953,
+      "pin_cites": [
+        {
+          "page": "384"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/346/0379-01"
+      ]
+    },
+    {
+      "cite": "325 U. S. 212",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6156017
+      ],
+      "year": 1945,
+      "pin_cites": [
+        {
+          "page": "217"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/325/0212-01"
+      ]
+    },
+    {
+      "cite": "389 U. S. 90",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11335329
+      ],
+      "year": 1967,
+      "pin_cites": [
+        {
+          "page": "95"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/389/0090-01"
+      ]
+    },
+    {
+      "cite": "319 U. S. 21",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        366599
+      ],
+      "year": 1943,
+      "pin_cites": [
+        {
+          "page": "26"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/319/0021-01"
+      ]
+    },
+    {
+      "cite": "426 U. S. 394",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6177677
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "402"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/426/0394-01"
+      ]
+    },
+    {
+      "cite": "450 U. S. 79",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6181710
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "84"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/450/0079-01"
+      ]
+    },
+    {
+      "cite": "732 F. 2d 444",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1947656
+      ],
+      "weight": 2,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "445-447",
+          "parenthetical": "Rubin, J., dissenting"
+        },
+        {
+          "page": "445, n. 1",
+          "parenthetical": "citations omitted"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/732/0444-01"
+      ]
+    },
+    {
+      "cite": "456 F. 2d 183",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        738001
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "189"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/456/0183-01"
+      ]
+    },
+    {
+      "cite": "712 F. 2d 724",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1878187
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "727"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/712/0724-01"
+      ]
+    },
+    {
+      "cite": "441 U. S. 967",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1780504,
+        1780507,
+        1779868,
+        1780099
+      ],
+      "weight": 2,
+      "year": 1979,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/441/0967-04",
+        "/us/441/0967-03",
+        "/us/441/0967-01",
+        "/us/441/0967-02"
+      ]
+    },
+    {
+      "cite": "593 F. 2d 1266",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        3780809,
+        517714
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "1269"
+        },
+        {
+          "page": "1269"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us-app-dc/193/0112-01",
+        "/f2d/593/1266-01"
+      ]
+    },
+    {
+      "cite": "193 U. S. App. D. C. 112",
+      "category": "reporters:state",
+      "reporter": "U.S. App. D.C.",
+      "case_ids": [
+        3780809
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "115"
+        },
+        {
+          "page": "115"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us-app-dc/193/0112-01"
+      ]
+    },
+    {
+      "cite": "734 F. 2d 1420",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        416966
+      ],
+      "weight": 2,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "1422"
+        },
+        {
+          "page": "1421"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/734/1420-01"
+      ]
+    },
+    {
+      "cite": "407 F. 2d 21",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        2112477
+      ],
+      "year": 1969,
+      "pin_cites": [
+        {
+          "page": "22"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/407/0021-01"
+      ]
+    },
+    {
+      "cite": "806 F. 2d 731",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1656187
+      ],
+      "weight": 2,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "735"
+        },
+        {
+          "page": "738"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/806/0731-01"
+      ]
+    },
+    {
+      "cite": "293 U. S. 449",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3928832
+      ],
+      "year": 1935,
+      "pin_cites": [
+        {
+          "page": "452"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/293/0449-01"
+      ]
+    },
+    {
+      "cite": "423 U. S. 913",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6396709,
+        6396069,
+        6396807,
+        6395950,
+        6396465,
+        6396402,
+        6396628,
+        6397238,
+        6396951,
+        6397114
+      ],
+      "year": 1975,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/423/0913-06",
+        "/us/423/0913-02",
+        "/us/423/0913-07",
+        "/us/423/0913-01",
+        "/us/423/0913-04",
+        "/us/423/0913-03",
+        "/us/423/0913-05",
+        "/us/423/0913-10",
+        "/us/423/0913-08",
+        "/us/423/0913-09"
+      ]
+    },
+    {
+      "cite": "516 F. 2d 975",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1132723
+      ],
+      "pin_cites": [
+        {
+          "page": "978"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/516/0975-01"
+      ]
+    },
+    {
+      "cite": "488 F. 2d 454",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        213720
+      ],
+      "weight": 2,
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "456"
+        },
+        {
+          "page": "455"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/488/0454-01"
+      ]
+    },
+    {
+      "cite": "124 F. 2d 563",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1089989
+      ],
+      "year": 1942,
+      "pin_cites": [
+        {
+          "page": "565"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/124/0563-01"
+      ]
+    },
+    {
+      "cite": "337 U. S. 254",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        572440
+      ],
+      "year": 1949,
+      "pin_cites": [
+        {
+          "page": "257-258"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/337/0254-01"
+      ]
+    },
+    {
+      "cite": "686 F. 2d 531",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1457350
+      ],
+      "weight": 3,
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "536"
+        },
+        {
+          "parenthetical": "holding that a district court's denial of such a motion is immediately appealable under \u00a7 1292(a)(1)"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/686/0531-01"
+      ]
+    },
+    {
+      "cite": "348 U. S. 176",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931093
+      ],
+      "weight": 5,
+      "year": 1955,
+      "pin_cites": [
+        {
+          "page": "184"
+        },
+        {
+          "page": "184",
+          "parenthetical": "noting the \"incongruity of taking jurisdiction from a stay in a law type [proceeding] and denying jurisdiction in an equity type proceeding\""
+        },
+        {
+          "page": "181"
+        },
+        {
+          "page": "184-185"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/348/0176-01"
+      ]
+    },
+    {
+      "cite": "317 U. S. 188",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        304244
+      ],
+      "weight": 2,
+      "year": 1942,
+      "pin_cites": [
+        {
+          "page": "192"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/317/0188-01"
+      ]
+    },
+    {
+      "cite": "293 U. S. 379",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3931157
+      ],
+      "weight": 2,
+      "year": 1935,
+      "pin_cites": [
+        {
+          "page": "382-383"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/293/0379-01"
+      ]
+    },
+    {
+      "cite": "325 F. 2d 403",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        109059
+      ],
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "406",
+          "parenthetical": "Friendly, J."
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/325/0403-01"
+      ]
+    },
+    {
+      "cite": "385 U. S. 23",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11333374
+      ],
+      "year": 1966,
+      "pin_cites": [
+        {
+          "page": "25"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/385/0023-01"
+      ]
+    },
+    {
+      "cite": "449 U. S. 368",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11716141
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "375"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/449/0368-01"
+      ]
+    },
+    {
+      "cite": "472 U. S. 424",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1512498
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "431"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/472/0424-01"
+      ]
+    },
+    {
+      "cite": "437 U. S. 463",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6181447
+      ],
+      "weight": 5,
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "468"
+        },
+        {
+          "page": "469, n. 11"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/437/0463-01"
+      ]
+    },
+    {
+      "cite": "337 U. S. 541",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        572420
+      ],
+      "weight": 3,
+      "year": 1949,
+      "pin_cites": [
+        {
+          "page": "546"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/337/0541-01"
+      ]
+    },
+    {
+      "cite": "324 U. S. 229",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6155074
+      ],
+      "year": 1945,
+      "pin_cites": [
+        {
+          "page": "233"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/324/0229-01"
+      ]
+    },
+    {
+      "cite": "481 U. S. 1068",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6390976,
+        6390177,
+        6391143,
+        6390472,
+        6390375,
+        6391760,
+        6391286,
+        6391447,
+        6390812,
+        6390654,
+        6391615
+      ],
+      "year": 1987,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/481/1068-06",
+        "/us/481/1068-01",
+        "/us/481/1068-07",
+        "/us/481/1068-03",
+        "/us/481/1068-02",
+        "/us/481/1068-11",
+        "/us/481/1068-08",
+        "/us/481/1068-09",
+        "/us/481/1068-05",
+        "/us/481/1068-04",
+        "/us/481/1068-10"
+      ]
+    },
+    {
+      "cite": "806 F. 2d 928",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1656242
+      ],
+      "weight": 6,
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "929-930"
+        },
+        {
+          "page": "930"
+        },
+        {
+          "page": "930-931"
+        },
+        {
+          "page": "929-930"
+        },
+        {
+          "parenthetical": "case below"
+        },
+        {
+          "parenthetical": "case below"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/806/0928-01"
+      ]
+    },
+    {
+      "cite": "28 U. S. C. \u00a7 1651",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "28 U. S. C. \u00a7 1292",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "(a)(1)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "28 U. S. C. \u00a7 1291",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "460 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6188858
+      ],
+      "weight": 10,
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "13-19"
+        },
+        {
+          "page": "11-13"
+        },
+        {
+          "page": "12",
+          "parenthetical": "footnote omitted"
+        },
+        {
+          "page": "12, n. 14"
+        },
+        {
+          "page": "12, n. 14"
+        },
+        {
+          "page": "28"
+        },
+        {
+          "page": "13"
+        },
+        {
+          "page": "5"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/460/0001-01"
+      ]
+    },
+    {
+      "cite": "424 U. S. 800",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12027510
+      ],
+      "weight": 4,
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "818"
+        },
+        {
+          "page": "818"
+        },
+        {
+          "page": "819"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/424/0800-01"
+      ]
+    },
+    {
+      "cite": "402 F. 2d 935",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        2132181
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "937",
+          "parenthetical": "Friendly, J."
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/402/0935-01"
+      ]
+    },
+    {
+      "cite": "637 F. 2d 1",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1353893,
+        6128302
+      ],
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "4"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/637/0001-01",
+        "/br/7/0001-02"
+      ]
+    },
+    {
+      "cite": "668 F. 2d 70",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        460606
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "71"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/668/0070-01"
+      ]
+    },
+    {
+      "cite": "709 F. 2d 129",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        11321595
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "130-131"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/709/0129-01"
+      ]
+    },
+    {
+      "cite": "605 F. 2d 1211",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1444712
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "1213"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/605/1211-01"
+      ]
+    },
+    {
+      "cite": "763 F. 2d 17",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        373194
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "21"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/763/0017-01"
+      ]
+    },
+    {
+      "cite": "457 U. S. 731",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6194478
+      ],
+      "year": 1982,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/457/0731-01"
+      ]
+    },
+    {
+      "cite": "437 U. S. 463",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6181447
+      ],
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "468"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/437/0463-01"
+      ]
+    },
+    {
+      "cite": "337 U. S. 541",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        572420
+      ],
+      "year": 1949,
+      "pin_cites": [
+        {
+          "page": "546"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/337/0541-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1634,
+    "char_count": 43088,
+    "ocr_confidence": 0.685,
+    "pagerank": {
+      "raw": 8.729750418347676e-06,
+      "percentile": 0.9994945651271561
+    },
+    "sha256": "6ceaf5abcefc188420e05c787e6754b1ec845e18518b44fec12b65fd7f731470",
+    "simhash": "1:9f5ec621feabcc7b",
+    "word_count": 7116
+  },
+  "last_updated": "2024-02-27T22:06:37.925183+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Marshall, J., delivered the opinion of the Court, in which all other Members joined, except Kennedy, J., who took no part in the consideration or decision of the case. Scalia, J., filed a concurring opinion, post, p. 290.",
+      "Justice Kennedy took no part in the consideration or decision of this case."
+    ],
+    "parties": [
+      "GULFSTREAM AEROSPACE CORP. v. MAYACAMAS CORP."
+    ],
+    "opinions": [
+      {
+        "text": "Justice Marshall\ndelivered the opinion of the Court.\nThe primary issue in this case is whether a district court order denying a motion to stay or dismiss an action when a similar suit is pending in state court is immediately appealable.\nI\nPetitioner Gulfstream Aerospace Corporation and respondent Mayacamas Corporation entered into a contract under which respondent agreed to purchase an aircraft manufactured by petitioner. Respondent subsequently refused to make payments due, claiming that petitioner, by increasing the production and availability of its aircrafts, had frustrated respondent\u2019s purpose in the transaction, which was to sell the aircraft when demand was high. Petitioner thereupon filed suit against respondent for breach of contract in the Superior Court of Chatham County, Georgia. Respondent, declining to remove this action to federal court, filed both an answer and a counterclaim. In addition, approximately one month after the commencement of petitioner\u2019s state-court suit, respondent filed a diversity action against petitioner in the United States District Court for the Northern District of California. This action alleged breach of the same contract that formed the basis of petitioner\u2019s state-court suit.\nPetitioner promptly moved for a stay or dismissal of the federal-court action pursuant to the doctrine of Colorado River Water Conservation Dist. v. United States, 424 U. S. 800 (1976). In Colorado River, we held that in \u201cexceptional\u201d circumstances, a federal district court may stay or dismiss an action solely because of the pendency of similar litigation in state court. Id., at 818; see Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U. S. 1, 13-19 (1983). Petitioner argued that the circumstances of this case supported a stay or dismissal of the federal-court action under Colorado River. The District Court disagreed. Finding that \u201cthe facts of this case fall short of those necessary to justify\u201d the discontinuance of a federal-court proceeding under Colorado River, the District Court denied petitioner\u2019s motion. See No. C 85-20658 RPA (ND Cal., Jan. 24, 1986).\nPetitioner 'filed a notice of appeal with the United States Court of Appeals for the Ninth Circuit, alleging that the Court of Appeals had jurisdiction over the appeal under either 28 U. S. C. \u00a7 1291 or 28 U. S. C. \u00a7 1292(a)(1). Petitioner also requested the Court of Appeals, in the event it found that neither of these sections provided appellate jurisdiction, to treat the notice of appeal as an application for a writ of mandamus, brought pursuant to the All Writs Act, 28 U. S. C. \u00a7 1651, and to grant the application. The Court of Appeals dismissed the appeal for lack of jurisdiction, holding that neither \u00a7 1291 nor \u00a7 1292(a)(1) allowed an immediate appeal from the District Court\u2019s order. 806 F. 2d 928, 929-930 (1987). The Court of Appeals then declined to treat petitioner\u2019s notice of appeal as an application for mandamus on the ground that the District Court\u2019s order would not cause \u201cserious hardship or prejudice\u201d to petitioner. Id., at 930. Finally, the Court of Appeals stated that even if the notice of appeal were to be treated as an application for mandamus, petitioner did not have a right to the writ because \u201c[i]t was well within the district court\u2019s discretion to deny\u201d petitioner\u2019s motion. Id., at 930-931.\nWe granted certiorari, 481 U. S. 1068 (1987), to resolve a division in the Circuits as to whether a district court\u2019s denial of a motion to stay litigation pending the resolution of a similar proceeding in state court is immediately appealable. We now affirm.\nII\nPetitioner\u2019s principal contention in this case is that the District Court\u2019s order denying the motion to stay or dismiss the federal-court litigation is immediately appealable under \u00a7 1291. That section provides for appellate review of \u201cfinal decisions\u201d of the district courts. This Court long has stated that as a general rule a district court\u2019s decision is appealable under this section only when the decision \u201cends the litigation on the merits and leaves nothing for the court to do but execute the judgment.\u201d Catlin v. United States, 324 U. S. 229, 233 (1945). The order at issue in this case has no such effect: indeed, the order ensures that litigation will continue in the District Court. In Cohen v. Beneficial Industrial Loan Corp., 337 U. S. 541 (1949), however, we recognized a \u201csmall class\u201d of decisions that are appealable under \u00a7 1291 even though they do not terminate the underlying litigation. Id., at 546. We stated in Cohen that a district court\u2019s decision is appealable under \u00a7 1291 if it \u201cfinally determine[s] claims of right separable from, and collateral to, rights asserted in the action, too important to be denied review and too independent of the cause itself to require that appellate consideration be deferred until the whole case is adjudicated.\u201d Ibid. Petitioner asserts that the District Court\u2019s decision in this case falls within Cohen\u2019s \u201ccollateral order\u201d doctrine.\nSince Cohen, we have had many occasions to revisit and refine the collateral-order exception to the final-judgment rule. We have articulated a three-pronged test to determine whether an order that does not finally resolve a litigation is nonetheless appealable under \u00a7 1291. See Coopers & Lybrand v. Livesay, 437 U. S. 463 (1978); see also, e. g., Richardson-Merrell Inc. v. Koller, 472 U. S. 424, 431 (1985); Firestone Tire & Rubber Co. v. Risjord, 449 U. S. 368, 375 (1981). First, the order must \u201cconclusively determine the disputed question.\u201d Coopers & Lybrand v. Livesay, 437 U. S., at 468. Second, the order must \u201cr\u00e9solve an important issue completely separate from the merits of the action.\u201d Ibid. Third and finally, the order must be \u201ceffectively unreviewable on appeal from a final judgment.\u201d Ibid, (footnote omitted). If the order at issue fails to satisfy any one of these requirements, it is not appealable under the collateral-order exception to \u00a7 1291.\nThis Court held in Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U. S. 1 (1983), that a district court order granting a stay of litigation pursuant to Colorado River meets each of the three requirements of the collateral-order doctrine and therefore is appealable under \u00a71291. 460 U. S., at 11-13. In applying the collateral-order doctrine, we found that an order refusing to proceed with litigation because of the pendency of a similar action in state court satisfies the second and third prongs of the test. We stated that such an order \u201cplainly presents an important issue separate from the merits\u201d and that it would be \u201cunreviewable if not appealed now\u201d because once the state court has decided the issues in the litigation, the federal court must give that determination res judicata effect. Id., at 12 (footnote omitted). The Court gave more extended treatment to the first requirement of the collateral-order doctrine that the order \u201cconclusively determine the disputed question.\u201d We contrasted two kinds of nonfinal orders: those that are \u201c \u2018inherently tentative,\u2019\u201d id., at 12, n. 14, quoting Coopers & Lybrand v. Livesay, supra, at 469, n. 11, and those that, although technically amendable, are \u201cmade with the expectation that they will be the final word on the subject addressed,\u201d 460 U. S., at 12, n. 14. We used the order challenged in Coopers & Lybrand v. Livesay, supra, which denied certification of a class, as an example of the kind of order that is inherently tentative because a district court ordinarily would expect to reassess and revise such an order in response to events occurring \u201cin the ordinary course of litigation.\u201d Moses H. Cone Memorial Hospital v. Mercury Construction Corp., supra, at 13, n. 14. We then stated that an order granting a stay of litigation in federal court pursuant to the doctrine of Colorado River was not of this tentative nature. An order granting a Colorado River stay, we noted, \u201cnecessarily contemplates that the federal court will have nothing further to do in resolving any substantive part of the case\u201d because a district court may enter such an order only if it has full confidence that the parallel state proceeding will \u201cbe an adequate vehicle for the complete and prompt resolution of the issues between the parties.\u201d 460 U. S., at 28; see id., at 13. Given that a district court normally would expect the order granting the stay to settle the matter for all time, the \u201cconclusiveness\u201d prong of the collateral-order doctrine is satisfied and the order is appealable under \u00a7 1291.\nApplication of the collateral-order test to an order denying a motion to stay or dismiss an action pursuant to Colorado River, however, leads to a different result. We need not decide whether the denial of such a motion satisfies the second and third prongs of the collateral-order test \u2014 the separability of the decision from the merits of the action and the review-ability of the decision on appeal from final judgment \u2014 because the order fails to meet the initial requirement of a conclusive determination of the disputed question. A district court that denies a Colorado River motion does not \u201cnecessarily contemplate\u201d that the decision will close the matter for all time. In denying such a motion, the district court may well have determined only that it should await further developments before concluding that the balance of factors to be considered under Colorado River, see n. 1, supra, warrants a dismissal or stay. The district court, for example, may wish to see whether the state-court proceeding becomes more comprehensive than the federal-court action or whether the former begins to proceed at a more rapid pace. Thus, whereas the granting of a Colorado River motion necessarily implies an expectation that the state court will resolve the dispute, the denial of such a motion may indicate nothing more than that the district court is not completely confident of the propriety of a stay or dismissal at that time. Indeed, given both the nature' of the factors to be considered under Colorado River and the natural tendency of courts to attempt to eliminate matters that need not be decided from their dockets, a district court usually will expect to revisit and reassess an order denying a stay in light of events occurring in the normal course of litigation. Because an order denying a Colorado River motion is \u201cinherently tentative\u201d in this critical sense\u2014 because it is not \u201cmade with the expectation that [it] will be the final word on the subject addressed\u201d \u2014 the order is not a conclusive determination within the meaning of the collateral-order doctrine and therefore is not appealable under \u00a7 1291.\nIII\nPetitioner argues in the alternative that the District Court\u2019s order in this case is immediately appealable under \u00a7 1292(a)(1), which gives the courts of appeals jurisdiction of appeals from interlocutory orders granting or denying injunctions. An order by a federal court that relates only to the conduct or progress of litigation before that court ordinarily is not considered an injunction and therefore is not appeal-able under \u00a7 1292(a)(1). See Switzerland Cheese Assn., Inc. v. E. Horne\u2019s Market, Inc., 385 U. S. 23, 25 (1966); International Products Corp. v. Koons, 325 F. 2d 403, 406 (CA2 1963) (Friendly, J.). Under the Enelow-Ettelson doctrine, however, certain orders that stay or refuse to stay judicial proceedings are considered injunctions and therefore are immediately appealable. Petitioner asserts that the order in this case, which denied a motion for a stay of a federal-court action pending the resolution of a concurrent state-court proceeding, is appealable under \u00a7 1292(a)(1) pursuant to the Enelow-Ettelson doctrine.\nThe line of cases we must examine to resolve this claim began some 50 years ago, when this Court decided Enelow v. New York Life Ins. Co., 293 U. S. 379 (1935). At the time of that decision, law and equity remained separate jurisprudential systems in the federal courts. The same judges administered both these systems, however, so that a federal district judge was both a chancellor in equity and a judge at law. In Enelow, the plaintiff sued at law to recover on a life insurance policy. The insurance company raised the affirmative defense that the policy had been obtained by fraud and moved the District Court to stay the trial of the law action pending resolution of this equitable defense. The District Court granted this motion, and the plaintiff appealed. This Court likened the stay to an injunction issued by an equity court to restrain an action at law. The Court stated:\n\u201c[T]he grant or refusal of... a stay by a court of equity of proceedings at law is a grant or refusal of an injunction within the meaning of [the statute. ] And, in this aspect, it makes no difference that the two cases, the suit in equity for an injunction and the action at law in which proceedings are stayed, are both pending in the same court, in view of the established distinction between \u2018proceedings at law and proceedings in equity in the national courts . . . .\u2019\n\u201cIt is thus apparent that when an order or decree is made . . . requiring, or refusing to require, that an equitable defense shall first be tried, the court, exercising what is essentially an equitable jurisdiction, in effect grants or refuses an injunction restraining proceedings at law precisely as if the court had acted upon a bill of complaint in a separate suit for the same purpose.\u201d Id., at 382-383.\nThe Court thus concluded that the District Court\u2019s order was appealable under \u00a7 1292(a)(1).\nIn Ettelson v. Metropolitan Life Ins. Co., 317 U. S. 188 (1942), the Court reaffirmed the rule of Enelow, notwithstanding that the Federal Rules of Civil Procedure had fully merged law and equity in the interim. The relevant facts of Ettelson were identical to those of Enelow, and the Court responded to them in the same fashion. In response to the argument that the fusion of law and equity had destroyed the analogy between the stay ordered in the action and an injunction issued by a chancellor of a separate proceeding at law, the Court stated only that the plaintiffs were \u201cin no differenposition than if a state equity court had restrained them from proceeding in the law action.\u201d 317 U. S., at 192. Thus, the order granting the stay was held to be immediately appeal-able as an injunction.\nThe historical analysis underlying the results in Enelow and Ettelson has bred a doctrine of curious contours. Under the Enelow-Ettelson rule, most recently restated in Balti more Contractors, Inc. v. Bodinger, 348 U. S. 176 (1955), an order by a federal court staying or refusing to stay its own proceedings is appealable under \u00a7 1292(a)(1) as th\u00e9 grant or denial of an injunction if two conditions are met. First, the action in which the order is entered must be an action that, before the merger of law and equity, was by its nature an action at law. Second, the order must arise from or be based on some matter that would then have been considered an equitable defense or counterclaim. If both conditions are satisfied, the historical equivalent of the modern order would have been an injunction, issued by a separate equity court, to restrain proceedings in an action at law. If either condition is not met, however, the historical analogy fails. When the underlying suit is historically equitable and the stay is based on a defense or counterclaim that is historically legal, the analogy fails because a law judge had no power to issue an injunction restraining equitable proceedings. And when both the underlying suit and the defense or counterclaim on which the stay is based are historically equitable, or when both are historically legal, the analogy fails because when a chancellor or a law judge stayed an action in his own court, he was not issuing an injunction, but merely arranging matters on his docket. Thus, unless a stay order is made in a historically legal action on the basis of a historically equitable defense or counterclaim, the order cannot be analogized to a premerger injunction and therefore cannot be appealed under \u00a7 1292(a)(1) pursuant to the Enelow-Ettelson doctrine.\nThe parties in this case dispute whether the Enelow-Ettelson rule makes the District Court\u2019s decision to deny a stay immediately appealable under \u00a7 1292(a)(1). Both parties agree that an action for breach of contract was an action at law prior to the merger of law and equity. They vigorously contest, however, whether the stay of an action pending the resolution of similar proceedings in a state court is equitable in the requisite sense. Petitioner relies primarily on the decision of the United States Court of Appeals for the Seventh Circuit in Microsoftware Computer Systems, Inc. v. Ontel Corp., 686 F. 2d 531 (1982). That court held that a stay issued under Colorado River is based on the policy of avoiding \u201cthe unnecessary and wasteful duplication of lawsuits,\u201d which is historically an equitable defense. 686 F. 2d, at 536. Respondent, on the other hand, urges us to adopt the reasoning of the Ninth Circuit in this case. In its decision, the court below drew a distinction between motions that raised equitable \u201cdefenses\u201d and motions that raised equitable \u201cconsiderations.\u201d 806 F. 2d, at 929-930. The court held that a motion for a stay pursuant to Colorado River was based only on equitable considerations and that the Enelow-Ettelson rule therefore did not apply.\nWe decline to address the issue of appealability in these terms; indeed, the sterility of the debate between the parties illustrates the need for a more fundamental consideration of the precedents in this area. This Court long has understood that the Enelow-Ettelson rule is deficient in utility and sense. In the two cases we have decided since Ettelson relating to the rule, we criticized its perpetuation of \u201coutmoded procedural differentiations\u201d and its consequent tendency to produce incongruous results. Baltimore Contractors, Inc. v. Bodinger, supra, at 184; see Morgantown v. Royal Ins. Co., 337 U. S. 254, 257-258 (1949). We refrained then from overruling the Enelow and Ettelson decisions, but today we take that step. A half century\u2019s experience has persuaded us, as it has persuaded an impressive array of judges and commentators, that the rule is unsound in theory, unworkable and arbitrary in practice, and unnecessary to achieve any legitimate goals.\nAs an initial matter, the Enelow-Ettelson doctrine is, in the modern world of litigation, a total fiction. Even when the rule was announced, it was artificial. Although at that time law and equity remained two separate systems, they were administered by the same judges. When a single official was both chancellor and law judge, a stay of an action at law on equitable grounds required nothing more than an order issued by the official regulating the progress of the litigation before him, and the decision t\u00f3 call this order an injunction just because it would have been an injunction in a system with separate law and equity judges had little justification. With the merger of law and equity, which was accomplished by the Federal Rules of Civil Procedure, the practice of describing these stays as injunctions lost all connection with the reality of the federal courts\u2019 procedural system. As Judge Charles Clark, the principal draftsman of the Rules, wrote:\n\u201c[W]e lack any rationale to explain the concept of a judge enjoining himself when he merely decides upon the method he will follow in trying the case. The metamorphosis of a law judge into a hostile chancellor on the other \u2018side\u2019 of the court could not have been overclear to the lay litigant under the divided procedure; but if now without even that fictitious sea change one judge in one form of action may split his judicial self at one instant into two mutually antagonistic parts, the litigant surely will think himself in Alice\u2019s Wonderland.\u201d' Beaunit Mills, Inc. v. Eday Fabric Sales Corp., 124 F. 2d 563, 565 (CA2 1942).\nThe Endow rule had presupposed two different systems of justice administered by separate tribunals, even if these tribunals were no more than two \u201csides\u201d to the same court; with the abandonment of that separation, the premise of the rule disappeared. The doctrine, and the distinctions it drew between equitable and legal actions and defenses, lost all moorings to the actual practice of the federal courts.\nThe artificiality of the Enelow-Ettelson doctrine is not merely an intellectual infelicity; the gulf between the historical procedures underlying the rule and the modern procedures of federal courts renders the rule hopelessly unworkable in operation. The decisions in Enelow and Ettelson treated as straightforward the questions whether the underlying suit, on the one hand, and the motion for a stay, on the other, would properly have been brought in a court of equity or in a court of law. Experience since the merger of law and equity, however, has shown that both questions are frequently difficult and sometimes insoluble. Suits that involve diverse claims and request diverse forms of relief often are not easily categorized as equitable or legal. As one Court of Appeals complained in handling such a suit, \u201cEnelow-Ettelson is virtually impossible to apply to a complaint... in which the averments and prayers are a pur\u00e9e of legal and equitable theories and of claims that had no antecedents in the old bifurcated system.\u201d Danford v. Schwabacher, 488 F. 2d 454, 456 (CA9 1973). Actions for declaratory judgments are neither legal nor equitable, and courts have therefore had to look to the kind of action that would have been brought had Congress not provided the declaratory judgment remedy. Thus, the rule' has placed courts \u201cin the unenviable position not only of solving modern procedural problems by the application of labels which have no currency, but also of considering the nature of law suits which were never brought.\u201d Diematic Manufacturing Corp. v. Packaging Industries, Inc., 516 F. 2d 975, 978 (CA2), cert. denied, 423 U. S. 913 (1975). The task of characterizing stays as based in either law or equity has proved equally intractable. In an early case applying the doctrine, for example, this Court held that a stay of an action at law pending arbitration is appealable as an injunction because \u201cthe special defense setting up the arbitration agreement is an equitable defense.\u201d Shanferoke Coal & Supply Corp. v. Westchester Service Corp., 293 U. S. 449, 452 (1935). But as one Court of Appeals has noted, a chancellor could not have enforced an arbitration agreement and, correlatively, could not have stayed a suit at law pending arbitration. See Olson v. Paine, Webber, Jackson & Curtis, Inc., 806 F. 2d 731, 735 (CA7 1986), citing, e. g., J. Story, Commentaries on Equity Pleadings \u00a7 804 (J. Gould 10th rev. ed. 1892). More recently, lower courts have differed as to whether a stay pending the completion of administrative proceedings is based on an equitable defense. Compare H. W. Caldwell & Son, Inc. v. United States ex rel. John H. Moon & Sons, Inc., 407 F. 2d 21, 22 (CA5 1969), with Pepper v. Miani, 734 F. 2d 1420, 1422 (CA10 1984). The conflict regarding the proper characterization of Colorado River stays is just one more example of the confusion that results from requiring courts to assign obsolete labels to orders that may or may not have an analogue in the bifurcated system of equity and law.\nMost important, the Enelow-Ettelson doctrine is \u201cdivorced from any rational or coherent appeals policy.\u201d Lee v. Ply*Gem Industries, Inc., 193 U. S. App. D. C. 112, 115, 593 F. 2d 1266, 1269 (footnote omitted), cert. denied, 441 U. S. 967 (1979). Under the rule, appellate jurisdiction of orders granting or denying stays depends upon a set of considerations that in no way reflects or relates to the need for interlocutory review. There is no reason to think that appeal of a stay order is more suitable in cases in which the underlying action is at law and the stay is based on equitable grounds- than in cases in which one of these conditions is not satisfied. The rule\u2019s focus on historical distinctions thus produces arbitrary and anomalous results. See Baltimore Contractors, Inc. v. Bodinger, 348 U. S., at 184 (noting the \u201cincongruity of taking jurisdiction from a stay in a law type [proceeding] and denying jurisdiction in an equity type proceeding\u201d). Two orders may involve similar issues and produce similar consequences, and yet one will be appealable whereas the other will not.\nFor these reasons, the lower federal courts repeatedly have lambasted the Enelow-Ettelson doctrine. The rule has been called \u201ca remnant from the jurisprudential attic,\u201d Danford v. Schwabacher, supra, at 455, \u201can anachronism wrapped up in an atavism,\u201d Hartford Financial Systems, Inc. v. Florida Software Services, Inc., 712 F. 2d 724, 727 (CA1 1983), and a \u201cByzantine peculiarit[y],\u201d New England Power Co. v. Asiatic Petroleum Corp., 456 F. 2d 183, 189 (CA1 1972). With the exception of the Federal Circuit, which apparently has not yet confronted an Enelow-Ettelson appeal, every Circuit is on record with criticism of the doctrine. One Circuit Judge has urged his court to reject the doctrine outright. See Mar-Len of Louisiana, Inc. v. Parsons-Gilbane, 732 F. 2d 444, 445-447 (CA5 1984) (Rubin, J., dissenting). Although a majority of the panel declined to do so, it agreed that the Enelow-Ettelson rule was \u201c\u2018artificial,\u2019\u201d \u201c\u2018medieval,\u2019\u201d and \u201c\u2018outmoded.\u2019\u201d 732 F. 2d., at 445, n. 1 (citations omitted). Another Circuit Judge, in a majority opinion, recently wrote an extensive and scholarly critique of the doctrine and concluded only with great reluctance that repudiating the doctrine would be improper. Olson v. Paine, Webber, Jackson & Curtis, Inc., supra, at 733-742 (Posner, J.).\nCommentators have been no less scathing in their evaluations of the Enelow-Ettelson rule. Professor Moore and his collaborators have noted the difficulty of applying archaic labels to modern actions and defenses and expressed the wish that \u201cthe Supreme Court will accept the first opportunity offered to decide that the reason for the Enelow-Ettelson rule having ceased, the rule is no more.\u201d 9 J. Moore, B. Ward, & J. Lucas, Moore\u2019s Federal Practice \u00b6 110.20[3], p. 245 (1987). Professor Wright and his collaborators have gone further, arguing that the extensive experience that the Courts of Appeals have had in attempting to rationalize and apply the rule would justify them in rejecting it. 16 C. Wright, A. Miller, E. Cooper, & E. Gressman, Federal Practice and Procedure \u00a7 3923, p. 65 (1977).\nThe case against perpetuation of this sterile and antiquated doctrine seems to us conclusive. We therefore overturn the cases establishing the Enelow-Ettelson rule and hold that orders granting or denying stays of \u201clegal\u201d proceedings on \u201cequitable\u201d grounds are not automatically appealable under \u00a7 1292(a)(1). This holding will not prevent interlocutory review of district court orders when such review is truly needed. Section 1292(a)(1) will, of course, continue to provide appellate jurisdiction over orders that grant or deny injunctions and orders that have the practical effect of granting or denying injunctions and have \u201c\u2018serious, perhaps irreparable, consequence.\u2019\u201d Carson v. American Brands, Inc., 450 U. S. 79, 84 (1981), quoting Baltimore Contractors, Inc. v. Bodinger, supra, at 181. As for orders that were appealable under \u00a7 1292(a)(1) solely by virtue of the Enelow-Ettelson doctrine, they may, in appropriate circumstances, be reviewed under the collateral-order doctrine of \u00a7 1291, see Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U. S. 1 (1983), and the permissive appeal provision of \u00a7 1292(b), as well as by application for writ of mandamus. Our holding today merely prevents interlocutory review of district court orders on the basis of historical circumstances that have no relevance to modern litigation. Because we repudiate the Enelow-Ettelson doctrine, we reject petitioner\u2019s claim that the District Court\u2019s order in this ease is appealable under \u00a7 1292(a)(1) pursuant to that doctrine.\nIV\nPetitioner finally contends that if the order denying the motion for a stay or dismissal is not appealable, the Court of Appeals should have issued a writ of mandamus directing the District Court to vacate the order and grant the motion. In making this argument, petitioner points primarily to respondent\u2019s decision to eschew removal of the state-court action in favor of bringing a separate suit in federal court. Petitioner asserts that in the absence of \u201cimperative circumstances\u201d not present in this case, a district court must respond to this kind of conduct by staying or dismissing the action brought in that court. Brief for Petitioner 28. Refusal to do so, petitioner concludes, is a \u201cdemonstrable abuse of discretion\u201d warranting the issuance of a writ of mandamus. Id., at 5.\nThis Court repeatedly has observed that the writ of mandamus is an extraordinary remedy, to be reserved for extraordinary situations. See, e. g., Kerr v. United States District Court, 426 U. S. 394, 402 (1976). The federal courts traditionally have used the writ only \u201cto confine an inferior court to a lawful exercise of its prescribed jurisdiction or to compel it to exercise its authority when it is its duty to do so.\u201d Roche v. Evaporated Milk Assn., 319 U. S. 21, 26 (1943). In accord\u2019 with this historic practice, we have held that only \u201cexceptional circumstances amounting to a judicial \u2018usurpation of power\u2019 \u201d will justify issuance of the writ. Will v. United States, 389 U. S. 90, 95 (1967), quoting De Beers Consol. Mines, Ltd. v. United States, 325 U. S. 212, 217 (1945). Moreover, we have held that the party seeking mandamus has the \u201cburden of showing that its right to issuance of the writ is \u2018clear and indisputable.\u2019\u201d Bankers Life & Cas. Co. v. Holland, 346 U. S. 379, 384 (1953), quoting United States v. Duell, 172 U. S. 576, 582 (1899).\nPetitioner has failed to satisfy this stringent standard. This Court held in Colorado River that a federal court should stay or dismiss an action because of the pendency of a concurrent state-court proceeding only in \u201cexceptional\u201d circumstances, 424 U. S., at 818, and with \u201cthe clearest of justifications,\u201d id., at 819. Petitioner has failed to show that the District Court clearly overstepped its authority in holding that the circumstances of this case were not so exceptional as to warrant a stay or dismissal under Colorado River. This Court never has intimated acceptance of petitioner\u2019s view that the decision of a party to spurn removal and bring a separate suit in federal court invariably warrants the stay or dismissal of the suit under the Colorado River doctrine. More-, over, petitioner has pointed to no other circumstance in this case that would require a federal court to stay the litigation. Petitioner therefore has failed to show that the District Court\u2019s order denying a stay or dismissal of the federal-court suit warranted the issuance of a writ of mandamus.\ny\nThe District Court\u2019s order denying petitioner\u2019s motion to stay or dismiss respondent\u2019s suit because of the pendency of similar litigation in state court was not immediately appeal-able under \u00a7 1291 or \u00a7 1292(a)(1). In addition, the District Court\u2019s order did not call for the issuance of a writ of mandamus. Accordingly, the judgment of the Court of Appeals is affirmed.\nIt is so ordered.\nJustice Kennedy took no part in the consideration or decision of this case.\nThe factors to be considered in determining whether any exceptional circumstances exist include the relative comprehensiveness, convenience, and progress of the state-court and federal-court actions. See, e. g., Arizona v. San Carlos Apache Tribe, 463 U. S. 545, 570 (1983).\nSection 1291 provides, in pertinent part:\n\u201cThe courts of appeals . . . shall have jurisdiction of appeals from all final decisions of the district courts of the United States . . . except where a direct review may be had in the Supreme Court.\u201d\nSection 1292(a)(1) provides, in pertinent part:\n\u201c[T]he courts of appeals shall have jurisdiction of appeals from:\n\u201c(1) Interlocutory orders of the district courts of the United States . . . or of the judges thereof, granting, continuing, modifying, refusing or dissolving injunctions, or refusing to dissolve or modify injunctions, except where a direct review may be had in the Supreme Court.\u201d\nThe All Writs Act provides, in pertinent part:\n\u201cThe Supreme Court and all courts established by Act of Congress may issue all writs necessary or appropriate in aid of their respective jurisdictions and agreeable to the usages and principles of law.\u201d\nOne judge dissented from the dismissal for lack of jurisdiction. He stated that the District Court\u2019s order was appealable under \u00a7 1292(a)(1). See 806 F. 2d, at 931 (Sneed, J.). He then noted that he would have affirmed the order. See ibid.\nCompare 806 F. 2d 928 (CA9 1987) (case below) (holding that a district court\u2019s denial of a motion to stay an action pending resolution of a state-court proceeding is not immediately appealable), with Microsoftware Computer Systems, Inc. v. Ontel Corp., 686 F. 2d 531 (CA7 1982) (holding that a district court\u2019s denial of such a motion is immediately appealable under \u00a7 1292(a)(1)).\nJustice Frankfurter, speaking for a unanimous Court, explained the rationale for this rule in Cobbledick v. United States, 309 U. S. 323, 325 (1940):\n\u201cSince the right to a judgment from more than one court is a matter of grace and not a necessary ingredient of justice, Congress from the very beginning has, by forbidding piecemeal disposition on appeal of what for practical purposes is a single controversy, set itself against enfeebling judicial administration. Thereby is avoided the obstruction to just claims that would come from permitting the harassment and cost of a succession of separate appeals from the various rulings to which a litigation may give rise, from its initiation to entry of judgment. To be effective, judicial administration must not be leaden-footed. Its momentum would be arrested by permitting separate reviews of the component elements in a unified cause.\u201d\nAccord, Gold v. Johns-Manville Sales Corp., 723 F. 2d 1068, 1073 (CA3 1983) (holding that stays issued to avoid duplicative litigation are not based on equitable defenses and therefore are not appealable under \u00a7 1292(a)(1)); Andrews v. Southern Discount Co. of Georgia, 662 F. 2d 722, 724 (CA11 1981) (same); Jackson Brewing Co. v. Clarke, 303 F. 2d 844, 846 (CA5) (same), cert. denied, 371 U. S. 891 (1962).\nA dissenting opinion in Morgantown accused the majority of having overruled Enelow and Ettelson. See Morgantown v. Royal Ins. Co., 337 U. S., at 261-263 (Black, J., dissenting). The Court in Baltimore Contractors, however, interpreted Morgantown as having left the Enelow-Ettelson doctrine intact and itself declined to overturn the rule. See Baltimore Contractors, Inc. v. Bodinger, 348 U. S., at 184-185.\nThe tendency of the Enelow-Ettelson rule to produce bizarre outcomes is illustrated by the decision in Travel Consultants, Inc. v. Travel Management Corp., 125 U. S. App. D. C. 108, 367 F. 2d 334 (1966), cert. denied, 386 U. S. 912 (1967). In that case, the plaintiff brought suit for specific performance, the defendant counterclaimed for damages for breach of contract, and the trial court stayed its own proceedings pending arbitration. When the defendant challenged the stay order, the Court of Appeals decided that it had jurisdiction to review the \u201cpart\u201d of the order staying the legal counterclaim, but did not have jurisdiction to review the \u201cpart\u201d of the order staying the equitable claim for specific performance. The Court of Appeals recognized that this result was anomalous, but concluded correctly that it was compelled by this Court\u2019s decisions.\nSee, e. g., Langley v. Colonial Leasing Co. of New England, 707 F. 2d 1, 2, n. 2, 5 (CA1 1983); Standard Chlorine of Delaware, Inc. v. Leonard, 384 F. 2d 304, 307-309 (CA2 1967); Nascone v. Spudnuts, Inc., 735 F. 2d 763, 767-770 (CA3 1984); Chapman v. International Ladies\u2019 Garment Workers\u2019 Union, 401F. 2d 626, 628 (CA4 1968); Wallace v. Norman Industries, Inc., 467 F. 2d 824, 827 (CA5 1972); Mansbach v. Prescott, Ball & Turben, 598 F. 2d 1017, 1022-1023 (CA6 1979); Matterhorn, Inc. v. NCR Corp., 763 F. 2d 866, 870-871 (CA7 1985); Mellon-Bank, N. A. v. Pritchard-Keang Nam Corp., 651 F. 2d 1244, 1247-1248 (CA8 1981); Mediterranean Enterprises, Inc. v. Ssangyong Corp., 708 F. 2d 1458, 1462, n. 3 (CA9 1983); Pepper v. Miami, 734 F. 2d 1420, 1421 (CA10 1984); Miller v. Drexel Burnham Lambert, Inc., 791 F. 2d 850, 853, n. 3 (CA11 1986) (per curiam); Lee v. Ply*Gem Industries, Inc., 193 U. S. App. D. C. 112, 115, 593 F. 2d 1266, 1269, cert. denied, 441 U. S. 967 (1979).\nSection 1292(b) states, in pertinent part:\n\u201cWhen a district judge, in making in a civil action an order not otherwise appealable under this section, shall be of the opinion that such order involves a controlling question of law as to which there is substantial ground for difference of opinion and that an immediate appeal from the order may materially advance the ultimate termination of the litigation, he shall so state in writing in such order. The Court of Appeals may thereupon, in its discretion, permit an appeal to be taken from such order . . . .\u201d\nSeveral Courts of Appeals have viewed Congress\u2019 enactment of \u00a7 1292(b), which occurred after the Enelow and Ettelsow decisions, as further justification for abandoning the Enelow-Ettelson doctrine. See, e. g., Olson v. Paine, Webber, Jackson & Curtis, Inc., 806 F. 2d 731, 738 (CA7 1986).\nIssuance of a writ of mandamus will be appropriate in exceptional cases involving stay orders. This Court has made clear, for example, that a stay order that deprives a party of the right to trial by jury is reversible by mandamus. See Beacon Theatres, Inc. v. Westover, 359 U. S. 500, 510-511 (1959).\nBecause we find that petitioner has failed to demonstrate its right to a writ of mandamus, we need not consider whether the Court of Appeals acted appropriately in declining to treat petitioner\u2019s notice of appeal as an application for the writ. The Courts of Appeals have responded in divergent ways to requests from a party to convert a notice of appeal into a petition for mandamus. See, e. g., In re Harmon, 425 F. 2d 916 (CA1 1970) (treating a notice of appeal as a request for permission to file a petition for mandamus); Wilkins v. Erickson, 484 F. 2d 969 (CA8 1973) (treating a notice of appeal as a petition for mandamus); 806 F. 2d 928 (CA9 1987) (case below) (treating a notice of appeal as a petition for mandamus only if party shows serious hardship or prejudice). We take no position on this matter.",
+        "type": "majority",
+        "author": "Justice Marshall"
+      },
+      {
+        "text": "Justice Scalia,\nconcurring.\nI join the Court\u2019s opinion, but write separately principally to express what seems to me a necessary addition to the analysis in Part II. While I agree that the present order does not come within the Cohen exception to the final-judgment rule under \u00a7 1291, I think it oversimplifies somewhat to assign as the reason merely that the order is \u201cinherently tentative.\u201d A categorical order otherwise qualifying for Cohen treatment does not necessarily lose that status, and become \u201cnonfinal,\u201d merely because the court may contemplate \u2014 or even, for that matter, invite \u2014 renewal of the aggrieved party\u2019s request for relief at a later date. The claim to immediate relief (in this case, the right to be free of the obstruction of a parallel federal proceeding) is categorically and irretrievably denied. The court\u2019s decision is \u201cthe final word on the subject\u201d insofar as the time period between the court\u2019s initial denial and its subsequent reconsideration of the renewed motion is concerned. Thus, it is inconceivable that we would hold denial of a motion to dismiss an indictment on grounds of absolute immunity (an order that is normally appealable at once, see Nixon v. Fitzgerald, 457 U. S. 731 (1982)), to be nonfinal and unappealable, simply because the court announces that it will reconsider the motion at the conclusion of the prosecution\u2019s case.\nIn my view, refusing to apply the Cohen exception makes little sense in the present case because not only (1) the motion is likely to be renewed and reconsidered, but also (2) the relief will be just as effective, or nearly as effective, if accorded at a later date \u2014 that is, the harm caused during the interval between initial denial and reconsideration will not be severe. Moreover, since these two conditions will almost always be met when the asserted basis for an initial stay motion is the pendency of state proceedings, the more general conclusion that initial orders denying Colorado River motions are never immediately appealable is justified.\nI note that today\u2019s result could also be reached by application of the rule adopted by the First Circuit, that to come within the Cohen exception the issue on appeal must involve \u201c \u2018an important and unsettled question of controlling law, not merely a question of the proper exercise of the trial court\u2019s discretion.'\u201d Boreri v. Fiat S. P. A., 763 F. 2d 17, 21 (1985), quoting United States v. Sorren, 605 F. 2d 1211, 1213 (1979). See also, e. g., Sobol v. Heckler Congressional Committee, 709 F. 2d 129, 130-131 (1983); Midway Mfg. Co. v. Omni Video Games, Inc., 668 F. 2d 70, 71 (1981); In re Continental Investment Corp., 637 F. 2d 1, 4 (1980). This approach has some support in our opinions, see Cohen v. Beneficial Industrial Loan Corp., 337 U. S. 541, 546 (1949); Coopers & Lybrand v. Livesay, 437 U. S. 463, 468 (1978), as well as in policy, see Donlon Industries v. Forte, 402 F. 2d 935, 937 (CA2 1968) (Friendly, J.) (when an issue is reviewable only on an abuse-of-discretion basis the \u201clikelihood of reversal is too negligible to justify the delay and expense incident to an [immediate] appeal and the consequent burden on hard-pressed appellate courts\u201d); Midway Mfg. Co., supra, at 72 (questions of discretion \u201care less likely to be reversed and offer less reason for the appellate court to intervene\u201d). This rationale has not been argued here, and we should hot embrace it without full adversarial exploration of its consequences. I do think, however, that our finality jurisprudence is sorely in need of further limiting principles, so that Cohen appeals will be, as we originally announced they would be, a \u201csmall class [of decisions] . . . too important to be denied review.\u201d 337 U. S., at 546.",
+        "type": "concurrence",
+        "author": "Justice Scalia,"
+      }
+    ],
+    "attorneys": [
+      "Elliot L. Bien argued the cause and filed briefs for petitioner.",
+      "Gregory H. Ward argued the cause for respondent. With him on the brief was James H. A. Pooley."
+    ],
+    "corrections": "",
+    "head_matter": "GULFSTREAM AEROSPACE CORP. v. MAYACAMAS CORP.\nNo. 86-1329.\nArgued December 7, 1987\nDecided March 22, 1988\nMarshall, J., delivered the opinion of the Court, in which all other Members joined, except Kennedy, J., who took no part in the consideration or decision of the case. Scalia, J., filed a concurring opinion, post, p. 290.\nElliot L. Bien argued the cause and filed briefs for petitioner.\nGregory H. Ward argued the cause for respondent. With him on the brief was James H. A. Pooley."
+  },
+  "file_name": "0271-01",
+  "first_page_order": 343,
+  "last_page_order": 364
+}

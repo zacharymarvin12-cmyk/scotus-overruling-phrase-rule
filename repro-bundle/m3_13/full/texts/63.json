@@ -1,0 +1,1722 @@
+{
+  "id": 28034,
+  "name": "SOLORIO v. UNITED STATES",
+  "name_abbreviation": "Solorio v. United States",
+  "decision_date": "1987-06-25",
+  "docket_number": "No. 85-1581",
+  "first_page": "435",
+  "last_page": "467",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "483 U.S. 435"
+    },
+    {
+      "type": "parallel",
+      "cite": "107 S. Ct. 2924"
+    },
+    {
+      "type": "parallel",
+      "cite": "97 L. Ed. 2d 364"
+    },
+    {
+      "type": "vendor",
+      "cite": "1987 U.S. LEXIS 2892"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1986-153"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "479 U. S. 985",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6490177,
+        6489667,
+        6489415,
+        6489354,
+        6489579,
+        6489483,
+        6490287,
+        6489714,
+        6490078,
+        6489877,
+        6490584,
+        6489977,
+        6490492,
+        6489790
+      ],
+      "year": 1986,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/479/0985-11",
+        "/us/479/0985-05",
+        "/us/479/0985-02",
+        "/us/479/0985-01",
+        "/us/479/0985-04",
+        "/us/479/0985-03",
+        "/us/479/0985-12",
+        "/us/479/0985-06",
+        "/us/479/0985-10",
+        "/us/479/0985-08",
+        "/us/479/0985-14",
+        "/us/479/0985-09",
+        "/us/479/0985-13",
+        "/us/479/0985-07"
+      ]
+    },
+    {
+      "cite": "431 U. S. 783",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        2099
+      ],
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "788, n. 7"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/431/0783-01"
+      ]
+    },
+    {
+      "cite": "450 U. S. 346",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6185843
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "362"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/450/0346-01"
+      ]
+    },
+    {
+      "cite": "468 U. S. 420",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11338811
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "443"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/468/0420-01"
+      ]
+    },
+    {
+      "cite": "12 M. J. 109",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "year": 1981,
+      "pin_cites": [
+        {
+          "parenthetical": "off-post use of marijuana during 6-day leave 275 miles from post held sufficient to establish service connection"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 M. J. 794",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3581104
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/11/0794-01"
+      ]
+    },
+    {
+      "cite": "12 M. J. 318",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "year": 1981,
+      "pin_cites": [
+        {
+          "parenthetical": "off-post use of marijuana during 6-day leave held sufficient to establish service connection"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 M. J. 884",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3582526
+      ],
+      "year": 1981,
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/11/0884-01"
+      ]
+    },
+    {
+      "cite": "9 M. J. 337",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3644440
+      ],
+      "weight": 3,
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "340-351"
+        },
+        {
+          "page": "351"
+        },
+        {
+          "page": "350, n. 28"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/9/0337-01"
+      ]
+    },
+    {
+      "cite": "6 M. J. 351",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        5711451
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "353"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/6/0351-01"
+      ]
+    },
+    {
+      "cite": "2 M. J. 81",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3522473
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "82"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/2/0081-01"
+      ]
+    },
+    {
+      "cite": "18 M. J. 518",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3570302
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "parenthetical": "off-post felonious assault committed against fellow serviceman held not service connected"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/18/0518-01"
+      ]
+    },
+    {
+      "cite": "15 M. J. 1",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3533300
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "parenthetical": "on-post larceny of fellow serviceman's wallet and use of identification cards in it to obtain loan from an off-post business establishment held service connected"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/15/0001-01"
+      ]
+    },
+    {
+      "cite": "1 M. J. 463",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        5691260
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "parenthetical": "off-post concealment of property stolen from fellow serviceman on-post held not service connected"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/1/0463-01"
+      ]
+    },
+    {
+      "cite": "2 M. J. 24",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3524765
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "parenthetical": "off-post robbery and assault of a fellow serviceman held not service connected"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/2/0024-01"
+      ]
+    },
+    {
+      "cite": "15 M. J. 589",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3530614
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "parenthetical": "serviceman's off-post murder of another serviceman held service connected where crime had its basis in on-post conduct of participants"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/15/0589-01"
+      ]
+    },
+    {
+      "cite": "19 M. J. 106",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "year": 1984,
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 M. J. 1033",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3547964
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/17/1033-01"
+      ]
+    },
+    {
+      "cite": "19 M. J. 617",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3564919
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "parenthetical": "serviceman's off-post sexual offense involving young girl held service connected"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/19/0471-01"
+      ]
+    },
+    {
+      "cite": "22 M. J. 288",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3537397
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/22/0288-01"
+      ]
+    },
+    {
+      "cite": "19 M. J. 845",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3563989
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "parenthetical": "serviceman's on-post murder of wife held service connected"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/19/0845-01"
+      ]
+    },
+    {
+      "cite": "2 M. J. 26",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3525404
+      ],
+      "weight": 2,
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "29, n. 1"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/2/0026-01"
+      ]
+    },
+    {
+      "cite": "3 M. J. 414",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3554457
+      ],
+      "weight": 2,
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "416, n. 4"
+        },
+        {
+          "page": "415-418"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/3/0414-01"
+      ]
+    },
+    {
+      "cite": "76 Mil. L. Rev. 165",
+      "category": "journals:journal",
+      "reporter": "Mil. L. Rev.",
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "186-187",
+          "parenthetical": "hereinafter Cooper"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Stat. 48",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Stat. 47",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "15 Vill. L. Rev. 712",
+      "category": "journals:journal",
+      "reporter": "Vill. L. Rev.",
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "719, n. 38",
+          "parenthetical": "hereinafter Comment"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "13 Vand. L. Rev. 435",
+      "category": "journals:journal",
+      "reporter": "Vand. L. Rev.",
+      "year": 1960,
+      "pin_cites": [
+        {
+          "page": "445-446",
+          "parenthetical": "hereinafter Duke & Vogel"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "54 Minn. L. Rev. 1",
+      "category": "journals:journal",
+      "reporter": "Minn. L. Rev.",
+      "year": 1969,
+      "pin_cites": [
+        {
+          "page": "7-11",
+          "parenthetical": "hereinafter Nelson & Westbrook"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 U. S. C. \u00a7 860",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 U. S. C. \u00a7 880",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 U. S. C. \u00a7 928",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 U. S. C. \u00a7 934",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "285 U. S. 393",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1175059
+      ],
+      "year": 1932,
+      "pin_cites": [
+        {
+          "page": "406-408",
+          "parenthetical": "Brandeis, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/285/0393-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. M. A. 563",
+      "category": "reporters:specialty",
+      "reporter": "USCMA",
+      "case_ids": [
+        6653124
+      ],
+      "weight": 2,
+      "year": 1969,
+      "pin_cites": [
+        {
+          "page": "565"
+        },
+        {
+          "page": "277"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cma/18/0563-01"
+      ]
+    },
+    {
+      "cite": "417 U. S. 733",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1519615
+      ],
+      "year": 1974,
+      "pin_cites": [
+        {
+          "page": "756",
+          "parenthetical": "due process rights and freedom of expression"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/417/0733-01"
+      ]
+    },
+    {
+      "cite": "420 U. S. 738",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11644591
+      ],
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "753",
+          "parenthetical": "availability of injunctive relief from an impending court-martial"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/420/0738-01"
+      ]
+    },
+    {
+      "cite": "425 U. S. 25",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6173631
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "43",
+          "parenthetical": "right to counsel in summary court-martial proceedings"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/425/0025-01"
+      ]
+    },
+    {
+      "cite": "444 U. S. 348",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11306414
+      ],
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "357, 360",
+          "parenthetical": "free expression"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/444/0348-01"
+      ]
+    },
+    {
+      "cite": "462 U. S. 296",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6187620
+      ],
+      "weight": 2,
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "300-305",
+          "parenthetical": "racial discrimination"
+        },
+        {
+          "page": "305"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/462/0296-01"
+      ]
+    },
+    {
+      "cite": "453 U. S. 57",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11722043
+      ],
+      "weight": 2,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "70"
+        },
+        {
+          "page": "64-66, 70-71",
+          "parenthetical": "sex discrimination"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/453/0057-01"
+      ]
+    },
+    {
+      "cite": "475 U.. S. 503",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6204821
+      ],
+      "weight": 2,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "508"
+        },
+        {
+          "page": "509-510",
+          "parenthetical": "free exercise of religion"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/475/0503-01"
+      ]
+    },
+    {
+      "cite": "370 U. S. 294",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6168106
+      ],
+      "year": 1962,
+      "pin_cites": [
+        {
+          "page": "307"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/370/0294-01"
+      ]
+    },
+    {
+      "cite": "436 U. S. 658",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1490618
+      ],
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "696",
+          "parenthetical": "\"[W]e ought not 'disregard the implications of an exercise of judicial authority assumed to be proper for [100] years'\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/436/0658-01"
+      ]
+    },
+    {
+      "cite": "37 N. Y. U. L. Rev. 181",
+      "category": "journals:journal",
+      "reporter": "N.Y.U. L. Rev.",
+      "year": 1962,
+      "pin_cites": [
+        {
+          "page": "187"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "346 U. S. 137",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6930784
+      ],
+      "year": 1953,
+      "pin_cites": [
+        {
+          "page": "140",
+          "parenthetical": "plurality opinion"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/346/0137-01"
+      ]
+    },
+    {
+      "cite": "255 U. S. 11",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        341484
+      ],
+      "year": 1921,
+      "pin_cites": [
+        {
+          "page": "20-21"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/255/0011-01"
+      ]
+    },
+    {
+      "cite": "255 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        341523
+      ],
+      "year": 1921,
+      "pin_cites": [
+        {
+          "page": "6-9"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/255/0001-01"
+      ]
+    },
+    {
+      "cite": "350 U. S. 11",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12031157
+      ],
+      "weight": 3,
+      "year": 1955,
+      "pin_cites": [
+        {
+          "page": "15"
+        },
+        {
+          "page": "15"
+        },
+        {
+          "page": "23",
+          "parenthetical": "emphasis deleted"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/350/0011-01"
+      ]
+    },
+    {
+      "cite": "4 Wall. 2",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        6136640,
+        6136169
+      ],
+      "year": 1866,
+      "pin_cites": [
+        {
+          "page": "123"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/71/0002-02",
+        "/us/71/0002-01"
+      ]
+    },
+    {
+      "cite": "97 U. S. 509",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3376322
+      ],
+      "weight": 2,
+      "year": 1879,
+      "pin_cites": [
+        {
+          "page": "513-514"
+        },
+        {
+          "page": "514"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/97/0509-01"
+      ]
+    },
+    {
+      "cite": "116 U. S. 167",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3516537
+      ],
+      "year": 1886,
+      "pin_cites": [
+        {
+          "page": "183-185"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/116/0167-01"
+      ]
+    },
+    {
+      "cite": "158 U. S. 109",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1220445
+      ],
+      "year": 1895,
+      "pin_cites": [
+        {
+          "page": "114"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/158/0109-01"
+      ]
+    },
+    {
+      "cite": "206 U. S. 333",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931563
+      ],
+      "weight": 2,
+      "year": 1907,
+      "pin_cites": [
+        {
+          "page": "348"
+        },
+        {
+          "page": "348"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/206/0333-01"
+      ]
+    },
+    {
+      "cite": "354 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6159097
+      ],
+      "weight": 2,
+      "year": 1957,
+      "pin_cites": [
+        {
+          "page": "22-23",
+          "parenthetical": "plurality opinion"
+        },
+        {
+          "page": "19"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/354/0001-01"
+      ]
+    },
+    {
+      "cite": "361 U. S. 234",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6167940
+      ],
+      "weight": 4,
+      "year": 1960,
+      "pin_cites": [
+        {
+          "page": "240-241, 243"
+        },
+        {
+          "page": "240-241",
+          "parenthetical": "emphasis in original"
+        },
+        {
+          "page": "243"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/361/0234-01"
+      ]
+    },
+    {
+      "cite": "413 U. S. 665",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11342598
+      ],
+      "weight": 2,
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "673",
+          "parenthetical": "plurality opinion"
+        },
+        {
+          "page": "673"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/413/0665-01"
+      ]
+    },
+    {
+      "cite": "10 U. S. C. \u00a7\u00a7 802",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "476 U. S. 1181",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12736,
+        12581,
+        12903,
+        12776,
+        12586,
+        12718,
+        13006,
+        12914,
+        12597,
+        12956
+      ],
+      "year": 1986,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/476/1181-09",
+        "/us/476/1181-06",
+        "/us/476/1181-01",
+        "/us/476/1181-03",
+        "/us/476/1181-07",
+        "/us/476/1181-08",
+        "/us/476/1181-05",
+        "/us/476/1181-02",
+        "/us/476/1181-04",
+        "/us/476/1181-10"
+      ]
+    },
+    {
+      "cite": "28 U. S. C. \u00a7 1259",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "(3)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 M. J. 251",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3545077
+      ],
+      "weight": 2,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "256"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mj/21/0251-01"
+      ]
+    },
+    {
+      "cite": "21 M. J. 512",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "year": 1985,
+      "opinion_index": 0
+    },
+    {
+      "cite": "401 U. S. 355",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11712460
+      ],
+      "weight": 2,
+      "year": 1971,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/401/0355-01"
+      ]
+    },
+    {
+      "cite": "395 U. S. 258",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1771589
+      ],
+      "weight": 12,
+      "year": 1969,
+      "pin_cites": [
+        {
+          "page": "268"
+        },
+        {
+          "page": "269"
+        },
+        {
+          "page": "269"
+        },
+        {
+          "page": "268"
+        },
+        {
+          "page": "275-278",
+          "parenthetical": "dissenting"
+        },
+        {
+          "page": "284"
+        },
+        {
+          "page": "277",
+          "parenthetical": "Harlan, J., dissenting"
+        },
+        {
+          "page": "278, n. 3",
+          "parenthetical": "Harlan, J., dissenting"
+        },
+        {
+          "page": "277",
+          "parenthetical": "Harlan, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/395/0258-01"
+      ]
+    },
+    {
+      "cite": "401 U. S. 355",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11712460
+      ],
+      "year": 1971,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/401/0355-01"
+      ]
+    },
+    {
+      "cite": "395 U. S. 258",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1771589
+      ],
+      "year": 1969,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/395/0258-01"
+      ]
+    },
+    {
+      "cite": "354 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6159097
+      ],
+      "weight": 3,
+      "year": 1957,
+      "pin_cites": [
+        {
+          "page": "14",
+          "parenthetical": "plurality opinion"
+        },
+        {
+          "page": "8, n. 7",
+          "parenthetical": "plurality opinion"
+        },
+        {
+          "page": "19-23",
+          "parenthetical": "plurality opinion"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/354/0001-01"
+      ]
+    },
+    {
+      "cite": "10 U. S. C. \u00a7 666",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "(c)"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "21 M. J. 140",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3544512
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "143-144"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/mj/21/0140-01"
+      ]
+    },
+    {
+      "cite": "10 U. S. C. \u00a7 862",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 4,
+      "pin_cites": [
+        {
+          "parenthetical": "1982 ed., Supp. III"
+        },
+        {
+          "page": "(b)"
+        },
+        {
+          "page": "523",
+          "parenthetical": "Bridgman, J., concurring in part and dissenting in part"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "361 U. S. 281",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6168097
+      ],
+      "year": 1960,
+      "pin_cites": [
+        {
+          "page": "286",
+          "parenthetical": "civilian military employee in noncapital case"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/361/0281-01"
+      ]
+    },
+    {
+      "cite": "361 U. S. 278",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6168040
+      ],
+      "year": 1960,
+      "pin_cites": [
+        {
+          "parenthetical": "civilian military employee in capital case"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/361/0278-01"
+      ]
+    },
+    {
+      "cite": "481 U. S. 681",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6220447
+      ],
+      "year": 1987,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/481/0681-01"
+      ]
+    },
+    {
+      "cite": "158 U. S. 601",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1220476
+      ],
+      "year": 1895,
+      "pin_cites": [
+        {
+          "page": "663",
+          "parenthetical": "Harlan, J., dissenting"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/158/0601-01"
+      ]
+    },
+    {
+      "cite": "474 U. S. 254",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6203718
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "265"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/474/0254-01"
+      ]
+    },
+    {
+      "cite": "72 Harv. L. Rev. 1",
+      "category": "journals:journal",
+      "reporter": "Harv. L. Rev.",
+      "year": 1958,
+      "pin_cites": [
+        {
+          "page": "10-12"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "12 Vand. L. Rev. 435",
+      "category": "journals:journal",
+      "reporter": "Vand. L. Rev.",
+      "year": 1960,
+      "pin_cites": [
+        {
+          "page": "452-453"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "6 Wheat. 204",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        11729899
+      ],
+      "year": 1821,
+      "pin_cites": [
+        {
+          "page": "231"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/19/0204-01"
+      ]
+    },
+    {
+      "cite": "420 U. S. 738",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11644591
+      ],
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "761, n. 34"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/420/0738-01"
+      ]
+    },
+    {
+      "cite": "350 U. S. 11",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12031157
+      ],
+      "weight": 4,
+      "year": 1955,
+      "pin_cites": [
+        {
+          "page": "21-22"
+        },
+        {
+          "page": "16"
+        },
+        {
+          "page": "23",
+          "parenthetical": "emphasis omitted"
+        },
+        {
+          "page": "14-15",
+          "parenthetical": "discharged veteran"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/350/0011-01"
+      ]
+    },
+    {
+      "cite": "4 Wall. 2",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        6136640,
+        6136169
+      ],
+      "weight": 3,
+      "year": 1866,
+      "pin_cites": [
+        {
+          "page": "123"
+        },
+        {
+          "page": "121"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/71/0002-02",
+        "/us/71/0002-01"
+      ]
+    },
+    {
+      "cite": "97 U. S. 509",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3376322
+      ],
+      "weight": 2,
+      "year": 1879,
+      "pin_cites": [
+        {
+          "page": "514"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/97/0509-01"
+      ]
+    },
+    {
+      "cite": "116 U. S. 167",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3516537
+      ],
+      "weight": 2,
+      "year": 1886,
+      "pin_cites": [
+        {
+          "parenthetical": "fraud on Navy contracts"
+        },
+        {
+          "page": "186"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/116/0167-01"
+      ]
+    },
+    {
+      "cite": "158 U. S. 109",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1220445
+      ],
+      "weight": 2,
+      "year": 1895,
+      "pin_cites": [
+        {
+          "page": "114"
+        },
+        {
+          "parenthetical": "embezzlement of United States funds intended for the Naval service"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/158/0109-01"
+      ]
+    },
+    {
+      "cite": "206 U. S. 333",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931563
+      ],
+      "year": 1907,
+      "pin_cites": [
+        {
+          "page": "352-354"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/206/0333-01"
+      ]
+    },
+    {
+      "cite": "361 U. S. 234",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6167940
+      ],
+      "year": 1960,
+      "pin_cites": [
+        {
+          "page": "246-248",
+          "parenthetical": "military dependent in noncapital case"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/361/0234-01"
+      ]
+    },
+    {
+      "cite": "413 U. S. 665",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11342598
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "672-673"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/413/0665-01"
+      ]
+    },
+    {
+      "cite": "21 M. J. 251",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "case_ids": [
+        3545077
+      ],
+      "weight": 4,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "254"
+        },
+        {
+          "page": "256"
+        },
+        {
+          "page": "254"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/mj/21/0251-01"
+      ]
+    },
+    {
+      "cite": "21 M. J. 512",
+      "category": "reporters:specialty",
+      "reporter": "M.J.",
+      "weight": 5,
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "519"
+        },
+        {
+          "page": "519-520"
+        },
+        {
+          "page": "522"
+        },
+        {
+          "page": "514"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "401 U. S. 355",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11712460
+      ],
+      "weight": 3,
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "362-363"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/401/0355-01"
+      ]
+    },
+    {
+      "cite": "395 U. S. 258",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1771589
+      ],
+      "weight": 4,
+      "year": 1969,
+      "pin_cites": [
+        {
+          "page": "273"
+        },
+        {
+          "page": "272-273",
+          "parenthetical": "footnote omitted"
+        },
+        {
+          "page": "270, n. 14"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/395/0258-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 2263,
+    "char_count": 69668,
+    "ocr_confidence": 0.703,
+    "pagerank": {
+      "raw": 1.3557932329510116e-06,
+      "percentile": 0.9901374558902855
+    },
+    "sha256": "9120eb22886b7d3e9418d050adf4b50343b208bfe51c900318edd307b6577f8d",
+    "simhash": "1:a498cfd6ec9a6250",
+    "word_count": 11418
+  },
+  "last_updated": "2024-02-27T17:21:05.440491+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Rehnquist, C. J., delivered the opinion of the Court, in which White, Powell, O\u2019Connor, and Scalia, JJ., joined. Stevens, J., filed an opinion concurring in the judgment, post, p. 451. Marshall, J., filed a dissenting opinion, in which Brennan, J., joined, and in all but the last paragraph of which Blackmun, J., joined, post, p. 452.",
+      "Justice Brennan joins, and with whom Justice Blackmun joins in all but the last paragraph, dissenting."
+    ],
+    "parties": [
+      "SOLORIO v. UNITED STATES"
+    ],
+    "opinions": [
+      {
+        "text": "Chief Justice Rehnquist\ndelivered the opinion of the Court.\nThis case presents the question whether the jurisdiction of a court-martial convened pursuant to the Uniform Code of Military Justice (U. C. M. J.) to try a member of the Armed Forces depends on the \u201cservice connection\u201d of the offense charged. We hold that it does not, and overrule our earlier decision in O\u2019Callahan v. Parker, 395 U. S. 258 (1969).\nWhile petitioner Richard Solorio was on active duty in the Seventeenth Coast Guard District in Juneau, Alaska, he sexually abused two young daughters of fellow coastguardsmen. Petitioner engaged in this abuse over a 2-year period until he was transferred by the Coast Guard to Governors Island, New York. Coast Guard authorities learned of the Alaska crimes only after petitioner\u2019s transfer, and investigation revealed that he had later committed similar sexual abuse offenses while stationed in New York. The Governors Island commander convened a general court-martial to try petitioner for crimes alleged to have occurred in Alaska and New York.\nThere is no \u201cbase\u201d or \u201cpost\u201d where Coast Guard personnel live and work in Juneau. Consequently, nearly all Coast Guard military personnel reside in the civilian community. Petitioner\u2019s Alaska offenses were committed in his privately owned home, and the fathers of the 10- to 12-year-old victims in Alaska were active duty members of the Coast Guard assigned to the same command as petitioner. Petitioner\u2019s New York offenses also involved daughters of fellow coast-guardsmen, but were committed in Government quarters on the Governors Island base.\nAfter the general court-martial was convened in New York, petitioner moved to dismiss the charges for crimes committed in Alaska on the ground that the court lacked jurisdiction under this Court\u2019s decisions in O\u2019Callahan v. Parker, supra, and Relford v. Commandant, U. S. Disciplinary Barracks, 401 U. S. 355 (1971). Ruling that the Alaska offenses were not sufficiently \u201cservice connected\u201d to be tried in the military criminal justice system, the court-martial judge granted the motion to dismiss. The Government appealed the dismissal of the charges to the United States Coast Guard Court of Military Review, which reversed the trial judge\u2019s order and reinstated the charges. 21 M. J. 512 (1985).\nThe United States Court of Military Appeals affirmed the Court of Military Review, concluding that the Alaska offenses were service connected within the meaning of O\u2019Callahan and Relford. 21 M. J. 251 (1986). Stating that \u201cnot every off-base offense against a servicemember\u2019s dependent is service-connected,\u201d the court reasoned that \u201csex offenses against young children . . . have a continuing effect on the victims and their families and ultimately on the morale of any military unit or organization to which the family member is assigned.\u201d Id., at 256. In reaching its holding, the court also weighed a number of other factors, including: the interest of Alaska civilian officials in prosecuting petitioner; the hardship on the victims, who had moved from Alaska, that would result if they were called to testify both at a civilian trial in Alaska and at the military proceeding in New York; and the benefits to petitioner and the Coast Guard from trying the Alaska and New York offenses together. This Court subsequently granted certiorari pursuant to 28 U. S. C. \u00a7 1259(3) (1982 ed., Supp. III) to review the decision of the Court of Military Appeals. 476 U. S. 1181 (1986). We now affirm.\nThe Constitution grants to Congress the power \u201c[t]o make Rules for the Government and Regulation of the land and naval Forces.\u201d U. S. Const., Art. I, \u00a7 8, cl. 14. Exercising this authority, Congress has empowered courts-martial to try servicemen for the crimes proscribed by the U. C. M. J., Arts. 2, 17, 10 U. S. C. \u00a7\u00a7 802, 817. The Alaska offenses with which petitioner was charged are each described in the U. C. M. J. See n. 1, supra. Thus it is not disputed that the court-martial convened in New York possessed the statutory authority to try petitioner on the Alaska child abuse specifications.\nIn an unbroken line of decisions from 1866 to 1960, this Court interpreted the Constitution as conditioning the proper exercise of court-martial jurisdiction over an offense on one factor: the military status of the accused. Gosa v. Mayden, 413 U. S. 665, 673 (1973) (plurality opinion); see Kinsella v. United States ex rel. Singleton, 361 U. S. 234, 240-241, 243 (1960); Reid v. Covert, 354 U. S. 1, 22-23 (1957) (plurality opinion); Grafton v. United States, 206 U. S. 333, 348 (1907); Johnson v. Sayre, 158 U. S. 109, 114 (1895); Smith v. Whitney, 116 U. S. 167, 183-185 (1886); Coleman v. Tennessee, 97 U. S. 509, 513-514 (1879); Ex parte Milligan, 4 Wall. 2, 123 (1866); cf. United States ex rel. Toth v. Quarles, 350 U. S. 11, 15 (1955); Kahn v. Anderson, 255 U. S. 1, 6-9 (1921); Givens v. Zerbst, 255 U. S. 11, 20-21 (1921). This view was premised on what the Court described as the \u201cnatural meaning\u201d of Art. I, \u00a7 8, cl. 14, as well as the Fifth Amendment\u2019s exception for \u201ccases arising in the land or naval forces.\u201d Reid v. Covert, supra, at 19; United States ex rel. Toth v. Quarles, supra, at 15. As explained in Kinsella v. Singleton, supra:\n\u201cThe test for jurisdiction ... is one of status, namely, whether the accused in the court-martial proceeding is a person who can be regarded as falling within the term \u2018land and naval Forces.\u2019. . .\u201d Id., at 240-241 (emphasis in original).\n\u201cWithout contradiction, the materials . . . show that military jurisdiction has always been based on the \u2018status\u2019 of the accused, rather than on the nature of the offense. To say that military jurisdiction \u2018defies definition in terms of military \u201cstatus\u201d \u2019 is to defy the unambiguous language of Art. I, \u00a7 8, cl. 14, as well as the historical background thereof and the precedents with reference thereto.\u201d Id., at 243.\nImplicit in the military status test was the principle that determinations concerning the scope of court-martial jurisdiction over offenses committed by servicemen was a matter reserved for Congress:\n\u201c[T]he rights of men in the armed forces must perforce be conditioned to meet certain overriding demands of discipline and duty, and the civil courts are not the agencies which must determine the precise balance to be struck in this adjustment. The Framers expressly entrusted that task to Congress.\u201d Burns v. Wilson, 346 U. S. 137, 140 (1953) (plurality opinion) (footnote omitted).\nSee also Coleman v. Tennessee, supra, at 514; Warren, The Bill of Rights and the Military, 37 N. Y. U. L. Rev. 181, 187 (1962).\nIn 1969, the Court in O\u2019Callahan v. Parker departed from the military status test and announced the \u201cnew constitutional principle\u201d that a military tribunal may not try a serviceman charged with a crime that has no service connection. See Gosa v. Mayden, supra, at 673. Applying this principle, the O\u2019Callahan Court held that a serviceman\u2019s off-base sexual assault on a civilian -with no connection with the military could not be tried by court-martial. On reexamination of O\u2019Callahan, we have decided that the service connection test announced in that decision should be abandoned.\nThe constitutional grant of power to Congress to regulate the Armed Forces, Art. I, \u00a7 8, cl. 14, appears in the same section as do the provisions granting Congress authority, inter alia, to regulate commerce among the several States, to coin money, and to declare war. On its face there is no indication that the grant of power in Clause 14 was any less plenary than the grants of other authority to Congress in the same section. Whatever doubts there might be about the extent of Congress\u2019 power under Clause 14 to make rules for the \u201cGovernment and Regulation of the land and naval Forces,\u201d that power surely embraces the authority to regulate the conduct of persons who are actually members of the Armed Services. As noted by Justice Harlan in his O\u2019Callahan dissent, there is no evidence in the debates over the adoption of the Constitution that the Framers intended the language of Clause 14 to be accorded anything other than its plain meaning. Alexander Hamilton described these powers of Congress \u201cessential to the common defense\u201d as follows:\n\u201cThese powers ought to exist without limitation, because it is impossible to foresee or define the extent and variety of national exigencies, or the correspondent extent and variety of the means which may be necessary to satisfy them. . . .\n\u201c. . . Are fleets and armies and revenues necessary for this purpose [common safety]? The government of the Union must be empowered to pass all laws, and to make all regulations which have relation to them.\u201d The Federalist No. 23, pp. 152-154 (E. Bourne ed. 1947).\nThe O\u2019Callahan Court\u2019s historical foundation for its holding rests on the view that \u201c[b]oth in England prior to the American Revolution and in our own national history military trial of soldiers committing civilian offenses has been viewed with suspicion.\u201d 395 U. S., at 268. According to the Court, the historical evidence demonstrates that, during the late 17th and 18th centuries in England as well as the early years of this country, courts-martial did not have authority to try soldiers for civilian offenses. The Court began with a review of the 17th-century struggle in England between Parliament and the Crown over control of the scope of court-martial jurisdiction. As stated by the Court, this conflict was resolved when William and Mary accepted the Bill of Rights in 1689, which granted Parliament exclusive authority to define the jurisdiction of military tribunals. See ibid. The Court correctly observed that Parliament, wary of abuses of military power, exercised its new authority sparingly. Indeed, a statute enacted by Parliament in 1689 provided for court-martial only for the crimes of sedition, mutiny, and desertion, and exempted members of militia from its scope. Mutiny Act of 1689, 1 Wm. & Mary, ch. 5.\nThe O\u2019Callahan Court\u2019s representation of English history following the Mutiny Act of 1689, however, is less than accurate. In particular, the Court posited that \u201c[i]t was . . . the rule in Britain at the time of the American Revolution that a soldier could not be tried for a civilian offense committed in Britain; instead military officers were required to use their energies and office to insure that the accused soldier would be tried before a civil court.\u201d 395 U. S., at 269. In making this statement, the Court was apparently referring to Section XI, Article I, of the British Articles of War in effect at the time of the Revolution. This Article provided:\n\u201cWhenever any Officer or Soldier shall be accused of a Capital Crime, or of having used Violence, or committed any Offence against the Persons or Property of Our Subjects, . . . the Commanding Officer, and Officers of every Regiment, Troop, or Party to which the . . . accused shall belong, are hereby required, upon Application duly made by, or in behalf of the Party or Parties injured, to use . . . utmost Endeavors to deliver over such accused ... to the Civil Magistrate.\u201d British Articles of War of 1774, reprinted in G. Davis, Military Law of the United States 581, 589 (3d rev. ed. 1915).\nThis provision, however, is not the sole statement in the Articles bearing on court-martial jurisdiction over civilian offenses. Specifically, Section XIV, Article XVI, provided that all officers and soldiers who\n\u201cshall maliciously destroy any Property whatsoever belonging to any of Our Subjects, unless by Order of the then Commander in Chief of Our Forces, to annoy Rebels or other Enemies in Arms against Us, he or they that shall be found guilty of offending herein shall (besides such Penalties as they are liable to by law) be punished according to the Nature and Degree of the Offence, by the Judgment of a Regimental or General Court Martial.\u201d Id., at 593.\nUnder this provision, military tribunals had jurisdiction over offenses punishable under civil law. Nelson & Westbrook\n11. Accordingly, the O\u2019Callahan Court erred in suggesting that, at the time of the American Revolution, military tribunals in England were available \u201conly where ordinary civil courts were unavailable.\u201d 395 U. S., at 269, and n. 11.\nThe history of early American practice furnishes even less support to O\u2019Callahan\u2019s historical thesis. The American Articles of War of 1776, which were based on the British Articles, contained a provision similar to Section XI, Article I, of the British Articles, requiring commanding officers to deliver over to civil magistrates any officer or soldier accused of \u201ca capital crime, . . . having used violence, or . . . any offence against the persons or property of the good people of any of the United American States\u201d upon application by or on behalf of an injured party. American Articles of War of 1776, Section X, Article I, reprinted in 2 Winthrop 1494. It has been postulated that American courts-martial had jurisdiction over the crimes described in this provision where no application for a civilian trial was made by or on behalf of the injured civilian. Indeed, American military records reflect trials by court-martial during the late 18th century for offenses against civilians and punishable under civil law, such as theft and assault.\nThe authority to try soldiers for civilian crimes may be found in the much-disputed \u201cgeneral article\u201d of the 1776 Articles of War, which allowed court-martial jurisdiction over \u201c[a]ll crimes not capital, and all disorders and neglects which officers and soldiers may be guilty of, to the prejudice of good order and military discipline.\u201d American Articles of War of 1776, Section XVIII, Article 5, reprinted in 2 Winthrop 1503. Some authorities, such as those cited by the O\u2019Callahan Court, interpreted this language as limiting court-martial jurisdiction to crimes that had a direct impact on military discipline. Several others, however, have interpreted the language as encompassing all noncapital crimes proscribed by the civil law. Even W. Winthrop, the authority relied on most extensively by the majority in O\u2019Callahan, recognized that military authorities read the general article to include crimes \u201ccommitted upon or against civilians ... at or near a military camp or post.\u201d 2 Winthrop 1124, 1126, n. 1.\nWe think the history of court-martial jurisdiction in England and in this country during the 17th and 18th centuries is far too ambiguous to justify the restriction on the plain language of Clause 14 which O\u2019Callahan imported into it. There is no doubt that the English practice during this period shows a strong desire in that country to transfer from the Crown to Parliament the control of the scope of court-martial jurisdiction. And it is equally true that Parliament was chary in granting jurisdiction to courts-martial, although not as chary as the O\u2019Callahan opinion suggests. But reading Clause 14 consistently with its plain language does not dis-serve that concern; Congress, and not the Executive, was given the authority to make rules for the regulation of the Armed Forces.\nThe O\u2019Callahan Court cryptically stated: \u201cThe 17th century conflict over the proper role of courts-martial in the enforcement of the domestic criminal law was not, however, merely a dispute over what organ of government had jurisdiction. It also involved substantive disapproval of the general use of military courts for trial of ordinary crimes.\u201d 395 U. S., at 268. But such disapproval in England at the time of William and Mary hardly proves that the Framers of the Constitution, contrary to the plenary language in which they conferred the power on Congress, meant to freeze court-martial usage at a particular time in such a way that Congress might not change it. The unqualified language of Clause 14 suggests that whatever these concerns, they were met by vesting in Congress, rather than the Executive, authority to make rules for the government of the military.\nGiven the dearth of historical support for the O\u2019Callahan holding, there is overwhelming force to Justice Harlan\u2019s reasoning that the plain language of the Constitution, as interpreted by numerous decisions of this Court preceding O\u2019Callahan, should be controlling on the subject of court-martial jurisdiction. 395 U. S., at 275-278 (dissenting); cf. Monell v. New York City Dept. of Social Services, 436 U. S. 658, 696 (1978) (\u201c[W]e ought not \u2018disregard the implications of an exercise of judicial authority assumed to be proper for [100] years\u2019\u201d), quoting Brown Shoe Co. v. United States, 370 U. S. 294, 307 (1962).\nDecisions of this Court after O\u2019Callahan have also emphasized that Congress has primary responsibility for the delicate task of balancing the rights of servicemen against the needs of the military. As we recently reiterated, \u201c \u2018[j]udicial deference ... is at its apogee when legislative action under the congressional authority to raise and support armies and make rules and regulations for their governance is challenged.\u2019\u201d Goldman v. Weinberger, 475 U.. S. 503, 508 (1986), quoting Rostker v. Goldberg, 453 U. S. 57, 70 (1981). Since O\u2019Callahan, we have adhered to this principle of deference in a variety of contexts where, as here, the constitutional rights of servicemen were implicated. See, e. g., Goldman v. Weinberger, supra, at 509-510 (free exercise of religion); Chappell v. Wallace, 462 U. S. 296, 300-305 (1983) (racial discrimination); Rostker v. Goldberg, supra, at 64-66, 70-71 (sex discrimination); Brown v. Glines, 444 U. S. 348, 357, 360 (1980) (free expression); Middendorf v. Henry, 425 U. S. 25, 43 (1976) (right to counsel in summary court-martial proceedings); Schlesinger v. Councilman, 420 U. S. 738, 753 (1975) (availability of injunctive relief from an impending court-martial); Parker v. Levy, 417 U. S. 733, 756 (1974) (due process rights and freedom of expression).\nThe notion that civil courts are \u201cill equipped\u201d to establish policies regarding matters of military concern is substantiated by experience under the service connection approach. Chappell v. Wallace, supra, at 305. In his O\u2019Callahan dissent, Justice Harlan forecasted that \u201cthe infinite permutations of possibly relevant factors are bound to create confusion and proliferate litigation over the [court-martial] jurisdiction issue.\u201d 395 U. S., at 284. In fact, within two years after O\u2019Callahan, this Court found it necessary to expound on the meaning of the decision, enumerating a myriad of factors for courts to weigh in determining whether an offense is service connected. Relford v. Commandant, U. S. Disciplinary Barracks, 401 U. S. 355 (1971). Yet the service connection approach, even as elucidated in Relford, has proved confusing and difficult for military courts to apply.\nSince O\u2019Callahan and Relford, military courts have identified numerous categories of offenses requiring specialized analysis of the service connection requirement. For example, the courts have highlighted subtle distinctions among offenses committed on a military base, offenses committed off-base, offenses arising from events occurring both on and off a base, and offenses committed on or near the boundaries of a base. Much time and energy has also been expended in litigation over other jurisdictional factors, such as the status of the victim of the crime, and the results are difficult to reconcile. The confusion created by the complexity of the service connection requirement, however, is perhaps best illustrated in the area of off-base drug offenses. Soon after O\u2019Callahan, the Court of Military Appeals held that drug offenses were of such \u201cspecial military significance\u201d that their trial by court-martial was unaffected by the decision. United States v. Beeker, 18 U. S. C. M. A. 563, 565, 40 C. M. R. 275, 277 (1969). Nevertheless, the court has changed its position on the issue no less than two times since Beeker, each time basing its decision on O\u2019Callahan and Relford.\nWhen considered together with the doubtful foundations of O\u2019Callahan, the confusion wrought by the decision leads us to conclude that we should read Clause 14 in accord with the plain meaning of its language as we did in the many years before O\u2019Callahan was decided. That case\u2019s novel approach to court-martial jurisdiction must bow \u201cto the lessons of experience and the force of better reasoning.\u201d Burnet v. Corona do Oil & Gas Co., 285 U. S. 393, 406-408 (1932) (Brandeis, J., dissenting). We therefore hold that the requirements of the Constitution are not violated where, as here, a court-martial is convened to try a serviceman who was a member of the Armed Services at the time of the offense charged. The judgment of the Court of Military Appeals is\nAffirmed.\nPetitioner was charged with 14 specifications alleging indecent liberties, lascivious acts, and indecent assault in violation of U. C. M. J., Art. 134, 10 U. S. C. \u00a7 934, 6 specifications alleging assault in violation of Art. 128, 10 U. S. C. \u00a7 928, and 1 specification alleging attempted rape in violation of Art. 80, 10 U. S. C. \u00a7 880. The specifications alleged to have occurred in Alaska included all of the Article 128 and Article 80 specifications and 7 of the Article 134 specifications.\nFollowing the decision of the Court of Military Appeals, petitioner unsuccessfully sought a stay from that court and from Chief Justice Burger. The court-martial reconvened and petitioner was convicted of 8 of the 14 specifications alleging offenses committed in Alaska and 4 of the 7 specifications alleging offenses committed in New York. These convictions are currently under review by the convening authority pursuant to U. C. M. J., Art. 60, 10 U. S. C. \u00a7 860.\nOne pre-1969 decision of this Court suggests that the constitutional power of Congress to authorize trial by court-martial must be limited to \u201cthe least possible power adequate to the end proposed.\u201d United States ex rel. Toth v. Quarles, 350 U. S. 11, 23 (1955) (emphasis deleted). Broadly read, this dictum applies to determinations concerning Congress\u2019 authority over the courts-martial of servicemen for crimes committed while they were servicemen. Yet the Court in Toth v. Quarles was addressing only the question whether an ex-serviceman may be tried by court-martial for crimes committed while serving in the Air Force. Thus, the dictum may be also interpreted as limited to that context.\nSee O\u2019Callahan, 395 U. S., at 277 (Harlan, J., dissenting); 2 M. Farrand, The Records of the Federal Convention of 1787, pp. 329-330 (1911); 5 J. Elliot, Debates on the Federal Constitution 443, 545 (1876).\nSee, e. g., 1 W. Winthrop, Military Law and Precedents 8-9 (2d ed. 1896) (hereinafter Winthrop); G. Nelson & J. Westbrook, Court-Martial Jurisdiction Over Servicemen for \u201cCivilian\u201d Offenses: An Analysis of O\u2019Callahan v. Parker, 54 Minn. L. Rev. 1, 7-11 (1969) (hereinafter Nelson & Westbrook).\nThere is some confusion among historians and legal scholars about which version of the British Articles of War was \u201cin effect\u201d at the time of the American Revolution. Some cite to the Articles of War of 1765 and others to the Articles of War of 1774. Compare, e. g., 2 Winthrop 1448, with J. Horbaly, Court-Martial Jurisdiction 34 (1986) (unpublished dissertation, Yale Law School) (hereinafter Horbaly). For present purposes, however, the two versions of the Articles contain only stylistic differences. In the interest of simplicity, we will refer to the 1774 Articles.\nSee Nelson & Westbrook 14; cf. Duke & Vogel, The Constitution and the Standing Army: Another Problem of Court-Martial Jurisdiction, 13 Vand. L. Rev. 435, 445-446 (1960) (hereinafter Duke & Vogel).\nSee O\u2019Callahan, 395 U. S., at 278, n. 3 (Harlan, J., dissenting); see also J. Bishop, Justice under Fire 81-82 (1974); Nelson & Westbrook 15; Comment, O\u2019Callahan and Its Progeny: A Survey of Their Impact on the Jurisdiction of Courts-Martial, 15 Vill. L. Rev. 712, 719, n. 38 (1970) (hereinafter Comment).\nSee 2 Winthrop 1123; Duke & Vogel 446-447.\nSee, e. g., Grafton v. United States, 206 U. S. 333, 348 (1907); Hearings before the Senate Committee on Military Affairs, Appendix to S. Rep. No. 130, 64th Cong., 1st Sess., 91 (statement of Brig. Gen. Enoch Crowder).\nGeorge Washington also seems to have held this view. When informed of the decision of a military court that a complaint by a civilian against a member of the military should be redressed only in a civilian court, he stated in a General Order dated February 24, 1779:\n\u201cAll improper treatment of an inhabitant by an officer or soldier being destructive of good order and discipline as well as subversive of the rights of society is as much a breach of military, as civil law and as punishable by the one as the other.\u201d 14 Writings of George Washington 140-141 (J. Fitzpatrick ed. 1936).\nThe history of court-martial jurisdiction after the adoption of the Constitution also provides little support for O\u2019Callahan. For example, in 1800, Congress enacted Articles for the Better Government of the Navy, which provided that \u201c[a]ll offences committed by persons belonging to the navy while on the shore, shall be punished in the same manner as if they had been committed at sea.\u201d Act of Apr. 23, 1800, ch. 33, Art. XVII, 2 Stat. 47. Among the offenses punishable if committed at sea were murder, embezzlement, and theft. In addition, the Act also provided that \u201c[i]f any person in the navy shall, when on shore, plunder, abuse, or maltreat any inhabitant, or injure his property in any way, he shall suffer such punishment as a court martial shall adjudge.\u201d Art. XXVII, 2 Stat. 48. This broad grant of jurisdiction to naval courts-martial would suggest that limitations on the power of other military tribunals during this period were the result of legislative choice rather than want of constitutional power.\nSee, e. g., O\u2019Callahan, 395 U. S., at 277 (Harlan, J., dissenting); 1 W. Crosskey, Politics and the Constitution 413-414, 424-426 (1953) (hereinafter Crosskey); Comment 718; but cf. Horbaly 45-56.\nThe only other basis for saying that the Framers intended the words of Art. I, \u00a7 8, cl. 14, to be narrowly construed is the suggestion that the Framers \u201ccould hardly have been unaware of Blaekstone\u2019s strong condemnation of criminal justice administered under military procedures.\u201d Duke & Vogel 449. In his Commentaries, Blaekstone wrote:\n\u201cWhen the nation was engaged in war . . . more rigorous methods were put in use for the raising of armies and the due regulation and discipline of the soldiery: which are to be looked upon only as temporary excrescences bred out of the distemper of the state, and not as any part of the permanent and perpetual laws of the kingdom. For martial law, which is built on no settled principles, but is entirely arbitrary in it\u2019s [sic] decisions, is . . . something indulged in rather than allowed as a law. The necessity of order and discipline in an army is the only thing which can give it countenance; and therefore it ought not to be permitted in time of peace, when the king\u2019s courts are open to all persons to receive justice according to the laws of the land.\u201d 1 W. Blackstone, Commentaries *413.\nAlthough we do not doubt that Blackstone\u2019s views on military law were known to the Framers, see Crosskey 411-412, 424-425, we are not persuaded that their relevance is sufficiently compelling to overcome the unqualified language of Art. I, \u00a7 8, cl. 14.\nSee Cooper, O\u2019Callahan Revisited: Severing the Service Connection, 76 Mil. L. Rev. 165, 186-187 (1977) (hereinafter Cooper); Tomes, The Imagination of the Prosecutor: The Only Limitation to Off-Post Jurisdiction Now, Fifteen Years After O\u2019Callahan v. Parker, 25 Air Force L. Rev. 1, 9-35 (1985) (hereinafter Tomes); cf. United States v. Alef, 3 M. J. 414, 416, n. 4. (Ct. Mil. App. 1977); United States v. McCarthy, 2 M. J. 26, 29, n. 1 (Ct. Mil. App. 1976).\nSee, e. g., United States v. Garries, 19 M. J. 845 (A. F. C. M. R. 1985) (serviceman\u2019s on-post murder of wife held service connected), aff\u2019d, 22 M. J. 288 (Ct. Mil. App.), cert. denied, 479 U. S. 985 (1986); United States v. Williamson, 19 M. J. 617 (A. C. M. R. 1984) (serviceman\u2019s off-post sexual offense involving young girl held service connected); United States v. Mauck, 17 M. J. 1033 (A. C. M. R.) (variety of offenses committed 15 feet from arsenal boundary held service connected), review denied, 19 M. J. 106 (Ct. Mil. App. 1984); United States v. Scott, 15 M. J. 589 (A. C. M. R. 1983) (serviceman\u2019s off-post murder of another serviceman held service connected where crime had its basis in on-post conduct of participants).\nCompare United States v. Wilson, 2 M. J. 24 (Ct. Mil. App. 1976) (off-post robbery and assault of a fellow serviceman held not service connected), and United States v. Tucker, 1 M. J. 463 (Ct. Mil. App. 1976) (off-post concealment of property stolen from fellow serviceman on-post held not service connected), with United States v. Lockwood, 15 M. J. 1 (Ct. Mil. App. 1983) (on-post larceny of fellow serviceman\u2019s wallet and use of identification cards in it to obtain loan from an off-post business establishment held service connected), and United States v. Shorte, 18 M. J. 518 (A. F. C. M. R. 1984) (off-post felonious assault committed against fellow serviceman held not service connected).\nSee Cooper 172-182; Tomes 13-31.\nSeven years after United States v. Beeker, the Court of Military Appeals expressly renounced that decision, holding that O\u2019Callahan and Relford mandated the conclusion that off-base drug offenses by a serviceman could not be tried by court-martial. See United States v. McCarthy, supra; United States v. Williams, 2 M. J. 81, 82 (Ct. Mil. App. 1976); see also United States v. Conn, 6 M. J. 351, 353 (Ct. Mil. App. 1979); United States v. Alef supra, at 415-418. Reversing its position again in 1980, the Court of Military Appeals decided that such a restrictive approach was not required under this Court\u2019s decisions. United States v. Trottier, 9 M. J. 337, 340-351 (1980). The court therefore held that \u201cthe gravity and immediacy of the threat to military personnel and installations posed by the drug traffic and . . . abuse convince us that very few drug involvements of a service person will not be \u2018service connected.\u2019\u201d Id., at 351.\nUnited States v. Trottier, however, has not settled the confusion in this area. In Trottier, the court identified the following exception to its general rule: \u201c[I]t would not appear that use of marijuana by a serviceperson on a lengthy period of leave away from the military community would have such an effect on the military as to warrant the invocation of a claim of special military interest and significance adequate to support court-martial jurisdiction under O\u2019Callahan.\u201d Id., at 350, n. 28. Since Trottier, at least two lower military court decisions have found court-martial jurisdiction over offenses arguably falling within this exception. See United States v. Lange, 11 M. J. 884 (A. P. C. M. R. 1981), review denied, 12 M. J. 318 (Ct. Mil. App. 1981) (off-post use of marijuana during 6-day leave held sufficient to establish service connection); United States v. Brace, 11 M. J. 794 (A. F. C. M. R.), review denied, 12 M. J. 109 (Ct. Mil. App. 1981) (off-post use of marijuana during 6-day leave 275 miles from post held sufficient to establish service connection); see also Horbaly 534-535.\nPetitioner argues that the Court of Military Appeals\u2019 decision should be reversed because it applies a more expansive subject-matter jurisdiction test to him than had previously been announced. According to petitioner, the exercise of court-martial jurisdiction over him violates his rights under the Due Process Clause of the Fifth Amendment. Our review of the record in this case, however, reveals that petitioner did not raise his due process claim in the Court of Military Appeals. The Court of Military Review, which reinstated the Alaska charges against petitioner, held that military courts had jurisdiction over petitioner\u2019s Alaska offenses. Petitioner therefore had an opportunity to raise his due process challenge in the proceedings before the Court of Military Appeals. He has not offered any explanation for his failure to do so. In fact, petitioner, in his reply brief and at oral argument, did not contest the Government\u2019s suggestion that he inexcusably failed to raise his due process claim earlier in the proceedings. See Reply Brief for Petitioner 16-19; Tr. of Oral Arg. 36-39. We therefore decline to consider the claim. See, e. g., Berkemer v. McCarty, 468 U. S. 420, 443 (1984); Delta Air Lines, Inc. v. August, 450 U. S. 346, 362 (1981); United States v. Lovasco, 431 U. S. 783, 788, n. 7 (1977).",
+        "type": "majority",
+        "author": "Chief Justice Rehnquist"
+      },
+      {
+        "text": "Justice Stevens,\nconcurring in the judgment.\nToday\u2019s unnecessary overruling of precedent is most unwise. The opinion of the United States Court of Military Appeals demonstrates that petitioner\u2019s offenses were sufficiently \u201cservice connected\u201d to confer jurisdiction on the military tribunal. Unless this Court disagrees with that determination \u2014 and I would be most surprised to be told that it does \u2014it has no business reaching out to reexamine the decisions in O\u2019Callahan v. Parker, 395 U. S. 258 (1969), and Relford v. Commandant, U. S. Disciplinary Barracks, 401 U. S. 355 (1971). While there might be some dispute about the exact standard to be applied in deciding whether to overrule prior decisions, I had thought that we all could agree that such drastic action is only appropriate when essential to the disposition of a case or controversy before the Court. The fact that any five Members of the Court have the power to reconsider settled precedents at random, does not make that practice legitimate.\nFor the reasons stated by the Court of Military Appeals, I agree that its judgment should be affirmed.\nEven in its brief proposing the reconsideration of O\u2019Callahan, the United States asked the Court to reconsider that decision only in the event that the Court disagrees with the United States\u2019 submission that petitioner\u2019s acts of sexual assaults on military dependents are service related. Brief for United States 28.",
+        "type": "concurrence",
+        "author": "Justice Stevens,"
+      },
+      {
+        "text": "Justice Marshall,\nwith whom\nJustice Brennan joins, and with whom Justice Blackmun joins in all but the last paragraph, dissenting.\nLess than 20 years ago, this Court held in O\u2019Callahan v. Parker, 395 U. S. 258 (1969), that, to be subject to trial by court-martial, a criminal offense charged against a member of the Armed Forces had to be \u201cservice connected,\u201d lest the phrase \u201ccases arising in the land or naval forces\u201d in the Fifth Amendment \u201cbe expanded to deprive every member of the armed services of the benefits of an indictment by a grand jury and a trial by a jury of his peers.\u201d Id., at 273. Today the Court overrules O\u2019Callahan. In doing so, it disregards constitutional language and principles of stare decisis in its singleminded determination to subject members of our Armed Forces to the unrestrained control of the military in the area of criminal justice. I dissent.\nI\nThe majority begins by assuming that the limitation on court-martial jurisdiction enunciated in O\u2019Callahan was based on the power of Congress, contained in Art. I, \u00a7 8, cl. 14, \u201c[t]o make Rules for the Government and Regulation of the land and naval Forces.\u201d It then rejects this asserted limitation of congressional power on the ground that the Framers intended to give Congress plenary authority over the government of the military. But the Court in O\u2019Callahan did not simply address whether Art. I, \u00a78, el. 14, granted Congress the authority to create court-martial jurisdiction over all crimes committed by members of the Armed Forces. Congress\u2019 Article I power to regulate the Armed Forces is limited by the Fifth Amendment right to indictment or presentment by a grand jury and the Sixth Amendment right to trial by jury. \u201c[T]he constitutional grant of power to Congress to regulate the armed forces,\u201d this Court has previously stated, \u201citself does not empower Congress to deprive people of trials under Bill of Rights safeguards, and we are not willing to hold that power to circumvent those safeguards should be inferred through the Necessary and Proper Clause.\u201d United States ex rel. Toth v. Quarles, 350 U. S. 11, 21-22 (1955). The majority simply disregards the limitations the Bill of Rights imposes on the reach of Art. I, \u00a78, cl. 14.\nThe rights to grand jury process and to trial by jury are, of course, of restricted application in military cases. The Fifth Amendment excepts from the grand jury requirement \u201ccases arising in the land or naval forces, or in the Militia, when in actual service in time of War or public danger,\u201d and the Court has held this exception applicable to the Sixth Amendment right to trial by jury as well. Ex parte Milligan, 4 Wall. 2, 123 (1867). But the text of the exception is inconsistent with the majority\u2019s conclusion that the only relevant factor in determining whether a court-martial has jurisdiction over a case is the status of the defendant as a member of the Armed Services.\nThe Fifth Amendment\u2019s exception covers only \u201ccases arising in the land and naval forces\u201d (emphasis added). It makes no reference to the status of the individual committing the crime. Had that been the Framers\u2019 intent, it would have been easy to have said so, given that the grand jury provision of the Amendment, which states that \u201c[n]o Person shall be held to answer for a capital, or otherwise infamous crime, unless on a presentment or indictment of a Grand Jury,\u201d speaks not in terms of \u201ccrimes\u201d or \u201ccases,\u201d but of individual defendants. Nonetheless, the exception contained in the Fifth Amendment is expressed \u2014 and applies by its terms \u2014 only to cases arising in the Armed Forces. O\u2019Callahan addressed not whether Art. I, \u00a7 8, cl. 14, empowered Congress to create court-martial jurisdiction over all crimes committed by service members, but rather whether Congress, in exercising that power, had encroached upon the rights of members of Armed Forces whose cases did not \u201carise in\u201d the Armed Forces. This is clear from the Court\u2019s statement of its holding in O\u2019Callahan:\n\u201cWe have concluded that the crime to be under military jurisdiction must be service connected, lest \u2018cases arising in the land or naval forces, or in the Militia, when in actual service in time of War or public danger,\u2019 as used in the Fifth Amendment, be expanded to deprive every member of the armed services of the benefits of an indictment by a grand jury and a trial by a jury of his peers.\u201d 395 U. S., at 272-273 (footnote omitted).\nThe protections afforded individuals by the Fifth and Sixth Amendments are central to our constitutional scheme of justice. The right to trial by jury, in particular, \u201cranks very high in our catalogue of constitutional safeguards.\u201d United States ex rel. Toth v. Quarles, 350 U. S., at 16. These protections should not be lightly abrogated. Consequently, the exception in the Fifth Amendment for cases arising in the Armed Forces must be strictly construed. This was the basis for the Court\u2019s conclusion, in Toth, that the power to authorize trial by court-martial should be limited to \u201c\u2018the least possible power adequate to the end proposed.\u2019 \u201d Id., at 23 (emphasis omitted), quoting Anderson v. Dunn, 6 Wheat. 204, 231 (1821).\nThe historical evidence considered by the Court in O\u2019Callahan is therefore relevant, not to what the Framers intended to include in the scope of the congressional power to regulate the Armed Forces in Art. I, \u00a7 8, cl. 14, but to what the Framers, wary of military jurisdiction and familiar with strong restrictions on the scope of that jurisdiction, considered \u201ccases arising in the armed forces.\u201d Even assuming that they intended to assign control over the scope of the Article I power to the Legislature, this does not imply that the meaning of the Fifth Amendment\u2019s \u201carising in\u201d exception can be interpreted without reference to the practices of that time.\nIn that respect it is significant that the British political and legal writing of the 17th and 18th centuries demonstrates a longstanding suspicion of broad court-martial jurisdiction. This suspicion was well known in colonial America, and was based on familiar history. British writers and legislators took a narrow view of the appropriate scope of court-martial jurisdiction, which manifested itself in a very limited grant of authority to try offenses by court-martial during the period of which the Framers would have been most acutely aware. See, e. g., M. Hale, The History of the Common Law of England 42-43 (6th ed. 1820). Not only was. that jurisdiction narrow, it was expressly limited to eases having some connection with the military. The test was not one of status, but one of military relationship. See S. Adye, A Treatise on Courts Martial 60 (1786) (\u201cThe crimes that are cognizable by a court martial, as repugnant to military discipline, are pointed out by the mutiny act and articles of war . . . and as to other crimes which officers and soldiers being guilty of, are to be tried for by the ordinary course of law, in like manner with other subjects\u201d); see also 1 C. Clode, Military Forces of the Crown; Their Administration and Government 158 (1869) (\u201cIt has been a subject of controversy to distinguish the offences that are purely Military (and therefore properly within the cognizance of a Court-martial), from others that are Civil or Political (and therefore properly within the cognizance of the civil tribunals of the community)\u201d); Grant v. Gould, 2 H. Bl. 69, 99-100, 126 Eng. Rep. 434, 450 (C. P. 1792) (\u201cIn this country, all the delinquencies of soldiers are not triable, as in most countries in Europe, by martial law; but where they are ordinary offences against the civil peace they are tried by the common law courts. . . . The object of the mutiny act. . . is to create a court invested with authority to try those who are a part of the army . . . and the object of the trial is limited to breaches of military duty\u201d) (emphasis omitted). The reach of military law in Britain at the time of the Revolution thus permitted courts-martial only for offenses committed by members of the Armed Forces that had some connection with their military service.\nThe majority disputes the O\u2019Callahan Court\u2019s suggestion that the British Articles of War forbade the trial of civil offenses by court-martial. The Court points to Section XIV, Article XVI, of the British Articles of War of 1774, reprinted in G. Davis, Military Law of the United States 581, 593 (3d rev. ed. 1915), which provided:\n\u201cAll Officers and Soldiers are to behave themselves orderly in Quarters, and on their March; and whosoever shall commit any Waste or Spoil either in Walks of Trees, Parks, Warrens, Fish Ponds, Houses or Gardens, Corn Fields, Inclosures or Meadows, or shall maliciously destroy any Property whatsoever belonging to any of Our Subjects, unless by order of the then Commander in Chief of Our Forces, to annoy Rebels or other Enemies in Arms against Us, he or they that shall be found guilty of offending herein shall (besides such Penalties as they are liable to by law) be punished according to the Nature and Degree of the Offence, by the Judgment of a Regimental or General Court Martial.\u201d\nThe majority contends that this provision counters any argument that court-martial jurisdiction in Britain at the time of the American Revolution was in any respect limited to offenses not punishable by civil law. Ante, at 443. The latter provision, however, appears in a section of the Articles of War captioned \u201cOf Duties in Quarters, in Garrison, or in the Field,\u201d and its text suggests that the activities it forbade were considered derelictions of military duty, and were punishable by court-martial on that basis.\nAmerican colonists shared the British suspicion of broad military authority in courts-martial. One of the grievances stated in the Declaration of Independence was King George Ill\u2019s assent to \u201cpretended Legislation: For quartering large bodies of armed troops among us: For protecting them, by a mock Trial, from punishment for any Murders which they should commit on the Inhabitants of these States.\u201d The Framers thus were concerned both with protecting the rights of those subjected to courts-martial, and with preventing courts-martial from permitting soldiers to get away with murder \u2014 literally\u2014in the civilian community. This \u201cknown hostility of the American people to any interference by the military with the regular administration of justice in the civil courts,\u201d Coleman v. Tennessee, 97 U. S. 509, 514 (1879), makes it unlikely that the Framers considered any crime committed by a member of the Armed Forces, regardless of its lack of connection to military service, to give rise to a \u201ccase arising in\u201d the Armed Forces of the new Nation.\nThis is borne out by provisions in the American Articles of 1776 that are comparable to those in the British Articles of War of 1774. See Section X, Article I, reprinted in 2 W. Winthrop, Military Law and Precedents 1494 (1896); Section XIII, Article 16, reprinted in 2 Winthrop, supra, at 1497; Section XVIII, Article 5, reprinted in 2 Winthrop, supra, at 1503. The provisions created military offenses where the crimes involved were service connected. This tradition continued after the adoption of the Constitution. With respect to the 1874 Articles of War, for example, Davis wrote:\n\u201cAs to whether an act which is a civil crime is also a military offense no rule can be laid down which will cover all cases, for the reason that what may be a military offense under certain circumstances may lose that character under others. . . . But if the act be committed on a military reservation, or other ground occupied by the army, or in its neighborhood, so as to be in the constructive presence of the army; or if committed while on duty, particularly if the injury be to a member of the community whom it is the offender\u2019s duty to protect; or if committed in the presence of other soldiers, or while in uniform; or if the offender use his military position, or that of another, for the purpose of intimidation or other unlawful influence or object \u2014 such facts would be sufficient to make it prejudicial to military discipline . . . Davis, supra, at 476.\nViewed historically, then, O\u2019Callahan\u2019s recognition of the service connection requirement did not signify a meaningful change in what could be tried in courts-martial. Quite the reverse: not until the enactment of the Uniform Code of Military Justice in 1950 did Congress attempt to give courts-martial the authority to try the crimes of murder and rape committed in peacetime within the United States. See Duke & Vogel, The Constitution and the Standing Army: Another Problem of Court-Martial Jurisdiction, 12 Vand. L. Rev. 435, 452-453 (1960). Common-law felonies in peacetime were only brought within the court-martial jurisdiction in 1916. Wiener, Courts-Martial and the Bill of Rights: The Original Practice I, 72 Harv. L. Rev. 1, 10-12 (1958). The Framers\u2019 conception of what could properly be tried in a court-martial must have informed their understanding of what cases arise in the Armed Forces, thus permitting what would otherwise be unconstitutional infringements of Fifth and Sixth Amendment rights. The relatively recent expansion of the authority of military tribunals appears to disregard the Framers\u2019 understanding.\nInstead of acknowledging the Fifth Amendment limits on the crimes triable in a court-martial, the Court simply ignores them. But \u201c[t]he concept that the Bill of Rights and other constitutional protections against arbitrary government are inoperative when they become inconvenient or when expediency dictates otherwise is a very dangerous doctrine and if allowed to flourish would destroy the benefit of a written Constitution and undermine the basis of our Government.\u201d Reid v. Covert, 354 U. S. 1, 14 (1957) (plurality opinion). The limitations may not, in the view of the majority, be desirable, but that does not mean they do not exist.\nThe requirement of service connection recognized in O\u2019Callahan has a legitimate basis in constitutional language and a solid historical foundation. It should be applied in this case.\nII\nApplication of the service connection requirement of O\u2019Callahan, as further elaborated in Relford, v. Commandant, U. S. Disciplinary Barracks, 401 U. S. 355 (1971), demonstrates that petitioner\u2019s Alaska crimes do not have an adequate service connection to support the exercise of court-martial jurisdiction. Petitioner\u2019s offenses did not detract from the performance of his military duties. He committed these crimes while properly absent from his unit, and there was no connection between his assigned duties and his crimes. Nor did petitioner\u2019s crimes threaten people or areas under military control. The crimes were committed in petitioner\u2019s private home in the civilian community in Juneau, where there is not even a base for Coast Guard personnel. Petitioner\u2019s acts were not likely to go unpunished; the court-martial judge determined that the offenses were of a type traditionally prosecuted by civilian courts, that such courts were available, and that, while the Alaska courts had deferred prosecution in light of the court-martial proceeding, the State had not declined to prosecute the offenses. Nor did the crimes implicate any authority stemming from the war power; they were committed within the territorial United States while the Nation was at peace.\nMoreover, the crimes caused no measurable interference with military relationships. Though the victims were dependents of Coast Guard members, the court-martial judge found that there was only de minimis military interaction between petitioner and the fathers of the victims, and that the relationships between petitioner and the families of the vietims \u201cwere founded primarily upon the ages and activities of the children and additionally upon common sporting interests, common spousal interest and employment and neighborly relationships,\u201d App. to Pet. for Cert. 58a, rather than the connection of petitioner and the families through the Coast Guard. Because the crimes did not take place in an area within military control or have any effect on petitioner\u2019s military duties, their commission posed no challenge to the maintenance of order in the local command. The military judge found that the Government had not demonstrated any impact of the offenses on \u201cmorale, discipline, [or] the reputation or the integrity of the Coast Guard in Juneau.\u201d The only connection between the military and the offenses at issue was the fact that the victims were military dependents. But the military judge found explicitly that the military association of petitioner and the victims\u2019 fathers did not facilitate petitioner\u2019s crimes, and that \u201c[t]he impact apparent in this case, that is, on the parents and the victims themselves is no different than that which would be produced by [a] civilian perpetrator.\u201d Id., at 57a.\nThe military judge, after properly reviewing the Retford, factors, concluded correctly that they did not render petitioner\u2019s offenses service connected and dismissed the charges. Engaging in what can only be describ\u00e9d as impermissible appellate factfinding, the Coast Guard Court of Military Review reversed the dismissal. 21 M. J. 512 (1985). It concluded that the military judge\u2019s finding that the offenses had had no impact on morale or discipline was erroneous because the judge should have considered the effect the offenses would have had on the community in Juneau had they come to light while the victims and their families were still in Alaska, and the impact of the offenses on morale and discipline at Governors Island. Without remanding for further factfinding, the court held that the Alaska offenses had a direct impact upon the good order, discipline, morale, and welfare of Coast Guard personnel at Governors Island. Id., at 519. It further asserted, again without basis in the facts found by the military judge, that the Coast Guard\u2019s interest in deterring the offenses was greater than that of the civilian authorities, and that the concerns of the victims\u2019 parents would have been different had the offender been a civilian. Id., at 519-520. On the basis of these newly found facts, the Court of Military Review held petitioner\u2019s crime sufficiently service connected to justify the exercise of court-martial jurisdiction. Id., at 522.\nThe Court of Military Appeals affirmed. 21 M. J. 251 (1986). While conceding that its \u201cprecedents involving off-base sex offenses against civilian dependents of military personnel would point to a different conclusion,\u201d id., at 254, it concluded that a \u201crecent development in our society\u201d \u2014 specifically, an increase in concern for the victims of crimes \u2014 meant that sex offenses committed against young children of members of the military, which would have \u201ca continuing effect on the victims and their families,\u201d id., at 256, sufficed to establish service connection.\nThe military judge\u2019s straightforward application of O\u2019Callahan and Relford was plainly correct given the facts as he found them, facts that the reviewing courts have not demonstrated to have been clearly erroneous. The Court of Military Appeals\u2019 apparent conclusion that serious or disturbing crimes committed upon military dependents sufficed to create court-martial jurisdiction ignored this Court\u2019s prior decisions.\nThe majority asserts that \u201cthe service connection approach, even as elucidated in Relford, has proved confusing and difficult for military courts to apply.\u201d Ante, at 448. It is true that the test requires a careful, case-specific factual inquiry. But this is not beyond the capacity of the military courts. Indeed, the military judge in this case engaged in a thorough and thoughtful application of the Relford factors. It should not be surprising that such determinations may at times be difficult or time consuming or require the drawing of narrow distinctions. The trial of any person before a court-martial encompasses a deliberate decision to withhold procedural protections guaranteed by the Constitution. Denial of these protections is a very serious matter. The Framers declined to draw an easy line, like that established by the Court today, which would sweep an entire class of Americans beyond the reach of the Bill of Rights. Instead, they required that the protections of the Fifth and Sixth Amendments be applied in any case not \u201carising in\u201d the Armed Forces. This requirement must not be discarded simply because it may be less expeditious than the majority deems appropriate.\nIll\nO\u2019Callahan v. Parker remains correct and workable today. The Court nonetheless insists on reopening a question which was finally and properly resolved in 1969. In doing so, it shows a blatant disregard for principles of stare decisis, and makes more dubious the presumption \u201cthat bedrock principles are founded in the law rather than in the proclivities of individuals.\u201d Vasquez v. Hillery, 474 U. S. 254, 265 (1986). This in turn undermines \u201cthe integrity of our constitutional system of government, both in appearance and in fact.\u201d Ibid.; see also Pollock v. Farmers\u2019 Loan & Trust Co., 158 U. S. 601, 663 (1895) (Harlan, J., dissenting).\nThe Court\u2019s willingness to overturn precedent may reflect in part its conviction, frequently expressed this Term, that members of the Armed Forces may be subjected virtually without limit to the vagaries of military control. See United States v. Stanley, post, p. 669; United States v. Johnson, 481 U. S. 681 (1987). But the Court\u2019s decision today has, potentially, the broadest reach of any of these cases. Unless Congress acts to avoid the consequences of this case, every member of our Armed Forces, whose active duty members number in the millions, can now be subjected to court-martial jurisdiction \u2014 without grand jury indictment or trial by jury \u2014 for any offense, from tax fraud to passing a bad check, regardless of its lack of relation to \u201cmilitary discipline, morale and fitness.\u201d Schlesinger v. Councilman, 420 U. S. 738, 761, n. 34 (1975). Today\u2019s decision deprives our military personnel of procedural protections that are constitutionally mandated in trials for purely civilian offenses. The Court\u2019s action today reflects contempt, both for the members of our Armed Forces and for the constitutional safeguards intended to protect us all. I dissent.\nIn any criminal proceeding brought against petitioner by the State of Alaska, the federal grand jury right would not attach; the Sixth Amendment right would apply by virtue of the Fourteenth Amendment. Whether petitioner would have these rights in any prosecution by a dual sovereign is not at issue here, however. The sole question is whether the Federal Government, when it proceeded against petitioner, was obliged to provide those safeguards guaranteed by the Fifth and Sixth Amendments. See Grafton v. United States, 206 U. S. 333, 352-354 (1907).\nThe language of this exception could be understood to mean that \u201ccases arising in the land or naval forces,\u201d as well as in the militia, are only excepted from the requirement of grand jury indictment or presentment \u201cin actual service in time of War or public danger.\u201d This Court, however, has interpreted the \u201ctime of war\u201d provision as referring only to cases arising in the militia, not the land or naval forces. Johnson v. Sayre, 158 U. S. 109, 114 (1895). I am not convinced this reading of the Fifth Amendment is correct, but need not rely on a different interpretation here.\n\u201cThis Court has constantly reiterated that the language of the Constitution where clear and unambiguous must be given its plain evident meaning.\u201d Reid v. Covert, 354 U. S. 1, 8, n. 7 (1957) (plurality opinion).\nSee also Relford v. Commandant, U. S. Disciplinary Barracks, 401 U. S. 355, 362-363 (1971); Gosa v. Mayden, 413 U. S. 665, 672-673 (1973).\nThe majority contends that, before O\u2019Callahan, this Court had held consistently that status as a member of the Armed Forces was an adequate basis for the assertion of court-martial jurisdiction. Ante, at 439. But a number of the precedents cited dealt with the assertion of court-martial jurisdiction over individuals who were not members of the Armed Forces and therefore, this Court ruled, did not come within the reach of Art. I, \u00a7 8, el. 14. See Kinsella v. United States ex rel. Singleton, 361 U. S. 234, 246-248 (1960) (military dependent in noncapital case); Reid v. Covert, supra, at 19-23 (plurality opinion) (military dependent in capital case); United States ex rel. Toth v. Quarles, 350 U. S. 11, 14-15 (1955) (discharged veteran); see also Grisham v. Hagan, 361 U. S. 278 (1960) (civilian military employee in capital case); McElroy v. United States ex rel. Guagliardo, 361 U. S. 281, 286 (1960) (civilian military employee in noncapital case). Having disposed of these cases on the threshold issue of the reach of the congressional power created by Art. I, \u00a7 8, cl. 14, the Court did not consider the limits imposed on the Article I power by the Fifth Amendment.\nSeveral of the remaining cases cited involved crimes committed in the course of the performance of military duties that therefore clearly arose in the Armed Forces. See Grafton v. United States, supra (murder by Army private serving sentry duty on post); Johnson v. Sayre, supra (embezzlement of United States funds intended for the Naval service); Smith v. Whitney, 116 U. S. 167 (1886) (fraud on Navy contracts). In Smith, the Court concluded that \u201csuch conduct of a naval officer is a case arising in the naval forces, and therefore punishable by court martial under the articles and regulations made or approved by Congress in the exercise of the powers conferred upon it by the Constitution, to provide and maintain a navy, and to make rules for the government and regulation of the land and naval forces, without indictment or trial by jury.\u201d Id., at 186.\nThe remaining cases cited by the majority are similarly inapposite. Coleman v. Tennessee, 97 U. S. 509 (1879), dealt with a murder committed by a soldier in time of war. In Ex parte Milligan, 4 Wall. 2 (1867), any reference to the reach of court-martial jurisdiction over persons in the Armed Services was dictum, since the holding of that case was that a civilian was improperly subjected to military jurisdiction during the Civil War in a State which had \u201cupheld the authority of the government, and where the courts are open and their process unobstructed.\u201d Id., at 121.\nThis attitude is evident in the Petition of Right in 1627, in which the two Houses of Parliament joined in a petition to the Crown to redress four major grievances, the last of which was the trial of soldiers by military commissions. See J. Tanner, English Constitutional Conflicts of the Seventeenth Century 61-62 (1983 reprint). The pertinent portion of the Petition stated:\n\u201cVII. [WJhereas no offender of what kind soever is exempted from the proceedings to be used, and punishments to be inflicted by the laws and statutes of this your realm: nevertheless of late time divers commissions . . . have issued forth . . . according to the justice of martial law, against such soldiers or mariners, or other dissolute persons joining with them, as should commit any murder, robbery, felony, mutiny or other outrage or misdemeanor whatsoever; and by such summary course and order as is agreeable to martial law, and as is used in armies in time of war, to proceed to the trial and condemnation of such offenders, and them to cause to be executed and put to death according to the law martial:\n\u201cVIII. By pretext whereof some of your Majesty\u2019s subjects have been by some of the said Commissioners put to death, when and where, if by the laws and statutes of the land they had deserved death, by the same laws and statutes also they might, and by no other ought to have been judged and executed.\u201d 3 Car. I, ch. 1.\nThe petition, which prayed revocation of the military commissions, ultimately received royal assent. Tanner, supra, at 64.\nThe Mutiny Act of 1689, 1 Wm. & Mary, ch. 5, went further, providing that \u201cno man may be forejudged of Life or Limb, or subjected to any kind of Punishment by Martial Law, or in any other manner then by the Judgment of his Peers, and according to the known and established Laws of this Realm,\u201d limiting this provision only with respect to \u201cSoldiers who shall Mutiny or Stir up Sedition, or shall Defect Their Majesties Service,\u201d who might \u201cbe brought to a more exemplary and speedy punishment than the usual forms of Law will allow.\u201d\nSee also G. Davis, Military Law of the United States 437 (3d rev. ed. 1915) (\u201cThe acts of trespass, etc., indicated in this Article are made punishable as special breaches of discipline, and less for the protection of citizens than for the maintenance of the orderly behavior and morale of the military force\u201d) (emphasis omitted); 2 W. Winthrop, Military Law and Precedents 1022 (1896) (\u201cThis Article, which, dating from an early period of the British law, first appeared in our code in the Articles of 1776, is designed, by making severely punishable trespasses committed by soldiers on the march or otherwise, to prevent straggling and maintain order and discipline in military commands, while at the same time availing to secure from intrusion and injury the premises and property of the inhabitants\u201d) (footnotes omitted).\nBut cf. Cong. Globe, 37th Cong., 3d Sess., 953 (1863).\nThe Court contends that \u201cAmerican military records reflect trials by court-martial during the late 18th century for offenses against civilians and punishable under the civil law, such as theft and assault.\u201d Ante, at 444. It apparently bases this conclusion on materials provided to the O\u2019Callahan Court by the United States. See Brief for United States in O\u2019Callahan v. Parker, O. T. 1968, No. 646, pp. 35-52, summarizing courts-martial during the period from 1775 to 1815 involving \u201capparently non-military criminal offenses committed by military personnel.\u201d Id., at 35. I agree with the O\u2019Callahan Court that, to the extent the courts-martial described there did not appear to deal with crimes that were committed during wartime, were committed by officers, or involved special military interests, the descriptions of the crimes \u201csimply recite the offender and the offense and give no basis for judging the relationship of the offense to military discipline.\u201d O\u2019Callahan v. Parker, 395 U. S. 258, 270, n. 14 (1969).\nSee also 21 M. J. 512, 514 (C. G. C. M. R. 1985) (\u201cA friendship had grown between the accused and both of the other families, grounded in one case, on the common sporting interests of bowling and basketball, and, in the other, on the proximity of living next door. The alleged victims came to the accused\u2019s home on a regular basis to visit with his two sons. Both girls at one time played on a soccer team coached by the accused and they also bowled in a league in which the accused was active\u201d).\nSee the military judge\u2019s Supplemental Essential Findings of Fact, App. to Pet. for Cert. 62a (\u201cTo the extent that trust had a bearing on the opportunity for the alleged offenses, that trust arose out of friendships between the Solorio and Johnson and Solorio and Grantz families and not out of the respective fathers [sic] common association as members of the U. S. Coast Guard. The trust placed in a servicemember in general, and in the accused in particular, by virtue of status as a member of the Coast Guard was minimal and had no direct relationship to the offenses alleged\u201d).\nThe appeal to the Court of Military Review was brought under Article 62, Uniform Code of Military Justice, 10 U. S. C. \u00a7 862 (1982 ed., Supp. III). Section 862(b) provides that \u201c[i]n ruling on an appeal under this section, the Court of Military Review may act only with respect to matters of law, notwithstanding section 866(c) of this title (article 66(c)).\u201d Title 10 U. S. C. 866(c), Article 66(c) of the Uniform Code of Military Justice, authorizes the Court of Military Review, in acting on findings of guilty and sentences, to \u201cweigh the evidence, judge the credibility of witnesses, and determine controverted questions of fact.\u201d See also United States v. Burris, 21 M. J. 140, 143-144 (Ct. Mil. App. 1985).\nWhile the Court of Military Review acknowledged that it was bound by facts found at the trial level unless those findings were incorrect as a matter of law, 21 M. J., at 515, 517, it nonetheless proceeded to assume the facts necessary to its conclusion that the impact on the Coast Guard community at Governors Island created the requisite service connection to justify the exercise of court-martial jurisdiction. One judge on the Court of Military Review, dissenting in part from the court\u2019s ruling, rejected the majority\u2019s approach:\n\u2018Where I depart from the majority is the holding that there was \u2018service connection\u2019 and therefore jurisdiction, in this case, as a matter of law. . . . [T]he [military] judge made no specific findings with respect to the possible effect of the offenses at Governors Island or on personnel under the authority and responsibility of the convening authority. Even if this case were before us for review under Article 66(c), U. C. M. J., 10 U. S. C. \u00a7 666(c), I would hesitate to determine that jurisdiction exists in light of this omission. . . . Since this case is before us for review under Article 62(b) U. C. M. J., 10 U. S. C. \u00a7862(b), I do not believe we are empowered to cure an omission from the essential findings of the trial judge.\u201d Id., at 523 (Bridgman, J., concurring in part and dissenting in part).\nJudge Bridgman would have remanded without prejudice to the accused\u2019s right to renew his attack on the jurisdiction of the court-martial. Ibid.\nThe Court of Military Appeals suggested broadly that the Court of Military Review had violated its obligations under Article 62 in this case, but concluded that the violation was immaterial. See 21 M. J. 251, 254 (1986) (\u201cA military judge\u2019s factfinding power under Article 62 cannot be superseded by a Court of Military Review in an appeal under Article 62 ... . To some extent the Court of Military Review may have erred in this direction; but any such error is immaterial, because on the basis of indisputed facts, we conclude that the offenses in Alaska were service-connected\u201d).",
+        "type": "dissent",
+        "author": "Justice Marshall,"
+      }
+    ],
+    "attorneys": [
+      "Robert W. Bruce, Jr., argued the cause and filed briefs for petitioner.",
+      "Eugene R. Fidell argued the cause for the American Civil Liberties Union as amicus curiae urging reversal. With him on the brief were George Kannar, Burt Neuborne, Arthur B. Spitzer, and Keith M. Harrison.",
+      "Solicitor General Fried argued the cause for the United States. With him on the brief were Assistant Attorney General Weld, Deputy Solicitor General Bryson, Paul J. Larkin, Jr., John F. De Pue, and Thomas J. Donlon"
+    ],
+    "corrections": "",
+    "head_matter": "SOLORIO v. UNITED STATES\nNo. 85-1581.\nArgued February 24, 1987\nDecided June 25, 1987\nRehnquist, C. J., delivered the opinion of the Court, in which White, Powell, O\u2019Connor, and Scalia, JJ., joined. Stevens, J., filed an opinion concurring in the judgment, post, p. 451. Marshall, J., filed a dissenting opinion, in which Brennan, J., joined, and in all but the last paragraph of which Blackmun, J., joined, post, p. 452.\nRobert W. Bruce, Jr., argued the cause and filed briefs for petitioner.\nEugene R. Fidell argued the cause for the American Civil Liberties Union as amicus curiae urging reversal. With him on the brief were George Kannar, Burt Neuborne, Arthur B. Spitzer, and Keith M. Harrison.\nSolicitor General Fried argued the cause for the United States. With him on the brief were Assistant Attorney General Weld, Deputy Solicitor General Bryson, Paul J. Larkin, Jr., John F. De Pue, and Thomas J. Donlon\nBriefs of amici curiae urging reversal were filed for the Defense Appellate Division, United States Army, by Brooks B. La Gr\u00faa; and for Vietnam Veterans of America by Ronald William Meister and Barton F. Stichman.\nDavid C. Larson filed a brief for the Appellate Defense Division, United States Navy-Marine Corps Appellate Review Activity, as amicus curiae."
+  },
+  "file_name": "0435-01",
+  "first_page_order": 485,
+  "last_page_order": 517
+}

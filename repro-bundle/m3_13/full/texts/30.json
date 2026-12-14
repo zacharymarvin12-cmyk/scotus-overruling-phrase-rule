@@ -1,0 +1,539 @@
+{
+  "id": 353467,
+  "name": "UNITED STATES v. COTTON et al.",
+  "name_abbreviation": "United States v. Cotton",
+  "decision_date": "2002-05-20",
+  "docket_number": "No. 01-687",
+  "first_page": "625",
+  "last_page": "634",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "535 U.S. 625"
+    },
+    {
+      "type": "parallel",
+      "cite": "152 L. Ed. 2d 860"
+    },
+    {
+      "type": "parallel",
+      "cite": "122 S. Ct. 1781"
+    },
+    {
+      "type": "vendor",
+      "cite": "2002 U.S. LEXIS 3565"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 2001-048"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "140 U. S. 200",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3554246
+      ],
+      "year": 1891,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/140/0200-01"
+      ]
+    },
+    {
+      "cite": "26 Stat. 827",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Stat. 655",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 U. S. C. \u00a7 841",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "(b)"
+        },
+        {
+          "page": "(b)(1)(A)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "321 U. S. 414",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        302017
+      ],
+      "year": 1944,
+      "pin_cites": [
+        {
+          "page": "444"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/321/0414-01"
+      ]
+    },
+    {
+      "cite": "370 U. S. 717",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6170249
+      ],
+      "year": 1962,
+      "pin_cites": [
+        {
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/370/0717-01"
+      ]
+    },
+    {
+      "cite": "520 U. S. 461",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11652245
+      ],
+      "weight": 8,
+      "year": 1997,
+      "pin_cites": [
+        {
+          "page": "466-467",
+          "parenthetical": "quoting Olano, supra, at 732"
+        },
+        {
+          "page": "467",
+          "parenthetical": "internal quotation marks omit-, ted"
+        },
+        {
+          "page": "468",
+          "parenthetical": "\"[Wjhere the law at the time of trial was settled and clearly contrary to the law at the time of appeal[,] it is enough that an error be 'plain' at the time of appellate consideration\""
+        },
+        {
+          "page": "468-469"
+        },
+        {
+          "page": "468-469"
+        },
+        {
+          "page": "469"
+        },
+        {
+          "page": "470"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/520/0461-01"
+      ]
+    },
+    {
+      "cite": "507 U. S. 725",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6237509
+      ],
+      "weight": 5,
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "731"
+        },
+        {
+          "page": "732"
+        },
+        {
+          "page": "732"
+        },
+        {
+          "page": "734"
+        },
+        {
+          "page": "735"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/507/0725-01"
+      ]
+    },
+    {
+      "cite": "369 U. S. 749",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6172124
+      ],
+      "weight": 2,
+      "year": 1962,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/369/0749-01"
+      ]
+    },
+    {
+      "cite": "361 U. S. 212",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6167188
+      ],
+      "year": 1960,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/361/0212-01"
+      ]
+    },
+    {
+      "cite": "341 U. S. 58",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1148145
+      ],
+      "year": 1951,
+      "pin_cites": [
+        {
+          "page": "66"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/341/0058-01"
+      ]
+    },
+    {
+      "cite": "240 U. S. 60",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3689766
+      ],
+      "weight": 3,
+      "year": 1916,
+      "pin_cites": [
+        {
+          "page": "64"
+        },
+        {
+          "page": "65"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/240/0060-01"
+      ]
+    },
+    {
+      "cite": "360 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8890
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "6"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/360/0001-01"
+      ]
+    },
+    {
+      "cite": "211 U. S. 149",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11926768
+      ],
+      "year": 1908,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/211/0149-01"
+      ]
+    },
+    {
+      "cite": "523 U. S. 83",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11503308
+      ],
+      "year": 1998,
+      "pin_cites": [
+        {
+          "page": "89"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/523/0083-01"
+      ]
+    },
+    {
+      "cite": "433 U. S. 72",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6177021
+      ],
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "79"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/433/0072-01"
+      ]
+    },
+    {
+      "cite": "511 U. S. 485",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1147199
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "494"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/511/0485-01"
+      ]
+    },
+    {
+      "cite": "411 U. S. 475",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9981
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "485"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/411/0475-01"
+      ]
+    },
+    {
+      "cite": "144 U. S. 310",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3560847
+      ],
+      "year": 1892,
+      "pin_cites": [
+        {
+          "page": "319-322"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/144/0310-01"
+      ]
+    },
+    {
+      "cite": "121 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        678699
+      ],
+      "weight": 6,
+      "year": 1887,
+      "pin_cites": [
+        {
+          "page": "4"
+        },
+        {
+          "page": "4-5"
+        },
+        {
+          "page": "13"
+        },
+        {
+          "page": "3"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/121/0001-01"
+      ]
+    },
+    {
+      "cite": "534 U. S. 1074",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9226854,
+        9226791,
+        9226824,
+        9226767,
+        9226744
+      ],
+      "year": 2002,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/534/1074-05",
+        "/us/534/1074-03",
+        "/us/534/1074-04",
+        "/us/534/1074-02",
+        "/us/534/1074-01"
+      ]
+    },
+    {
+      "cite": "21 U. S. C. \u00a7\u00a7846",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "261 F. 3d 397",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9495811
+      ],
+      "weight": 4,
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "401"
+        },
+        {
+          "page": "404-405",
+          "parenthetical": "internal quotation marks omitted"
+        },
+        {
+          "page": "406"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/261/0397-01"
+      ]
+    },
+    {
+      "cite": "526 U. S. 227",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11133049
+      ],
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "243, n. 6"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/526/0227-01"
+      ]
+    },
+    {
+      "cite": "530 U. S. 466",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9413911
+      ],
+      "weight": 4,
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "490"
+        },
+        {
+          "page": "476"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/530/0466-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 847,
+    "char_count": 16237,
+    "ocr_confidence": 0.675,
+    "pagerank": {
+      "raw": 2.118106508337239e-05,
+      "percentile": 0.9998662084160119
+    },
+    "sha256": "d9ff72aa1ff4a524b486e4fa53ef044d75f4d31efea0cceb95c67ef9dc48a3ba",
+    "simhash": "1:b38bf43c6e5df052",
+    "word_count": 2677
+  },
+  "last_updated": "2024-02-27T19:40:17.364205+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "UNITED STATES v. COTTON et al."
+    ],
+    "opinions": [
+      {
+        "text": "Chief Justice Rehnquist\ndelivered the opinion of the Court.\nIn Apprendi v. New Jersey, 530 U. S. 466 (2000), we held that \u201c[o]ther than the fact of a prior conviction, any fact that increases the penalty for a crime beyond the prescribed statutory maximum must be submitted to a jury, and proved beyond a reasonable doubt.\u201d Id., at 490. In federal prosecutions, such facts must also be charged in the indictment. Id., at 476 (quoting Jones v. United States, 526 U. S. 227, 243, n. 6 (1999)). In this case, we address whether the omission from a federal indictment of a fact that enhances the statutory maximum sentence justifies a court of appeals\u2019 vacating the enhanced sentence, even though the defendant did not object in the trial court.\nRespondent Stanley Hall, Jr., led a \u201cvast drug organization\u201d in Baltimore. 261 F. 3d 397, 401 (CA4 2001). The six other respondents helped run the operation. In October 1997, a federal grand jury returned an indictment charging respondents with conspiring to distribute and to possess with intent to distribute 5 kilograms or more of cocaine and 50 grams or more of cocaine base, in violation of 21 U. S. C. \u00a7\u00a7846 and 841(a)(1). A superseding indictment returned in March 1998, which extended the time period of the conspiracy and added five more defendants, charged a conspiracy to distribute and to possess with intent to distribute a \u201cdetectable amount\u201d of cocaine and cocaine b\u00e1se. The superseding indictment did not allege any of the threshold levels of drug quantity that lead to enhanced penalties under \u00a7 841(b).\nIn accord with the superseding indictment, the District Court instructed the jury that \u201cas long as you find that a defendant conspired to distribute or posses[s] with intent to distribute these controlled substances, the amounts involved are not important.\u201d App. to Pet. for Cert. 6a (emphasis deleted). The jury found respondents guilty.\nCongress established \u201ca term of imprisonment of not more than 20 years\u201d for drug offenses involving a detectable quantity of cocaine or cocaine base. \u00a7 841(b)(1)(C). But the District Court did not sentence respondents under this provision. Consistent with the practice in federal courts at the time, at sentencing the District Court made a finding of drug quantity that implicated the enhanced penalties of \u00a7 841(b)(1)(A), which prescribes \u201ca term of imprisonment which may not be . . . more than life\u201d for drug offenses involving at least 50 grams of cocaine base. The District Court found, based on the trial testimony, respondent Hall responsible for at least 500 grams of cocaine base, and the other respondents responsible for at least 1.5 kilograms of cocaine base. The court sentenced respondents Hall and Powell to 30 years' imprisonment and the other respondents to life imprisonment. Respondents did not object in the District Court to the fact that these sentences were based on an amount of drug quantity not alleged in the indictment.\nWhile respondents\u2019 appeal was pending in the United States Court of Appeals for the Fourth Circuit, we decided Apprendi v. New Jersey, supra. Respondents then argued in the Court of Appeals that their sentences were invalid under Apprendi, because the issue of drug quantity was neither alleged in the indictment nor submitted to the petit jury. The Court of Appeals noted that respondents \u201cfailed to raise this argument before the district court\u201d and thus reviewed the argument for plain error. 261 F. 3d, at 403 (citing Fed. Rule Crim. Proc. 52(b)). A divided court nonetheless vacated respondents\u2019 sentences , on the ground that \u201cbecause an indictment setting forth all the essential elements of an offense is both mandatory and jurisdictional,... a court is without jurisdiction to . . . impose a sentence for an offense not charged in the indictment.\u201d 261 F. 3d, at 404-405 (internal quotation marks omitted). Such an error, the Court of Appeals concluded, \u201cseriously affects the fairness, integrity or public reputation of judicial proceedings.\u201d Id., at 406. We granted certiorari, 534 U. S. 1074 (2002), and now reverse.\nWe first address the Court of Appeals\u2019 conclusion that the omission from the indictment was a \u201cjurisdictional\u201d defect and thus required vacating respondents\u2019 sentences. Ex parte Bain, 121 U. S. 1 (1887), is the progenitor of this view. In Bain, the indictment charged that Bain, the cashier and director of a bank, made false statements \u201cwith intent to deceive the Comptroller of the Currency and the agent appointed to examine the affairs\u201d of the bank. Id., at 4. Before trial, the court struck the words \u201cthe Comptroller of the Currency and,\u201d on the ground that they were superfluous. The jury found Bain guilty. Id., at 4-5. Bain challenged the amendment to the indictment in a petition for a writ of habeas corpus. The Court concluded that the amendment was improper and that therefore \u201cthe jurisdiction of the offence [was] gone, and the court [had] no right to proceed any further in the progress of the case for want of an indictment.\u201d Id., at 13.\nBain, however, is a product of an era in which this Court\u2019s authority to review criminal convictions was greatly circumscribed. At the time it was decided, a defendant could not obtain direct review of his criminal conviction in the Supreme Court. See generally United States v. Sanges, 144 U. S. 310, 319-322 (1892); L. Orfield, Criminal Appeals in America 244-246 (1939). The Court\u2019s authority to issue a writ of habeas corpus was limited to cases in which the convicting \u201ccourt had no jurisdiction to render the judgment which it gave.\u201d Bain, supra, at 3; see also Preiser v. Rodriguez, 411 U. S. 475, 485 (1973). In 1887, therefore, this Court could examine constitutional errors in a criminal trial only on a writ of habeas corpus, and only then if it deemed the error \u201cjurisdictional.\u201d The Court\u2019s desire to correct obvious constitutional violations led to a \u201csomewhat expansive notion of \u2018jurisdiction,\u2019\u201d Custis v. United States, 511 U. S. 485, 494 (1994), which was \u201cmore a fiction than anything else,\u201d Wainwright v. Sykes, 433 U. S. 72, 79 (1977).\nBain's elastic concept of jurisdiction is not what the term \u201cjurisdiction\u201d means today, i. e., \u201cthe courts\u2019 statutory or constitutional power to adjudicate the case.\u201d Steel Co. v. Citizens for Better Environment, 523 U. S. 83, 89 (1998). This latter concept of subject-matter jurisdiction, because it involves a court\u2019s power to hear a case, can never be forfeited or waived. Consequently, defects in subject-matter jurisdiction require correction regardless of whether the error was raised in district court. See, e. g., Louisville & Nashville R. Co. v. Mottley, 211 U. S. 149 (1908). In contrast, the grand jury right can be waived. See Fed. Rule Crim. Proc. 7(b); Smith v. United States, 360 U. S. 1, 6 (1959).\nPost-Bain eases confirm that defects in an indictment do not deprive a court of its power to adjudicate a case. In Lamar v. United States, 240 U. S. 60 (1916), the Court rejected the claim that \u201cthe court had no jurisdiction because the indictment does not charge a crime against the United States.\u201d Id., at 64. Justice Holmes explained that a district court \u201chas jurisdiction of all crimes cognizable under the authority of the United States . . . [and] [t]he objection that the indictment does not charge a crime against the United States goes only to the merits of the case.\u201d Id., at 65. Similarly, United States v. Williams, 341 U. S. 58, 66 (1951), held that a ruling \u201cthat the indictment is defective does not affect the jurisdiction of the trial court to determine the case presented by the indictment.\u201d\nThus, this Court some time ago departed from Bain's view that indictment defects are \u201cjurisdictional.\u201d Bain has been cited in later cases such as Stirone v. United States, 361 U. S. 212 (1960), and Russell v. United States, 369 U. S. 749 (1962), for the proposition that \u201can indictment may not be amended except by resubmission to the grand jury, unless the change is merely \u00e1 matter of form,\u201d id., at 770 (citing Bain, supra). But in each of these cases proper objection had been made in the District Court to the sufficiency of the indictment. We need not retreat from this settled proposition of law decided in Bain to say that the analysis of that issue in terms of \u201cjurisdiction\u201d was mistaken in the light of later cases such as Lamar and Williams. Insofar as it held that a defective indictment deprives a court of jurisdiction, Bain is overruled.\nFreed from the view that indictment omissions deprive a court of jurisdiction, we proceed to apply the plain-error test of Federal Rule of Criminal Procedure 52(b) to respondents\u2019 forfeited claim. See United States v. Olano, 507 U. S. 725, 731 (1993). \u201cUnder that test, before an appellate court can correct an error not raised at trial, there must be (1) \u2018error,\u2019 (2) that is \u2018plain,\u2019 and (3) that \u2018affect[s] substantial rights.\u2019 \u201d Johnson v. United States, 520 U. S. 461, 466-467 (1997) (quoting Olano, supra, at 732). \u201cIf all three conditions are met, an appellate court may then exercise its discretion to notice a forfeited error, but only if (4) the error \u201cseriously affect[s] the fairness, integrity, or public reputation of judicial proceedings.\u201d 520 U. S., at 467 (internal quotation marks omit-, ted) (quoting Olano, supra, at 732).\nThe Government concedes that the indictment\u2019s failure to allege a fact, drug quantity, that increased the statutory maximum sentence rendered respondents\u2019 enhanced sentences erroneous under the reasoning of Apprendi and Jones. The Government also concedes that such error was plain. See Johnson, supra, at 468 (\u201c[Wjhere the law at the time of trial was settled and clearly contrary to the law at the time of appeal[,] it is enough that an error be \u2018plain\u2019 at the time of appellate consideration\u201d).\nThe third inquiry is whether the plain error \u201caffect[ed] substantial rights.\u201d This usually means that the error \u201cmust have affected the outcome of the district court proceedings.\u201d Olano, supra, at 734. Respondents argue that an indictment error falls within the \u201climited class\u201d of \u201cstructural errors,\u201d Johnson, supra, at 468-469, that \u201ccan be corrected regardless of their effect on the outcome,\u201d Olano, supra, at 735. Respondents cite Silber v. United States, 370 U. S. 717 (1962) (per curiam), and Stirone v. United States, supra, in support of this position. The Government counters by noting that Johnson\u2019s list of structural errors did not include Stirone or Silber, see 520 U. S., at 468-469, and that the defendants in both of these cases preserved their claims at trial.\nAs in Johnson (see id., at 469), we need not resolve whether respondents satisfy this element of the plain-error inquiry, because even assuming respondents\u2019 substantial rights were affected, the error did not seriously affect the fairness, integrity, or public reputation of judicial proceedings. The error in Johnson was the District Court\u2019s failure to submit an element of the false statement offense, materiality, to the petit jury. The evidence of materiality, however, was \u201coverwhelming\u201d and \u201cessentially uncontroverted.\u201d Id., at 470. We thus held that there was \u201cno basis for concluding that the error \u2018seriously affect[ed] the fairness, integrity or public reputation of judicial proceedings.\u2019\u201d Ibid.\nThe same analysis applies in this case to the omission of drug quantity from the indictment. The evidence that the conspiracy involved at least 50 grams of cocaine base was \u201coverwhelming\u201d and \u201cessentially uncontroverted.\u201d Much of the evidence implicating respondents in the drug conspiracy revealed the conspiracy\u2019s involvement with far more than 50 grams of cocaine base. Baltimore police officers made numerous state arrests and seizures between February 1996 and April 1997 that resulted in the seizure of 795 zip-lock bags and clear bags containing approximately 380 grams of cocaine base. 20 Record 179-244. A federal search of respondent Jovan Powell\u2019s residence resulted in the seizure of 51.3 grams of cocaine base. 32 id., at 18-30. A cooperating co-conspirator testified at trial that he witnessed respondent Hall cook one-quarter of a kilogram of cocaine powder into cocaine base. 22 id., at 208. Another cooperating co-conspirator testified at trial that she was present in a hotel room where the drug operation bagged one kilogram of cocaine base into ziplock bags. 27 id., at 107-108. Surely the grand jury, having found that the conspiracy existed, would have also found that the conspiracy involved at least 50 grams of cocaine base.\nRespondents emphasize that the Fifth Amendment grand jury right serves a vital function in providing for a body of citizens that acts as a check on prosecutorial power. No doubt that is true. See, e. g., 3 Story, Commentaries on the Constitution \u00a7 1779 (1883), reprinted in 5 The Founders\u2019 Constitution 295 (P. Kurland & R. Lerner eds. 1987). But that is surely no less true of the Sixth Amendment right to a petit jury, which, unlike the grand jury, must find guilt beyond a reasonable doubt. The important role of the petit jury did not, however, prevent us in Johnson from applying the longstanding rule \u201cthat a constitutional right may be forfeited in criminal as well as civil cases by the failure to make timely assertion of the right....\u201d Yakus v. United States, 321 U. S. 414, 444 (1944).\nIn providing for graduated penalties in 21 U. S. C. \u00a7 841(b), Congress intended that defendants, like respondents, involved in large-scale drug operations receive more severe punishment than those committing drug offenses involving lesser quantities. Indeed, the fairness and integrity of the criminal justice system depends on meting out to those inflicting the greatest harm on society the most severe punishments. The real threat then to the \u201cfairness, integrity, and public reputation of judicial proceedings\u201d would be if respondents, despite the overwhelming and uncontroverted evidence that they were involved in a vast drug conspiracy, were to receive a sentence prescribed for those committing less substantial drug offenses because of an error that was never objected to at trial. Cf. Johnson, supra, at 470 (quoting R. Traynor, The Riddle of Harmless Error 50 (1970)).\nAccordingly, the judgment of the Court of Appeals is reversed, and the case is remanded for further proceedings consistent with this opinion.\nIt is so ordered.\nIn 1889, Congress authorized direct review of capital cases in the Supreme Court. See 25 Stat. 655. In 1891, this right was extended to defendants in all cases involving \u201cinfamous crime[s].\u201d 26 Stat. 827; see In re Claasen, 140 U. S. 200 (1891).\nRespondents also argue that even if the indictment defect is not structural error, it did affect their substantial rights because they were sentenced to more than the 20-year maximum that \u00a7 841(b) authorizes without regard to drug quantity. The Government responds that the defendants had notice that their sentences could exceed 20 years, and that the grand jury would have found that the conspiracy involved at least 50 grams of cocaine base had the Government sought such an allegation.\nRespondents challenged the presentence reports\u2019 assignment of a base offense level of 38, which is applicable to 1.5 kilograms or more of cocaine base. But they never argued that the conspiracy involved less than 50 grams of cocaine base, which is the relevant quantity for purposes of Apprendi, as that is the threshold quantity for the penalty of life imprisonment in 21 U. S. C. \u00a7 841(b)(1)(A).",
+        "type": "majority",
+        "author": "Chief Justice Rehnquist"
+      }
+    ],
+    "attorneys": [
+      "Deputy Solicitor General Dreeben argued the cause for the United States. With him on the briefs were Solicitor General Olson, Assistant Attorney General Chertoff, Barbara McDowell, and Nina Goodman.",
+      "Timothy J. Sullivan argued the cause for respondents. With him on the brief were Arthur S. Cheslock, James E. McCollum, Jr., Carter G. Phillips, Jeffrey T. Green, Paul J. Zidlicky, and Stanley H. Needleman."
+    ],
+    "corrections": "",
+    "head_matter": "UNITED STATES v. COTTON et al.\nNo. 01-687.\nArgued April 15, 2002 \u2014\nDecided May 20, 2002\nDeputy Solicitor General Dreeben argued the cause for the United States. With him on the briefs were Solicitor General Olson, Assistant Attorney General Chertoff, Barbara McDowell, and Nina Goodman.\nTimothy J. Sullivan argued the cause for respondents. With him on the brief were Arthur S. Cheslock, James E. McCollum, Jr., Carter G. Phillips, Jeffrey T. Green, Paul J. Zidlicky, and Stanley H. Needleman.\nClayton A. Sweeney, Jr., Mary Price, Peter Goldberger, David Porter, Joshua L. Dratel, and Lisa Bondareff Kemler filed a brief for the National Association of Criminal Defense Lawyers et al. as amici curiae urging affirmance."
+  },
+  "file_name": "0625-01",
+  "first_page_order": 733,
+  "last_page_order": 742
+}

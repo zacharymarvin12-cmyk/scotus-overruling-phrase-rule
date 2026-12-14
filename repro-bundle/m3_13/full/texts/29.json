@@ -1,0 +1,1615 @@
+{
+  "id": 1254507,
+  "name": "RING v. ARIZONA",
+  "name_abbreviation": "Ring v. Arizona",
+  "decision_date": "2002-06-24",
+  "docket_number": "No. 01-488",
+  "first_page": "584",
+  "last_page": "621",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "536 U.S. 584"
+    },
+    {
+      "type": "parallel",
+      "cite": "153 L. Ed. 2d 556"
+    },
+    {
+      "type": "parallel",
+      "cite": "122 S. Ct. 2428"
+    },
+    {
+      "type": "vendor",
+      "cite": "2002 U.S. LEXIS 4651"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 2001-077"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "527 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1248184
+      ],
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "25",
+          "parenthetical": "this Court ordinarily leaves it to lower courts to pass on the harmlessness of error in the first instance"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/527/0001-01"
+      ]
+    },
+    {
+      "cite": "Ind. Code Ann. \u00a735-50-2-9",
+      "category": "laws:leg_statute",
+      "reporter": "Ind. Code Ann.",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Fla. Stat. Ann. \u00a7921.141",
+      "category": "laws:leg_statute",
+      "reporter": "Fla. Stat. Ann.",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Neb. Rev. Stat. \u00a729-2520",
+      "category": "laws:leg_statute",
+      "reporter": "Neb. Rev. Stat.",
+      "year": 1995,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Mont. Code Ann. \u00a746-18-301",
+      "category": "laws:leg_statute",
+      "reporter": "Mont. Code Ann.",
+      "year": 1997,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Idaho Code \u00a7 19",
+      "category": "laws:leg_statute",
+      "reporter": "Idaho Code",
+      "opinion_index": 0
+    },
+    {
+      "cite": "Colo. Rev. Stat. \u00a716-11-103",
+      "category": "laws:leg_statute",
+      "reporter": "Colo. Rev. Stat.",
+      "year": 2001,
+      "pin_cites": [
+        {
+          "parenthetical": "three-judge panel"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "Wyo. Stat. Ann. \u00a76-2-102",
+      "category": "laws:leg_statute",
+      "reporter": "Wyo. Stat. Ann.",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Wash. Rev. Code \u00a7 10.95.050",
+      "category": "laws:leg_statute",
+      "reporter": "Wash. Rev. Code",
+      "year": 1990,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Va. Code Ann. \u00a7 19.2-264.3",
+      "category": "laws:leg_statute",
+      "reporter": "Va. Code Ann.",
+      "year": 2000,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Utah Code Ann. \u00a776-3-207",
+      "category": "laws:leg_statute",
+      "reporter": "Utah Code Ann.",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Tenn. Code Ann. \u00a739-13-204",
+      "category": "laws:leg_statute",
+      "reporter": "Tenn. Code Ann.",
+      "year": 2000,
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Pa. Cons. Stat. \u00a79711",
+      "category": "laws:leg_statute",
+      "reporter": "Pa. Cons. Stat.",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Ohio Rev. Code Ann. \u00a72929.03",
+      "category": "laws:leg_statute",
+      "reporter": "Ohio Rev. Code Ann.",
+      "year": 1997,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Nev. Rev. Stat. Ann. \u00a7175.552",
+      "category": "laws:leg_statute",
+      "reporter": "Nev. Rev. Stat. Ann.",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Mo. Rev. Stat. \u00a7\u00a7565.030",
+      "category": "laws:leg_statute",
+      "reporter": "Mo. Rev. Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "Miss. Code Ann. \u00a799-19-101",
+      "category": "laws:leg_statute",
+      "reporter": "Miss. Code Ann.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "Ky. Rev. Stat. Ann. \u00a7532.025",
+      "category": "laws:leg_statute",
+      "reporter": "Ky. Rev. Stat. Ann.",
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "(l)(b)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "Kan. Stat. Ann. \u00a721-4624",
+      "category": "laws:leg_statute",
+      "reporter": "Kan. Stat. Ann.",
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "(b)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "Ga. Code Ann. \u00a717-10-31.1",
+      "category": "laws:leg_statute",
+      "reporter": "Ga. Code Ann.",
+      "year": 1996,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Ark. Code Ann. \u00a7 5-4-602",
+      "category": "laws:leg_statute",
+      "reporter": "Ark. Code Ann.",
+      "year": 1993,
+      "opinion_index": 0
+    },
+    {
+      "cite": "494 U. S. 738",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        5352
+      ],
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "745"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/494/0738-01"
+      ]
+    },
+    {
+      "cite": "428 U. S. 242",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176900
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "252",
+          "parenthetical": "plurality opinion"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/428/0242-01"
+      ]
+    },
+    {
+      "cite": "Ariz. Rev. Stat. Ann. \u00a7 13-703",
+      "category": "laws:leg_statute",
+      "reporter": "Ariz. Rev. Stat. Ann.",
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "(G)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "391 U. S. 145",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1767723
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "155-156"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/391/0145-01"
+      ]
+    },
+    {
+      "cite": "483 U. S. 468",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        28093
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "494"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/483/0468-01"
+      ]
+    },
+    {
+      "cite": "491 U. S. 164",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6211653
+      ],
+      "weight": 2,
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "172",
+          "parenthetical": "quoting Welch v. Texas Dept. of Highways and Public Transp., 483 U. S. 468, 494 (1987)"
+        },
+        {
+          "page": "172"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/491/0164-01"
+      ]
+    },
+    {
+      "cite": "355 U. S. 225",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6164227
+      ],
+      "year": 1957,
+      "pin_cites": [
+        {
+          "page": "229",
+          "parenthetical": "Due Process Clause of Fourteenth Amendment requires \"actual knowledge of the duty to register or proof of the probability of such knowledge\" before ex-felon may be convicted of failing to register presence in municipality"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/355/0225-01"
+      ]
+    },
+    {
+      "cite": "395 U. S. 444",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1771581
+      ],
+      "year": 1969,
+      "pin_cites": [
+        {
+          "page": "447",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/395/0444-01"
+      ]
+    },
+    {
+      "cite": "514 U. S. 549",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1339171
+      ],
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "561-562",
+          "parenthetical": "suggesting that addition to federal gun possession statute of \"express jurisdictional element\" requiring connection between weapon and interstate commerce would render statute constitutional under Commerce Clause"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/514/0549-01"
+      ]
+    },
+    {
+      "cite": "486 U. S. 356",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6217116
+      ],
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "362",
+          "parenthetical": "\"Since Furman, our cases have insisted that the channeling and limiting of the sentencer's discretion in imposing the death penalty is a fundamental constitutional requirement for sufficiently minimizing the risk of wholly arbitrary and capricious action.\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/486/0356-01"
+      ]
+    },
+    {
+      "cite": "408 U. S. 238",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1782791
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/408/0238-01"
+      ]
+    },
+    {
+      "cite": "421 U. S. 684",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        541415
+      ],
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "691"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/421/0684-01"
+      ]
+    },
+    {
+      "cite": "523 U. S. 224",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11503479
+      ],
+      "weight": 2,
+      "year": 1998,
+      "pin_cites": [
+        {
+          "page": "257, n. 2",
+          "parenthetical": "Scalia, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/523/0224-01"
+      ]
+    },
+    {
+      "cite": "515 U. S. 506",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1564227
+      ],
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "510"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/515/0506-01"
+      ]
+    },
+    {
+      "cite": "213 U. S. 366",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8289641
+      ],
+      "year": 1909,
+      "pin_cites": [
+        {
+          "page": "408"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/213/0366-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a72119",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "65 Notre Dame L. Rev. 1",
+      "category": "journals:journal",
+      "reporter": "Notre Dame L. Rev.",
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "10-11"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "474 U. S. 376",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6205971
+      ],
+      "weight": 2,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "386-386"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/474/0376-01"
+      ]
+    },
+    {
+      "cite": "490 U. S. 638",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        605625
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "640-641",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/490/0638-01"
+      ]
+    },
+    {
+      "cite": "Ariz. Rev. Stat. \u00a713-703",
+      "category": "laws:leg_statute",
+      "reporter": "Ariz. Rev. Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "741 N. E. 2d 1131",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "1142",
+          "parenthetical": "\"[Wjhile it appears Apprendi extends greater constitutional protections to noncapital, rather than capital, defendants, the Court has endorsed this precise principle, and we are in no position to secondguess that decision here.\""
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "318 Ill. App. 3d 340",
+      "category": "reporters:state",
+      "reporter": "Ill. App. 3d",
+      "case_ids": [
+        279576
+      ],
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "351-352",
+          "parenthetical": "\"[Wjhile it appears Apprendi extends greater constitutional protections to noncapital, rather than capital, defendants, the Court has endorsed this precise principle, and we are in no position to secondguess that decision here.\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill-app-3d/318/0340-01"
+      ]
+    },
+    {
+      "cite": "236 F. 3d 523",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        11165076
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "542",
+          "parenthetical": "\"Apprendi may raise some doubt about Walton.\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/236/0523-01"
+      ]
+    },
+    {
+      "cite": "255 F. 3d 150",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        11085267
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "159-160",
+          "parenthetical": "en banc"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/255/0150-01"
+      ]
+    },
+    {
+      "cite": "534 U. S. 1103",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9242041,
+        9242019,
+        9242005,
+        9241990
+      ],
+      "year": 2002,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/534/1103-04",
+        "/us/534/1103-03",
+        "/us/534/1103-02",
+        "/us/534/1103-01"
+      ]
+    },
+    {
+      "cite": "526 U. S. 227",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11133049
+      ],
+      "weight": 9,
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "229"
+        },
+        {
+          "page": "239"
+        },
+        {
+          "page": "251-252"
+        },
+        {
+          "page": "243, n. 6"
+        },
+        {
+          "page": "251"
+        },
+        {
+          "page": "272",
+          "parenthetical": "citation omitted"
+        },
+        {
+          "page": "272"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/526/0227-01"
+      ]
+    },
+    {
+      "cite": "481 U. S. 137",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6211931
+      ],
+      "weight": 6,
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "158",
+          "parenthetical": "qualifying Enmund, and holding that Eighth Amendment permits execution of felony-murder defendant, who did not kill or attempt to kill, but who was a \"major participant] in the felony committed\" and who demonstrated \"reckless indifference to human life\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/481/0137-01"
+      ]
+    },
+    {
+      "cite": "458 U. S. 782",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        636586
+      ],
+      "weight": 2,
+      "year": 1982,
+      "pin_cites": [
+        {
+          "parenthetical": "Eighth Amendment requires finding that felony-murder defendant killed or attempted to kill"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/458/0782-01"
+      ]
+    },
+    {
+      "cite": "200 Ariz. 267",
+      "category": "reporters:state",
+      "reporter": "Ariz.",
+      "case_ids": [
+        666932
+      ],
+      "weight": 26,
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "280"
+        },
+        {
+          "page": "1152"
+        },
+        {
+          "page": "278"
+        },
+        {
+          "page": "1150"
+        },
+        {
+          "page": "279"
+        },
+        {
+          "page": "1151"
+        },
+        {
+          "page": "279"
+        },
+        {
+          "page": "1151"
+        },
+        {
+          "page": "279"
+        },
+        {
+          "page": "1151"
+        },
+        {
+          "page": "280"
+        },
+        {
+          "page": "1152"
+        },
+        {
+          "page": "281-282"
+        },
+        {
+          "page": "1153-1154"
+        },
+        {
+          "page": "282-284"
+        },
+        {
+          "page": "1154-1156"
+        },
+        {
+          "page": "279"
+        },
+        {
+          "page": "279"
+        },
+        {
+          "page": "279"
+        },
+        {
+          "page": "1151"
+        },
+        {
+          "page": "279"
+        },
+        {
+          "page": "1151"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ariz/200/0267-01"
+      ]
+    },
+    {
+      "cite": "Ariz. Rev. Stat. Ann. \u00a7\u00a7 13-1105",
+      "category": "laws:leg_statute",
+      "reporter": "Ariz. Rev. Stat. Ann.",
+      "weight": 13,
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "(A) and (B)"
+        },
+        {
+          "parenthetical": "0 (West 2001"
+        },
+        {
+          "page": "39"
+        },
+        {
+          "page": "45"
+        },
+        {
+          "page": "42, 44-45"
+        },
+        {
+          "page": "45"
+        },
+        {
+          "page": "46,48"
+        },
+        {
+          "page": "60"
+        },
+        {
+          "page": "85-87"
+        },
+        {
+          "page": "87"
+        },
+        {
+          "page": "90-92"
+        },
+        {
+          "page": "(C)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "530 U. S. 466",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9413911
+      ],
+      "weight": 34,
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "483"
+        },
+        {
+          "page": "492"
+        },
+        {
+          "page": "496-497"
+        },
+        {
+          "page": "538"
+        },
+        {
+          "page": "469-470"
+        },
+        {
+          "page": "477"
+        },
+        {
+          "page": "476"
+        },
+        {
+          "page": "494"
+        },
+        {
+          "page": "482-483"
+        },
+        {
+          "page": "483"
+        },
+        {
+          "page": "499",
+          "parenthetical": "Scalia, J., concurring"
+        },
+        {
+          "page": "497",
+          "parenthetical": "emphasis deleted"
+        },
+        {
+          "page": "538",
+          "parenthetical": "opinion of O'Connor, J."
+        },
+        {
+          "page": "537",
+          "parenthetical": "opinion of O'Connor, J."
+        },
+        {
+          "page": "494"
+        },
+        {
+          "page": "541",
+          "parenthetical": "O'Connor, J., dissenting"
+        },
+        {
+          "page": "541",
+          "parenthetical": "O'Connor, J., dissenting"
+        },
+        {
+          "page": "492",
+          "parenthetical": "noting New Jersey's contention that \"[t]he required finding of biased purpose is not an 'element' of a distinct hate crime offense, but rather the traditional 'sentencing factor' of motive,\" and calling this argument \"nothing more than a disagreement with the rule we apply today\""
+        },
+        {
+          "page": "494, n. 19",
+          "parenthetical": "\"[W]hen the term 'sentence enhancement' is used to describe an increase beyond the maximum authorized statutory sentence, it is the functional equivalent of an element of a greater offense than the one covered by the jury's guilty verdict.\""
+        },
+        {
+          "page": "495",
+          "parenthetical": "\"[Mjerely because the state legislature placed its hate crime sentence enhancer within the sentencing provisions of the criminal code does not mean that the finding of a biased purpose to intimidate is not an essential element of the offense.\" (internal quotation marks omitted)"
+        },
+        {
+          "page": "501",
+          "parenthetical": "Thomas, J., concurring"
+        },
+        {
+          "page": "522-523",
+          "parenthetical": "Thomas, J., concurring"
+        },
+        {
+          "page": "539",
+          "parenthetical": "O'Connor, J., dissenting"
+        },
+        {
+          "page": "498",
+          "parenthetical": "Scalia, J., concurring"
+        },
+        {
+          "page": "494, n. 19"
+        },
+        {
+          "page": "490-491, n. 16",
+          "parenthetical": "noting \"the distinction the Court has often recognized between facts in aggravation of punishment and facts in mitigation\" (citation omitted)"
+        },
+        {
+          "page": "477, n. 3",
+          "parenthetical": "Fourteenth Amendment \"has not . . . been construed to include the Fifth Amendment right to 'presentment or indictment of a Grand Jury' \""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/530/0466-01"
+      ]
+    },
+    {
+      "cite": "497 U. S. 639",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6218483
+      ],
+      "weight": 12,
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "649"
+        },
+        {
+          "page": "648"
+        },
+        {
+          "page": "648",
+          "parenthetical": "internal quotation marks omitted"
+        },
+        {
+          "page": "649"
+        },
+        {
+          "page": "649"
+        },
+        {
+          "page": "709"
+        },
+        {
+          "page": "709, n. 1"
+        },
+        {
+          "page": "710-711"
+        },
+        {
+          "page": "647-649"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/497/0639-01"
+      ]
+    },
+    {
+      "cite": "430 U. S. 349",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12124278
+      ],
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "371",
+          "parenthetical": "Rehnquist, J., dissenting"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/430/0349-01"
+      ]
+    },
+    {
+      "cite": "Ariz. Rev. Stat. \u00a7 13-454",
+      "category": "laws:leg_statute",
+      "reporter": "Ariz. Rev. Stat.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "408 U. S. 238",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1782791
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/408/0238-01"
+      ]
+    },
+    {
+      "cite": "523 U. S. 224",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11503479
+      ],
+      "year": 1998,
+      "pin_cites": [
+        {
+          "page": "248"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/523/0224-01"
+      ]
+    },
+    {
+      "cite": "530 U. S. 466",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9413911
+      ],
+      "weight": 3,
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "523",
+          "parenthetical": "O'Connor, J., dissenting"
+        },
+        {
+          "page": "555",
+          "parenthetical": "dissenting opinion"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/530/0466-01"
+      ]
+    },
+    {
+      "cite": "497 U. S. 639",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6218483
+      ],
+      "weight": 4,
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "659-660",
+          "parenthetical": "Scalia, J., concurring in part and concurring in judgment"
+        },
+        {
+          "page": "670"
+        },
+        {
+          "page": "647",
+          "parenthetical": "emphasis added"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/497/0639-01"
+      ]
+    },
+    {
+      "cite": "530 U. S. 466",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9413911
+      ],
+      "weight": 2,
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "494"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/530/0466-01"
+      ]
+    },
+    {
+      "cite": "497 U. S. 639",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6218483
+      ],
+      "year": 1990,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/497/0639-01"
+      ]
+    },
+    {
+      "cite": "463 U. S. 277",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6194264
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "284",
+          "parenthetical": "Eighth Amendment prohibits excessive or disproportionate punishment"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/463/0277-01"
+      ]
+    },
+    {
+      "cite": "103 Yale L. J. 1835",
+      "category": "journals:journal",
+      "reporter": "Yale L.J.",
+      "year": 1994,
+      "pin_cites": [
+        {
+          "parenthetical": "describing many studies discussing deficient capital representation"
+        }
+      ],
+      "opinion_index": 3
+    },
+    {
+      "cite": "514 U. S. 1045",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1340027,
+        1340189
+      ],
+      "year": 1995,
+      "pin_cites": [
+        {
+          "parenthetical": "Stevens, J., respecting denial of certiorari"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/514/1045-01",
+        "/us/514/1045-02"
+      ]
+    },
+    {
+      "cite": "528 U. S. 990",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9584257,
+        9584962,
+        9584777,
+        9584330,
+        9584178,
+        9584511
+      ],
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "994",
+          "parenthetical": "Breyer, J., dissenting from denial of certiorari"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/528/0990-02",
+        "/us/528/0990-06",
+        "/us/528/0990-05",
+        "/us/528/0990-03",
+        "/us/528/0990-01",
+        "/us/528/0990-04"
+      ]
+    },
+    {
+      "cite": "481 U. S. 279",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6214785
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "320-345",
+          "parenthetical": "Brennan, J., dissenting"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/481/0279-01"
+      ]
+    },
+    {
+      "cite": "83 Cornell L. Rev. 1638",
+      "category": "journals:journal",
+      "reporter": "Cornell L. Rev.",
+      "year": 1998,
+      "pin_cites": [
+        {
+          "page": "1661",
+          "parenthetical": "evidence of race-of-victim disparities in 90% of States studied and of race-of-defendant disparities in 55%"
+        }
+      ],
+      "opinion_index": 3
+    },
+    {
+      "cite": "40 Stan. L. Rev. 21",
+      "category": "journals:journal",
+      "reporter": "Stan. L. Rev.",
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "27"
+        }
+      ],
+      "opinion_index": 3
+    },
+    {
+      "cite": "69 U. Chi. L. Rev. 1",
+      "category": "journals:journal",
+      "reporter": "U. Chi. L. Rev.",
+      "year": 2002,
+      "pin_cites": [
+        {
+          "parenthetical": "noting dangers in much scholarly research but generally approving of Liebman"
+        }
+      ],
+      "opinion_index": 3
+    },
+    {
+      "cite": "391 U. S. 510",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1767501
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "519"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/391/0510-01"
+      ]
+    },
+    {
+      "cite": "428 U. S. 325",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6177727
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "354",
+          "parenthetical": "White, J., dissenting"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/428/0325-01"
+      ]
+    },
+    {
+      "cite": "335 U. S. 595",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6160516
+      ],
+      "year": 1949,
+      "pin_cites": [
+        {
+          "page": "600",
+          "parenthetical": "Frankfurter, J., dissenting"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/335/0595-01"
+      ]
+    },
+    {
+      "cite": "468 U. S. 447",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11338986
+      ],
+      "weight": 4,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "467-490",
+          "parenthetical": "Stevens, J., joined by Brennan and Marshall, JJ., concurring in part and dissenting in part"
+        },
+        {
+          "page": "481",
+          "parenthetical": "Stevens, J., concurring in part and dissenting in part"
+        },
+        {
+          "page": "486"
+        },
+        {
+          "page": "469",
+          "parenthetical": "Stevens, J., concurring in part and dissenting in part"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/468/0447-01"
+      ]
+    },
+    {
+      "cite": "513 U. S. 504",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1331837
+      ],
+      "weight": 2,
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "515-526",
+          "parenthetical": "dissenting opinion"
+        },
+        {
+          "page": "518-519",
+          "parenthetical": "Stevens, J., dissenting"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/513/0504-01"
+      ]
+    },
+    {
+      "cite": "428 U. S. 153",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176749
+      ],
+      "weight": 3,
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "190",
+          "parenthetical": "joint opinion of Stewart, Powell, and Stevens, JJ."
+        },
+        {
+          "page": "184",
+          "parenthetical": "joint opinion of Stewart, Powell, and Stevens, JJ."
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/428/0153-01"
+      ]
+    },
+    {
+      "cite": "408 U. S. 238",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1782791
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/408/0238-01"
+      ]
+    },
+    {
+      "cite": "530 U. S. 466",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9413911
+      ],
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "555",
+          "parenthetical": "dissenting opinion"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/530/0466-01"
+      ]
+    },
+    {
+      "cite": "489 U. S. 288",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12032050
+      ],
+      "year": 1989,
+      "opinion_index": 4,
+      "case_paths": [
+        "/us/489/0288-01"
+      ]
+    },
+    {
+      "cite": "28 U. S. C. \u00a7\u00a7 2244",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "(b)(2)(A)"
+        }
+      ],
+      "opinion_index": 4
+    },
+    {
+      "cite": "432 U. S. 197",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6178111
+      ],
+      "year": 1977,
+      "opinion_index": 4,
+      "case_paths": [
+        "/us/432/0197-01"
+      ]
+    },
+    {
+      "cite": "523 U. S. 224",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11503479
+      ],
+      "year": 1998,
+      "opinion_index": 4,
+      "case_paths": [
+        "/us/523/0224-01"
+      ]
+    },
+    {
+      "cite": "530 U. S. 466",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9413911
+      ],
+      "weight": 6,
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "524-552"
+        },
+        {
+          "page": "531-539"
+        },
+        {
+          "page": "544",
+          "parenthetical": "O'Connor, J., dissenting"
+        },
+        {
+          "page": "539"
+        },
+        {
+          "page": "551"
+        },
+        {
+          "parenthetical": "O'Connor, J., dissenting"
+        }
+      ],
+      "opinion_index": 4,
+      "case_paths": [
+        "/us/530/0466-01"
+      ]
+    },
+    {
+      "cite": "497 U. S. 639",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6218483
+      ],
+      "weight": 2,
+      "year": 1990,
+      "opinion_index": 4,
+      "case_paths": [
+        "/us/497/0639-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 2511,
+    "char_count": 69325,
+    "ocr_confidence": 0.713,
+    "pagerank": {
+      "raw": 1.6271147062484532e-05,
+      "percentile": 0.9998021120150248
+    },
+    "sha256": "e13f3efd85700229bdb226b4d46abd80d0f28eefe124038074e7b936244f7271",
+    "simhash": "1:f96b0c94de2e94fb",
+    "word_count": 11205
+  },
+  "last_updated": "2024-02-27T22:00:16.498160+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Ginsburg, J., delivered the opinion of the Court, in which Stevens, Scalia, Kennedy, Souter, and Thomas, JJ., joined. Scalia, J., filed a concurring opinion, in which Thomas, J., joined, post, p. 610. Kennedy, J., filed a concurring opinion, post, p. 613. Breyer, J., filed an opinion concurring in the judgment, post, p. 613. O\u2019Connor, J., filed a dissenting opinion, in which Rehnquist, C. J., joined, post, p. 619."
+    ],
+    "parties": [
+      "RING v. ARIZONA"
+    ],
+    "opinions": [
+      {
+        "text": "Justice Ginsburg\ndelivered the opinion of the Court.\nThis case concerns the Sixth Amendment right to a jury trial in capital prosecutions. In Arizona, following a jury adjudication of a defendant\u2019s guilt of first-degree murder, the trial judge, sitting alone, determines the presence or absence of the aggravating factors required by Arizona law for imposition of the death penalty.\nIn Walton v. Arizona, 497 U. S. 639 (1990), this Court held that Arizona\u2019s sentencing scheme was compatible with the Sixth Amendment because the additional facts found by the judge qualified as sentencing considerations, not as \u201celement[s] of the offense of capital murder.\u201d Id., at 649. Ten years later, however, we decided Apprendi v. New Jersey, 530 U. S. 466 (2000), which held that the Sixth Amendment does not permit a defendant to be \u201cexpose[d]... to a penalty exceeding the maximum he would receive if punished according to the facts reflected in the jury verdict alone.\u201d Id., at 483. This prescription governs, Apprendi determined, even if the State characterizes the additional findings made by the judge as \u201csentencing factor[s].\u201d Id., at 492.\nApprendi's reasoning is irreconcilable with Walton\u2019s holding in this regard, and today we overrule Walton in relevant part. Capital defendants, no less than noncapital defendants, we conclude, are entitled to a jury determination of any fact on which the legislature conditions an increase in their maximum punishment.\nI\nAt the trial of petitioner Timothy Ring for murder, armed robbery, and related charges, the prosecutor presented evidence sufficient to permit the jury to find the facts here recounted. On November 28, 1994, a Wells Fargo armored van pulled up to the Dillard\u2019s department store at Arrowhead Mall in Glendale, Arizona. Tr. 57, 60-61 (Nov. 14, 1996). Courier Dave Moss left the van to pick up money inside the store. Id., at 61, 73-74. When he returned, the van, and its driver, John Magoch, were gone. Id., at 61-62.\nLater that day, Maricopa County Sheriff\u2019s Deputies found the van \u2014 its doors locked and its engine running \u2014 in the parking lot of a church in Sun City, Arizona. Id., at 99-100 (Nov. 13,1996). Inside the vehicle they found Magoch, dead from a single gunshot to the head. Id., at 101. According to Wells Fargo records, more than $562,000 in cash and $271,000 in checks were missing from the van. Id., at 10 (Nov. 18, 1996).\nPrompted by an informant\u2019s tip, Glendale police sought to determine whether Ring and his friend James Greenham were involved in the robbery. The police investigation revealed that the two had made several expensive cash purchases in December 1994 and early 1995. E. g., id., at 153-156 (Nov. 14, 1996); id., at 90-94 (Nov. 21, 1996). Wiretaps were then placed on the telephones of Ring, Greenham, and a third suspect, William Ferguson. Id., at 19-21 (Nov. 18, 1996).\nIn one recorded phone conversation, Ring told Ferguson that Ring might \u201ccu[t] off\u201d Greenham because \u201c[h]e\u2019s too much of a risk\u201d: Greenham had indiscreetly flaunted a new truck in front of his ex-wife. State\u2019s Exh. 49A, pp. 11-12. Ring said he could cut off his associate because he held \u201cboth [Greenham\u2019s] and mine.\u201d Id., at 11. The police engineered a local news broadcast about the robbery investigation; they included in the account several intentional inaccuracies. Tr. 3-5, 13-14 (Nov. 19, 1996). On hearing the broadcast report, Ring left a message on Greenham\u2019s answering machine to \u201cremind me to talk to you tomorrow and tell you about what was on the news tonight. Very important, and also fairly good.\u201d State\u2019s Exh. 55A, p. 2.\nAfter a detective left a note on Greenham\u2019s door asking him to call, Tr. 115-118 (Nov. 18, 1996), Ring told Ferguson that he was puzzled by the attention the police trained on Greenham. \u201c[H]is house is clean,\u201d Ring said; \u201c[m]ine, on the other hand, contains a very large bag.\u201d State\u2019s Exh. 70A, p. 7.\nOn February 14, 1995, police furnished a staged reenactment of the robbery to the local news, and again included deliberate inaccuracies. Tr. 5 (Nov. 19, 1996). Ferguson told Ring that he \u201claughed\u201d when he saw the broadcast, and Ring called it \u201chumorous.\u201d State\u2019s Exh. 80A, p. 3. Ferguson said he was \u201cnot real worried at all now\u201d; Ring, however, said he was \u201cslightly concerned]\u201d about the possibility that the police might eventually ask for hair samples. Id., at 3-4.\nTwo days later, the police executed a search warrant at Ring\u2019s house, discovering a duffel bag in his garage containing more than $271,000 in cash. Tr. 107-108, 111, 125 (Nov. 20, 1996). They also found a note with the number \u201c575, 995\u201d on it, followed by the word \u201csplits\u201d and the letters \u201cF,\u201d \u201cY,\u201d and \u201cT.\u201d Id., at 127-130. The prosecution asserted that \u201cF\u201d was Ferguson, \u201cY\u201d was \u201cYoda\u201d (Greenham\u2019s nickname), and \u201cT\u201d was Timothy Ring. Id., at 42 (Dec. 5,1996).\nTestifying in his own defense, Ring said the money seized at his house was startup capital for a construction company he and Greenham were planning to form. Id., at 10-11 (Dec. 3,1996). Ring testified that he made his share of the money as a confidential informant for the Federal Bureau of Investigation and as a bail bondsman and gunsmith. Id., at 162, 166-167, 180 (Dec. 2,1996). But an FBI agent testified that Ring had been paid only $458, id., at 47 (Nov. 20, 1996), and other evidence showed that Ring had made no more than $8,800 as a bail bondsman, id., at 48-51 (Nov. 21, 1996); id., at 21 (Nov. 25, 1996).\nThe trial judge instructed the jury on alternative charges of premeditated murder and felony murder. The jury deadlocked on premeditated murder, with 6 of 12 jurors voting to acquit, but convicted Ring of felony murder occurring in the course of armed robbery. See Ariz. Rev. Stat. Ann. \u00a7\u00a7 13-1105(A) and (B) (West 2001) (\u201cA person commits first degree murder if... [ajcting either alone or with one or more other persons the person commits or attempts to commit. . . [one of several enumerated felonies] . . . and in the course of and in furtherance of the offense or immediate flight from the offense, the person or another person causes the death of any person. . . . Homicide, as prescribed in [this provision] requires no specific mental state other than what is required for the commission of any of the enumerated felonies.\u201d).\nAs later summed up by the Arizona Supreme Court, \u201cthe evidence admitted at trial failed to prove, beyond a reasonable doubt, that [Ring] was a major participant in the armed robbery or that he actually murdered Magoeh.\u201d 200 Ariz. 267, 280, 25 P. 3d 1139, 1152 (2001). Although clear evidence connected Ring to the robbery\u2019s proceeds, nothing submitted at trial put him at the scene of the robbery. See ibid. Furthermore, \u201c[f]or all we know from the trial evidence,\u201d the Arizona court stated, \u201c[Ring] did not participate in, plan, or even expect the killing. This lack of evidence no doubt explains why the jury found [Ring] guilty of felony, but not premeditated, murder.\u201d Ibid.\nUnder Arizona law, Ring could riot be sentenced to death, the statutory maximum penalty for first-degree murder, unless further findings were made. The State\u2019s first-degree murder statute prescribes that the offense \u201cis punishable by death or life imprisonment as provided by \u00a7 13-703.\u201d Ariz. Rev. Stat. Ann. \u00a7 13-1105(0 (West 2001). The cross-referenced section, \u00a7 13-703, directs the judge who presided at trial to \u201cconduct a separate sentencing hearing to determine the existence or nonexistence of [certain enumerated] circumstances . . . for the purpose of determining the sentence to be imposed.\u201d \u00a7 13-703(C) (West Supp. 2001). The statute further instructs: \u201cThe hearing shall be conducted before the court alone. The court alone shall make all factual determinations required by this section or the constitution of the United States or this state.\u201d Ibid.\nAt the conclusion of the sentencing hearing, the judge is to determine the presence or absence of the enumerated \u201caggravating circumstances\u201d and any \u201cmitigating circumstances.\u201d The State\u2019s law authorizes the judge to sentence the defendant to death only if there is at least one aggravating circumstance and \u201cthere are no mitigating circumstances sufficiently substantial to call for leniency.\u201d \u00a7 13-703(F).\nBetween Ring\u2019s trial and sentencing hearing, Greenham pleaded guilty to second-degree murder and armed robbery. He stipulated to a 27/2-year sentence and agreed to cooperate with the prosecution in the cases against Ring and Ferguson. Tr. 35-37 (Oct. 9, 1997).\nCalled by the prosecution at Ring\u2019s sentencing hearing, Greenham testified that he, Ring, and Ferguson had been planning the robbery for several weeks before it occurred. According to Greenham, Ring \u201chad I guess taken the role as leader because he laid out all the tactics.\u201d Id., at 39. On the day of the robbery, Greenham said, the three watched the armored van pull up to the mall. Id., at 45. When Magoch opened the door to smoke a cigarette, Ring shot him with a rifle equipped with a homemade silencer. Id., at 42, 44-45. Greenham then pushed Magoch\u2019s body aside and drove the van away. Id., at 45. At Ring\u2019s direction, Greenham drove to the church parking lot, where he and Ring transferred the money to Ring\u2019s truck. Id., at 46,48. Later, Greenham recalled, as the three robbers were dividing up the money, Ring upbraided him and Ferguson for \u201cforgetting to congratulate [Ring] on [his] shot.\u201d Id., at 60.\nOn cross-examination, Greenham acknowledged having previously told Ring\u2019s counsel that Ring had nothing to do with the planning or execution of the robbery. Id., at 85-87. Greenham explained that he had made that prior statement only because Ring had threatened his life. Id., at 87. Greenham also acknowledged that he was now testifying against Ring as \u201cpay back\u201d for the threats and for Ring\u2019s interference in Greenham\u2019s relationship with Greenham's ex-wife. Id., at 90-92.\nOn October 29, 1997, the trial judge entered his \u201cSpecial Verdict\u201d sentencing Ring to death. Because Ring was convicted of felony murder, not premeditated murder, the judge recognized that Ring was eligible for the death penalty only if he was Magoch\u2019s actual killer or if he was \u201ca major participant in the armed robbery that led to the killing and exhibited a reckless disregard or indifference for human life.\u201d App. to Pet. for Cert. 46a-47a; see Enmund v. Florida, 458 U. S. 782 (1982) (Eighth Amendment requires finding that felony-murder defendant killed or attempted to kill); Tison v. Arizona, 481 U. S. 137, 158 (1987) (qualifying Enmund, and holding that Eighth Amendment permits execution of felony-murder defendant, who did not kill or attempt to kill, but who was a \u201cmajor participant] in the felony committed\u201d and who demonstrated \u201creckless indifference to human life\u201d).\nCiting Greenham\u2019s testimony at the sentencing hearing, the judge concluded that Ring \u201cis the one who shot and killed Mr. Magoeh.\u201d App. to Pet. for Cert. 47a. The judge also found that Ring was a major participant in the robbery and that armed robbery \u201cis unquestionably a crime which carries with it a grave risk of death.\u201d Ibid.\nThe judge then turned to the determination of aggravating and mitigating circumstances. See \u00a7 13-703. He found two aggravating factors. First, the judge determined that Ring committed the offense in expectation of receiving something of \u201cpecuniary value,\u201d as described in \u00a713-703; \u201c[t]aking the cash from the armored car was the motive and reason for Mr. Magoch\u2019s murder and not just the result.\u201d App. to Pet. for Cert. 49a. Second, the judge found that the offense was committed \u201cin an especially heinous, cruel or depraved manner.\u201d Ibid. In support of this finding, he cited Ring\u2019s comment, as reported by Greenham at the sentencing hearing, expressing pride in his marksmanship. Id., at 49a-50a. The judge found one nonstatutory mitigating factor: Ring\u2019s \u201cminimal\u201d criminal record. Id., at 52a. In his judgment, that mitigating circumstance did not \u201ccall for leniency\u201d; he therefore sentenced Ring to death. Id., at 53a.\nOn appeal, Ring argued that Arizona\u2019s capital sentencing scheme violates the Sixth and Fourteenth Amendments to the U. S. Constitution because it entrusts to a judge the finding of a fact raising the defendant\u2019s maximum penalty. See Jones v. United States, 526 U. S. 227 (1999); Apprendi v. New Jersey, 530 U. S. 466 (2000). The State, in response, noted that this Court had upheld Arizona\u2019s system in Walton v. Arizona, 497 U. S. 639 (1990), and had stated in Apprendi that Walton remained good law.\nReviewing the death sentence, the Arizona Supreme Court made two preliminary observations. Apprendi and Jones, the Arizona high court said, \u201craise some question about the continued viability of Walton.\u201d 200 Ariz., at 278, 25 P. 3d, at 1150. The court then examined the Apprendi majority\u2019s interpretation of Arizona law and found it wanting. Apprendi, the Arizona court noted, described Arizona\u2019s sentencing system as one that \u201c \u2018requires] judges, after a jury verdict holding a defendant guilty of a capital crime, to find specific aggravating factors before imposing a sentence of death,\u2019 and not as a system that \u2018permits a judge to determine the existence of a factor which makes a crime a capital offense.\u2019 \u201d 200 Ariz., at 279,25 P. 3d, at 1151 (quoting Apprendi, 530 U. S., at 496-497). Justice O\u2019Connor\u2019s Ap-prendi dissent, the Arizona court noted, squarely rejected the Apprendi majority\u2019s characterization of the Arizona sentencing scheme: \u201cA defendant convicted of first-degree murder in Arizona cannot receive a death sentence unless a judge makes the factual determination that a statutory aggravating factor exists. Without that critical finding, the maximum sentence to which the defendant is exposed is life imprisonment, and not the death penalty.\u201d 200 Ariz., at 279, 25 P. 3d, at 1151 (quoting Apprendi, 530 U. S., at 538).\nAfter reciting this Court\u2019s divergent constructions of Arizona law in Apprendi, the Arizona Supreme Court described how capital sentencing in fact works in the State. The Arizona high court concluded that \u201cthe present case is precisely as described in Justice O\u2019Connor\u2019s dissent [in Apprendi]\u2014 Defendant\u2019s death sentence required the judge\u2019s factual findings.\u201d 200 Ariz., at 279, 25 P. 3d, at 1151. Although it agreed with the Apprendi dissent\u2019s reading of Arizona law, the Arizona court understood that it was bound by the Supremacy Clause to apply Walton, which this Court had not overruled. It therefore rejected Ring\u2019s constitutional attack on the State\u2019s capital murder judicial sentencing system. 200 Ariz., at 280, 25 P. 3d, at 1152.\nThe court agreed with Ring that the evidence was insufficient to support the aggravating circumstance of depravity, id., at 281-282, 25 P. 3d, at 1153-1154, but it upheld the trial court\u2019s finding on the aggravating factor of pecuniary gain. The Arizona Supreme Court then reweighed that remaining factor against the sole mitigating circumstance (Ring\u2019s lack of a serious criminal record), and affirmed the death sentence. Id., at 282-284, 25 P. 3d, at 1154-1156.\nWe granted Ring\u2019s petition for a writ of certiorari, 534 U. S. 1103 (2002), to allay uncertainty in the lower courts caused by the manifest tension between Walton and the reasoning of Apprendi. See, e. g., United States v. Promise, 255 F. 3d 150, 159-160 (CA4 2001) (en banc) (calling the continued authority of Walton in light of Apprendi \u201cperplexing\u201d); Hoffman v. Arave, 236 F. 3d 523, 542 (CA9 2001) (\u201cApprendi may raise some doubt about Walton.\u201d); People v. Kaczmarek, 318 Ill. App. 3d 340, 351-352, 741 N. E. 2d 1131, 1142 (2000) (\u201c[Wjhile it appears Apprendi extends greater constitutional protections to noncapital, rather than capital, defendants, the Court has endorsed this precise principle, and we are in no position to secondguess that decision here.\u201d). We now reverse the judgment of the Arizona Supreme Court.\nII\nBased solely on the jury\u2019s verdict finding Ring guilty of first-degree felony murder, the maximum punishment he could have received was life imprisonment. See 200 Ariz., at 279, 25 P. 3d, at 1151 (citing Ariz. Rev. Stat. \u00a713-703). This was so because, in Arizona, a \u201cdeath sentence may not legally be imposed ... unless at least one aggravating factor is found to exist beyond a reasonable doubt.\u201d 200 Ariz., at 279, 25 P. 3d, at 1151 (citing \u00a713-703). The question presented is whether that aggravating factor may be found by the judge, as Arizona law specifies, or whether the Sixth Amendment\u2019s jury trial guarantee, made applicable to the States by the Fourteenth Amendment, requires that the aggravating factor determination be entrusted to the jury.\nAs earlier indicated, see supra, at 588, 595-596, this is not the first time we have considered the constitutionality of Arizona\u2019s capital sentencing system. In Walton v. Arizona, 497 U. S. 639 (1990), we upheld Arizona\u2019s scheme against a charge that it violated the Sixth Amendment. The Court had previously denied a Sixth Amendment challenge to Florida\u2019s capital sentencing system, in which the jury recommends a sentence but makes no explicit findings on aggravating circumstances; we so ruled, Walton noted, on the ground that \u201cthe Sixth Amendment does not require that the specific findings authorizing the imposition of the sentence of death be made by the jury.\u201d Id., at 648 (quoting Hildwin v. Florida, 490 U. S. 638, 640-641 (1989) (per curiam)). Walton found unavailing the attempts by the defendant-petitioner in that case to distinguish Florida\u2019s capital sentencing system from Arizona\u2019s. In neither State, according to Walton, were the aggravating factors \u201celements of the offense\u201d; in both States, they ranked as \u201csentencing considerations\u201d guiding the choice between life and death. 497 U. S., at 648 (internal quotation marks omitted).\nWalton drew support from Cabana v. Bullock, 474 U. S. 376 (1986), in which the Court held there was no constitutional bar to an appellate court\u2019s finding that a defendant killed, attempted to kill, or intended to kill, as Enmund v. Florida, 458 U. S. 782 (1982), required for imposition of the death penalty in felony-murder cases. The Enmund finding could be made by a court, Walton maintained, because it entailed no \u201c\u2018element of the crime of capital murder\u2019\u201d; it \u201conly place[d] \u2018a substantive limitation on sentencing.\u2019 \u201d 497 U. S., at 649 (quoting Cabana, 474 U. S., at 386-386). \u201cIf the Constitution does not require that the Enmund finding be proved as an element of the offense of capital murder, and does not require a jury to make that finding,\u201d Walton stated, \u201cwe cannot conclude that a State is required to denominate aggravating circumstances \u2018elements\u2019 of the offense or permit only a jury to determine the existence of such circumstances.\u201d 497 U. S., at 649.\nIn dissent in Walton, Justice Stevens urged that the Sixth Amendment requires \u201ca jury determination of facts that must be established before the death penalty may be imposed.\u201d Id., at 709. Aggravators \u201coperate as statutory \u2018elements\u2019 of capital murder under Arizona law,\u201d he reasoned, \u201cbecause in their absence, [the death] sentence is unavailable.\u201d Id., at 709, n. 1. \u201cIf th[e] question had been posed in 1791, when the Sixth Amendment became law,\u201d JUSTICE Stevens Said, \u201cthe answer would have been clear,\u201d for \u201c[b]y that time,\n\u201cthe English jury\u2019s role in determining critical facts in homicide cases was entrenched. As fact-finder, the jury had the power to determine not only whether the defendant was guilty of homicide but also the degree of the offense. Moreover, the jury\u2019s role in finding facts that would determine a homicide defendant\u2019s eligibility for capital punishment was particularly well established. Throughout its history, the jury determined which homicide defendants would be subject to capital punishment by making factual determinations, many of which related to difficult assessments of the defendant\u2019s state of mind. By the time the Bill of Rights was adopted, the jury\u2019s right to make these determinations was unquestioned.\u201d Id., at 710-711 (quoting White, Fact-Finding and the Death Penalty: The Scope of a Capital Defendant\u2019s Right to Jury Trial, 65 Notre Dame L. Rev. 1, 10-11 (1989)).\nWalton was revisited in Jones v. United States, 526 U. S. 227 (1999). In that case, we construed the federal carjacking statute, 18 U. S. C. \u00a72119 (1994 ed. and Supp. V), which, at the time of the criminal conduct at issue, provided that a person possessing a firearm who \u201ctakes a motor vehicle . . . from the person or presence of another by force and violence or by intimidation . . . shall \u2014 (1) be .. . imprisoned not more than 15 years , (2) if serious bodily injury . . . results, be . . . imprisoned not more than 25 years . . . , and (3) if death results, be .. . imprisoned for any number of years up to life . .. .\u201d The question presented in Jones was whether the statute \u201cdefined three distinct offenses or a single crime with a choice of three maximum penalties, two of them dependent on sentencing factors exempt from the requirements of charge and jury verdict.\u201d 526 U. S., at 229.\nThe carjacking statute, we recognized, was \u201csusceptible of [both] constructions\u201d; we adopted the one that avoided \u201cgrave and doubtful constitutional questions.\u201d Id., at 239 (quoting United States ex rel. Attorney General v. Delaware & Hudson Co., 213 U. S. 366, 408 (1909)). Section 2119, we held, established three separate offenses. Therefore, the facts \u2014 causation of serious bodily injury or death \u2014 necessary to trigger the escalating maximum penalties fell within the jury\u2019s province to decide. See Jones, 526 U. S., at 251-252. Responding to the dissenting opinion, the Jones Court restated succinctly the principle animating its view that the carjacking statute, if read to define a single crime, might violate the Constitution: \u201c[U]nder the Due Process Clause of the Fifth Amendment and the notice and jury trial guarantees of the Sixth Amendment, any fact (other than prior conviction) that increases the maximum penalty for a crime must be charged in an indictment, submitted to a jury, and proven beyond a reasonable doubt.\u201d Id., at 243, n. 6.\nJones endeavored to distinguish certain capital sentencing decisions, including Walton. Advancing a \u201ccareful reading of Walton\u2019s rationale,\u201d the Jones Court said: Walton \u201ccharacterized the finding of aggravating facts falling within the traditional scope of capital sentencing as a choice between a greater and a lesser penalty, not as a process of raising the ceiling of the sentencing range available.\u201d 526 U. S., at 251.\nDissenting in Jones, Justice Kennedy questioned the Court\u2019s account of Walton. The aggravating factors at issue in Walton, he suggested, were not merely circumstances for consideration by the trial judge in exercising sentencing discretion within a statutory range of penalties. \u201cUnder the relevant Arizona statute,\u201d Justice Kennedy observed, \u201cWalton could not have been sentenced to death unless the trial judge found at least one of the enumerated aggravating factors. Absent such a finding, the maximum potential punishment provided by law was a term of imprisonment.\u201d 526 U. S., at 272 (citation omitted). Jones, Justice Kennedy concluded, cast doubt \u2014 needlessly in his view \u2014 on the vitality of Walton:\n\u201cIf it is constitutionally impermissible to allow a judge\u2019s finding to increase the maximum punishment for carjacking by 10 years, it is not clear why a judge\u2019s finding may increase the maximum punishment for murder from imprisonment to death. In fact, Walton would appear to have been a better candidate for the Court\u2019s new approach than is the instant case.\u201d 526 U. S., at 272.\nOne year after Jones, the Court decided Apprendi v. New Jersey, 530 U. S. 466 (2000). The defendant-petitioner in that case was convicted of, inter alia, second-degree possession of a firearm, an offense carrying a maximum penalty of ten years under New Jersey law. See id., at 469-470. On the prosecutor\u2019s motion, the sentencing judge found by a preponderance of the evidence that Apprendi\u2019s crime had been motivated by racial animus. That finding triggered application of New Jersey\u2019s \u201chate crime enhancement,\u201d which doubled Apprendi\u2019s maximum authorized sentence. The judge sentenced Apprendi to 12 years in prison, 2 years over the maximum that would have applied but for the enhancement.\nWe held that Apprendi\u2019s sentence violated his right to \u201ca jury determination that [he] is guilty of every element of the crime with which he is charged, beyond a reasonable doubt.\u201d Id., at 477 (quoting United States v. Gaudin, 515 U. S. 506, 510 (1995)). That right attached not only to Ap-prendi\u2019s weapons offense but also to the \u201chate crime\u201d aggravating circumstance. New Jersey, the Court observed, \u201cthreatened Apprendi with certain pains if he unlawfully possessed a weapon and with additional pains if he selected his victims with a purpose to intimidate them because of their race.\u201d Apprendi, 530 U. S., at 476. \u201cMerely using the label \u2018sentence enhancement\u2019 to describe the [second act] surely does not provide a principled basis for treating [the two acts] differently.\u201d Ibid.\nThe dispositive question, we said, \u201cis one not of form, but of effect.\u201d Id., at 494. If a State makes an increase in a defendant\u2019s authorized punishment contingent on the finding of a fact, that fact \u2014 no matter how the State labels it \u2014 must be found by a jury beyond a reasonable doubt. See id., at 482-483. A defendant may not be \u201cexpose[d] ... to a penalty exceeding the maximum he would receive if punished according to the facts reflected in the jury verdict alone.\u201d Id., at 483; see also id., at 499 (Scalia, J., concurring) (\u201c[A]ll the facts which must exist in order to subject the defendant to a legally prescribed punishment must be found by the jury.\u2019.\u2019).\nWalton could be reconciled with Apprendi, the Court finally asserted. The key distinction, according to the Ap-prendi Court, was that a conviction of first-degree murder in Arizona carried a maximum sentence of death. \u201c[0]nce a jury has found the defendant guilty of all the elements of an offense which carries as its maximum penalty the sentence of death, it may be left to the judge to decide whether that maximum penalty, rather than a lesser one, ought to be imposed.\u201d 530 U. S., at 497 (emphasis deleted) (quoting Almendarez-Torres v. United States, 523 U. S. 224, 257, n. 2. (1998) (Scalia, J., dissenting)).\nThe Apprendi dissenters called the Court\u2019s distinction of Walton \u201cbaffling.\u201d 530 U. S., at 538 (opinion of O\u2019Connor, J.). The Court claimed that \u201cthe jury makes all of the findings necessary to expose the defendant to a death sentence.\u201d Ibid. That, the dissent said, was \u201cdemonstrably untrue,\u201d for a \u201cdefendant convicted of first-degree murder in Arizona cannot receive a death sentence unless a judge makes the factual determination that a statutory aggravating factor exists. Without that critical finding, the maximum sentence to which the defendant is exposed is life imprisonment, and not the death penalty.\u201d Ibid. Walton, the Apprendi dissenters insisted, if properly followed, would have required the Court to uphold Apprendi\u2019s sentence. \u201cIf a State can remove from the jury a factual determination that makes the difference between life and death, as Walton holds that it can, it is inconceivable why a State cannot do the same with respect to a factual determination that results in only a 10-year increase in the maximum sentence to which a defendant is exposed.\u201d 530 U. S., at 537 (opinion of O\u2019Connor, J.).\nThe Arizona Supreme Court, as we earlier recounted, see supra, at 595-596, found the Apprendi majority\u2019s portrayal of Arizona\u2019s capital sentencing law incorrect, and the description in Justice O\u2019Connor\u2019s dissent precisely right: \u201cDefendant\u2019s death sentence required the judge\u2019s factual findings.\u201d 200 Ariz., at 279, 25 P. 3d, at 1151. Recognizing that the Arizona court\u2019s construction of the State\u2019s own law is authoritative, see Mullaney v. Wilbur, 421 U. S. 684, 691 (1975), we are persuaded that Walton, in relevant part, cannot survive the reasoning of Apprendi.\nIn an effort to reconcile its capital sentencing system with the Sixth Amendment as interpreted by Apprendi, Arizona first restates the Apprendi majority\u2019s portrayal of Arizona\u2019s system: Ring was convicted of first-degree murder, for which Arizona law specifies \u201cdeath or life imprisonment\u201d as the only sentencing options, see Ariz. Rev. Stat. Ann. \u00a713-1105(C) (West 2001); Ring was therefore sentenced within the range of punishment authorized by the jury verdict. See Brief for Respondent 9-19. This argument overlooks Apprendi\u2019s instruction that \u201cthe relevant inquiry is one not of form, but of effect.\u201d 530 U. S., at 494. In effect, \u201cthe required finding [of an aggravated circumstance] expose[d] [Ring] to a greater punishment than that authorized by the jury\u2019s guilty verdict.\u201d Ibid.; see 200 Ariz., at 279, 25 P. 3d, at 1151. The Arizona first-degree murder statute \u201cauthorizes a maximum penalty of death only in a formal sense,\u201d Apprendi, 530 U. S., at 541 (O\u2019Connor, J., dissenting), for it explicitly cross-references the statutory provision requiring the finding of an aggravating circumstance before imposition of the death penalty. See \u00a713-1105(C) (\u201cFirst degree murder is a class 1 felony and is punishable by death or life imprisonment as provided by \u00a713-703.\u201d (emphasis added)). If Arizona prevailed on its opening argument, Apprendi would be reduced to a \u201cmeaningless and formalistic\u201d rule of statutory drafting. See 530 U. S., at 541 (O\u2019Connor, J., dissenting).\nArizona also supports the distinction relied upon in Walton between elements of an offense and sentencing factors. See supra, at 598-599; Tr. of Oral Arg. 28-29. As to elevation of the maximum punishment, however, Apprendi renders the argument untenable; Apprendi repeatedly in-struets in that context that the characterization of a fact or circumstance as an \u201celement\u201d or a \u201csentencing factor\u201d is not determinative of the question \u201cwho decides,\u201d judge or jury. See, e. g., 530 U. S., at 492 (noting New Jersey\u2019s contention that \u201c[t]he required finding of biased purpose is not an 'element\u2019 of a distinct hate crime offense, but rather the traditional 'sentencing factor\u2019 of motive,\u201d and calling this argument \u201cnothing more than a disagreement with the rule we apply today\u201d); id., at 494, n. 19 (\u201c[W]hen the term \u2018sentence enhancement\u2019 is used to describe an increase beyond the maximum authorized statutory sentence, it is the functional equivalent of an element of a greater offense than the one covered by the jury\u2019s guilty verdict.\u201d); id., at 495 (\u201c[Mjerely because the state legislature placed its hate crime sentence enhancer within the sentencing provisions of the criminal code does not mean that the finding of a biased purpose to intimidate is not an essential element of the offense.\u201d (internal quotation marks omitted)); see also id., at 501 (Thomas, J., concurring) (\u201c[I]f the legislature defines some core crime and then provides for increasing the punishment of that crime upon a finding of some aggravating fact[,]. .. the core crime and the aggravating fact together constitute an aggravated crime, just as much as grand larceny is an aggravated form of petit larceny. The aggravating fact is an element of the aggravated crime.\u201d).\nEven if facts increasing punishment beyond the maximum authorized by a guilty verdict standing alone ordinarily must be found by a jury, Arizona further urges, aggravating circumstances necessary to trigger a death sentence may nonetheless be reserved for judicial determination. As Arizona\u2019s counsel maintained at oral argument, there is no doubt that \u201c[d]eath is different.\u201d Tr. of Oral Arg. 43. States have constructed elaborate sentencing procedures in death cases, Arizona emphasizes, because of constraints we have said the Eighth Amendment places on capital sentencing. Brief for Respondent 21-25 (citing Furman v. Georgia, 408 U. S. 238 (1972) (per curiam)); see also Maynard v. Cartwright, 486 U. S. 356, 362 (1988) (\u201cSince Furman, our cases have insisted that the channeling and limiting of the sentencer\u2019s discretion in imposing the death penalty is a fundamental constitutional requirement for sufficiently minimizing the risk of wholly arbitrary and capricious action.\u201d); Apprendi, 530 U. S., at 522-523 (Thomas, J., concurring) (\u201c[I]n the area of capital punishment, unlike any other area, we have imposed special constraints on a legislature\u2019s ability to determine what facts shall lead to what punishment \u2014 we have restricted the legislature\u2019s ability to define crimes.\u201d).\nApart from the Eighth Amendment provenance of aggravating factors, Arizona presents \u201cno specific reason for excepting capital defendants from the constitutional protections . . . extended] to defendants generally, and none is readily apparent.\u201d Id., at 539 (O\u2019Connor, J., dissenting). The notion \u201cthat the Eighth Amendment\u2019s restriction on a state legislature\u2019s ability to define capital crimes should be compensated for by permitting States more leeway under the Fifth and Sixth Amendments in proving an aggravating fact necessary to a capital sentence ... is without precedent in our constitutional jurisprudence.\u201d Ibid.\nIn various settings, we have interpreted the Constitution to require the addition of an element or elements to the definition of a criminal offense in order to narrow its scope. See, e. g., United States v. Lopez, 514 U. S. 549, 561-562 (1995) (suggesting that addition to federal gun possession statute of \u201cexpress jurisdictional element\u201d requiring connection between weapon and interstate commerce would render statute constitutional under Commerce Clause); Branden burg v. Ohio, 395 U. S. 444, 447 (1969) (per curiam) (First Amendment prohibits States from \u201cproscribing] advocacy of the use of force or of law violation except where such advocacy is directed to inciting or producing imminent lawless action and is likely to incite or produce such action\u201d); Lambert v. California, 355 U. S. 225, 229 (1957) (Due Process Clause of Fourteenth Amendment requires \u201cactual knowledge of the duty to register or proof of the probability of such knowledge\u201d before ex-felon may be convicted of failing to register presence in municipality). If a legislature responded to one of these decisions by adding the element we held constitutionally required, surely the Sixth Amendment guarantee would apply to that element. We see no reason to differentiate capital crimes from all others in this regard.\nArizona suggests that judicial authority over the finding of aggravating factors \u201cmay... be a better way to guarantee against the arbitrary imposition of the death penalty.\u201d Tr. of Oral Arg. 32. The Sixth Amendment jury trial right, however, does not turn on the relative rationality, fairness, or efficiency of potential factfinders. Entrusting to a judge the finding of facts necessary to support a death sentence might be\n\u201can admirably fair and efficient scheme of criminal justice designed for a society that is prepared to leave criminal justice to the State.... The founders of the American Republic were not prepared to leave it to the State, which is why the jury-trial guarantee was one of the least controversial provisions of the Bill of Rights. It has never been efficient; but it has always been free.\u201d Apprendi, 530 U. S., at 498 (Scalia, J., concurring).\nIn any event, the superiority of judicial factfinding in capital cases is far from evident. Unlike Arizona, the great majority of States responded to this Court\u2019s Eighth Amendment decisions requiring the presence of aggravating circumstances in capital cases by entrusting those determinations to the jury.\nAlthough \u201c \u2018the doctrine of stare decisis is of fundamental importance to the rule of law[,]\u2019 ... [o]ur precedents are not sacrosanct.\u201d Patterson v. McLean Credit Union, 491 U. S. 164, 172 (1989) (quoting Welch v. Texas Dept. of Highways and Public Transp., 483 U. S. 468, 494 (1987)). \u201c[W]e have overruled prior decisions where the necessity and propriety of doing so has been established.\u201d 491 U. S., at 172. We are satisfied that this is such a case.\nFor the reasons stated, we hold that Walton and Apprendi are irreconcilable; our Sixth Amendment jurisprudence cannot be home to both. Accordingly, we overrule Walton to the extent that it allows a sentencing judge, sitting without a jury, to find an aggravating circumstance necessary for imposition of the death penalty. See 497 U. S., at 647-649. Because Arizona\u2019s enumerated aggravating factors operate as \u201cthe functional equivalent of an element of a greater offense,\u201d Apprendi, 530 U. S., at 494, n. 19, the Sixth Amendment requires that they be found by a jury.\n* * *\n\u201cThe guarantees of jury trial in the Federal and State Constitutions reflect a profound judgment about the way in which law should be enforced and justice administered. ... If the defendant preferred the common-sense judgment of a jury to the more tutored but perhaps less sympathetic reaction of the single judge, he was to have it.\u201d Duncan v. Louisiana, 391 U. S. 145, 155-156 (1968).\nThe right to trial by jury guaranteed by the Sixth Amendment would be senselessly diminished if it encompassed the factfinding necessary to increase a defendant\u2019s sentence by two years, but not the factfinding necessary to put him to death. We hold that the Sixth Amendment applies to both. The judgment of the Arizona Supreme Court is therefore reversed, and the case is remanded for further proceedings not inconsistent with this opinion.\nIt is so ordered.\nThe aggravating circumstances, enumerated in Ariz. Rev. Stat. Ann. \u00a7 13-703(G) (West Supp. 2001), are:\n\u201c1. The defendant has been convicted of another offense in the United States for which under Arizona law a sentence of life imprisonment or death was imposable.\n\u201c2. The defendant was previously convicted of a serious offense, whether preparatory or completed.\n\u201c3. In the commission of the offense the defendant knowingly created a grave risk of death to another person or persons in addition to the person murdered during the commission of the offense.\n\u201c4. The defendant procured the commission of the offense by payment, or promise of payment, of anything of pecuniary value.\n\u201c5. The defendant committed the offense as consideration for the receipt, or in expectation of the receipt, of anything of pecuniary value.\n\u201c6. The defendant committed the offense in an especially heinous, cruel or depraved manner.\n\u201c7. The defendant committed the offense while in the custody of or on authorized or unauthorized release from the state department of corrections, a law enforcement agency or a county or city jail.\n\u201c8. The defendant has been convicted of one or more other homicides, as defined in \u00a7 13-1101, which were committed during the commission of the offense.\n\u201c9. The defendant was an adult at the time the offense was committed or was tried as an adult and the murdered person was under fifteen years of age or was seventy years of age or older.\n\u201c10. The murdered person was an on duty peace officer who was killed in the course of performing his official duties and the defendant knew, or should have known, that the murdered person was a peace officer.\u201d\nThe statute enumerates certain mitigating circumstances, but the enumeration is not exclusive. \u201cThe court shall consider as mitigating circumstances any factors proffered by the defendant or the state which are relevant in determining whether to impose a sentence less than death_\u201d \u00a713-703(H).\n\u201cIn all criminal prosecutions, the accused shall enjoy the right to a... trial, by an impartial jury . ...\u201d\nRing's claim is tightly delineated: He contends only that the Sixth Amendment required jury findings on the aggravating circumstances asserted against him. No aggravating circumstance related to past convictions in his case; Ring therefore does not challenge Almendarez-Torres v. United States, 523 U. S. 224 (1998), which held that the fact of prior conviction may be found by the judge even if it increases the statutory maximum sentence. He makes no Sixth Amendment claim with respect to mitigating circumstances. See Apprendi v. New Jersey, 530 U. S. 466, 490-491, n. 16 (2000) (noting \u201cthe distinction the Court has often recognized between facts in aggravation of punishment and facts in mitigation\u201d (citation omitted)). Nor does he argue that the Sixth Amendment required the jury to make the ultimate determination whether to impose the death penalty. See Proffitt v. Florida, 428 U. S. 242, 252 (1976) (plurality opinion) (\u201c[I]t has never [been] suggested that jury sentencing is constitutionally required.\u201d). He does not question the Arizona Supreme Court\u2019s authority to reweigh the aggravating and mitigating circumstances after that court struck one aggravator. See Clemons v. Mississippi, 494 U. S. 738, 745 (1990). Finally, Ring does not contend that his indictment was constitutionally defective. See Apprendi, 530 U. S., at 477, n. 3 (Fourteenth Amendment \u201chas not . . . been construed to include the Fifth Amendment right to \u2018presentment or indictment of a Grand Jury\u2019 \u201d).\nIn Harris v. United States, ante, p. 546, a majority of the Court concludes that the distinction between elements and sentencing factors continues to be meaningful as to facts increasing the minimum sentence. See ante, at 567 (plurality opinion) (\u201cThe factual finding in Apprendi extended the power of the judge, allowing him or her to impose a punishment exceeding what was authorized by the jury. [A] finding [that triggers a mandatory minimum sentence] restraints] the judge\u2019s power, limiting his or her choices within the authorized range. It is quite consistent to maintain that the former type of fact must be submitted to the jury while the latter need not be.\u201d); ante, at 569 (Breyer, J., concurring in part and concurring in judgment) (\u201c[Tjhe Sixth Amendment permits judges to apply sentencing factors \u2014 whether those factors lead to a sentence beyond the statutory maximum (as in Apprendi) or the application of a mandatory minimum (as here).\u201d).\nOf the 38 States with capital punishment, 29 generally commit sentencing decisions to juries. See Ark. Code Ann. \u00a7 5-4-602 (1993); Cal. Penal Code Ann. \u00a7 190.3 (West 1999); Conn. Gen. Stat. \u00a7 53a-46a (2001); Ga. Code Ann. \u00a717-10-31.1 (Supp. 1996); Ill. Comp. Stat. Ann., ch. 720, \u00a7 5/9 \u2014 1(d) (West 1993); Kan. Stat. Ann. \u00a721-4624(b) (1995); Ky. Rev. Stat. Ann. \u00a7532.025(l)(b) (1993); La. Code Crim. Proc. Ann., Art. \u00a7905.1 (West 1997); Md. Ann. Code, Art. 27, \u00a7 413(b) (1996); Miss. Code Ann. \u00a799-19-101 (1973-2000); Mo. Rev. Stat. \u00a7\u00a7565.030, 565.032 (1999 and Supp. 2002); Nev. Rev. Stat. Ann. \u00a7175.552 (Michie 2001); N. H. Rev. Stat. Ann. \u00a7630:5(11) (1996); N. J. Stat. Ann. \u00a72C:ll-3(c) (Supp. 2001); N. M. Stat. Ann. \u00a731-20A-1 (2000); N. Y. Crim. Proc. Law \u00a7400.27 (McKinney Supp. 2001-2002); N. C. Gen. Stat. \u00a715A-2000 (1999); Ohio Rev. Code Ann. \u00a72929.03 (West 1997); Okla. Stat., Tit. 21, \u00a7 701.10(A) (Supp. 2001); Ore. Rev. Stat. Ann. \u00a7163.150 (1997); 42 Pa. Cons. Stat. \u00a79711 (Supp. 2001); S. C. Code Ann. \u00a7 16-3-20(B) (1985); S. D. Codified Laws \u00a723A-27A-2 (1998); Tenn. Code Ann. \u00a739-13-204 (Supp. 2000); Tex. Code Crim. Proc. Ann., Art. 37.071 (Vernon Supp. 2001); Utah Code Ann. \u00a776-3-207 (Supp. 2001); Va. Code Ann. \u00a7 19.2-264.3 (2000); Wash. Rev. Code \u00a7 10.95.050 (1990); Wyo. Stat. Ann. \u00a76-2-102 (2001).\nOther than Arizona, only four States commit both capital sentencing factfinding and the ultimate sentencing decision entirely to judges. See Colo. Rev. Stat. \u00a716-11-103 (2001) (three-judge panel); Idaho Code \u00a7 19\u2014 2515 (Supp. 2001); Mont. Code Ann. \u00a746-18-301 (1997); Neb. Rev. Stat. \u00a729-2520 (1995).\nFour States have hybrid systems, in which the jury renders an advisory verdict but the judge makes the ultimate sentencing determinations. See Ala. Code \u00a7\u00a713A-5-46, 13A-5-47 (1994); Del. Code Ann., Tit. 11, \u00a74209 (1995); Fla. Stat. Ann. \u00a7921.141 (West 2001); Ind. Code Ann. \u00a735-50-2-9 (Supp. 2001).\nWe do not reach the State\u2019s assertion that any error was harmless because a pecuniary gain finding was implicit in the jury\u2019s guilty verdict. See Neder v. United States, 527 U. S. 1, 25 (1999) (this Court ordinarily leaves it to lower courts to pass on the harmlessness of error in the first instance).",
+        "type": "majority",
+        "author": "Justice Ginsburg"
+      },
+      {
+        "text": "Justice Scalia,\nwith whom Justice Thomas joins, concurring.\nThe question whether Walton v. Arizona, 497 U. S. 639 (1990), survives our decision in Apprendi v. New Jersey, 530 U. S. 466 (2000), confronts me with a difficult choice. What compelled Arizona (and many other States) to specify particular \u201caggravating factors\u201d that must be found before the death penalty can be imposed, see 1973 Ariz. Sess. Laws ch. 138, \u00a7 5 (originally codified as Ariz. Rev. Stat. \u00a7 13-454), was the line of this Court\u2019s cases beginning with Furman v. Georgia, 408 U. S. 238 (1972) (per curiam). See Walton, 497 U. S., at 659-660 (Scalia, J., concurring in part and concurring in judgment). In my view, that line of decisions had no proper foundation in the Constitution. Id., at 670 (\u201c \u2018[T]he prohibition of the Eighth Amendment relates to the character of the punishment, and not to the process by which it is imposed\u2019 \u201d (quoting Gardner v. Florida, 430 U. S. 349, 371 (1977) (Rehnquist, J., dissenting))). I am therefore reluctant to magnify the burdens that our Furman jurisprudence imposes on the States. Better for the Court to have invented an evidentiary requirement that a judge can find by a preponderance of the evidence, than to invent one that a unanimous jury must find beyond a reasonable doubt.\nOn the other hand, as I wrote in my dissent in Almendarez-Torres v. United States, 523 U. S. 224, 248 (1998), and as I reaffirmed by joining the opinion for the Court in Apprendi, I believe that the fundamental meaning of the jury-trial guarantee of the Sixth Amendment is that all facts essential to imposition of the level of punishment that the defendant receives \u2014 whether the statute calls them elements of the offense, sentencing factors, or Mary Jane\u2014 must be found by the jury beyond a reasonable doubt.\nThe quandary is apparent: Should I continue to apply the last-stated principle when I know that the only reason the fact is essential is that this Court has mistakenly said that the Constitution requires state law to impose such \u201caggravating factors\u201d? In Walton, to tell the truth, the Sixth Amendment claim was not put with the clarity it obtained in Almendarez- Torres and Apprendi. There what the appellant argued had to be found by the jury was not all facts essential to imposition of the death penalty, but rather \u201cevery finding of fact underlying the sentencing decision,\u201d including not only the aggravating factors without which the penalty could not be imposed, but also the mitigating factors that might induce a sentencer to give a lesser punishment. 497 U. S., at 647 (emphasis added). But even if the point had been put with greater clarity in Walton, I think I still would have approved the Arizona scheme \u2014 I would have favored the States\u2019 freedom to develop their own capital sentencing procedures (already erroneously abridged by Furman) over the logic of the Apprendi principle.\nSince Walton, I have acquired new wisdom that consists of two realizations \u2014 or, to put it more critically, have discarded old ignorance that consisted of the failure to realize two things: First, that it is impossible to identify with certainty those aggravating factors whose adoption has been wrongfully coerced by Furman, as opposed to those that the State would have adopted in any event. Some States, for example, already had aggravating-factor requirements for capital murder (e. g., murder of a peace officer, see 1965 N. Y. Laws p. 1022 (originally codified at N. Y. Penal Law \u00a7 1045)) when Furman was decided. When such a State has added aggravating factors, are the new ones the Apprendi-exempt product of Furman, and the old ones not? And even as to those States that did not previously have aggravating-factor requirements, who is to say that their adoption of a new one today \u2014 or, for that matter, even their retention of old ones adopted immediately post-Fwrraim \u2014 is still the product of that case, and not of a changed social belief that murder sim-pliciter does not deserve death?\nSecond, and more important, my observing over the past 12 years the accelerating propensity of both state and federal legislatures to adopt \u201csentencing factors\u201d determined by judges that increase punishment beyond what is authorized by the jury\u2019s verdict, and my witnessing the belief of a near majority of my colleagues that this novel practice is perfectly OK, see Apprendi, supra, at 523 (O\u2019Connor, J., dissenting), cause me to believe that our people\u2019s traditional belief in the right of trial by jury is in perilous decline. That decline is bound to be confirmed, and indeed accelerated, by the repeated spectacle of a man\u2019s going to his death because a judge found that an aggravating factor existed. We cannot preserve our veneration for the protection of the jury in criminal cases if we render ourselves callous to the need for that protection by regularly imposing the death penalty without it.\nAccordingly, whether or not the States have been erroneously coerced into the adoption of \u201caggravating factors,\u201d wherever those factors exist they must be subject to the usual requirements of the common law, and to the requirement enshrined in our Constitution, in criminal cases: they must be found by the jury beyond a reasonable doubt.\nI add one further point, lest the holding of today\u2019s decision be confused by the separate concurrence. Justice Breyer, who refuses to accept Apprendi, see 530 U. S., at 555 (dissenting opinion); see also Harris v. United States, ante, at 569 (Breyer, J., concurring in part and concurring in judgment), nonetheless concurs in today\u2019s judgment because he \u201cbelieve[s] that jury sentencing in capital cases is mandated by the Eighth Amendment.\u201d Post, at 614 (opinion concurring in judgment). While I am, as always, pleased to travel in Justice Breyer\u2019s company, the unfortunate fact is that today\u2019s judgment has nothing to do with jury sentencing. What today\u2019s decision says is that the jury must find the existence of the fact that an aggravating factor existed. Those States that leave the ultimate life-or-death decision to the judge may continue to do so \u2014 by requiring a prior jury finding of aggravating factor in the sentencing phase or, more simply, by placing the aggravating-factor determination (where it logically belongs anyway) in the guilt phase. There is really no way in which Justice Breyer can travel with the happy band that reaches today\u2019s result unless he says yes to Apprendi. Concisely put, JUSTICE BREYER is on the wrong flight; he should either get off before the doors close, or buy a ticket to Apprendi-land.",
+        "type": "concurrence",
+        "author": "Justice Scalia,"
+      },
+      {
+        "text": "Justice Kennedy,\nconcurring.\nThough it is still my view that Apprendi v. New Jersey, 530 U. S. 466 (2000), was wrongly decided, Apprendi is now the law, and its holding must be implemented in a principled way. As the Court suggests, no principled reading of Ap-prendi would allow Walton v. Arizona, 497 U. S. 639 (1990), to stand. It is beyond question that during the penalty phase of a first-degree murder prosecution in Arizona, the finding of an aggravating circumstance exposes \u201cthe defendant to a greater punishment than that authorized by the jury\u2019s guilty verdict.\u201d Apprendi, supra, at 494. When a finding has this effect, Apprendi makes clear, it cannot be reserved for the judge.\nThis is not to say Apprendi should be extended without caution, for the States\u2019 settled expectations deserve our respect. A sound understanding of the Sixth Amendment will allow States to respond to the needs and realities of criminal justice administration, and Apprendi can be read as leaving in place many reforms designed to reduce unfairness in sentencing. I agree with the Court, however, that Apprendi and Walton cannot stand together as the law.\nWith these observations I join the opinion of the Court.",
+        "type": "concurrence",
+        "author": "Justice Kennedy,"
+      },
+      {
+        "text": "Justice Breyer,\nconcurring in the judgment.\nI\nGiven my views in Apprendi v. New Jersey, 530 U. S. 466, 555 (2000) (dissenting opinion), and Harris v. United States, ante, at 569 (opinion concurring in part and concurring in judgment), I cannot join the Court\u2019s opinion. I concur in the judgment, however, because I believe that jury sentencing in capital cases is mandated by the Eighth Amendment.\nII\nThis Court has held that the Eighth Amendment requires States to apply special procedural safeguards when they seek the death penalty. Gregg v. Georgia, 428 U. S. 153 (1976). Otherwise, the constitutional prohibition against \u201ccruel and unusual punishments\u201d would forbid its use. Furman v. Georgia, 408 U. S. 238 (1972) (per curiam). JUSTICE Stevens has written that those safeguards include a requirement that a jury impose any sentence of death. Harris v. Alabama, 513 U. S. 504, 515-526 (1995) (dissenting opinion); Spaziano v. Florida, 468 U. S. 447, 467-490 (1984) (Stevens, J., joined by Brennan and Marshall, JJ., concurring in part and dissenting in part). Although I joined the majority in Harris v. Alabama, I have come to agree with the dissenting view, and with the related views of others upon which it in part relies, see Gregg, supra, at 190 (joint opinion of Stewart, Powell, and Stevens, JJ.). Cf. Henslee v. Union Planters Nat. Bank & Trust Co., 335 U. S. 595, 600 (1949) (Frankfurter, J., dissenting) (\u201cWisdom too often never comes, and so one ought not to reject it merely because it comes late\u201d). I therefore conclude that the Eighth Amendment requires that a jury, not. a judge, make the decision to sentence a defendant to death.\nI am convinced by the reasons that Justice Stevens has given. These include (1) his belief that retribution provides the main justification for capital punishment, and (2) his assessment of the jury\u2019s comparative advantage in determining, in a particular case, whether capital punishment will serve that end.\nAs to the first, I note the continued difficulty of justifying capital punishment in terms of its ability to deter crime, to incapacitate offenders, or to rehabilitate criminals. Studies of deterrence are, at most, inconclusive. See, e. g., Sorensen, Wrinkle, Brewer, & Marquart, Capital Punishment and Deterrence: Examining the Effect of Executions on Murder in Texas, 45 Crime & Delinquency 481 (1999) (no evidence of a deterrent effect); Bonner & Fessenden, Absence of Executions: A special report, States With No Death Penalty Share Lower Homicide Rates, N. Y. Times, Sept. 22, 2000, p. A1 (during last 20 years, homicide rate in death penalty States has been 48% to 101% higher than in non-death-penalty States); see also Radelet & Akers, Deterrence and the Death Penalty: The Views of the Experts, 87 J. Crim. L. & C. 1, 8 (1996) (over 80% of criminologists believe existing research fails to support deterrence justification).\nAs to incapacitation, few offenders sentenced to life without parole (as an alternative to death) commit further crimes. See, e. g., Sorensen & Pilgrim, An Actuarial Risk Assessment of Violence Posed by Capital Murder Defendants, 90 J. Crim. L. & C. 1251,1256 (2000) (studies find average repeat murder rate of .002% among murderers whose death sentences were commuted); Marquart & Sorensen, A National Study of the F^rmcm-Commuted Inmates: Assessing the Threat to Society from Capital Offenders, 23 Loyola (LA) L. Rev. 5, 26 (1989) (98% did not kill again either in prison or in free society). But see Roberts v. Louisiana, 428 U. S. 325, 354 (1976) (White, J., dissenting) (\u201c[D]eath finally forecloses the possibility that a prisoner will commit further crimes, whereas life imprisonment does not\u201d). And rehabilitation, obviously, is beside the point.\nIn respect to retribution, jurors possess an important comparative advantage over judges. In principle, they are more attuned to \u201cthe community\u2019s moral sensibility,\u201d Spaziano, 468 U. S., at 481 (Stevens, J., concurring in part and dissenting in part), because they \u201creflect more accurately the composition and experiences of the community as a whole,\u201d id., at 486. Hence they are more likely to \u201cexpress the conscience of the community on the ultimate question of life or death,\u201d Witherspoon v. Illinois, 391 U. S. 510, 519 (1968), and better able to determine in the particular case the need for retribution, namely, \u201can expression of the community\u2019s belief that certain crimes are themselves so grievous an affront to humanity that the only adequate response may be the penalty of death.\u201d Gregg, supra, at 184 (joint opinion of Stewart, Powell, and Stevens, JJ.).\nNor is the fact that some judges are democratically elected likely to change the jury\u2019s comparative advantage in this respect. Even in jurisdictions where judges are selected directly by the people, the jury remains uniquely capable of determining whether, given the community\u2019s views, capital punishment is appropriate in the particular case at hand. See Harris, 513 U. S., at 518-519 (Stevens, J., dissenting); see also J. Liebman et al., A Broken System, Part II: Why There Is So Much Error in Capital Cases, and What Can Be Done About It 405-406 (Feb. 11,2002) (hereinafter A Broken System) (finding that judges who override jury verdicts for life are especially likely to commit serious errors); cf. Epstein & King, The Rules of Inference, 69 U. Chi. L. Rev. 1 (2002) (noting dangers in much scholarly research but generally approving of Liebman).\nThe importance of trying to translate a community\u2019s sense of capital punishment\u2019s appropriateness in a particular case is underscored by the continued division of opinion as to whether capital punishment is in all circumstances, as currently administered, \u201ccruel and unusual.\u201d Those who make this claim point, among other things, to the fact that death is not reversible, and to death sentences imposed upon those whose convictions proved unreliable. See, e. g., Weinstein, The Nation\u2019s Death Penalty Foes Mark a Milestone Crime: Arizona convict freed on DNA tests is said to be the 100th known condemned U. S. prisoner to be exonerated since executions resumed, Los Angeles Times, Apr. 10, 2002, p. A16; G. Ryan, Governor of Illinois, Report of Governor\u2019s Commission on Capital Punishment 7-10 (Apr. 15, 2002) (imposing moratorium on Illinois executions because, post-Fwrraan, 13 people have been exonerated and 12 executed); see generally Bedau & Radelet, Miscarriages of Justice in Potentially Capital Cases, 40 Stan. L. Rev. 21, 27 (1987).\nThey point to the potentially arbitrary application of the death penalty, adding that the race of the victim and socioeconomic factors seem to matter. See, e. g., U. S. General Accounting Office, Report to Senate and House Committees on the Judiciary: Death Penalty Sentencing 5 (Feb. 1990) (synthesis of 28 studies shows \u201cpattern of evidence indicating racial disparities in the charging, sentencing, and imposition of the death penalty\u201d); Baldus, Woodworth, Zuekerman, Weiner, & Broffitt, Racial Discrimination and the Death Penalty in the Post-Furman Era: An Empirical and Legal Overview, With Recent Findings from Philadelphia, 83 Cornell L. Rev. 1638, 1661 (1998) (evidence of race-of-victim disparities in 90% of States studied and of race-of-defendant disparities in 55%); McCleskey v. Kemp, 481 U. S. 279, 320-345 (1987) (Brennan, J., dissenting); see also, e.g., D. Baldus, G. Woodworth, G. Young, & A. Christ, The Disposition of Nebraska Capital and Non-Capital Homicide Cases (1973\u2014 1999): A Legal and Empirical Analysis 95-100 (Oct. 10, 2001) (death sentences almost five times more likely when victim is of a high soeio-ec\u00f3nomic status).\nThey argue that the delays that increasingly accompany sentences of death make those sentences unconstitutional because of \u201cthe suffering inherent in a prolonged wait for execution.\u201d Knight v. Florida, 528 U. S. 990, 994 (1999) (Breyer, J., dissenting from denial of certiorari) (arguing that the Court should consider the question); see, e.g., Lackey v. Texas, 514 U. S. 1045 (1995) (Stevens, J., respecting denial of certiorari); Bureau of Justice Statistics, Capital Punishment 2000, pp. 12, 14 (rev. 2002) (average delay is 12 years, with 52 people waiting more than 20 years and some more than 25).\nThey point to the inadequacy of representation in capital cases, a fact that aggravates the other failings. See, e. g., Bright, Counsel for the Poor: The Death Sentence Not for the Worst Crime but for the Worst Lawyer, 103 Yale L. J. 1835 (1994) (describing many studies discussing deficient capital representation).\nAnd they note that other nations have increasingly abandoned capital punishment. See, e. g., San Martin, U. S. Taken to Task Over Death Penalty, Miami Herald, May 31, 2001, p. 1 (United States is only Western industrialized Nation that authorizes the death penalty); Amnesty International Website Against the Death Penalty, Facts and Figures on the Death Penalty (2002), http://www.web.amnesty.org/ rmp/dplibrary.nsf (since Gregg, 111 countries have either abandoned the penalty altogether, reserved it only for exceptional crimes like wartime crimes, or not carried out executions for at least the past 10 years); DeYoung, Group Criticizes U. S. on Detainee Policy; Amnesty Warns of Human Rights Fallout, Washington Post, May 28, 2002, p. A4 (the United States rates fourth in number of executions, after China, Iran, and Saudi Arabia).\nMany communities may have accepted some or all of these claims, for they do not impose capital sentences. See A Broken System, App. B, Table 11A (more than two-thirds of American counties have never imposed the death penalty since Gregg (2,064 out of 3,066), and only 3% of the Nation\u2019s counties account for 50% of the Nation\u2019s death sentences (92 out of 3,066)). Leaving questions of arbitrariness aside, this diversity argues strongly for procedures that will help assure that, in a particular case, the community indeed believes application of the death penalty is appropriate, not \u201ccruel,\u201d \u201cunusual,\u201d or otherwise unwarranted.\nFor these reasons, the danger of unwarranted imposition of the penalty cannot be avoided unless \u201cthe decision to impose the death penalty is made by a jury rather than by a single governmental official.\u201d Spaziano, 468 U. S., at 469 (Stevens, J., concurring in part and dissenting in part); see Solem v. Helm, 463 U. S. 277, 284 (1983) (Eighth Amendment prohibits excessive or disproportionate punishment). And I conclude that the Eighth Amendment requires individual jurors to make, and to take responsibility for, a decision to sentence a person to death.",
+        "type": "concurrence",
+        "author": "Justice Breyer,"
+      },
+      {
+        "text": "Justice O\u2019Connor,\nwith whom The Chief Justice joins, dissenting.\nI understand why the Court holds that the reasoning of Apprendi v. New Jersey, 530.U. S. 466 (2000), is irreconcilable with Walton v. Arizona, 497 U. S. 639 (1990). Yet in choosing which to overrule, I would choose Apprendi, not Walton.\nI continue to believe, for the reasons I articulated in my dissent in Apprendi, that the decision in Apprendi was a serious mistake. As I argued in that dissent, Apprendi\u2019s rule that any fact that increases the maximum penalty must be treated as an element of the crime is not required by the Constitution, by history, or by our prior cases. See 530 U. S., at 524-552. Indeed, the rule directly contradicts several of our prior cases. See id., at 531-539 (explaining that the rule conflicts with Patterson v. New York, 432 U. S. 197 (1977), Almendarez-Torres v. United States, 523 U. S. 224 (1998), and Walton, supra). And it ignores the \u201csignificant history in this country of . . . discretionary sentencing by judges.\u201d 530 U. S., at 544 (O\u2019Connor, J., dissenting). The Court has failed, both in Apprendi and in the decision announced today, to \u201coffer any meaningful justification for deviating from years of cases both suggesting and holding that application of the \u2018increase in the maximum penalty\u2019 rule is not required by the Constitution.\u201d Id., at 539.\nNot only was the decision in Apprendi unjustified in my view, but it has also had a severely destabilizing effect on our criminal justice system. I predicted in my dissent that the decision would \u201cunleash a flood of petitions by convicted defendants seeking to invalidate their sentences in whole or in part on the authority of [Apprendi].\" Id., at 551. As of May 31, 2002, less than two years after Apprendi was announced, the United States Courts of Appeals had decided approximately 1,802 criminal appeals in which defendants challenged their sentences, and in some cases even their convictions, under Apprendi. These federal appeals are likely only the tip of the iceberg, as federal criminal prosecutions represent a tiny fraction of the total number of criminal prosecutions nationwide. See ibid. (O\u2019Connor, J., dissenting) (\u201cIn 1998 . . . federal criminal prosecutions represented only about 0.4% of the total number of criminal prosecutions in federal and state courts\u201d). The number of second or successive habeas corpus petitions filed in the federal courts also increased by 77% in 2001, a phenomenon the Administrative Office of the United States Courts attributes to prisoners bringing Apprendi claims. Administrative Office of the U. S. Courts, 2001 Judicial Business 17. This Court has been similarly overwhelmed by the aftershocks of Apprendi. A survey of the petitions for certiorari we received in the past year indicates that 18% raised Apprendi-related claims. It is simply beyond dispute that Apprendi threw countless criminal sentences into doubt and thereby caused an enormous increase in the workload of an already overburdened judiciary.\nThe decision today is only going to add to these already serious effects. The Court effectively declares five States\u2019 capital sentencing schemes unconstitutional. See ante, at 608, n. 6 (identifying Colorado, Idaho, Montana, and Nebraska as having sentencing schemes like Arizona\u2019s). There are 168 prisoners on death row in these States, Criminal Justice Project of the NAACP Legal Defense and Educational Fund, Inc., Death Row U. S. A. (Spring 2002), each of whom is now likely to challenge his or her death sentence. I believe many of these challenges will ultimately be unsuccessful, either because the prisoners will be unable to satisfy the standards of harmless error or plain error review, or because, having completed their direct appeals, they will be barred from taking advantage of today\u2019s holding on federal collateral review. See 28 U. S. C. \u00a7\u00a7 2244(b)(2)(A), 2254(d)(1); Teague v. Lane, 489 U. S. 288 (1989). Nonetheless, the need to evaluate these claims will greatly burden the courts in these five States. In addition, I fear that the prisoners on death row in Alabama, Delaware, Florida, and Indiana, which the Court identifies as having hybrid sentencing schemes in which the jury renders an advisory verdict but the judge makes the ultimate sentencing determination, see ante, at 608, n. 6, may also seize on today\u2019s decision to challenge their sentences. There are 629 prisoners on death row in these States. Criminal Justice Project, supra.\nBy expanding on Apprendi, the Court today exacerbates the harm done in that case. Consistent with my dissent, I would overrule Apprendi rather than Walton.\nThis data was obtained from a Westlaw search conducted May 31,2002, in the United States Courts of Appeals database using the following search terms: \u201c \u2018Apprendi v. New Jersey\u2019 & Title[\u2018U.S.\u2019 or \u2018United States\u2019].\u201d\nSpecific counts are on file with the Clerk of the Court.",
+        "type": "dissent",
+        "author": "Justice O\u2019Connor,"
+      }
+    ],
+    "attorneys": [
+      "Andrew D. Hurwitz argued the cause for petitioner. With him on the briefs were John A. Stookey and Daniel L. Kaplan.",
+      "Janet Napolitano, Attorney General of Arizona, argued the cause for respondent. With her on the brief were Patrick Irvine, Solicitor General, Kent E. Cattani, and Robert L. Ellman and Kathleen P. Sweeney, Assistant Attorneys General."
+    ],
+    "corrections": "",
+    "head_matter": "RING v. ARIZONA\nNo. 01-488.\nArgued April 22, 2002\nDecided June 24, 2002\nGinsburg, J., delivered the opinion of the Court, in which Stevens, Scalia, Kennedy, Souter, and Thomas, JJ., joined. Scalia, J., filed a concurring opinion, in which Thomas, J., joined, post, p. 610. Kennedy, J., filed a concurring opinion, post, p. 613. Breyer, J., filed an opinion concurring in the judgment, post, p. 613. O\u2019Connor, J., filed a dissenting opinion, in which Rehnquist, C. J., joined, post, p. 619.\nAndrew D. Hurwitz argued the cause for petitioner. With him on the briefs were John A. Stookey and Daniel L. Kaplan.\nJanet Napolitano, Attorney General of Arizona, argued the cause for respondent. With her on the brief were Patrick Irvine, Solicitor General, Kent E. Cattani, and Robert L. Ellman and Kathleen P. Sweeney, Assistant Attorneys General.\nBriefs of amici curiae urging affirmance were filed for the State of Alabama et al. by Bill Pryor, Attorney General of Alabama, Nathan A. Forrester, Solicitor General, and A. Vernon Barnett IV and Michael B. Billingsley, Deputy Solicitors General, joined by the Attorneys General for their respective States as follows: Ken Salazar of Colorado, M. Jane Brady of Delaware, Robert A. Butterworth of Florida, Alan G. Lance of Idaho, Steve Carter of Indiana, Mike Moore of Mississippi, Mike McGrath of Montana, Don Stenberg of Nebraska, Frankie Sue Del Papa of Nevada, D. Michael Fisher of Pennsylvania, Charles M. Condon of South Carolina, Mark L. Shurtleff of Utah, and Jerry W. Kilgore of Virginia; for Arizona Voice for Crime Victims, Inc., et al. by Steve Twist and Douglas E. Beloof; and for the Criminal Justice Legal Foundation by Kent S. Scheidegger."
+  },
+  "file_name": "0584-01",
+  "first_page_order": 634,
+  "last_page_order": 671
+}

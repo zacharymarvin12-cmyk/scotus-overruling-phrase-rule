@@ -1,0 +1,95 @@
+{
+  "id": 6176716,
+  "name": "DOVE v. UNITED STATES",
+  "name_abbreviation": "Dove v. United States",
+  "decision_date": "1976-01-19",
+  "docket_number": "No. 75-543",
+  "first_page": "325",
+  "last_page": "325",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "423 U.S. 325"
+    },
+    {
+      "type": "parallel",
+      "cite": "46 L. Ed. 2d 531"
+    },
+    {
+      "type": "parallel",
+      "cite": "96 S. Ct. 579"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1975-026"
+    },
+    {
+      "type": "vendor",
+      "cite": "1976 U.S. LEXIS 39"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "401 U. S. 481",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11713016
+      ],
+      "year": 1971,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/401/0481-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 55,
+    "char_count": 382,
+    "ocr_confidence": 0.596,
+    "pagerank": {
+      "raw": 1.4257066312861673e-06,
+      "percentile": 0.9909844164659793
+    },
+    "sha256": "e5e99612ed05974a303cb12a2d4927178c0fed12816ebd6aa2578b61443556ad",
+    "simhash": "1:56aab7842a869b77",
+    "word_count": 66
+  },
+  "last_updated": "2024-02-27T21:05:58.237858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Mr. Justice White dissents."
+    ],
+    "parties": [
+      "DOVE v. UNITED STATES"
+    ],
+    "opinions": [
+      {
+        "text": "Per Curiam.\nThe Court is advised that the petitioner died at New Bern, N. C., on November 14, 1975. The petition for certiorari is therefore dismissed. To the extent that Durham v. United States, 401 U. S. 481 (1971), may be inconsistent with this ruling, Durham is overruled.\nIt is so ordered.\nMr. Justice White dissents.",
+        "type": "majority",
+        "author": "Per Curiam."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "DOVE v. UNITED STATES\nNo. 75-543.\nDecided January 19, 1976"
+  },
+  "file_name": "0325-01",
+  "first_page_order": 457,
+  "last_page_order": 457
+}

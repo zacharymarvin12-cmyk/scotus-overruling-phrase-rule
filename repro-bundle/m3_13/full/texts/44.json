@@ -1,0 +1,1655 @@
+{
+  "id": 1564227,
+  "name": "UNITED STATES v. GAUDIN",
+  "name_abbreviation": "United States v. Gaudin",
+  "decision_date": "1995-06-19",
+  "docket_number": "No. 94-514",
+  "first_page": "506",
+  "last_page": "527",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "515 U.S. 506"
+    },
+    {
+      "type": "parallel",
+      "cite": "132 L. Ed. 2d 444"
+    },
+    {
+      "type": "parallel",
+      "cite": "115 S. Ct. 2310"
+    },
+    {
+      "type": "vendor",
+      "cite": "1995 U.S. LEXIS 4068"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1994-081"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "464 U. S. 821",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6264000,
+        6264641,
+        6267460,
+        6265448,
+        6266572,
+        6263727,
+        6265751,
+        6265169,
+        6264881,
+        6264307,
+        6266324,
+        6263447,
+        6266842,
+        6267135
+      ],
+      "year": 1983,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/464/0821-03",
+        "/us/464/0821-05",
+        "/us/464/0821-14",
+        "/us/464/0821-08",
+        "/us/464/0821-11",
+        "/us/464/0821-02",
+        "/us/464/0821-09",
+        "/us/464/0821-07",
+        "/us/464/0821-06",
+        "/us/464/0821-04",
+        "/us/464/0821-10",
+        "/us/464/0821-01",
+        "/us/464/0821-12",
+        "/us/464/0821-13"
+      ]
+    },
+    {
+      "cite": "406 U. S. 404",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6171091
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "parenthetical": "plurality opinion"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/406/0404-01"
+      ]
+    },
+    {
+      "cite": "399 U. S. 78",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6168686
+      ],
+      "weight": 2,
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "100"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/399/0078-01"
+      ]
+    },
+    {
+      "cite": "752 F. 2d 1148",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        296996
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "1151"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/752/1148-01"
+      ]
+    },
+    {
+      "cite": "984 F. 2d 47",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10508392
+      ],
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "51"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/984/0047-01"
+      ]
+    },
+    {
+      "cite": "231 U. S. 9",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3672136
+      ],
+      "year": 1913,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/231/0009-01"
+      ]
+    },
+    {
+      "cite": "706 F. 2d 178",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1117058
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "180"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/706/0178-01"
+      ]
+    },
+    {
+      "cite": "406 U. S. 320",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6170538
+      ],
+      "year": 1972,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/406/0320-01"
+      ]
+    },
+    {
+      "cite": "490 U. S. 477",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        605341
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "480-481"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/490/0477-01"
+      ]
+    },
+    {
+      "cite": "501 U. S. 808",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1108176
+      ],
+      "weight": 2,
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "828"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/501/0808-01"
+      ]
+    },
+    {
+      "cite": "491 U. S. 164",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6211653
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "172"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/491/0164-01"
+      ]
+    },
+    {
+      "cite": "546 F. 2d 940",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1009978,
+        5692373
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "947"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/546/0940-01",
+        "/us-app-dc/178/0174-01"
+      ]
+    },
+    {
+      "cite": "674 F. 2d 109",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1150782
+      ],
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "114"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/674/0109-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7\u00a7241-242",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "328 U. S. 633",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        377378
+      ],
+      "year": 1946,
+      "pin_cites": [
+        {
+          "page": "637-639"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/328/0633-01"
+      ]
+    },
+    {
+      "cite": "289 U. S. 466",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3918018
+      ],
+      "year": 1933,
+      "pin_cites": [
+        {
+          "page": "468, 472"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/289/0466-01"
+      ]
+    },
+    {
+      "cite": "391 U. S. 194",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1767745
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "198-200"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/391/0194-01"
+      ]
+    },
+    {
+      "cite": "254 U. S. 135",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1160472
+      ],
+      "weight": 2,
+      "year": 1920,
+      "pin_cites": [
+        {
+          "page": "138"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/254/0135-01"
+      ]
+    },
+    {
+      "cite": "154 U. S. 447",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3579704
+      ],
+      "year": 1894,
+      "pin_cites": [
+        {
+          "page": "489"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/154/0447-01"
+      ]
+    },
+    {
+      "cite": "367 U. S. 456",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1785547
+      ],
+      "weight": 2,
+      "year": 1961,
+      "pin_cites": [
+        {
+          "page": "469"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/367/0456-01"
+      ]
+    },
+    {
+      "cite": "2 U. S. C. \u00a7 192",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "279 U. S. 263",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3906798
+      ],
+      "weight": 7,
+      "year": 1929,
+      "pin_cites": [
+        {
+          "page": "277",
+          "parenthetical": "argument for appellant"
+        },
+        {
+          "page": "298"
+        },
+        {
+          "page": "299"
+        },
+        {
+          "page": "298"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/279/0263-01"
+      ]
+    },
+    {
+      "cite": "24 N. E. 1070",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.",
+      "year": 1890,
+      "pin_cites": [
+        {
+          "page": "1071",
+          "parenthetical": "approving the treatment of materiality as \"a mixed question of law and fact, and thus one for the jury\""
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "134 Ill. 37",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5438573
+      ],
+      "year": 1890,
+      "pin_cites": [
+        {
+          "page": "42",
+          "parenthetical": "approving the treatment of materiality as \"a mixed question of law and fact, and thus one for the jury\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill/134/0037-01"
+      ]
+    },
+    {
+      "cite": "12 So. 135",
+      "category": "reporters:state_regional",
+      "reporter": "So.",
+      "year": 1893,
+      "pin_cites": [
+        {
+          "page": "138"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 La. Ann. 1",
+      "category": "reporters:state",
+      "reporter": "La. Ann.",
+      "case_ids": [
+        289605
+      ],
+      "year": 1893,
+      "pin_cites": [
+        {
+          "page": "11-12"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/la-ann/45/0001-01"
+      ]
+    },
+    {
+      "cite": "2 Tex. Crim. 479",
+      "category": "reporters:state",
+      "reporter": "Tex. Crim.",
+      "year": 1877,
+      "pin_cites": [
+        {
+          "page": "483-484"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "116 Mass. 17",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        719983
+      ],
+      "year": 1874,
+      "pin_cites": [
+        {
+          "page": "20"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/116/0017-01"
+      ]
+    },
+    {
+      "cite": "15 Ohio C. C. 14",
+      "category": "reporters:state",
+      "reporter": "Ohio C.C.",
+      "case_ids": [
+        1513468
+      ],
+      "year": 1897,
+      "pin_cites": [
+        {
+          "page": "25-26"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ohio-cc/15/0014-01"
+      ]
+    },
+    {
+      "cite": "59 P. 51",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1899,
+      "pin_cites": [
+        {
+          "page": "54-55"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Colo. 496",
+      "category": "reporters:state",
+      "reporter": "Colo.",
+      "case_ids": [
+        2610323
+      ],
+      "year": 1899,
+      "pin_cites": [
+        {
+          "page": "504"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/colo/26/0496-01"
+      ]
+    },
+    {
+      "cite": "32 P. 11",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1893,
+      "pin_cites": [
+        {
+          "page": "12"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "97 Cal. 224",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2319948
+      ],
+      "year": 1893,
+      "pin_cites": [
+        {
+          "page": "228-230"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/97/0224-01"
+      ]
+    },
+    {
+      "cite": "10 Kan. 157",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        598511
+      ],
+      "year": 1872,
+      "pin_cites": [
+        {
+          "page": "160"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/kan/10/0157-01"
+      ]
+    },
+    {
+      "cite": "30 Mo. 364",
+      "category": "reporters:state",
+      "reporter": "Mo.",
+      "case_ids": [
+        8851626
+      ],
+      "year": 1860,
+      "pin_cites": [
+        {
+          "page": "367"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mo/30/0364-01"
+      ]
+    },
+    {
+      "cite": "39 Miss. 541",
+      "category": "reporters:state",
+      "reporter": "Miss.",
+      "case_ids": [
+        299247
+      ],
+      "year": 1860,
+      "pin_cites": [
+        {
+          "page": "547"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/miss/39/0541-01"
+      ]
+    },
+    {
+      "cite": "32 Ark. Rep. 192",
+      "category": "reporters:state",
+      "reporter": "Ark.",
+      "case_ids": [
+        1877120
+      ],
+      "year": 1877,
+      "pin_cites": [
+        {
+          "page": "195"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ark/32/0192-01"
+      ]
+    },
+    {
+      "cite": "49 F. 54",
+      "category": "reporters:federal",
+      "reporter": "F.",
+      "case_ids": [
+        3818413
+      ],
+      "year": 1891,
+      "pin_cites": [
+        {
+          "page": "60"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f/49/0054-01"
+      ]
+    },
+    {
+      "cite": "54 F. 488",
+      "category": "reporters:federal",
+      "reporter": "F.",
+      "case_ids": [
+        6718375
+      ],
+      "year": 1892,
+      "pin_cites": [
+        {
+          "page": "489"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f/54/0488-01"
+      ]
+    },
+    {
+      "cite": "14 F. 447",
+      "category": "reporters:federal",
+      "reporter": "F.",
+      "case_ids": [
+        6729472
+      ],
+      "year": 1882,
+      "pin_cites": [
+        {
+          "page": "452"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f/14/0447-01"
+      ]
+    },
+    {
+      "cite": "25 F. Cas. 680",
+      "category": "reporters:federal",
+      "reporter": "F. Cas.",
+      "case_ids": [
+        6598896
+      ],
+      "pin_cites": [
+        {
+          "page": "681"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-cas/25/0680-01"
+      ]
+    },
+    {
+      "cite": "6 Pa. 170",
+      "category": "reporters:state",
+      "reporter": "Pa.",
+      "case_ids": [
+        954603
+      ],
+      "year": 1847,
+      "pin_cites": [
+        {
+          "page": "177-178"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/pa/6/0170-01"
+      ]
+    },
+    {
+      "cite": "16 Wend. 450",
+      "category": "reporters:state",
+      "reporter": "Wend.",
+      "case_ids": [
+        2149122
+      ],
+      "weight": 3,
+      "year": 1836,
+      "pin_cites": [
+        {
+          "page": "455-456"
+        },
+        {
+          "page": "456"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wend/16/0450-01"
+      ]
+    },
+    {
+      "cite": "493 U. S. 474",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11332526
+      ],
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "481"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/493/0474-01"
+      ]
+    },
+    {
+      "cite": "18 How. 272",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3488987
+      ],
+      "year": 1856,
+      "pin_cites": [
+        {
+          "page": "276-277"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/59/0272-01"
+      ]
+    },
+    {
+      "cite": "397 U. S. 358",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12054393
+      ],
+      "weight": 2,
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "364"
+        },
+        {
+          "page": "361, 363"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/397/0358-01"
+      ]
+    },
+    {
+      "cite": "442 U. S. 140",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1532023
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "156"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/442/0140-01"
+      ]
+    },
+    {
+      "cite": "24 F. Cas. 1042",
+      "category": "reporters:federal",
+      "reporter": "F. Cas.",
+      "case_ids": [
+        6644481,
+        6644877
+      ],
+      "pin_cites": [
+        {
+          "page": "1043"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-cas/24/1042-01",
+        "/f-cas/24/1042-02"
+      ]
+    },
+    {
+      "cite": "61 U. Chi. L. Rev. 867",
+      "category": "journals:journal",
+      "reporter": "U. Chi. L. Rev.",
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "912-913"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "32 Yale L. J. 575",
+      "category": "journals:journal",
+      "reporter": "Yale L.J.",
+      "year": 1922,
+      "pin_cites": [
+        {
+          "page": "591"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Pet. 170",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        1432390
+      ],
+      "year": 1828,
+      "pin_cites": [
+        {
+          "page": "188-189, 191",
+          "parenthetical": "materiality of false statements in insurance applications"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/26/0170-01"
+      ]
+    },
+    {
+      "cite": "426 U. S. 438",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6178202
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "450",
+          "parenthetical": "securities fraud"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/426/0438-01"
+      ]
+    },
+    {
+      "cite": "156 U. S. 51",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1488088
+      ],
+      "weight": 5,
+      "year": 1895,
+      "pin_cites": [
+        {
+          "page": "105-106"
+        },
+        {
+          "page": "90",
+          "parenthetical": "emphasis in original"
+        },
+        {
+          "page": "67",
+          "parenthetical": "quoting 2 Burr's Trial 548, 550 (D. Robertson ed. 1875)"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/156/0051-01"
+      ]
+    },
+    {
+      "cite": "432 U. S. 197",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6178111
+      ],
+      "weight": 3,
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "210"
+        },
+        {
+          "page": "206"
+        },
+        {
+          "page": "204"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/432/0197-01"
+      ]
+    },
+    {
+      "cite": "511 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1147397
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "5"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/511/0001-01"
+      ]
+    },
+    {
+      "cite": "502 U. S. 62",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6218248
+      ],
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "69"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/502/0062-01"
+      ]
+    },
+    {
+      "cite": "391 U. S. 145",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1767723
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "151-154",
+          "parenthetical": "tracing the history of trial by jury"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/391/0145-01"
+      ]
+    },
+    {
+      "cite": "508 U. S. 275",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12227
+      ],
+      "weight": 3,
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "277-278"
+        },
+        {
+          "page": "277",
+          "parenthetical": "\"The right [to jury trial] includes, of course, as its most important element, the right to have the jury, rather than the judge, reach the requisite finding of 'guilty'\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/508/0275-01"
+      ]
+    },
+    {
+      "cite": "485 U. S. 759",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        13367
+      ],
+      "weight": 5,
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "770",
+          "parenthetical": "internal quotation marks omitted"
+        },
+        {
+          "page": "772"
+        },
+        {
+          "page": "772"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/485/0759-01"
+      ]
+    },
+    {
+      "cite": "513 U. S. 1071",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1332546,
+        1332263,
+        1335531,
+        1334349,
+        1335190,
+        1333654,
+        1330778,
+        1333918,
+        1333983
+      ],
+      "year": 1995,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/513/1071-08",
+        "/us/513/1071-09",
+        "/us/513/1071-04",
+        "/us/513/1071-03",
+        "/us/513/1071-02",
+        "/us/513/1071-06",
+        "/us/513/1071-01",
+        "/us/513/1071-05",
+        "/us/513/1071-07"
+      ]
+    },
+    {
+      "cite": "28 F. 3d 943",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        10526652
+      ],
+      "year": 1994,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/28/0943-01"
+      ]
+    },
+    {
+      "cite": "997 F. 2d 1267",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1878745
+      ],
+      "year": 1993,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/997/1267-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1001",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "507 U. S. 725",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6237509
+      ],
+      "weight": 7,
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "732"
+        },
+        {
+          "page": "734"
+        },
+        {
+          "page": "732"
+        },
+        {
+          "page": "734"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/507/0725-01"
+      ]
+    },
+    {
+      "cite": "481 U. S. 497",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6217454
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "502-504",
+          "parenthetical": "jury instruction misstating an element of an offense subject to harmless-error analysis"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/481/0497-01"
+      ]
+    },
+    {
+      "cite": "491 U. S. 263",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6212721
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "266",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/491/0263-01"
+      ]
+    },
+    {
+      "cite": "500 U. S. 391",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6224653
+      ],
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "402",
+          "parenthetical": "taint of an unconstitutional burden-shifting jury instruction subject to harmless-error analysis"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/500/0391-01"
+      ]
+    },
+    {
+      "cite": "499 U. S. 279",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11318776
+      ],
+      "weight": 2,
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "306"
+        },
+        {
+          "page": "309-310",
+          "parenthetical": "listing examples of structural errors"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/499/0279-01"
+      ]
+    },
+    {
+      "cite": "478 U. S. 570",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6210041
+      ],
+      "weight": 2,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "579"
+        },
+        {
+          "page": "581-582",
+          "parenthetical": "jury instruction containing an erroneous rebuttable presumption subject to harmless-error analysis"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/478/0570-01"
+      ]
+    },
+    {
+      "cite": "476 U. S. 683",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12764
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "688-689"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/476/0683-01"
+      ]
+    },
+    {
+      "cite": "471 U. S. 419",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6204090
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "424"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/471/0419-01"
+      ]
+    },
+    {
+      "cite": "511 U. S. 600",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1147026
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "604",
+          "parenthetical": "quoting Liparota v. United States, 471 U. S. 419, 424 (1985)"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/511/0600-01"
+      ]
+    },
+    {
+      "cite": "477 U. S. 79",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6203837
+      ],
+      "weight": 3,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "85"
+        },
+        {
+          "page": "85"
+        },
+        {
+          "page": "85-86"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/477/0079-01"
+      ]
+    },
+    {
+      "cite": "435 U. S. 371",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        2396
+      ],
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "380",
+          "parenthetical": "declining to limit the Hobbs Act's scope to an undefined category of conduct termed \"racketeering\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/435/0371-01"
+      ]
+    },
+    {
+      "cite": "510 U. S. 249",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        233940
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "262",
+          "parenthetical": "holding that \"RICO contains no economic motive requirement\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/510/0249-01"
+      ]
+    },
+    {
+      "cite": "731 F. 2d 1005",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1943922
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "1009",
+          "parenthetical": "\"It is settled in this Circuit that materiality is not an element of the offense of making a false statement in violation of \u00a7 1001\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/731/1005-01"
+      ]
+    },
+    {
+      "cite": "812 F. 2d 26",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1694980
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "30",
+          "parenthetical": "\" 'While materiality is not an explicit requirement of the second, false statements, clause of \u00a7 1001, courts have inferred a judge-made limitation of materiality in order to exclude trifles from its coverage' \""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/812/0026-01"
+      ]
+    },
+    {
+      "cite": "506 U. S. 390",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11925317
+      ],
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "398"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/506/0390-01"
+      ]
+    },
+    {
+      "cite": "279 U. S. 263",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3906798
+      ],
+      "year": 1929,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/279/0263-01"
+      ]
+    },
+    {
+      "cite": "397 U. S. 358",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12054393
+      ],
+      "year": 1970,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/397/0358-01"
+      ]
+    },
+    {
+      "cite": "432 U. S. 197",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6178111
+      ],
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "210"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/432/0197-01"
+      ]
+    },
+    {
+      "cite": "502 U. S. 62",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6218248
+      ],
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "69",
+          "parenthetical": "\"[T]he prosecution must prove all the elements of a criminal offense beyond a reasonable doubt\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/502/0062-01"
+      ]
+    },
+    {
+      "cite": "508 U. S. 275",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12227
+      ],
+      "weight": 3,
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "277-278",
+          "parenthetical": "citations omitted"
+        },
+        {
+          "page": "278"
+        },
+        {
+          "page": "280-282",
+          "parenthetical": "erroneous burden of proof instruction not subject to harmless-error analysis"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/508/0275-01"
+      ]
+    },
+    {
+      "cite": "28 F. 3d 943",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        10526652
+      ],
+      "weight": 4,
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "951-952"
+        },
+        {
+          "page": "951"
+        },
+        {
+          "page": "955",
+          "parenthetical": "Kozinski, J., dissenting"
+        },
+        {
+          "page": "952"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f3d/28/0943-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1001",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "8, n. 5"
+        }
+      ],
+      "opinion_index": 1
+    }
+  ],
+  "analysis": {
+    "cardinality": 1746,
+    "char_count": 42016,
+    "ocr_confidence": 0.746,
+    "pagerank": {
+      "raw": 1.1166808182243064e-05,
+      "percentile": 0.9996482420403661
+    },
+    "sha256": "4f062b3f972e72610b304afcdc291af9a4398899d62ccd74719f0fa8605cf3b0",
+    "simhash": "1:85ef8c366f37d646",
+    "word_count": 7085
+  },
+  "last_updated": "2024-02-27T21:54:14.456071+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Scaxja, J., delivered the opinion for a unanimous Court. Rehnquist, C. J., filed a concurring opinion, in which O\u2019Connor and Breyer, JJ., joined, post, p. 523.",
+      "with whom Justice O\u2019Con-nor and Justice Breyer join,"
+    ],
+    "parties": [
+      "UNITED STATES v. GAUDIN"
+    ],
+    "opinions": [
+      {
+        "text": "Justice Scalia\ndelivered the opinion of the Court.\nIn the trial at issue here, respondent was convicted of making material false statements in a matter within the jurisdiction of a federal agency, in violation of 18 U. S. C. \u00a7 1001. The question presented is whether it was constitutional for the trial judge to refuse to submit the question of \u201cmateriality\u201d to the jury.\nI\nIn the 1980\u2019s, respondent engaged in a number of real estate transactions financed by loans insured by the Federal Housing Administration (FHA), an agency within the Department of Housing and Urban Development (HUD).. Respondent would purchase rental housing, renovate it, obtain an inflated appraisal, and sell it to a \u201cstraw buyer\u201d (a friend or relative), for whom respondent would arrange an FHA-insured mortgage loan. Then, as prearranged, respondent would repurchase the property (at a small profit to the straw buyer) and assume the mortgage loan. Twenty-nine of these ventures went into default.\nRespondent was charged by federal indictment with, among other things, multiple counts of making false statements on federal loan documents in violation of 18 U. S. C. \u00a71001. Two of these counts charged that respondent had made false statements on HUD/FHA form 92800-5 by knowingly inflating the appraised value of the mortgaged property. The other false-statement counts charged that respondent had made misrepresentations on HUD/FHA form HUD-1, the settlement form used in closing the sales of the properties. Line 303 of this form requires disclosure of the closing costs to be paid or received by the borrower/buyer and the seller. The forms executed by respondent showed that the buyer was to pay some of the closing costs, whereas in fact he, the seller, had arranged to pay all of them. To prove the materiality of these false statements, the Government offered the testimony of several persons charged with administering FHA/HUD programs, who explained why the requested information was important.\nAt the close of the evidence, the United States District Court for the District of Montana instructed the jury that, to convict respondent, the Government was required to prove, inter alia, that the alleged false statements were material to the activities and decisions of HUD. But, the court further instructed, \u201c[t]he issue of materiality ... is not submitted to you for your decision but rather is a matter for the decision of the court. You are instructed that the statements charged in the indictment are material statements.\u201d App. 24, 29. The jury convicted respondent of the \u00a71001 charges.\nA panel of the Court of Appeals for the Ninth Circuit reversed these convictions because Circuit precedent dictated that materiality in a \u00a71001 prosecution be decided by the jury. 997 F. 2d 1267 (1993). On rehearing en banc, the Court of Appeals stood by this precedent. It held that taking the question of materiality from the jury denied respondent a right guaranteed by the Fifth and Sixth Amendments to the United States Constitution. 28 F. 3d 943 (1994). We granted certiorari. 513 U. S. 1071 (1995).\nII\nSection 1001 of Title 18 provides:\n\u201cWhoever, in any matter within the jurisdiction of any department or agency of the United States knowingly and willfully falsifies, conceals or covers up by any trick, scheme, or device a material fact, or makes any false, fictitious or fraudulent statements or representations, or makes or uses any false writing or document knowing the same to contain any false, fictitious or fraudulent statement or entry, shall be fined not more than $10,000 or imprisoned not more than five years, or both.\u201d\nIt is uncontested that conviction under this provision requires that the statements be \u201cmaterial\u201d to the Government inquiry, and that \u201cmateriality\u201d is an element of the offense that the Government must prove. The parties also agree on the definition of \u201cmateriality\u201d: The statement must have \u201ca natural tendency to influence, or [be] capable of influencing, the decision of the decisionmaking body to which it was addressed.\u201d Kungys v. United States, 485 U. S. 759, 770 (1988) (internal quotation marks omitted). The question for our resolution is whether respondent was entitled to have this element of the crime determined by the jury.\nThe Fifth Amendment to the United States Constitution guarantees that no one will be deprived of liberty without \u201cdue process of law\u201d; and the Sixth, that \u201c[i]n all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial, by an impartial jury.\u201d We have held that these provisions require criminal convictions to rest upon a jury determination that the defendant is guilty of every element of the crime with which he is charged, beyond a reasonable doubt. Sullivan v. Louisiana, 508 U. S. 275, 277-278 (1993). The right to have a jury make the ultimate determination of guilt has an impressive pedigree. Blackstone described \u201ctrial by jury\u201d as requiring that \u201cthe truth of every accusation, whether preferred in the shape of indictment, information, or appeal, should afterwards be confirmed by the unanimous suffrage of twelve of [the defendant\u2019s] equals and neighbors ....\u201d 4 W. Blackstone, Commentaries on the Laws of England 343 (1769) (emphasis added). Justice Story wrote that the \u201ctrial by jury\u201d guaranteed by the Constitution was \u201cgenerally understood to mean ... a trial by a jury of twelve men, impartially selected, who must unanimously concur in the guilt of the accused before a legal conviction can be had\u201d 2 J. Story, Commentaries on the Constitution of the United States 541, n. 2 (4th ed. 1873) (emphasis added and deleted). This right was designed \u201cto guard against a spirit of oppression and tyranny on the part of rulers,\u201d and \u201cwas from very early times insisted on by our ancestors in the parent country, as the great bulwark of their civil and political- liberties.\u201d Id., at 540-541. See also Duncan v. Louisiana, 391 U. S. 145, 151-154 (1968) (tracing the history of trial by jury).\nIll\nThus far, the resolution of the question before us seems simple. The Constitution gives a criminal defendant the right to demand that a jury find him guilty of all the elements of the crime with which he is charged; one of the elements in the present case is materiality; respondent therefore had a right to have the jury decide materiality. To escape the force of this logic, the Government offers essentially three arguments. Having conceded the minor premise \u2014 that materiality is an element of the offense \u2014 the Government argues first, that the major premise is flawed; second, that (essentially) a page of history is worth a volume of logic, and uniform practice simply excludes the element of materiality from the syllogism; and third, that stare decisis requires the judgment here to be reversed.\nA\nAs to the first, the Government\u2019s position is that \u201cmateriality,\u201d whether as a matter of logic or history, is a \u201clegal\u201d question, and that although we have sometimes spoken of \u201crequiring the jury to decide \u2018all the elements of a criminal offense,\u2019 e. g., Estelle v. McGuire, [502 U. S. 62, 69] (1991); see Victor v. Nebraska, [511 U. S. 1, 5] (1994); Patterson v. New York, 432 U. S. 197, 210 (1977), the principle actually applies to only the factual components of the essential elements.\u201d Brief for United States 33 (emphasis added). The Government claims that this understanding of the jury\u2019s role dates back to Sparf v. United States, 156 U. S. 51 (1895), and is reaffirmed by recent decisions of this Court.\nBy limiting the jury\u2019s constitutionally prescribed role to \u201cthe factual components of the essential elements\u201d the Government surely does not mean to concede that the jury must pass upon all elements that contain some factual component, for that test is amply met here. Deciding whether a statement is \u201cmaterial\u201d requires the determination of at least two subsidiary questions of purely historical fact: (a) \u201cwhat statement was made?\u201d and (b) \u201cwhat decision was the agency trying to make?\u201d The ultimate question: (c) \u201cwhether the statement was material to the decision,\u201d requires applying the legal standard of materiality (quoted above) to these historical facts. What the Government apparently argues is that the Constitution requires only that (a) and (b) be determined by the jury, and that (c) may be determined by the judge. We see two difficulties with this. First, the application-of-legal-standard-to-fact sort of question posed by (c), commonly called a \u201cmixed question of law and fact,\u201d has typically been resolved by juries. See J. Thayer, Preliminary Treatise on Evidence at Common Law 194, 249-250 (1898). Indeed, our cases have recognized in other contexts that the materiality inquiry, involving as it does \u201cdelicate assessments of the inferences a \u2018reasonable [decisionmaker]\u2019 would draw from a given set of facts and the significance of those inferences to him,... [is] peculiarly on[e] for the trier of fact.\u201d TSC Industries, Inc. v. Northway, Inc., 426 U. S. 438, 450 (1976) (securities fraud); McLanahan v. Universal Ins. Co., 1 Pet. 170, 188-189, 191 (1828) (materiality of false statements in insurance applications).\nThe second difficulty with the Government\u2019s position is that it has absolutely no historical support. If it were true, the lawbooks would be full of cases, regarding materiality and innumerable other \u201cmixed-law-and-fact\u201d issues, in which the criminal jury was required to come forth with \u201cfindings of fact\u201d pertaining to each of the essential elements, leaving it to the judge to apply the law to those facts and render the ultimate verdict of \u201cguilty\u201d or \u201cnot guilty.\u201d We know of no such case. Juries at the time of the framing could not be forced to produce mere \u201cfactual findings,\u201d but were entitled to deliver a general verdict pronouncing the defendant\u2019s guilt or innocence. Morgan, A Brief History of Special Verdicts and Special Interrogatories, 32 Yale L. J. 575, 591 (1922). See also G. Clementson, Special Verdicts and Special Findings by Juries 49 (1905); Alschuler & Deiss, A Brief History of the Criminal Jury in the United States, 61 U. Chi. L. Rev. 867, 912-913 (1994). Justice Chase\u2019s defense to one of the charges in his 1805 impeachment trial was that \u201che well knows, that it is the right of juries in criminal cases, to give a general verdict of acquittal, which cannot be set aside on account of its being contrary to law, and that hence results the power of juries, to decide on the law as well as on the facts, in all criminal cases. This power he holds to be a sacred part of our legal privileges . . . .\u201d IS. Smith & T. Lloyd, Trial of Samuel Chase 34 (1805).\nSparf, supra, the case on which the Government relies, had nothing to do with the issue before us here. The question there was whether the jury could be deprived of the power to determine, not only historical facts, not only mixed questions of fact and law, but pure questions of law in a criminal case. As the foregoing quotation from Justice Chase suggests, many thought the jury had such power. See generally Alschuler & Deiss, supra, at 902-916. We decided that it did not. In criminal cases, as in civil, we held, the judge must be permitted to instruct the jury on the law and to insist that the jury follow his instructions. 156 U. S., at 105-106. But our decision in no way undermined the historical and constitutionally guaranteed right of criminal defendants to demand that the jury decide guilt or innocence on every issue, which includes application of the law to the facts. To the contrary, Justice Harlan, writing for the Court, explained the many judicial assertions of the jury\u2019s right to determine both law and fact as expressions of \u201cthe principle, that when the question is compounded of law and fact, a general verdict, ex necessitate, disposes of the case in hand, both as to law and fact.\u201d Id., at 90 (emphasis in original). He gave as an example the 1807 treason trial of Aaron Burr in which Chief Justice Marshall charged the jury that \u201c \u2018levying war is an act compounded of law and fact; of which the jury, aided by the court must judge. . . . [And] hav[ing] now heard the opinion of the court on the law of the case[,3 [t]hey will apply that law to the facts, and will find a verdict of guilty or not guilty as their own consciences may direct.\u2019 \u201d Id., at 67 (quoting 2 Burr\u2019s Trial 548, 550 (D. Robertson ed. 1875)) (emphasis in original). Other expressions of the same principle abound. See United States v. Battiste, 24 F. Cas. 1042, 1043 (No. 14,545) (CC Mass. 1835) (Story, J., sitting as Circuit Justice) (the jury\u2019s general verdict is \u201cnecessarily compounded of [both] law and fact\u201d). As Thayer wrote at the end of the 19th century: \u201cFrom the beginning ... it was perceived that any general verdict, such as . . . not guilty, involved a conclusion of law, and that the jury did, in a sense, in such cases answer a question of law.\u201d Thayer, supra, at 253.\nThe more modern authorities the Government cites also do not support its concept of the criminal jury as mere fact-finder. Although each contains language discussing the jury\u2019s role as factfinder, see Sullivan v. Louisiana, 508 U. S. 275 (1993); Court of Ulster Cty. v. Allen, 442 U. S. 140, 156 (1979); Patterson v. New York, 432 U. S. 197, 206 (1977); In re Winship, 397 U. S. 358, 364 (1970), each also confirms that the jury\u2019s constitutional responsibility is not merely to determine the facts, but to apply the law to those facts and draw the ultimate conclusion of guilt or innocence. The point is put with unmistakable clarity in Allen, which involved the constitutionality of statutory inferences and presumptions. Such devices, Allen said, can help\n\u201cthe trier of fact to determine the existence of an element of the crime \u2014 that is, an \u2018ultimate\u2019 or \u2018elemental\u2019 fact \u2014 from the existence of one or more \u2018evidentiary\u2019 or \u2018basic\u2019 facts .... Nonetheless, in criminal cases, the ultimate test of any device\u2019s constitutional validity in a given case remains constant: the device must not undermine the factfinder\u2019s responsibility at trial, based on evidence adduced by the State, to find the ultimate facts beyond a reasonable doubt.\u201d Allen, supra, at 156.\nSee also Sullivan, supra, at 277 (\u201cThe right [to jury trial] includes, of course, as its most important element, the right to have the jury, rather than the judge, reach the requisite finding of \u2018guilty\u2019\u201d); Patterson, supra, at 204; Winship, supra, at 361, 363.\nB\nThe Government next argues that, even if the jury is generally entitled to pass on all elements of a crime, there is a historical exception for materiality determinations in perjury prosecutions. We do not doubt that historical practice is relevant to what the Constitution means by such concepts as trial by jury, see Murray\u2019s Lessee v. Hoboken Land & Improvement Co., 18 How. 272, 276-277 (1856); Holland v. Illinois, 493 U. S. 474, 481 (1990), and it is precisely historical practice that we have relied on in concluding that the jury must find all the elements. The existence of a unique historical exception to this principle \u2014 and an exception that reduces the power of the jury precisely when it is most important, i. e., in a prosecution not for harming another individual, but for offending against the Government itself\u2014 would be so extraordinary that the evidence for it would have to be convincing indeed. It is not so.\nThe practice of having courts determine the materiality of false statements in perjury prosecutions is neither as old, nor as uniform, as the Government suggests. In England, no pre-Revolution cases appear to have addressed the question, and the judges reached differing results when the issue finally arose in the mid-19th century. Compare Queen v. Lavey, 3 Car. & K. 26, 30, 175 Eng. Rep. 448, 450 (Q. B. 1850) (materiality is a jury question), Queen v. Goddard, 2 F. & F. 361, 175 Eng. Rep. 1096 (1861) (same), with Queen v. Courtney, 5 Ir. C. L. 434, 439 (Ct. Crim. App. 1856) (dictum) (materiality is a question for the judge); Queen v. Gibbon, Le. & Ca. 109, 113-114, 169 Eng. Rep. 1324, 1326 (1861) (same). It was not until 1911,120 years after the adoption of our Bill of Rights, that the rule the Government argues for was finally adopted in England \u2014 not by judicial decision but by Act of Parliament. See Perjury Act of 1911, \u00a7 1(6), 1 & 2 Geo. V, ch. 6.\nMuch more importantly, there was also no clear practice of having the judge determine the materiality question in this country at or near the time the Bill of Rights was adopted. The Government cites Power v. Price, 16 Wend. 450 (N. Y. 1836), as \u201c[t]he earliest reported case on the question\u201d whether \u201cmateriality in perjury prosecutions is a question for the court rather than the jury,\u201d claiming that there \u201cNew York\u2019s highest court held that a trial judge had correctly reserved the question of materiality to itself.\u201d Brief for United States 18. Power held nothing even close to this. Power was not a perjury case; indeed, it was not even a criminal prosecution. It was a civil action in which Price sued Power for the slander of imputing to him the crime of perjury. The Court of Appeals held that Price did not need to prove the materiality of the alleged false statement in order to make out a prima facie case; but that Power could raise immateriality as an affirmative defense negating intent to impute perjury. 16 Wend., at 455-456. It then said that the trial court \u201cwas clearly right in instructing the jury that the testimony given on the former trial was proved to be material,\u201d since \u201cit merely decided a question of law, arising upon the proof of facts as to which there was no dispute or contrariety of testimony.\u201d Id., at 456. But the courts\u2019 power to resolve mixed-law-and-fact questions in civil cases is not at issue here; civil and criminal juries\u2019 required roles are obviously not identical, or else there could be no directed verdicts for civil plaintiffs. The other early case relied upon by the Government, Steinman v. McWilliams, 6 Pa. 170, 177-178 (1847), another slander case, is inapt for the same reason. The earliest American case involving the point that we have been able to find places the Government itself in opposition to its position here. In United States v. Cowing, 25 F. Cas. 680, 681 (No. 14,880) (CC DC 1835), the United States argued that materiality in a perjury prosecution was a matter for the jury\u2019s consideration, citing an unpublished decision of the General Court of Virginia. The federal court, however, did not address the issue.\nState and federal cases appear not to have addressed the question until the latter part of the 19th century, at which time they do not display anything like the \u201cvirtual unanimity\u201d claimed by the Government. Brief for United States 18. Some of the opinions cited by the Government, asserting that materiality was a question of \u201claw\u201d for the judge, appear to have involved either demurrers to the indictment or appeals from convictions in which the case for materiality was so weak that no reasonable juror could credit it \u2014 so that even on our view of the matter the case should not have gone to the jury. (The prosecution\u2019s failure to provide minimal evidence of materiality, like its failure to provide minimal evidence of any other element, of course raises a question of \u201claw\u201d that warrants dismissal.) See, e. g., United States v. Shinn, 14 F. 447, 452 (CC Ore. 1882); United States v. Singleton, 54 F. 488, 489 (SD Ala. 1892); United States v. Bedgood, 49 F. 54, 60 (SD Ala. 1891); Nelson v. State, 32 Ark. Rep. 192, 195 (1877). And some of the other cited cases involve the convicted defendant\u2019s claim that materiality should not have been decided by the jury, so that even if the issue was not one of the prosecution\u2019s failure to make a threshold case, it did not arise in a context in which the defendant\u2019s right to jury trial was at issue. See, e. g., Cothran v. State, 39 Miss. 541, 547 (1860); State v. Williams, 30 Mo. 364, 367 (1860); State v. Lewis, 10 Kan. 157, 160 (1872); People v. Lem You, 97 Cal. 224, 228-230, 32 P. 11, 12 (1893); Thompson v. People, 26 Colo. 496, 504, 59 P. 51, 54-55 (1899); Barnes v. State, 15 Ohio C. C. 14, 25-26 (1897).\nEven assuming, however, that all the Government\u2019s last-half-of-the-19th-century cases fully stand for the proposition that the defendant has no right to jury determination of materiality, there are cases that support the other view. See Commonwealth v. Grant, 116 Mass. 17, 20 (1874); Lawrence v. State, 2 Tex. Crim. 479, 483-484 (1877); State v. Spencer, 45 La. Ann. 1, 11-12, 12 So. 135, 138 (1893); Young v. People, 134 Ill. 37, 42, 24 N. E. 1070, 1071 (1890) (approving the treatment of materiality as \u201ca mixed question of law and fact, and thus one for the jury\u201d). At most there had developed a division of authority on the point, as the treatise writers of the period amply demonstrate. Bishop in 1872 took the position that \u201c[p]ractically,... the whole subject is to be passed upon by the jury, under instructions from the judge, as involving, like most other cases, mixed questions of law and of fact.\u201d 2 J. Bishop, Commentaries on Law of Criminal Procedure \u00a7 935, p. 508 (2d ed.). May\u2019s 1881 treatise reported that \u201c[w]hether materiality is a question of law for the court or of fact for a jury, is a point upon which the authorities are about equally divided.\u201d J. May, Law of Crimes \u00a7 188, p. 205. Greenleaf, writing in 1883, sided with Bishop (\u201cIt seems that the materiality of the matter assigned is a question for the jury\u201d), 3 S. Greenleaf, Law of Evidence \u00a7 195, p. 189, n. (b) (14th ed.) \u2014 but two editions later, in 1899, said that the question was one for the judge, 3 S. Greenleaf, Law of Evidence \u00a7 195, p. 196, n. 2 (16th ed.).\nIn sum, we find nothing like a consistent historical tradition supporting the proposition that the element of materiality in perjury prosecutions is to be decided by the judge. Since that proposition is contrary to the uniform general understanding (and we think the only understanding consistent with principle) that the Fifth and Sixth Amendments require conviction by a jury of all elements of the crime, we must reject those cases that have embraced it. Though uniform postratification practice can shed light upon the meaning of an ambiguous constitutional provision, the practice here is not uniform, and the core meaning of the constitutional guarantees is unambiguous.\nC\nThe Government\u2019s final argument is that the principle of stare decisis requires that we deny respondent\u2019s constitutional claim, citing our decision in Sinclair v. United States, 279 U. S. 263 (1929). That case is not controlling in the strictest sense, since it involved the assertion of a Sixth Amendment right to have the jury determine, not \u201cmateriality\u201d under \u00a7 1001, but rather \u201cpertinency\u201d under that provision of Title 2 making it criminal contempt of Congress to refuse to answer a \u201cquestion pertinent to [a] question under [congressional] inquiry,\u201d Rev. Stat. \u00a7 102, 2 U. S. C. \u00a7 192. The two questions are similar, however, and the essential argument made by respondent here was made by appellant in that case, who sought reversal of his conviction because of the trial court\u2019s failure to submit the question of pertinency to the jury: \u201c[I]t has been said over and over again, that every essential ingredient of the crime must be proven to the satisfaction of the jury beyond a reasonable doubt.\u201d Brief for Appellant in Sinclair v. United States, O. T. 1928, No. 555, p. 109; 279 U. S., at 277 (argument for appellant). Though we did not address the constitutional argument explicitly, we held that the question of pertinency was \u201crightly decided by the court as one of law.\u201d Id., at 298. And tying the case even closer to the present one was our dictum that pertinency \u201cis not essentially different from . . . materiality of false testimony,\u201d which \u201cwhen an element in the crime of perjury, is one for the court.\u201d Ibid. Thus, while Sinclair is not strictly controlling, it is fair to say that we cannot hold for respondent today while still adhering to the reasoning and the holding of that case.\nBut the reasoning of Sinclair has already been repudiated in a number of respects. The opinion rested upon the assumption that \u201cpertinency\u201d is a pure question of law \u2014 that is, it does \u201cnot depend upon the probative value of evidence.\u201d Ibid. We contradicted that assumption in Deutch v. United States, 367 U. S. 456 (1961), reversing a conviction under \u00a7 192 because \u201cthe Government at the trial failed to carry its burden of proving the pertinence of the questions.\u201d Id., at 469. Though it had introduced documentary and testimonial evidence \u201cto show the subject of the subcommittee\u2019s inquiry,\u201d it had failed to provide evidence to support the conclusion that the petitioner\u2019s false statement was pertinent to that subject.\nOur holding in Sinclair rested also upon the assertion that \u201c[i]t would be incongruous and contrary to well-established principles to leave the determination of [the] matter [of perti-nency] to a jury,\u201d 279 U. S., at 299, citing ICC v. Brimson, 154 U. S. 447, 489 (1894), and Horning v. District of Columbia, 254 U. S. 135 (1920). Both the cases cited to support that assertion have since been repudiated. Brimson\u2019s holding that no right to jury trial attaches to criminal contempt proceedings was overruled in Bloom v. Illinois, 391 U. S. 194, 198-200 (1968). Horning\u2019s holding that it was harmless error, if error at all, for a trial judge effectively to order the jury to convict, see 254 U. S., at 138, has been proved an unfortunate anomaly in light of subsequent cases. See Quercia v. United States, 289 U. S. 466, 468, 472 (1933); Bihn v. United States, 328 U. S. 633, 637-639 (1946).\nOther reasoning in Sinclair, not yet repudiated, we repudiate now. It said that the question of pertinency \u201cmay be likened to those concerning relevancy at the trial of issues in court,\u201d which \u201cis uniformly held [to be] a question of law\u201d for the court. 279 U. S., at 298. But how relevancy is treated for purposes of determining the admissibility of evidence says nothing about how relevancy should be treated when (like \u201cpertinence\u201d or \u201cmateriality\u201d) it is made an element of a criminal offense. It is commonplace for the same mixed question of law and fact to be assigned to the court for one purpose, and to the jury for another. The question of probable cause to conduct a search, for example, is resolved by the judge when it arises in the context of a motion to suppress evidence obtained in the search; but by the jury when it is one of the elements of the crime of depriving a person of constitutional rights under color of law, see 18 U. S. C. \u00a7\u00a7241-242. Cf. United States v. McQueeney, 674 F. 2d 109, 114 (CA1 1982); United States v. Barker, 546 F. 2d 940, 947 (CADC 1976).\nThat leaves as the sole prop for Sinclair its reliance upon the unexamined proposition, never before endorsed by this Court, that materiality in perjury cases (which is analogous to pertinence in contempt cases) is a question of law for the judge. But just as there is nothing to support Sinclair except that proposition, there is, as we have seen, nothing to support that proposition except Sinclair. While this perfect circularity has a certain esthetic appeal, it has no logic. We do not minimize the role that stare decisis plays in our jurisprudence. See Patterson v. McLean Credit Union, 491 U. S. 164, 172 (1989). That role is somewhat reduced, however, in the case of a procedural rule such as this, which does not serve as a guide to lawful behavior. See Payne v. Tennessee, 501 U. S. 808, 828 (1991). It is reduced all the more when the rule is not only procedural but rests upon an interpretation of the Constitution. See ibid. And we think stare decisis cannot possibly be controlling when, in addition to those factors, the decision in question has been proved manifestly erroneous, and its underpinnings eroded, by subsequent decisions of this Court. Rodriguez de Quijas v. Shearson/American Express, Inc., 490 U. S. 477, 480-481 (1989); Andrews v. Louisville & Nashville R. Co., 406 U. S. 320 (1972).\nThe Government also claims stare decisis benefit from our decision in Kungys v. United States, 485 U. S. 759 (1988), which held that, in appellate review of a District Court (non-jury) denaturalization proceeding, the appellate court\u2019s newly asserted standard of materiality could be applied to the facts by the appellate court itself, rather than requiring remand to the District Court for that application. Id., at 772. But as we have observed, the characterization of a mixed question of law and fact for one purpose does not govern its characterization for all purposes. It is hard to imagine questions more diverse than, on the one hand, whether an appellate court must remand to a district court for a determination of materiality in a denaturalization proceeding (Kungys) and, on the other hand, whether the Constitution requires the finding of the element of materiality in a criminal prosecution to be made by the jury (the present case). It can be argued that Kungys itself did not heed this advice, since it relied upon both our prior decision in Sinclair, see 485 U. S., at 772, and a decision of the United States Court of Appeals for the Sixth Circuit holding that materiality in a \u00a7 1001 prosecution is a question of \u201c \u2018law\u2019 \u201d for the court, ibid. (quoting United States v. Abadi, 706 F. 2d 178, 180, cert. denied, 464 U. S. 821 (1983)). But the result in Kungys could be thought to follow a fortiori from the quite different cases of Sinclair and Abadi, whereas nonentitlement under the Sixth Amendment to a jury determination cannot possibly be thought to follow a fortiori from Kungys. In any event, Kungys assuredly did not involve an adjudication to which the Sixth Amendment right to jury trial attaches, see Luria v. United States, 231 U. S. 9 (1913), and hence had no reason to explore the constitutional ramifications of Sinclair and Abadi, as we do today. Whatever support it gave to the validity of those decisions was obiter dicta, and may properly be disregarded.\n* * *\nThe Constitution gives a criminal defendant the right to have a jury determine, beyond a reasonable doubt, his guilt of every element of the crime with which he is charged. The trial judge\u2019s refusal to allow the jury to pass on the \u201cmateriality\u201d of Gaudin\u2019s false statements infringed that right. The judgment of the Court of Appeals is affirmed.\nIt is so ordered.\nThe \u201cbeyond a reasonable doubt\u201d point is not directly at issue in the present case, since it is unclear what standard of proof the District Court applied in making its determination of materiality, and since the Ninth Circuit\u2019s reversal of the District Court\u2019s judgment did not rest upon the standard used but upon the failure to submit the question to the jury. It is worth noting, however, that some courts which regard materiality as a \u201clegal\u201d question for the judge do not require the higher burden of proof. See, e. g., United States v. Gribben, 984 F. 2d 47, 51 (CA2 1993); United States v. Chandler, 752 F. 2d 1148, 1151 (CA6 1985).\nWe held in Williams v. Florida, 399 U. S. 78 (1970), that the 12-person requirement to which Story referred is not an indispensable component of the right to trial by jury. But in so doing we emphasized that the jury\u2019s determination of ultimate guilt is indispensable. The \u201cessential feature of a jury,\u201d we said, is \u201cthe interposition between the accused and his accuser of the commonsense judgment of a group of laymen . . . [in] that group\u2019s determination of guilt or innocence.\u201d Id., at 100. See also Apo- daca v. Oregon, 406 U. S. 404 (1972) (plurality opinion) (applying similar analysis to conclude that jury unanimity is not constitutionally required).",
+        "type": "majority",
+        "author": "Justice Scalia"
+      },
+      {
+        "text": "Chief Justice Rehnquist,\nwith whom Justice O\u2019Con-nor and Justice Breyer join,\nconcurring.\nI join the Court\u2019s opinion. \u201cA person when first charged with a crime is entitled to a presumption of innocence, and may insist that his guilt be established beyond a reasonable doubt. In re Winship, 397 U. S. 358 (1970).\u201d Herrera v. Collins, 506 U. S. 390, 398 (1993). As a result, \u201c[t]he prosecution bears the burden of proving all elements of the offense charged and must persuade the factfinder \u2018beyond a reasonable doubt\u2019 of the facts necessary to establish each of those elements.\u201d Sullivan v. Louisiana, 508 U. S. 275, 277-278 (1993) (citations omitted); see also Estelle v. McGuire, 502 U. S. 62, 69 (1991) (\u201c[T]he prosecution must prove all the elements of a criminal offense beyond a reasonable doubt\u201d). The Government has conceded that 18 U. S. C. \u00a7 1001 requires that the false statements made by respondent be \u201cmaterial\u201d to the Government inquiry, and that \u201cmateriality\u201d is an element of the offense that the Government must prove in order to sustain a conviction. Ante, at 509; Brief for United States 11. The Government also has not challenged the Court of Appeals\u2019 determination that the error it identified was structural and plain. See id., at 8, n. 5; see also 28 F. 3d 943, 951-952 (CA9 1994). In light of these concessions, I agree that \u201c[t]he trial judge\u2019s refusal to allow the jury to pass on the \u2018materiality\u2019 of Gaudin\u2019s false statements infringed\u201d his \u201cright to have a jury determine, beyond a reasonable doubt, his guilt of every element of the crime with which he [was] charged.\u201d Ante, at 522 and this page.\nI write separately to point out that there are issues in this area of the law which, though similar to those decided in the Court\u2019s opinion, are not disposed of by the Court today. There is a certain syllogistic neatness about what we do decide: Every element of an offense charged must be proved to the satisfaction of the jury beyond a reasonable doubt; \u201cmateriality\u201d is an element of the offense charged under \u00a7 1001; therefore, the jury, not the court, must decide the issue of materiality. But the Government\u2019s concessions have made this case a much easier one than it might otherwise have been.\nWhether \u201cmateriality\u201d is indeed an element of every offense under 18 U. S. C. \u00a7 1001 is not at all obvious from its text. Section 1001 of Title 18 provides:\n\u201cWhoever, in any matter within the jurisdiction of any department or agency of the United States knowingly and willfully falsifies, conceals or covers up by any trick, scheme, or device a material fact, or makes any false, fictitious or fraudulent statements or representations, or makes or uses any false writing or document knowing the same to contain any false, fictitious or fraudulent statement or entry, shall be fined not more than $10,000 or imprisoned not more than five years, or both.\u201d\nCurrently, there is a conflict among the Courts of Appeals over whether materiality is an element of the offense created by the second clause of \u00a7 1001. Compare, e. g., United States v. Corsino, 812 F. 2d 26, 30 (CA1 1987) (\u201c \u2018While materiality is not an explicit requirement of the second, false statements, clause of \u00a7 1001, courts have inferred a judge-made limitation of materiality in order to exclude trifles from its coverage\u2019 \u201d), with United States v. Elkin, 731 F. 2d 1005, 1009 (CA2 1984) (\u201cIt is settled in this Circuit that materiality is not an element of the offense of making a false statement in violation of \u00a7 1001\u201d). The Court does not resolve that conflict; rather, it merely assumes that materiality is, in fact, an element of the false statement clause of \u00a7 1001. Ante, at 511; cf. Sullivan, supra, at 278, n. (assuming that reasonable-doubt jury instruction was erroneous in light of the \u201cquestion presented and the State\u2019s failure to raise this issue below\u201d).\nAs with many aspects of statutory construction, determination of what elements constitute a crime often is subject to dispute. See, e. g., National Organization for Women, Inc. v. Scheidler, 510 U. S. 249, 262 (1994) (holding that \u201cRICO contains no economic motive requirement\u201d); United States v. Culbert, 435 U. S. 371, 380 (1978) (declining to limit the Hobbs Act\u2019s scope to an undefined category of conduct termed \u201cracketeering\u201d). \u201c[I]n determining what facts must be proved beyond a reasonable doubt the [legislature\u2019s] definition of the elements of the offense is usually dispositive.\u201d McMillan v. Pennsylvania, 477 U. S. 79, 85 (1986). Nothing in the Court\u2019s decision stands as a barrier to legislatures that wish to define \u2014 or that have defined \u2014 the elements of their criminal laws in such a way as to remove issues such as materiality from the jury\u2019s consideration. We have noted that \u201c \u2018[t]he definition of the elements of a criminal offense is entrusted to the legislature, particularly in the case of federal crimes, which are solely creatures of statute.\u2019\u201d Staples v. United States, 511 U. S. 600, 604 (1994) (quoting Liparota v. United States, 471 U. S. 419, 424 (1985)); see also McMillan, supra, at 85. Within broad constitutional bounds, legislatures have flexibility in defining the elements of a criminal offense. See Patterson v. New York, 432 U. S. 197, 210 (1977). Federal and state legislatures may reallocate burdens of proof by labeling elements as affirmative defenses, ibid., or they may convert elements into \u201csentencing factor[s]\u201d for consideration by the sentencing court, McMillan, supra, at 85-86. The Court today does not resolve what role materiality plays under \u00a7 1001.\nThe Court properly acknowledges that other mixed questions of law and fact remain the proper domain of the trial court. Ante, at 520-521. Preliminary questions in a trial regarding the admissibility of evidence, Fed. Rule Evid. 104(a), the competency of witnesses, ibid., the voluntariness of confessions, Crane v. Kentucky, 476 U. S. 683, 688-689 (1986), the legality of searches and seizures, Fed. Rule Crim. Proc. 12(b)(3), and the propriety of venue, see Fed. Rule Crim. Proc. 18, may be decided by the trial court.\nFinally, the Government has not argued here that the error in this case was either harmless or not plain. Brief for United States 8, n. 5. As to the former, there is a \u201cstrong presumption\u201d that a constitutional violation will be subject to harmless-error analysis. See Rose v. Clark, 478 U. S. 570, 579 (1986). Accordingly, \u201cthe Court has applied harmless-error analysis to a wide range of errors and has recognized that most constitutional errors can be harmless.\u201d Arizona v. Fulminante, 499 U. S. 279, 306 (1991); cf. id., at 309-310 (listing examples of structural errors). In particular, the Court has subjected jury instructions plagued by constitutional error to harmless-error analysis. See, e. g., Yates v. Evatt, 500 U. S. 391, 402 (1991) (taint of an unconstitutional burden-shifting jury instruction subject to harmless-error analysis); Carella v. California, 491 U. S. 263, 266 (1989) (per curiam) (jury instruction containing an erroneous mandatory presumption subject to harmless-error analysis); Pope v. Illinois, 481 U. S. 497, 502-504 (1987) (jury instruction misstating an element of an offense subject to harmless-error analysis); Rose, supra, at 581-582 (jury instruction containing an erroneous rebuttable presumption subject to harmless-error analysis); but see Sullivan, 508 U. S., at 280-282 (erroneous burden of proof instruction not subject to harmless-error analysis). The Court today has no occasion to review the Court of Appeals\u2019 conclusion that the constitutional error here \u201ccannot be harmless.\u201d 28 F. 3d, at 951.\nAs to the latter, in United States v. Olano, 507 U. S. 725, 732 (1993), the Court noted the limitations on \u201cplain error\u201d review by the courts of appeals under Rule 52(b). \u201cThe first limitation on appellate authority under Rule 52(b) is that there indeed be an \u2018error.\u2019\u201d Ibid. Second, \u201cthe error [must] be \u2018plain.\u2019\u201d Id., at 734. Thus, \u201c[a]t a minimum, a court of appeals cannot correct an error pursuant to Rule 52(b) unless the error is clear under current law.\u201d Ibid. Third, the plain error must \u201c\u2018affec[t] substantial rights,\u2019\u201d ibid., i. e., \u201cin most cases it means that the error must have been prejudicial,\u201d ibid. Finally, if these three prerequisites are met, the decision to correct forfeited error remains within the sound discretion of the court of appeals. A court of appeals, however, should not exercise that discretion unless the error \u201c \u2018 \u201cseriously affeet[s] the fairness, integrity or public reputation of judicial proceedings.\u201d \u2019 \u201d Id., at 732.\nIn affirming the Court of Appeals, the Court concludes that \u201cit is fair to say that we cannot hold for respondent today while still adhering to the reasoning and the holding of [Sinclair v. United States, 279 U. S. 263 (1929)].\u201d Ante, at 519-520. Before today, every Court of Appeals that has considered the issue, except for the Ninth Circuit, has held that the question of materiality is one of law. See 28 F. 3d, at 955 (Kozinski, J., dissenting) (collecting cases). Thus, it is certainly subject to dispute whether the error in this ease was \u201cclear under current law.\u201d Olano, supra, at 734. The Court, however, does not review the Court of Appeals\u2019 determination that the failure to submit the issue of materiality to the jury constituted \u201cplain error.\u201d 28 F. 3d, at 952.",
+        "type": "concurrence",
+        "author": "Chief Justice Rehnquist,"
+      }
+    ],
+    "attorneys": [
+      "Deputy Solicitor General Dreeben argued the cause for the United States. With him on the briefs were Solicitor General Days, Assistant Attorney General Harris, Richard H. Seamon, and Kathleen A. Felton.",
+      "Richard Hansen argued the cause for respondent. With him on the brief were David Allen and Todd May brown."
+    ],
+    "corrections": "",
+    "head_matter": "UNITED STATES v. GAUDIN\nNo. 94-514.\nArgued April 17, 1996 \u2014\nDecided June 19, 1995\nScaxja, J., delivered the opinion for a unanimous Court. Rehnquist, C. J., filed a concurring opinion, in which O\u2019Connor and Breyer, JJ., joined, post, p. 523.\nDeputy Solicitor General Dreeben argued the cause for the United States. With him on the briefs were Solicitor General Days, Assistant Attorney General Harris, Richard H. Seamon, and Kathleen A. Felton.\nRichard Hansen argued the cause for respondent. With him on the brief were David Allen and Todd May brown.\nKent S. Scheidegger and Charles L. Hobson filed a brief for the Criminal Justice Legal Foundation as amicus curiae urging reversal.\nBruce S. Rogow and Beverly A Pohl filed a brief for the National Association of Criminal Defense Lawyers as amicus curiae urging affirmance."
+  },
+  "file_name": "0506-01",
+  "first_page_order": 552,
+  "last_page_order": 573
+}

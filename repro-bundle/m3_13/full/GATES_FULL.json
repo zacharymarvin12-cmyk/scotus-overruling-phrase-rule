@@ -1,0 +1,53 @@
+{
+ "T": 220,
+ "n_primary": 221,
+ "coverage_gate_T_ge_210": true,
+ "missing_rows": [
+  46
+ ],
+ "missing_by_era": {
+  "<=1937": 0,
+  "1938-2014": 1
+ },
+ "row46_in_missing": true,
+ "row46_note": "Row 46 (United States v. Dixon, 509 U.S. 688) has no CAP record. The AM6 CourtListener-bulk attempt is triggered only if T<210; here T>=210, so it was NOT attempted, and row 46 has no text and enters the AM8 missing-text bounds (m6).",
+ "B0_decision_level": {
+  "k": 218,
+  "n": 220,
+  "p": 0.9909,
+  "wilson95": [
+   0.9675,
+   0.9975
+  ],
+  "gate_ge_0_95": true,
+  "rows_without_B0_hit": [
+   227,
+   233
+  ]
+ },
+ "unresolved_overruled_components": {
+  "U": 0,
+  "of": 272,
+  "share": 0.0,
+  "gate_le_10pct": true
+ },
+ "n_pos_pairs": 271,
+ "n_neg_pairs": 1035,
+ "neg_by_tier": {
+  "1": 424,
+  "2": 611
+ },
+ "pos_pairs_zero_spans": 4,
+ "neg_pairs_zero_spans": 0,
+ "note": "No R1/R2/R3/R1_cite_only outcome was computed or printed (only R.spans/R.normalise). B0 = any span, as registered.",
+ "gates_pass": true,
+ "projection": {
+  "sec_per_prompt_char": 0.01863,
+  "pilot_mean_secs": 42.5,
+  "est_hours_all_pairs": 14.62,
+  "est_hours_positives_plus_first2_negs": 8.34,
+  "fallback_if_over_16h": "PREREG \u00a7L",
+  "n_items_all": 1306
+ },
+ "fallback_applied": false
+}

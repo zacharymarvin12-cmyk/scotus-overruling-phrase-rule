@@ -1,0 +1,9 @@
+blind_item	row_order	overruling_decision	cited_case	cited_cite	text_file	ANALYST_VERDICT (overruled_by_this_decision / not / unsure)	ANALYST_NOTE
+1	22	Leegin Creative Leather Products, Inc. v. PSKS, Inc.	Business Electronics Corp. v. Sharp Electronics Corp.	485 U. S. 717	pilot/texts/22.json		
+2	22	Leegin Creative Leather Products, Inc. v. PSKS, Inc.	Albrecht v. Herald Co.	390 U. S. 145	pilot/texts/22.json		
+3	22	Leegin Creative Leather Products, Inc. v. PSKS, Inc.	United States v. Arnold	388 U. S. 365	pilot/texts/22.json		
+4	26	Lawrence v. Texas	Helvering v. Hallock	309 U. S. 106	pilot/texts/26.json		
+5	53	Payne v. Tennessee	Arkansas v. Sanders	442 U. S. 753	pilot/texts/53.json		
+6	53	Payne v. Tennessee	Kesler v. Department of Public Safety	369 U. S. 153	pilot/texts/53.json		
+7	59	Thornburgh v. Abbott	Turner v. Safley	482 U. S. 78	pilot/texts/59.json		
+8	101	Edelman v. Jordan	Ford Motor Co. v. Department of Treasury	323 U. S. 459	pilot/texts/101.json		

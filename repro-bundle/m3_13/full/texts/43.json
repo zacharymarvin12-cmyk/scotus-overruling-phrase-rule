@@ -1,0 +1,1797 @@
+{
+  "id": 1339980,
+  "name": "HUBBARD v. UNITED STATES",
+  "name_abbreviation": "Hubbard v. United States",
+  "decision_date": "1995-05-15",
+  "docket_number": "No. 94-172",
+  "first_page": "695",
+  "last_page": "724",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "514 U.S. 695"
+    },
+    {
+      "type": "parallel",
+      "cite": "131 L. Ed. 2d 779"
+    },
+    {
+      "type": "parallel",
+      "cite": "115 S. Ct. 1754"
+    },
+    {
+      "type": "vendor",
+      "cite": "1995 U.S. LEXIS 3184"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1994-055"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "506 U. S. 1021",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12063041,
+        12062562,
+        12062883,
+        12062243,
+        12062442,
+        12062795,
+        12062635,
+        12062191,
+        12062512,
+        12062353,
+        12062963,
+        12062296,
+        12062718
+      ],
+      "weight": 2,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "199"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/506/1021-13",
+        "/us/506/1021-07",
+        "/us/506/1021-11",
+        "/us/506/1021-02",
+        "/us/506/1021-05",
+        "/us/506/1021-10",
+        "/us/506/1021-08",
+        "/us/506/1021-01",
+        "/us/506/1021-06",
+        "/us/506/1021-04",
+        "/us/506/1021-12",
+        "/us/506/1021-03",
+        "/us/506/1021-09"
+      ]
+    },
+    {
+      "cite": "495 U. S. 922",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        634048,
+        633763,
+        633723,
+        633828,
+        633862,
+        634311,
+        634024,
+        633721,
+        634011,
+        634189,
+        634137,
+        633786,
+        633819,
+        634206
+      ],
+      "year": 1990,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/495/0922-09",
+        "/us/495/0922-08",
+        "/us/495/0922-05",
+        "/us/495/0922-07",
+        "/us/495/0922-10",
+        "/us/495/0922-03",
+        "/us/495/0922-14",
+        "/us/495/0922-13",
+        "/us/495/0922-12",
+        "/us/495/0922-02",
+        "/us/495/0922-01",
+        "/us/495/0922-11",
+        "/us/495/0922-04",
+        "/us/495/0922-06"
+      ]
+    },
+    {
+      "cite": "488 U. S. 831",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1494465,
+        1495586,
+        1495066,
+        1494241,
+        1494405,
+        1494792,
+        1494218,
+        1493107,
+        1495094,
+        1494167,
+        1495192,
+        1493944,
+        1495386,
+        1494974
+      ],
+      "year": 1988,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/488/0831-04",
+        "/us/488/0831-11",
+        "/us/488/0831-02",
+        "/us/488/0831-05",
+        "/us/488/0831-12",
+        "/us/488/0831-14",
+        "/us/488/0831-03",
+        "/us/488/0831-01",
+        "/us/488/0831-09",
+        "/us/488/0831-08",
+        "/us/488/0831-07",
+        "/us/488/0831-13",
+        "/us/488/0831-10",
+        "/us/488/0831-06"
+      ]
+    },
+    {
+      "cite": "513 U. S. 959",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1330538,
+        1335115,
+        1332363,
+        1335147,
+        1332525,
+        1334356,
+        1334454,
+        1335480,
+        1333178
+      ],
+      "year": 1994,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/513/0959-06",
+        "/us/513/0959-08",
+        "/us/513/0959-02",
+        "/us/513/0959-05",
+        "/us/513/0959-03",
+        "/us/513/0959-01",
+        "/us/513/0959-07",
+        "/us/513/0959-09",
+        "/us/513/0959-04"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1505",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "parenthetical": "obstruction of justice"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "286 U. S. 393",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "year": 1932,
+      "pin_cites": [
+        {
+          "page": "406",
+          "parenthetical": "Brandeis, J., dissenting"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "427 U. S. 160",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6175313
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "189",
+          "parenthetical": "Stevens, J., concurring"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/427/0160-01"
+      ]
+    },
+    {
+      "cite": "476 U. S. 409",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        13005
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "424",
+          "parenthetical": "noting \"the strong presumption of continued validity that adheres in the judicial interpretation of a statute\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/476/0409-01"
+      ]
+    },
+    {
+      "cite": "714 F. 2d 1558",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1886500
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "1561-1562"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/714/1558-01"
+      ]
+    },
+    {
+      "cite": "507 F. 2d 26",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        130025
+      ],
+      "weight": 2,
+      "year": 1974,
+      "pin_cites": [
+        {
+          "page": "28"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/507/0026-01"
+      ]
+    },
+    {
+      "cite": "35 Stat. 1095",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "35 Stat. 555",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "12 Stat. 698",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "65 S. Cal. L. Rev. 845",
+      "category": "journals:journal",
+      "reporter": "S. Cal. L. Rev.",
+      "year": 1992,
+      "opinion_index": 0
+    },
+    {
+      "cite": "484 U. S. 174",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        599613
+      ],
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "191-192",
+          "parenthetical": "Scalia, J., concurring in judgment"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/484/0174-01"
+      ]
+    },
+    {
+      "cite": "1 U. S. C. \u00a7 1",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "306 U. S. 451",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6140919
+      ],
+      "year": 1939,
+      "pin_cites": [
+        {
+          "page": "453"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/306/0451-01"
+      ]
+    },
+    {
+      "cite": "442 U. S. 114",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1531927
+      ],
+      "weight": 2,
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "123"
+        },
+        {
+          "page": "123-124"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/442/0114-01"
+      ]
+    },
+    {
+      "cite": "283 U. S. 25",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        434101
+      ],
+      "year": 1931,
+      "pin_cites": [
+        {
+          "page": "27"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/283/0025-01"
+      ]
+    },
+    {
+      "cite": "951 F. 2d 369",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10521264,
+        3493788
+      ],
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "387"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/951/0369-01",
+        "/us-app-dc/292/0389-01"
+      ]
+    },
+    {
+      "cite": "881 F. 2d 345",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        11288802
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "350"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/881/0345-01"
+      ]
+    },
+    {
+      "cite": "6 F. 3d 692",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        10512339
+      ],
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "694-695"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/6/0692-01"
+      ]
+    },
+    {
+      "cite": "604 F. 2d 386",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        22718
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "393"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/604/0386-01"
+      ]
+    },
+    {
+      "cite": "840 F. 2d 246",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10543458
+      ],
+      "pin_cites": [
+        {
+          "page": "248"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/840/0246-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7\u00a7 152",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1621",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "parenthetical": "perjury"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "502 U. S. 197",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6221734
+      ],
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "202"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/502/0197-01"
+      ]
+    },
+    {
+      "cite": "431 U. S. 720",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1590
+      ],
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "736"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/431/0720-01"
+      ]
+    },
+    {
+      "cite": "505 U. S. 833",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1480969
+      ],
+      "weight": 2,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "854-855",
+          "parenthetical": "joint opinion of O'Connor, Kennedy, and Souter, JJ."
+        },
+        {
+          "page": "854-856",
+          "parenthetical": "joint opinion of O'Connor, Kennedy, and Souter, JJ."
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/505/0833-01"
+      ]
+    },
+    {
+      "cite": "491 U. S. 164",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6211653
+      ],
+      "weight": 4,
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "172",
+          "parenthetical": "quoting The Federalist No. 78, p. 490 (H. Lodge ed. 1888) (A. Hamilton)"
+        },
+        {
+          "page": "173"
+        },
+        {
+          "page": "173"
+        },
+        {
+          "page": "172-173",
+          "parenthetical": "stare decisis has \"special force in the area of statutory interpretation, for here, unlike in the context of constitutional interpretation, the legislative power is implicated, and Congress remains free to alter what we have done\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/491/0164-01"
+      ]
+    },
+    {
+      "cite": "940 F. 2d 760",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10525419
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "766"
+        },
+        {
+          "page": "764-766"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/940/0760-01"
+      ]
+    },
+    {
+      "cite": "775 F. 2d 1387",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        41918
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "1390"
+        },
+        {
+          "page": "1390"
+        },
+        {
+          "page": "1390",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/775/1387-01"
+      ]
+    },
+    {
+      "cite": "381 F. 2d 173",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        312453
+      ],
+      "weight": 2,
+      "year": 1967,
+      "pin_cites": [
+        {
+          "page": "175",
+          "parenthetical": "per curiam"
+        },
+        {
+          "page": "175"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/381/0173-01"
+      ]
+    },
+    {
+      "cite": "468 U. S. 63",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11337094
+      ],
+      "weight": 2,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "72",
+          "parenthetical": "the 1934 Act was \"needed to increase the protection of federal agencies from the variety of deceptive practices plaguing the New Deal administration\""
+        },
+        {
+          "page": "80",
+          "parenthetical": "Rehn-QUIST, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/468/0063-01"
+      ]
+    },
+    {
+      "cite": "312 U. S. 86",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        359214
+      ],
+      "weight": 2,
+      "year": 1941,
+      "pin_cites": [
+        {
+          "page": "93-94"
+        },
+        {
+          "page": "95"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/312/0086-01"
+      ]
+    },
+    {
+      "cite": "270 U. S. 339",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6140081
+      ],
+      "weight": 2,
+      "year": 1926,
+      "pin_cites": [
+        {
+          "page": "345-346"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/270/0339-01"
+      ]
+    },
+    {
+      "cite": "513 U. S. 374",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1332291
+      ],
+      "weight": 2,
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "386-391",
+          "parenthetical": "tracing history of Government corporations"
+        },
+        {
+          "page": "379-383"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/513/0374-01"
+      ]
+    },
+    {
+      "cite": "40 Stat. 1015",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "12 Stat. 696",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "48 Stat. 996",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "511 U. S. 531",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1147304
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "570",
+          "parenthetical": "Souter, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/511/0531-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 287",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "436 U. S. 658",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1490618
+      ],
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "689-690, n. 53"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/436/0658-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 6",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 5,
+      "pin_cites": [
+        {
+          "page": "199"
+        },
+        {
+          "page": "212-213",
+          "parenthetical": "Thomas, J., dissenting"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "4 Wall. 475",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        6141105
+      ],
+      "year": 1867,
+      "pin_cites": [
+        {
+          "page": "500"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/71/0475-01"
+      ]
+    },
+    {
+      "cite": "16 F. 3d 694",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        10529851
+      ],
+      "weight": 2,
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "698, n. 4",
+          "parenthetical": "\"[T]he U. S. Court of Appeals [is not] the Appellate Adjudication Agency\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/16/0694-01"
+      ]
+    },
+    {
+      "cite": "373 U. S. 917",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11724769,
+        11724872,
+        11725006,
+        11724818,
+        11725082,
+        11725115
+      ],
+      "weight": 3,
+      "year": 1963,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/373/0917-01",
+        "/us/373/0917-03",
+        "/us/373/0917-04",
+        "/us/373/0917-02",
+        "/us/373/0917-05",
+        "/us/373/0917-06"
+      ]
+    },
+    {
+      "cite": "309 F. 2d 234",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        196962
+      ],
+      "weight": 4,
+      "year": 1962,
+      "pin_cites": [
+        {
+          "page": "237"
+        },
+        {
+          "page": "237"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/309/0234-01"
+      ]
+    },
+    {
+      "cite": "348 U. S. 503",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931942
+      ],
+      "weight": 11,
+      "year": 1955,
+      "pin_cites": [
+        {
+          "page": "504"
+        },
+        {
+          "page": "509"
+        },
+        {
+          "page": "509"
+        },
+        {
+          "page": "505"
+        },
+        {
+          "page": "507"
+        },
+        {
+          "page": "509"
+        },
+        {
+          "page": "505"
+        },
+        {
+          "page": "509"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/348/0503-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1001",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 4,
+      "opinion_index": 0
+    },
+    {
+      "cite": "455 U. S. 1016",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11376711,
+        11376746,
+        11376907,
+        11376972,
+        11377102,
+        11377039,
+        11376849,
+        11376630,
+        11377176,
+        11376795,
+        11376669
+      ],
+      "year": 1982,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/455/1016-03",
+        "/us/455/1016-04",
+        "/us/455/1016-07",
+        "/us/455/1016-08",
+        "/us/455/1016-10",
+        "/us/455/1016-09",
+        "/us/455/1016-06",
+        "/us/455/1016-01",
+        "/us/455/1016-11",
+        "/us/455/1016-05",
+        "/us/455/1016-02"
+      ]
+    },
+    {
+      "cite": "654 F. 2d 671",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1257969
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "678-679"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/654/0671-01"
+      ]
+    },
+    {
+      "cite": "825 F. 2d 17",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10543517
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "20"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/825/0017-01"
+      ]
+    },
+    {
+      "cite": "971 F. 2d 481",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10515645
+      ],
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "489"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/971/0481-01"
+      ]
+    },
+    {
+      "cite": "483 U. S. 350",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        28213
+      ],
+      "year": 1987,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/483/0350-01"
+      ]
+    },
+    {
+      "cite": "491 U. S. 164",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6211653
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "173"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/491/0164-01"
+      ]
+    },
+    {
+      "cite": "348 U. S. 503",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931942
+      ],
+      "year": 1955,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/348/0503-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1001",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "opinion_index": 1
+    },
+    {
+      "cite": "475 U. S. 1045",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6330944,
+        6332962,
+        6331875,
+        6332738,
+        6332104,
+        6331404,
+        6331666,
+        6332351,
+        6331165,
+        6332543
+      ],
+      "year": 1986,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/475/1045-01",
+        "/us/475/1045-10",
+        "/us/475/1045-05",
+        "/us/475/1045-09",
+        "/us/475/1045-06",
+        "/us/475/1045-03",
+        "/us/475/1045-04",
+        "/us/475/1045-07",
+        "/us/475/1045-02",
+        "/us/475/1045-08"
+      ]
+    },
+    {
+      "cite": "479 U. S. 964",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6481024,
+        6481313,
+        6482168,
+        6482273,
+        6480802,
+        6481125,
+        6481955,
+        6481834,
+        6482064,
+        6481364,
+        6481432,
+        6480923,
+        6481628,
+        6481726,
+        6481535
+      ],
+      "year": 1986,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/479/0964-03",
+        "/us/479/0964-05",
+        "/us/479/0964-14",
+        "/us/479/0964-15",
+        "/us/479/0964-01",
+        "/us/479/0964-04",
+        "/us/479/0964-12",
+        "/us/479/0964-11",
+        "/us/479/0964-13",
+        "/us/479/0964-06",
+        "/us/479/0964-07",
+        "/us/479/0964-02",
+        "/us/479/0964-09",
+        "/us/479/0964-10",
+        "/us/479/0964-08"
+      ]
+    },
+    {
+      "cite": "506 U. S. 1021",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12063041,
+        12062562,
+        12062883,
+        12062243,
+        12062442,
+        12062795,
+        12062635,
+        12062191,
+        12062512,
+        12062353,
+        12062963,
+        12062296,
+        12062718
+      ],
+      "year": 1992,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/506/1021-13",
+        "/us/506/1021-07",
+        "/us/506/1021-11",
+        "/us/506/1021-02",
+        "/us/506/1021-05",
+        "/us/506/1021-10",
+        "/us/506/1021-08",
+        "/us/506/1021-01",
+        "/us/506/1021-06",
+        "/us/506/1021-04",
+        "/us/506/1021-12",
+        "/us/506/1021-03",
+        "/us/506/1021-09"
+      ]
+    },
+    {
+      "cite": "488 U. S. 831",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1494465,
+        1495586,
+        1495066,
+        1494241,
+        1494405,
+        1494792,
+        1494218,
+        1493107,
+        1495094,
+        1494167,
+        1495192,
+        1493944,
+        1495386,
+        1494974
+      ],
+      "year": 1988,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/488/0831-04",
+        "/us/488/0831-11",
+        "/us/488/0831-02",
+        "/us/488/0831-05",
+        "/us/488/0831-12",
+        "/us/488/0831-14",
+        "/us/488/0831-03",
+        "/us/488/0831-01",
+        "/us/488/0831-09",
+        "/us/488/0831-08",
+        "/us/488/0831-07",
+        "/us/488/0831-13",
+        "/us/488/0831-10",
+        "/us/488/0831-06"
+      ]
+    },
+    {
+      "cite": "708 F. Supp. 380",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        155809
+      ],
+      "year": 1988,
+      "pin_cites": [
+        {
+          "parenthetical": "denied motion to dismiss"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f-supp/708/0380-01"
+      ]
+    },
+    {
+      "cite": "811 F. Supp. 697",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        3790628
+      ],
+      "year": 1992,
+      "pin_cites": [
+        {
+          "parenthetical": "denied motion to dismiss"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f-supp/811/0697-01"
+      ]
+    },
+    {
+      "cite": "860 F. Supp. 880",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        3904989
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "parenthetical": "denied motion to dismiss"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f-supp/860/0880-01"
+      ]
+    },
+    {
+      "cite": "446 U. S. 982",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6348483,
+        6348264,
+        6348042,
+        6346450,
+        6346932,
+        6347574,
+        6347190,
+        6347416,
+        6346685,
+        6347838
+      ],
+      "year": 1980,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/446/0982-10",
+        "/us/446/0982-09",
+        "/us/446/0982-08",
+        "/us/446/0982-01",
+        "/us/446/0982-03",
+        "/us/446/0982-06",
+        "/us/446/0982-04",
+        "/us/446/0982-05",
+        "/us/446/0982-02",
+        "/us/446/0982-07"
+      ]
+    },
+    {
+      "cite": "613 F. 2d 988",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        3785826,
+        1406701
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "parenthetical": "affirmed conviction"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us-app-dc/198/0255-01",
+        "/f2d/613/0988-01"
+      ]
+    },
+    {
+      "cite": "772 F. 2d 940",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        3602173,
+        306669
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "parenthetical": "affirmed conviction"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us-app-dc/249/0022-01",
+        "/f2d/772/0940-01"
+      ]
+    },
+    {
+      "cite": "315 F. Supp. 1008",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        3134027
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "parenthetical": "denied motion to dismiss; ultimate disposition unclear"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f-supp/315/1008-01"
+      ]
+    },
+    {
+      "cite": "708 F. 2d 455",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1122892
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "parenthetical": "affirmed conviction"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f2d/708/0455-01"
+      ]
+    },
+    {
+      "cite": "789 F. 2d 1169",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        6124664,
+        1573943
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/br/60/1169-01",
+        "/f2d/789/1169-01"
+      ]
+    },
+    {
+      "cite": "907 F. 2d 801",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        6124312,
+        10540022
+      ],
+      "year": 1990,
+      "pin_cites": [
+        {
+          "parenthetical": "upheld dismissal under exculpatory no doctrine"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/br/116/0801-01",
+        "/f2d/907/0801-01"
+      ]
+    },
+    {
+      "cite": "474 U. S. 254",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6203718
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "265"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/474/0254-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1503",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 2
+    },
+    {
+      "cite": "485 U. S. 293",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        13729
+      ],
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "306"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/485/0293-01"
+      ]
+    },
+    {
+      "cite": "507 U. S. 619",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6235767
+      ],
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "632"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/507/0619-01"
+      ]
+    },
+    {
+      "cite": "490 U. S. 477",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        605341
+      ],
+      "year": 1989,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/490/0477-01"
+      ]
+    },
+    {
+      "cite": "406 U. S. 320",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6170538
+      ],
+      "year": 1972,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/406/0320-01"
+      ]
+    },
+    {
+      "cite": "285 U. S. 393",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1175059
+      ],
+      "weight": 2,
+      "year": 1932,
+      "pin_cites": [
+        {
+          "page": "406",
+          "parenthetical": "citations omitted"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/285/0393-01"
+      ]
+    },
+    {
+      "cite": "11 U. S. C. \u00a7 727",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 2
+    },
+    {
+      "cite": "507 F. 2d 26",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        130025
+      ],
+      "year": 1974,
+      "pin_cites": [
+        {
+          "parenthetical": "reversed conviction"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f2d/507/0026-01"
+      ]
+    },
+    {
+      "cite": "951 F. 2d 369",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10521264,
+        3493788
+      ],
+      "year": 1991,
+      "pin_cites": [
+        {
+          "parenthetical": "remand to allow independent counsel to pursue \u00a7 1001 count"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f2d/951/0369-01",
+        "/us-app-dc/292/0389-01"
+      ]
+    },
+    {
+      "cite": "604 F. 2d 386",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        22718
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "parenthetical": "reversed conviction"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f2d/604/0386-01"
+      ]
+    },
+    {
+      "cite": "840 F. 2d 246",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10543458
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f2d/840/0246-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1621",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 2
+    },
+    {
+      "cite": "431 U. S. 720",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1590
+      ],
+      "weight": 2,
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "736"
+        },
+        {
+          "page": "743-744"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/431/0720-01"
+      ]
+    },
+    {
+      "cite": "491 U. S. 164",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6211653
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "172"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/491/0164-01"
+      ]
+    },
+    {
+      "cite": "940 F. 2d 760",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10525419
+      ],
+      "pin_cites": [
+        {
+          "parenthetical": "reversed conviction"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f2d/940/0760-01"
+      ]
+    },
+    {
+      "cite": "775 F. 2d 1387",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        41918
+      ],
+      "pin_cites": [
+        {
+          "parenthetical": "reversed conviction"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f2d/775/1387-01"
+      ]
+    },
+    {
+      "cite": "381 F. 2d 173",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        312453
+      ],
+      "year": 1967,
+      "pin_cites": [
+        {
+          "parenthetical": "reversed conviction"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f2d/381/0173-01"
+      ]
+    },
+    {
+      "cite": "348 U. S. 503",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931942
+      ],
+      "year": 1955,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/348/0503-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1001",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 2
+    }
+  ],
+  "analysis": {
+    "cardinality": 2055,
+    "char_count": 56576,
+    "ocr_confidence": 0.751,
+    "pagerank": {
+      "raw": 1.6646546393388138e-06,
+      "percentile": 0.9931279777315203
+    },
+    "sha256": "13d3d738bee0d2d9de48c653b552a6166944e162f04688d8596a60cdda51fefa",
+    "simhash": "1:bbeabd870e874c23",
+    "word_count": 9315
+  },
+  "last_updated": "2024-02-27T22:07:28.631205+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Stevens, J., announced the judgment of the Court and delivered the opinion of the Court with respect to Parts I, II, III, and VI, in which Scalia, Kennedy, Thomas, Ginsburg, and Breyer, JJ., joined, and an opinion with respect to Parts IV and V, in which Ginsburg and Breyer, JJ., joined. Scalia, J., filed an opinion concurring in part and concurring in the judgment, in which Kennedy, J., joined, post, p. 716. Rehnquist, C. J., filed a dissenting opinion, in which O\u2019Connor and Souter, JJ., joined, post, p. 718.",
+      "with whom Justice Kennedy joins,",
+      "with whom Justice O\u2019Con-nor and Justice Souter join,"
+    ],
+    "parties": [
+      "HUBBARD v. UNITED STATES"
+    ],
+    "opinions": [
+      {
+        "text": "Justice Stevens\ndelivered the opinion of the Court, except as to Parts IV and V\nIn unsworn papers filed in a bankruptcy proceeding, petitioner made three false statements of fact. Each of those misrepresentations provided the basis for a criminal conviction and prison sentence under the federal false statement statute, 18 U. S. C. \u00a7 1001. The question we address is whether \u00a7 1001 applies to false statements made in judicial proceedings.\nI\nIn 1985, petitioner filed a voluntary petition for bankruptcy under Chapter 7 of the Bankruptcy Code. In the course of the proceedings, the trustee filed an amended complaint and a motion to compel petitioner to surrender certain business records. Petitioner opposed the relief sought by the trustee in a pair of unsworn, written responses filed with the Bankruptcy Court. Both of his responses contained falsehoods. Petitioner\u2019s answer to the trustee\u2019s complaint falsely denied the trustee\u2019s allegations that a well-drilling machine and parts for the machine were stored at petitioner\u2019s home and in a nearby warehouse. Petitioner\u2019s response to the trustee\u2019s discovery motion incorrectly stated that petitioner had already turned over all of the requested records.\nWhen the misrepresentations came to light, petitioner was charged with three counts of making false statements under 18 U. S. C. \u00a7 1001. That statute provides:\n\u201cWhoever, in any matter within the jurisdiction of any department or agency of the United States knowingly and willfully falsifies, conceals or covers up by any trick, scheme, or device a material fact, or makes any false, fictitious or fraudulent statements or representations, or makes or uses any false writing or document knowing the same to contain any false, fictitious or fraudulent statement or entry, shall be fined not more than $10,000 or imprisoned not more than five years, or both.\u201d\nRelying on our decision in United States v. Bramblett, 348 U. S. 503 (1955), the District Court instructed the jury that a bankruptcy court is a \u201cdepartment ... of the United States\u201d within the meaning of \u00a71001. The jury convicted petitioner on all three \u00a7 1001 counts, and the District Court sentenced him to concurrent terms of 24 months\u2019 imprisonment.\nOn appeal to the Court of Appeals for the Sixth Circuit, petitioner argued that his convictions under \u00a71001 were barred by the so-called \u201cjudicial function\u201d exception. First suggested over 30 years ago in Morgan v. United States, 309 F. 2d 234 (CADC 1962), cert. denied, 373 U. S. 917 (1963), this doctrine limits the extent to which \u00a7 1001 reaches conduct occurring in the federal courts. Under the exception, only those misrepresentations falling within a court\u2019s \u201cadministrative\u201d or \u201chousekeeping\u201d functions can give rise to liability under \u00a7 1001; false statements made while a court is performing its adjudicative functions are not covered.\nThe Court of Appeals affirmed petitioner\u2019s convictions under \u00a7 1001. Although the judicial function exception has become entrenched over the years in a number of Circuits, the Sixth Circuit concluded, over a dissent, that the exception does not exist. 16 F. 3d 694 (1994). That conclusion created a split in the Circuits, prompting us to grant certiorari. 513 U. S. 959 (1994). We now reverse.\nII\nSection 1001 criminalizes false statements and similar misconduct occurring \u201cin any matter within the jurisdiction of any department or agency of the United States.\u201d In ordinary parlance, federal courts are not described as \u201cdepartments\u201d or \u201cagencies\u201d of the Government. As noted by the Sixth Circuit, it would be strange indeed to refer to a court as an \u201cagency.\u201d See 16 F. 3d, at 698, n. 4 (\u201c[T]he U. S. Court of Appeals [is not] the Appellate Adjudication Agency\u201d). And while we have occasionally spoken of the three branches of our Government, including the Judiciary, as \u201cdepartment[s],\u201d e. g., Mississippi v. Johnson, 4 Wall. 475, 500 (1867), that locution is not an ordinary one. Far more common is the use of \u201cdepartment\u201d to refer to a component of the Executive Branch.\nAs an initial matter, therefore, one might be tempted to conclude that \u00a7 1001 does not apply to falsehoods made during federal-court proceedings. This commonsense reading is bolstered by the statutory definitions of \u201cdepartment\u201d and \u201cagency\u201d set forth at 18 U. S. C. \u00a7 6. First adopted in 1948, and applicable to all of Title 18, the definitions create a presumption in favor of the ordinary meaning of the terms at issue:\n\u201cThe term \u2018department\u2019 means one of the executive departments enumerated in section 1 [now \u00a7101] of Title 5, unless the context shows that such term was intended to describe the executive, legislative, or judicial branches of the government.\n\u201cThe term \u2018agency\u2019 includes any department, independent establishment, commission, administration, authority, board or bureau of the United States or any corporation in which the United States has a proprietary interest, unless the context shows that such term was intended to be used in a more limited sense.\u201d\nUnder \u00a76, it seems incontrovertible that \u201cagency\u201d does not refer to a court. \u201cDepartment,\u201d on the other hand, might be interpreted under \u00a76 to describe the Judicial Branch, but only if the \u201ccontext\u201d of \u00a71001 \u201cshows\u201d that Congress intended the word to be used in the unusual sense employed in Mississippi v. Johnson. We believe that \u00a7 6 permits such an interpretation only if the context in \u00a7 1001 is fairly powerful. \u201cShows\u201d is a strong word; among its definitions is \u201c[t]o make apparent or clear by evidence, testimony or reasoning; to prove; demonstrate.\u201d Webster\u2019s New International Dictionary 2324 (2d ed. 1949). Cf. Rowland v. California Men\u2019s Colony, Unit II Men\u2019s Advisory Council, 506 U.\u00a5S. 194, 200-201 (1993) (discussing similar provision requiring adherence to presumptive definition unless context \u201cindicated] \u201d a different meaning).\nIn Rowland, we explained the proper method of analyzing a statutory term\u2019s \u201ccontext\u201d to determine when a presumptive definition must yield. Such an analysis, we explained, requires a court to examine \u201cthe text of the Act of Congress surrounding the word at issue, or the texts of other related congressional Acts ....\u201d Id., at 199; see also id., at 212-213 (Thomas, J., dissenting); Monell v. New York City Dept. of Social Servs., 436 U. S. 658, 689-690, n. 53 (1978). Review of other materials is not warranted. \u201cIf Congress had meant to point further afield, as to legislative history, for example, it would have been natural to use a more spacious phrase, like \u2018evidence of congressional intent,\u2019 in place of \u2018context.\u2019\u201d Rowland, 506 U. S., at 200.\nIn the case of \u00a7 1001, there is nothing in the text of the statute, or in any related legislation, that even suggests \u2014 let alone \u201cshows\u201d \u2014 that the normal definition of \u201cdepartment\u201d was not intended. Accordingly, a straightforward interpretation of the text of \u00a71001, with special emphasis on the words \u201cdepartment or agency,\u201d would seem to lead inexorably to the conclusion that there is no need for any judicial function exception because the reach of the statute simply does not extend to courts. Our task, however, is complicated by the fact that the Court interpreted \u201cdepartment\u201d broadly 40 years ago in Bramblett. We must, therefore, turn our attention to that case before deciding the fate of the judicial function exception.\nIll\nDefendant Bramblett was a former Member of Congress who had falsely represented to the Disbursing Office of the House of Representatives that a particular person was entitled to compensation as his official clerk. He argued that he could not be convicted under \u00a71001 because his falsehood was directed to an office within the Legislative Branch. 348 U. S., at 504. The Court rejected this argument, concluding that the word \u201cdepartment,\u201d as used in \u00a7 1001, \u201cwas meant to describe the executive, legislative and judicial branches of the Government.\u201d Id., at 509. Although Bramblett involved Congress, not the courts, the text and reasoning in the Court\u2019s opinion amalgamated all three branches of the Government. Thus, Bramblett is highly relevant here even though its narrow holding only extended \u00a7 1001 to false statements made within the Legislative Branch.\nWe think Bramblett must be acknowledged as a seriously flawed decision. Significantly, the Bramblett Court made no attempt to reconcile its interpretation with the usual meaning of \u201cdepartment.\u201d It relied instead on a review of the evolution of \u00a7 1001 and its statutory cousin, the false claims statute presently codified at 18 U. S. C. \u00a7 287, as providing a \u201ccontext\u201d for the conclusion that \u201cCongress could not have intended to leave frauds such as [Bramblett\u2019s] without penalty.\u201d 348 U. S., at 509. We are convinced that the Court erred by giving insufficient weight to the plain language of \u00a7\u00a76 and 1001. Although the historical evolution of a statute \u2014 based on decisions by the entire Congress \u2014 should not be discounted for the reasons that may undermine confidence in the significance of excerpts from congressional debates and committee reports, a historical analysis normally provides less guidance to a statute\u2019s meaning than its final text. In the ordinary case, absent any \u201cindication that doing so would frustrate Congress\u2019s clear intention or yield patent absurdity, our obligation is to apply the statute as Congress wrote it.\u201d BFP v. Resolution Trust Corporation, 511 U. S. 531, 570 (1994) (Souter, J., dissenting).\nAs noted above, a straightforward reading of the statute suggests a meaning of \u201cdepartment\u201d that is fully consistent with the definition set forth in \u00a7 6. See supra, at 699-702. Similarly unremarkable is the language of the original Act of Congress adopting what is now \u00a7 1001. That piece of legislation \u2014 the Act of June 18, 1934, 48 Stat. 996 (1934 Act)\u2014 amended what was then \u00a7 35 of the Criminal Code to provide, in pertinent part:\n\u201c[W]hoever shall knowingly and willfully falsify or conceal or cover up by any trick, scheme, or device a material fact, or make or cause to be made any false or fraudulent statements or representations, or make or use or cause to be made or used any false bill, receipt, voucher, roll, account, claim, certificate, affidavit, or deposition, knowing the same to contain any fraudulent or fictitious statement or entry, in any matter within the jurisdiction of any department or agency of the United States or of any corporation in which the United States of America is a stockholder... [shall be punished].\u201d (Emphasis added.)\nThis language conveys no different message regarding \u201cdepartment\u201d than the current version of \u00a7 1001.\nWhat, then, of the earlier statutory history chronicled in Bramblett? We believe it is at best inconclusive, and that it does not supply a \u201ccontext\u201d sufficiently clear to warrant departure from the presumptive definition in 18 U. S. C. \u00a7 6.\nThe earliest statutory progenitor of \u00a7 1001 was the original false claims statute, adopted as the Act of Mar. 2,1863, ch. 67, 12 Stat. 696 (1863 Act). That enactment made it a criminal offense for any person, whether a civilian or a member of the military services, to\n\u201cpresent or cause to be presented for payment or approval to or by any person or officer in the civil or military service of the United States, any claim upon or against the Government of the United States, or any department or officer thereof, knowing such claim to be false, fictitious, or fraudulent.\u201d\nThe 1863 Act also proscribed false statements, but the scope of that provision was far narrower than that of modern-day \u00a7 1001; the Act prohibited only those false statements made \u201cfor the purpose of obtaining, or aiding in obtaining, the approval or payment of [a false] claim.\u201d 12 Stat. 696. The Court explained in Bramblett that the false claims provision in the 1863 Act \u201cclearly cover[ed] the presentation of false claims against any component of the Government to any officer of the Government,\u201d 348 U. S., at 505, and it asserted similar breadth for the false statement portion of the Act, ibid.\nThe false statements provision in the 1863 Act remained essentially unchanged for 55 years. In 1918, Congress amended the statute to provide as follows:\n\u201c[W]hoever, for the purpose of obtaining or aiding to obtain the payment or approval of [a false] claim, or for the purpose and with the intent of cheating and swindling or defrauding the Government of the United States, or any department thereof, or any corporation in which the United States of America is a stockholder, shall knowingly and willfully falsify or conceal or cover up by any trick, scheme, or device a material fact, or make or cause to be made any false or fraudulent statements or representations, or make or use or cause to be made or used any false bill, receipt, voucher, roll, account, claim, certificate, affidavit, or deposition, knowing the same to contain any fraudulent or fictitious statement or entry [shall be punished].\u201d Act of Oct. 23, 1918, ch. 194, 40 Stat. 1015-1016 (1918 Act) (emphasis added).\nThe scope of this new provision is unclear. Although it could be read to create criminal liability for government-wide false statements, its principal purpose seems to have been to prohibit false statements made to defraud Government corporations, which flourished during World War I. Cf. Lebron v. National Railroad Passenger Corporation, 513 U. S. 374, 386-391 (1995) (tracing history of Government corporations). In one important respect, moreover, the statute remained relatively narrow: It was limited to false statements intended to bilk the Government out of money or property. See United States v. Cohn, 270 U. S. 339 (1926). Given the continuing focus on financial frauds against the Government, the 1918 Act did not alter the fundamental character of the original false claims statute.\nThe 1934 Act, which created the statute we now know as \u00a7 1001, did work such a change. Congress excised from the statute the references to financial frauds, thereby severing the historical link with the false claims portion of the statute, and inserted the requirement that the false statement be made \u201cin any matter within the jurisdiction of any department or agency of the United States.\u201d This addition, critical for present purposes, is subject to two competing inferences. On one hand, it can be read to impose new words of limitation \u2014 whose ordinary meaning connotes the Executive Branch \u2014 in an altogether reformulated statute. On the other hand, it can be viewed as stripping away the financial fraud requirement while not disturbing the pre-existing breadth the statute had enjoyed from its association with the false claims statute.\nThe Bramblett Court embraced the latter inference, finding no indication in any legislative history that the amendment was intended to narrow the scope of the statute. We think this interpretation, though not completely implausible, is nevertheless unsound. The differences between the 1934 Act and its predecessors are too dramatic to evidence a congressional intent to carry forward any features of the old provision. Moreover, our comments, over the years, regarding the 1934 legislation \u2014 including those contained in Bramblett itself \u2014 contradict the notion that such a \u201ccarry forward\u201d occurred.\nWe have repeatedly recognized that the 1934 Act was passed at the behest of \u201cthe Secretary of the Interior to aid the enforcement of laws relating to the functions of the Department of the Interior and, in particular, to the enforcement of regulations ... with respect to the transportation of \u2018hot oil.\u2019\u201d United States v. Gilliland, 312 U. S. 86, 93-94 (1941); see also United States v. Yermian, 468 U. S. 63, 72 (1984) (the 1934 Act was \u201cneeded to increase the protection of federal agencies from the variety of deceptive practices plaguing the New Deal administration\u201d); id., at 80 (Rehn-QUIST, J., dissenting) (the statute was prompted by problems arising from \u201cthe advent of the New Deal programs in the 1930\u2019s\u201d). Indeed, the Bmmblett Court itself acknowledged the connection between the 1934 Act and the proliferation of fraud in the newly formed Executive agencies:\n\u201cThe 1934 revision was largely the product of the urging of the Secretary of the Interior. The Senate Report, S. Rep. No. 1202,73d Cong., 2d Sess., indicates that its purpose was to broaden the statute so as to reach not only false papers presented in connection with a claim against the Government, but also nonmonetary frauds such as those involved in the \u2018hot-oil\u2019 shipments.\u201d 348 U. S., at 507.\nNone of our opinions refers to any indication that Congress even considered whether the 1934 Act might apply outside the Executive Branch, much less that it affirmatively understood the new enactment to create broad liability for falsehoods in the federal courts. In light of this vacuum, it would be curious indeed if Congress truly intended the 1934 Act to work a dramatic alteration in the law governing misconduct in the court system or the Legislature. The unlikelihood of such a scenario only strengthens our conclusion that the Bmmblett Court erred in its interpretation of \u00a7 lOOl\u2019s statutory history.\nPutting Bmmblett's historical misapprehensions to one side, however, we believe the Bmmblett Court committed a far more basic error in its underlying approach to statutory construction. Courts should not rely on inconclusive statutory history as a basis for refusing to give effect to the plain language of an Act of Congress, particularly when the Legislature has specifically defined the controverted term. In Bmmblett, the Court\u2019s method of analysis resulted in a decision that is at war with the text of not one, but two different Acts of Congress.\nWhether the doctrine of stare decisis nevertheless requires that we accept Bmmblett\u2019s erroneous interpretation of \u00a71001 is a question best answered after reviewing the body of law directly at issue: the decisions adopting the judicial function exception.\nIV\nAlthough other federal courts have refrained from directly criticizing Bmmblett\u2019s approach to statutory construction, it is fair to say that they have greeted the decision with something less than a warm embrace. The judicial function exception, an obvious attempt to impose limits on Brambletfs expansive reading of \u00a7 1001, is a prime example. As the following discussion indicates, the judicial function exception is almost as deeply rooted as Bmmblett itself.\nThe seeds of the exception were planted by the Court of Appeals for the District of Columbia Circuit only seven years after Bramblett was decided. In Morgan v. United States, 309 F. 2d 234 (1962), cert. denied, 373 U. S. 917 (1963), the defendant, who had falsely held himself out to be a bona fide member of the bar, was prosecuted on three counts of violating \u00a7 1001 for concealing from the court his name, identity, and nonadmission to the bar. After first acknowledging that, but for Bramblett, it might well have accepted the argument that Congress did not intend \u00a7 1001 to apply to the courts, the Court of Appeals upheld the conviction. But the court was clearly troubled by the potential sweep of \u00a7 1001. Noting that the statute prohibits \u201cconcealment\u201d and \u201ccovering up\u201d of material facts, as well as intentional falsehoods, the court wondered whether the statute might be interpreted to criminalize conduct that falls well within the bounds of responsible advocacy. The court concluded its opinion with this significant comment:\n\u201cWe are certain that neither Congress nor the Supreme Court intended the statute to include traditional trial tactics within the statutory terms \u2018conceals or covers up.\u2019 We hold only, on the authority of the Supreme Court construction, that the statute does apply to the type of action with which appellant was charged, action which essentially involved the \u2018administrative\u2019 or \u2018housekeeping\u2019 functions, not the \u2018judicial\u2019 machinery of the court.\u201d 309 F. 2d, at 237.\nRelying on Morgan, the Court of Appeals for the Sixth Circuit reversed a conviction several years later \u201cbecause \u00a7 1001 does not apply to the introduction of false documents as evidence in a criminal proceeding.\u201d United States v. Erhardt, 381 F. 2d 173, 175 (1967) (per curiam). The court explained that the judicial function exception suggested in Morgan was necessary to prevent the perjury statute, with its two-witness rule (since repealed), from being undermined. 381 F. 2d, at 175.\nOnce planted, the judicial function exception began to flower in a number of other Circuits. The Ninth Circuit summarized the state of the law in 1985:\n\u201c[T]he adjudicative functions exception to section 1001 has been suggested or recognized by appellate decisions since 1962, not long after the Supreme Court decided that section 1001 applies to matters within the jurisdiction of the judicial branch. In these twenty-three years, there has been no response on the part of Congress either repudiating the limitation or refining it. It therefore seems too late in the day to hold that no exception exists.\u201d United States v. Mayer, 775 F. 2d 1387, 1390 (per curiam) (footnote omitted).\nThe Second Circuit sounded a similar theme in 1991, relying in part on the congressional acquiescence to which the Ninth Circuit had adverted in Mayer. The Second Circuit wrote:\n\u201cNo court, to our knowledge, whether due to its acceptance of the exception or to prosecutorial reticence, has ever sustained a section 1001 conviction for false statements made by a defendant to a court acting in its judicial capacity. The exception was first articulated nearly thirty years ago and \u2018... [i]t therefore seems too late in the day to hold that no exception exists.\u2019 Mayer, 775 F. 2d at 1390.\u201d United States v. Masterpol, 940 F. 2d 760, 766.\nAlthough not all of the courts of appeals have endorsed the judicial function exception, it is nevertheless clear that the doctrine has a substantial following. See n. 2, supra. Moreover, as both the Ninth and the Second Circuits observed, Congress has not seen fit to repudiate, limit, or refine the exception despite its somewhat murky borders and its obvious tension with the text of the statute as construed in Bramblett. On the other hand, it is also true that Congress has not seen fit to overturn the holding in Bramblett, despite the fact that the opinions endorsing the judicial function exception evidence a good deal of respectful skepticism about the correctness of that decision.\nV\nWith the foregoing considerations in mind, we now turn to the difficult stare decisis question that this case presents. It is, of course, wise judicial policy to adhere to rules announced in earlier eases. As Justice Cardozo reminded us: \u201cThe labor of judges would be increased almost to the breaking point if every past decision could be reopened in every case, and one could not lay one\u2019s own course of bricks on the secure foundation of the courses laid by others who had gone before him.\u201d B. Cardozo, The Nature of the Judicial Process 149 (1921). Adherence to precedent also serves an indispensable institutional role within the Federal Judiciary. Stare decisis is \u201ca basic self-governing principle within the Judicial Branch, which is entrusted with the sensitive and difficult task of fashioning and preserving a jurisprudential system that is not based upon \u2018an arbitrary discretion.\u2019\u201d Patterson v. McLean Credit Union, 491 U. S. 164, 172 (1989) (quoting The Federalist No. 78, p. 490 (H. Lodge ed. 1888) (A. Hamilton)). See also Planned Parenthood of Southeastern Pa. v. Casey, 505 U. S. 833, 854-855 (1992) (joint opinion of O\u2019Connor, Kennedy, and Souter, JJ.). Respect for precedent is strongest \u201cin the area of statutory construction, where Congress is free to change this Court\u2019s interpretation of its legislation.\u201d Illinois Brick Co. v. Illinois, 431 U. S. 720, 736 (1977).\nIn this case, these considerations point in two conflicting directions. On one hand, they counsel adherence to the construction of \u00a7 1001 adopted in Bramblett; on the other, they argue in favor of retaining the body of law that has cut back on the breadth of Bramblett in Circuits from coast to coast.\nIt would be difficult to achieve both goals simultaneously. For if the word \u201cdepartment\u201d encompasses the Judiciary, as Bramblett stated, 348 U. S., at 509, the judicial function exception cannot be squared with the text of the statute. A court is a court \u2014 and is part of the Judicial Branch\u2014 whether it is functioning in a housekeeping or judicial capacity. Conversely, Bramblett could not stand if we preserved the thrust of the judicial function exception \u2014 i. e., if we interpreted 18 U. S. C. \u00a7 1001 so that it did not reach conduct occurring in federal-court proceedings. Again, although Bramblett involved a false representation to an office within the Legislative Branch, the decision lumped all three branches together in one and the same breath. See 384 U. S., at 509 (\u201cdepartment\u201d in \u00a7 1001 \u201cwas meant to describe the executive, legislative and judicial branches of the Government\u201d).\nWe think the text of \u00a7 1001 forecloses any argument that we should simply ratify the body of cases adopting the judicial function exception. We are, however, persuaded that the clarity of that text justifies a reconsideration of Bramblett. Although such a reconsideration is appropriate only in the rarest circumstances, we believe this case permits it because of a highly unusual \u201cintervening development of the law,\u201d see Patterson, 491 U. S., at 173, and because of the absence of significant reliance interests in adhering to Bramblett.\nThe \u201cintervening development\u201d is, of course, the judicial function exception. In a virtually unbroken line of cases, respected federal judges have interpreted \u00a7 1001 so narrowly that it has had only a limited application within the Judicial Branch. See nn. 2 and 10, supra. This interpretation has roots both deep and broad in the lower courts. Although the judicial function exception has not been adopted by this Court, our review of Bramblett supports the conclusion that the cases endorsing the exception almost certainly reflect the intent of Congress. It is thus fair to characterize the judicial function exception as a \u201ccompeting legal doctrin[ej,\u201d Patterson, 491 U. S., at 173, that can lay a legitimate claim to respect as a settled body of law. Overruling Bramblett would preserve the essence of this doctrine and would, to that extent, promote stability in the law.\nStare decisis has special force when legislators or citizens \u201chave acted in reliance on a previous decision, for in this instance overruling the decision would dislodge settled rights and expectations or require an extensive legislative response.\u201d Hilton v. South Carolina Public Railways Comm\u2019n, 502 U. S. 197, 202 (1991); see also Casey, 505 U. S., at 854-856 (joint opinion of O\u2019Connor, Kennedy, and Souter, JJ.). Here, however, the reliance interests at stake in adhering to Bramblett are notably modest. In view of the extensive array of statutes that already exist to penalize false statements within the Judicial Branch, see, e. g., 18 U. S. C. \u00a7 1621 (perjury); \u00a7 1623 (false declarations before grand jury or court); \u00a71503 (obstruction of justice); \u00a7287 (false claims against the United States), we doubt that prosecutors have relied on \u00a7 1001 as an important means of deterring and punishing litigation-related misconduct. But we need not speculate, for we have direct evidence on this point. The United States Attorneys\u2019 Manual states quite plainly that \u201c[pjrosecutions should not be brought under 18 U. S. C. \u00a7 1001 for false statements submitted in federal court proceedings\u201d; it instead directs prosecutors to proceed under the perjury or obstruction of justice statutes. U. S. Dept, of Justice, United States Attorneys\u2019 Manual \u00b6 9-69.267 (1992). Clearer evidence of nonreliance can scarcely be imagined.\nSimilarly unimpressive is the notion of congressional reliance on Bmmblett. The longstanding judicial function exception has, to a large extent, negated the actual application of \u00a7 1001 within the Judiciary. It is unlikely that Congress has relied on what has, for many years, been an unfulfilled promise.\nIn sum, although the stare decisis issue in this case is difficult, we conclude that there are sound reasons to correct Bramblett\u2019s erroneous construction of \u00a7 1001. Although we could respect prior decisions by endorsing the judicial function exception or by adhering to Bmmblett while repudiating that exception, we believe coherence and stability in the law will best be served in this case by taking a different course. Limiting the coverage of \u00a7 1001 to the area plainly marked by its text will, as a practical matter, preserve the interpretation of \u00a7 1001 that has prevailed for over 30 years and will best serve the administration of justice in the future.\nVI\nBmmblett is hereby overruled. We hold that a federal court is neither a \u201cdepartment\u201d nor an \u201cagency\u201d within the meaning of \u00a7 1001. The Court of Appeals\u2019 decision is therefore reversed to the extent that it upheld petitioner\u2019s convictions under \u00a7 1001.\nIt is so ordered.\nJustice Thomas joins Parts I, II, III, and VI of this opinion.\nPetitioner was also charged with, and convicted of, bankruptcy fraud and mail fraud under 18 U. S. C. \u00a7\u00a7 152 and 1341 (1988 ed. and Supp. V). The validity of those convictions is not before us.\nThe judicial function exception has been recognized in the following cases: United States v. Masterpol, 940 F. 2d 760, 764-766 (CA2 1991); United States v. Holmes, 840 F. 2d 246, 248 (CA4), cert. denied, 488 U. S. 831 (1988); United States v. Abrahams, 604 F. 2d 386, 393 (CA5 1979); United States v. Mayer, 775 F. 2d 1387, 1390 (CA9 1985) (per curiam); United States v. Wood, 6 F. 3d 692, 694-695 (CA10 1993). Although the Seventh and District of Columbia Circuits have questioned the basis of the exception, see United States v. Barber, 881 F. 2d 345, 350 (CA7 1989), cert. denied, 495 U. S. 922 (1990); United States v. Poindexter, 951 F. 2d 369, 387 (CADC 1991), cert. denied, 506 U. S. 1021 (1992), the Sixth Circuit stands alone in unambiguously rejecting it.\nWe express no opinion as to whether any other entity within the Judicial Branch might be an \u201cagency\u201d within the meaning of \u00a7 6.\nCongress\u2019 use of the word \u201cshows\u201d is unsurprising in view of the fact that 18 U. S. C. \u00a7 6 provides statutory definitions exclusively for criminal statutes. We have often emphasized the need for clarity in the definition of criminal statutes, to provide \u201cfair warning ... in language that the common world will understand, of what the law intends to do if a certain line is passed.\u201d McBoyle v. United States, 283 U. S. 25, 27 (1931). See also United States v. Batchelder, 442 U. S. 114, 123 (1979); Lanzetta v. New Jersey, 306 U. S. 451, 453 (1939). Adhering to the statutory definition of a particular term is fully consistent with this objective. Cf. Rowland, 506 U. S., at 199 (construing 1 U. S. C. \u00a7 1, which is generally applicable to any Act of Congress).\nIn addition, it is debatable at best whether the Court was correct in asserting that, but for its expansive interpretation of \u00a7 1001, Bramblett\u2019s fraud would necessarily have gone unpunished. In discussing the evolution of \u00a7 1001, the Court noted that the false claims statute, originally enacted in 1863 and by 1955 codified at 18 U. S. C. \u00a7287, \u201cclearly covers the presentation of false claims against any component of the Government to any officer of the Government.\u201d United States v. Bramblett, 348 U. S. 503, 505 (1955). In an earlier decision, it had interpreted \u201cclaim\u201d in the false claims statute broadly, explaining that the word referred to \u201ca claim for money or property to which a right is asserted against the Government, based upon the Government\u2019s own liability to the claimant.\u201d United States v. Cohn, 270 U. S. 339, 345-346 (1926). Bramblett could thus seemingly have been charged with violating \u00a7 287, or at least aiding and abetting in a violation of that statute, since his misrepresentation was intended to procure Government compensation. See Supplemental Memorandum for the United States in United States v. Bramblett, O. T. 1954, No. 159 (arguing that Bramblett\u2019s conviction could be affirmed because his conduct violated all the elements of \u00a7287). In today\u2019s decision, we do not disturb the scope of \u00a7287 as construed in either Cohn or Bramblett.\nBramblett\u2019s fraud also was arguably directed at an \u201cagency\u201d within the meaning of \u00a7 1001. The Court recognized this contention, noting \u201cit might be argued, as the Government does, that the [Disbursing Office] is an \u2018authority\u2019 within the \u00a7 6 definition of \u2018agency.\u2019 \u201d 348 U. S., at 509. The Court refused, however, to rest its decision on that more narrow interpretation. Ibid.\nSee, e.g., Thompson v. Thompson, 484 U. S. 174, 191-192 (1988) (Scalia, J., concurring in judgment); but cf. Breyer, On the Uses of Legislative History in Interpreting Statutes, 65 S. Cal. L. Rev. 845 (1992).\nIn Bramblett, the Court incorrectly stated that the 1863 Act only penalized misconduct by members of the military. In fact, \u00a73 of the Act established criminal and civil penalties for false claims and other misdeeds committed by \u201cany person not in the military or naval forces of the United States.\u201d 12 Stat. 698.\nIn 1873, the statute was codified and minor changes were made. See Rev. Stat. \u00a7 5438. The penalties were changed in the Act of May 30,1908, 35 Stat. 555, and the statute was recodified as \u00a7 35 of the Criminal Code in the Act of Mar. 4,1909, 35 Stat. 1095.\n\u201c \u2018Does a defendant \u201ccover up ... a material fact\u201d when he pleads not guilty?\u2019 \u2018Does an attorney \u201ccover up\u201d when he moves to exclude hearsay testimony he knows to be true, or when he makes a summation on behalf of a client he knows to be guilty?\u2019 \u201d Morgan v. United States, 309 F. 2d 234, 237 (CADC 1962), cert. denied, 373 U. S. 917 (1963).\nSome 17 years before Masterpol, the Second Circuit restricted the application of \u00a7 1001 in a slightly different manner. In United States v. D'Amato, 507 F. 2d 26 (1974), the court overturned a \u00a7 1001 conviction arising out of a false affidavit submitted in the course of a private civil lawsuit. Based upon a review of relevant case law and legislative history, the court concluded that \u00a7 1001 did not apply \u201cwhere the Government is involved only by way of a court deciding a matter in which the Government or its agencies are not involved.\u201d Id., at 28. Accord, United States v. London, 714 F. 2d 1558, 1561-1562 (CA11 1983).\nSee also, e. g., Patterson v. McLean Credit Union, 491 U. S., at 172-173 (stare decisis has \u201cspecial force in the area of statutory interpretation, for here, unlike in the context of constitutional interpretation, the legislative power is implicated, and Congress remains free to alter what we have done\u201d); Square D Co. v. Niagara Frontier Tariff Bureau, Inc., 476 U. S. 409, 424 (1986) (noting \u201cthe strong presumption of continued validity that adheres in the judicial interpretation of a statute\u201d); Runyon v. McCrary, 427 U. S. 160, 189 (1976) (Stevens, J., concurring) (declining to overturn \u201ca line of [statutory] authority which I firmly believe to have been incorrectly decided\u201d); Burnet v. Coronado Oil & Gas Co., 286 U. S. 393, 406 (1932) (Brand\u00e9is, J., dissenting) (\u201cStare decisis is usually the wise policy, because in most matters it is more important that the applicable rule of law be settled than that it be settled right. This is commonly true, even where the error is a matter of serious concern, provided correction can be had by legislation\u201d) (citation omitted).\nBecause the fate of the judicial function exception is tied so closely to Bramblett, we find no merit in the Government\u2019s suggestion that a reconsideration of the validity of that decision is not fairly included in the question on which we granted certiorari. See generally Lebron v. National Railroad Passenger Corporation, 513 U. S. 374, 379-383 (1995).\nThe dissent criticizes us for according respect to a body of law developed in the lower courts, arguing that our decision will \u201cinduce\u201d federal judges on the courts of appeals to \u201cignore\u201d precedents from this Court and thereby invite chaos in the judicial system. Post, at 721. We would have thought it self-evident that the lower courts must adhere to our precedents. Indeed, the dissent\u2019s dire prediction is at odds with its own observation that \u201cno lower court would deliberately refuse to follow the decision of a higher court,\u201d see post, at 720. In concluding that the cases adopting the judicial function exception are faithful to the intent of the Legislature that adopted \u00a71001, we have obviously exercised our own independent judgment. Thus, far from \u201csubvert[ing] the very principle on which a hierarchical court system is built,\u201d post, at 719, our decision merely reflects our assessment of the statutory construction issue this case presents, while serving what the dissent acknowledges to be one of the central purposes of stare decisis: promoting \u201cstability and certainty in the law,\u201d post, at 720.\nThe perjury and false claims statutes also cover the Legislative Branch, as does 18 U. S. C. \u00a7 1505 (obstruction of justice). The existence of overlaps with other statutes does not itself militate in favor of overruling Bramblett; Congress may, and often does, enact separate criminal statutes that may, in practice, cover some of the same conduct. See United States v. Batchelder, 442 U. S., at 123-124; United States v. Gilliland, 312 U. S. 86, 95 (1941). The overlaps here simply demonstrate that prosecutors cannot be said to have any significant reliance interest in Bramblett.\nThe absence of significant reliance interests is confirmed by an examination of statistical data regarding actual cases brought under \u00a71001. The Government has secured convictions under \u00a7 1001 in 2,247 cases over the last five fiscal years, see post, at 722, but the dissent can identify only five reported \u00a7 1001 cases in that time period brought in connection with false statements made to the Judiciary and Legislature. Post, at 723, n. (At least two of the five were unsuccessful, from the Government\u2019s point of view.) This tiny handful of prosecutions does not, in our view, evidence a weighty reliance interest on the part of prosecutors in adhering to the interpretation of \u00a7 1001 set forth in Bmmblett.",
+        "type": "majority",
+        "author": "Justice Stevens"
+      },
+      {
+        "text": "Justice Scalia,\nwith whom Justice Kennedy joins,\nconcurring in part and concurring in the judgment.\nI concur in the judgment of the Court, and join Parts I \u2014 III and VI of Just\u00edce Stevens\u2019 opinion. United States v. Bramblett, 348 U. S. 503 (1955), should be overruled.\nThe doctrine of stare decisis protects the legitimate expectations of those who live under the law, and, as Alexander Hamilton observed, is one of the means by which exercise of \u201can arbitrary discretion in the courts\u201d is restrained, The Federalist No. 78, p. 471 (C. Rossiter ed. 1961). Who ignores it must give reasons, and reasons that go beyond mere demonstration that the overruled opinion was wrong (otherwise the doctrine would be no doctrine at all).\nThe reason here, as far as I am concerned, is the demonstration, over time, that Bramblett has unacceptable consequences, which can be judicially avoided (absent overruling) only by limiting Bramblett in a manner that is irrational or by importing exceptions with no basis in law. Unlike Justice Stevens, I do not regard the Courts of Appeals\u2019 attempts to limit Bramblett as an \u201c'intervening development of the law,\u2019\u201d ante, at 713 (quoting Patterson v. McLean Credit Union, 491 U. S. 164, 173 (1989)), that puts us to a choice between two conflicting lines of authority. Such \u201cintervening developments\u201d by lower courts that we do not agree with are ordinarily disposed of by reversal. See, e. g., McNally v. United States, 483 U. S. 350 (1987). Instead, the significance I find in the fact that so many Courts of Appeals have strained so mightily to discern an exception that the statute does not contain, see ante, at 699, n. 2 (collecting cases), is that it demonstrates how great a potential for mischief federal judges have discovered in the mistaken reading of 18 U. S. C. \u00a7 1001, a potential we did not fully appreciate when Bramblett was decided. To be sure, since 18 U. S. C. \u00a71001\u2019s prohibition of concealment is violated only when there exists a duty to disclose, see, e.g., United States v. Kingston, 971 F. 2d 481, 489 (CA10 1992); United States v. Richeson, 825 F. 2d 17, 20 (CA4 1987); United States v. Irwin, 654 F. 2d 671, 678-679 (CA10 1981), cert. denied, 455 U. S. 1016 (1982), it does not actually prohibit any legitimate trial tactic. There remains, however, a serious concern that the threat of criminal prosecution under the capacious provisions of \u00a7 1001 will deter vigorous representation of opposing interests in adversarial litigation, particularly representation of criminal defendants, whose adversaries control the machinery of \u00a7 1001 prosecution.\nOne could avoid the problem by accepting the Courts of Appeals\u2019 invention of a \u201cjudicial function\u201d exception, but there is simply no basis in the text of the statute for that. Similarly unprincipled would be rejecting Bramblett\u2019s dictum that \u00a71001 applies to the courts, while adhering to Bramblett\u2019s holding that \u00a71001 applies to Congress. This would construct a bizarre regime in which \u201cdepartment\u201d means the Executive and Legislative Branches, but not the Judicial, thereby contradicting not only the statute\u2019s intent (as Bramblett does), but, in addition, all conceivable interpretations of the English language. Neither of these solutions furthers the goal of avoiding \u201can arbitrary discretion in the courts\u201d; they seem to me much more arbitrary than simply overruling a wrongly decided case.\nThe other goal of stare decisis, preserving justifiable expectations, is not much at risk here. Those whose reliance on Bramblett induced them to tell the truth to Congress or the courts, instead of lying, have no claim on our solicitude. Some convictions obtained under Bramblett may have to be overturned, and in a few instances wrongdoers may go free who could have been prosecuted and convicted under a different statute if Bramblett had not been assumed to be the law. I count that a small price to pay for the uprooting of this weed.",
+        "type": "concurring-in-part-and-dissenting-in-part",
+        "author": "Justice Scalia,"
+      },
+      {
+        "text": "Chief Justice Rehnquist,\nwith whom Justice O\u2019Con-nor and Justice Souter join,\ndissenting.\nThe bankruptcy trustee objected to the discharge of petitioner, a voluntary bankrupt, believing that he had filed false information. The trustee filed a complaint under 11 U. S. C. \u00a7 727, alleging petitioner stored a well-drilling machine at his residence; petitioner answered by denying the allegation \u201cfor the reason that it is untrue.\u201d App. 12, \u00b6 10. The trustee also alleged in a separate motion that petitioner had, despite requests, failed to turn over all the books and records relating to the bankruptcy estate. Petitioner filed a response denying the allegation, and asserting that he had produced the requested documents at the behest of a previous trustee. Petitioner was then indicted under 18 U. S. C. \u00a7 1001, and a jury found that each of these responses was a lie.\nToday, the majority jettisons a 40-year-old unanimous decision of this Court, United States v. Bramblett, 348 U. S. 503 (1955), under which petitioner\u2019s conviction plainly would have been upheld. It does so despite an admission that the Court\u2019s reading of \u00a7 1001 in Bramblett was \u201cnot completely implausible,\u201d ante, at 706. In replacing Bramblett\u2019s plausible, albeit arguably flawed, interpretation of the statute with its own \u201csound\u201d reading, the Court disrespects the traditionally stringent adherence to stare decisis in statutory decisions. Patterson v. McLean Credit Union, 491 U. S. 164, 172 (1989); Illinois Brick Co. v. Illinois, 431 U. S. 720, 736 (1977). The two reasons offered by the plurality in Part V of the opinion and the justification offered by the concurring opinion fall far short of the institutional hurdle erected by our past practice against overruling a decision of this Court interpreting an Act of Congress.\nThe first reason is styled as an \u201cintervening development in the law\u201d; under it, decisions of Courts of Appeals that cannot be reconciled with our earlier precedent are treated as a basis for disavowing, not the aberrant Court of Appeals decisions, but, mirabile dictu our own decision! This novel corollary to the principle of stare decisis subverts the very principle on which a hierarchical court system is built. The second reason given is that there has been little or no reliance on our Bramblett decision; I believe that this ground is quite debatable, if not actually erroneous.\nToday\u2019s decision harkens to the important reason behind the doctrine of stare decisis, but does not heed it. That doctrine is \u201ca basic self-governing principle within the Judicial Branch, which is entrusted with the sensitive and difficult task of fashioning and preserving a jurisprudential system that is not based upon \u2018an arbitrary discretion.\u2019 \u201d Patterson, supra, at 172, citing The Federalist No. 78, p. 490 (H. Lodge ed. 1888) (A. Hamilton). Respect for precedent is strongest \u201cin the area of statutory construction, where Congress is free to change this Court\u2019s interpretation of its legislation.\u201d Illinois Brick Co., supra, at 736. Justice Brand\u00e9is\u2019 dissenting opinion in Burnet v. Coronado Oil & Gas Co., 285 U. S. 393 (1932), made the point this way:\n\u201cStare decisis is usually the wise policy, because in most matters it is more important that the applicable rule of law be settled than that it be settled right. This is commonly true even where the error is a matter of serious concern, provided correction can be had by legislation.\u201d Id., at 406 (citations omitted).\nWe have recognized a very limited exception to this principle for what had been called \u201cintervening developments in the law.\u201d But the cases exemplifying this principle, e. g., Andrews v. Louisville & Nashville R. Co., 406 U. S. 320 (1972); Rodriguez de Quijas v. Shearson/American Express, Inc., 490 U. S. 477 (1989), have invariably made clear that the \u201cintervening developments\u201d were in the case law of this Court, not of the lower federal courts. Indeed, in Illinois Brick Co., we refused to follow a line of lower court decisions which had carved out an exception from one of our precedents. 431 U. S., at 743-744.\nBut today\u2019s decision departs radically from the previously limited reliance on this exception. The principle of stare decisis is designed to promote stability and certainty in the law. While most often invoked to justify a court's refusal to reconsider its own decisions, it applies a fortiori to enjoin lower courts to follow the decision of a higher court. This principle is so firmly established in our jurisprudence that no lower court would deliberately refuse to follow the decision of a higher court. But cases come in all shapes and varieties, and it is not always clear whether a precedent applies to a situation in which some of the facts are different from those in the decided case. Here lower courts must necessarily make judgments as to how far beyond its particular facts the higher court precedent extends.\nIf there is appeal as a matter of right from the lower court to the higher court, any decision by the lower court that is viewed as mistaken by the higher court will in the normal course of events be corrected in short order by reversal on appeal. But in the present day federal court system, where review by this Court is almost entirely discretionary, a different regime prevails. We receive nearly 7,000 petitions for certiorari every Term, and can grant only a tiny fraction of them. A high degree of selectivity is thereby enjoined upon us in exercising our certiorari jurisdiction, and our Rule 10 embodies the standards by which we decide to grant review. One of the reasons contained in Rule 10.1(a) is the existence of a conflict between one court of appeals and another. The negative implication of this ground, borne out time and again in our decisions to grant and deny certiorari, is that ordinarily a court of appeals decision interpreting one of our precedents \u2014 even one deemed to be arguably inconsistent with it \u2014 will not be reviewed unless it conflicts with a decision of another court of appeals. This fact is a necessary concomitant of the limited capacity in this Court.\nOne of the consequences of this highly selective standard for granting review is that this Court is deprived of a very important means of assuring that the courts of appeals adhere to its precedents. It is all the more important, therefore, that no actual inducements to ignore these precedents be offered to the courts of appeals. But today\u2019s decision is just such an inducement; it tells courts of appeals that if they build up a body of case law contrary to ours, their case law will serve as a basis for overruling our precedent. It is difficult to imagine a more topsy-turvy doctrine than this, or one more likely to unsettle established legal rules that the doctrine of stare decisis is designed to protect.\nThe plurality attempts to bolster this aspect of its opinion by blandly assuring us that \u201cthe cases endorsing the exception almost certainly reflect the intent of Congress.\u201d Ante, at 713. Members of Congress will surely be surprised by this statement. Congress has not amended or considered amending \u00a7 1001 in the 40 years since Bramblett was decided. We have often noted the danger in relying on congressional inaction in construing a statute, Brecht v. Abrahamson, 507 U. S. 619, 632 (1993), citing Schneidewind v. ANR Pipeline Co., 485 U. S. 293, 306 (1988), but even there the \u201cinaction\u201d referred to is a failure of Congress to enact a particular proposal. Here there was not even any proposal before Congress.\nIf we delve more deeply into the hypothetical thought processes of a very diligent Member of Congress who made a specialty of following cases construing \u00a7 1001, the Member would undoubtedly know of our decision in Bramblett 40 years ago. If he also followed decisions of the courts of appeals, he would know that in various forms \u2014 whether a \u201cjudicial function\u201d exception or an \u201cexculpatory no\u201d rule\u2014 several Courts of Appeals have held \u00a7 1001 inapplicable to some statements made in the course of judicial proceedings. If, after due deliberation, he concluded that this exception was inconsistent with our opinion in Bramblett, he would surely also realize that in due course, on the assumption that the Judiciary was functioning as it should, the Supreme Court would itself decide that the exception was inconsistent with Bmmblett, and disavow the exception. But of one thing he would have been in no doubt: that under Bmmblett one who lied to an officer of Congress was punishable under \u00a7 1001, since that was the precise holding of Bmmblett. But it is that very justifiable expectation of Congress that is set at naught by today\u2019s decision, under which the legislative process is no longer protected by \u00a7 1001.\nThe plurality offers a second reason in defense of its decision to overrule Bmmblett. It points to a lack of significant reliance interests in Bmmblett. It dispels any reliance prosecutors might have in enforcement of \u00a7 1001 by arguing that the Government has expressed a preference for proceeding under alternative statutes that punish comparable behavior. U. S. Dept, of Justice, United States Attorneys\u2019 Manual \u00b6 9-69.267 (1992). The Government offered a convincing explanation for this preference: it instructs prosecutors to proceed under alternative statutes due to the uncertain mine field posed by the judicial function exception adopted in some, but not all, Circuits. Brief for Petitioner 20, and n. 9. I do not think the Government disclaims reliance by adopting a defensive litigating strategy in response to the choice of lower courts to disregard precedent favorable to the Government. And in this particular case, the perjury alternative in 18 U. S. C. \u00a7 1621 was altogether unavailable to punish petitioner\u2019s falsehoods because his statements were not verified, and the obstruction of justice alternative in 18 U. S. C. \u00a7 1503 was of dubious utility.\nStatistics compiled by the Administrative Office of the United States Courts indicate that the Government has secured convictions under \u00a7 1001 in 2,247 cases over the last five fiscal years. Because the Administrative Office does not break down its statistics by type of agency to which the defendant made a false statement, further exploration of the subject must be limited to published decisions. It is unclear what proportion of these cases involved false statements made to the Legislative or Judicial Branch, but it appears that the Government has attempted to proceed under \u00a7 1001 for false statements made to the Judiciary and Legislature with mixed success. To the extent it has secured valid convictions in some courts in reliance on Bramblett, the Government should not now be forced to endure requests for habeas relief that will inevitably be filed in the wake of the Court\u2019s opinion.\nThe additional comments set forth in the concurring opinion equally disregard the respect due a unanimous decision rendered by six Justices who took the same oath of office sworn by the six Justices who overrule Bramblett today. The doctrine of stare decisis presumes to reinforce the notion that justice is dispensed according to law and not to serve \u201cthe proclivities of individuals.\u201d Vasquez v. Hillery, 474 U. S. 254, 265 (1986). The opinion of one Justice that another\u2019s view of a statute was wrong, even really wrong, does not overcome the institutional advantages conferred by adherence to stare decisis in cases where the wrong is fully redressable by a coordinate branch of government.\nThis, then, is clearly a case where it is better that the matter be decided than that it be decided right. Bramblett governs this case, and if the rule of that case is to be overturned it should be at the hands of Congress, and not of this Court. >\nFor false statements made to Bankruptcy Courts, see United States v. Taylor, 907 F. 2d 801 (CA8 1990) (upheld dismissal under exculpatory no doctrine); United States v. Rowland, 789 F. 2d 1169 (CA5) (affirmed conviction), cert. denied, 479 U. S. 964 (1986). For false statements made to Article III courts, see United States v. Masterpol, 940 F. 2d 760 (CA2 1991) (reversed conviction); United States v. Holmes, 840 F. 2d 246 (CA4) (affirmed conviction), cert. denied, 488 U. S. 831 (1988); United States v. Mayer, 775 F. 2d 1387 (CA9 1985) (reversed conviction); United States v. Powell, 708 F. 2d 455 (CA9 1983) (affirmed conviction); United States v. Abrahams, 604 F. 2d 386 (CA5 1979) (reversed conviction); United States v. D'Amato, 507 F. 2d 26 (CA2 1974) (reversed conviction); United States v. Erhardt, 381 F. 2d 173 (CA6 1967) (reversed conviction); United States v. Stephens, 315 F. Supp. 1008 (WD Okla. 1970) (denied motion to dismiss; ultimate disposition unclear). For false statements made to the Legislative Branch, see United States v. Poindexter, 951 F. 2d 369 (CADC 1991) (remand to allow independent counsel to pursue \u00a7 1001 count), cert. denied, 506 U. S. 1021 (1992); United States v. Hansen, 772 F. 2d 940 (CADC 1985) (affirmed conviction), cert. denied, 475 U. S. 1045 (1986); United States v. Diggs, 613 F. 2d 988 (CADC 1979) (affirmed conviction), cert. denied, 446 U. S. 982 (1980); United States v. Levine, 860 F. Supp. 880 (DC 1994) (denied motion to dismiss); United States v. Clarridge, 811 F. Supp. 697 (DC 1992) (denied motion to dismiss); United States v. North, 708 F. Supp. 380 (DC 1988) (denied motion to dismiss).",
+        "type": "dissent",
+        "author": "Chief Justice Rehnquist,"
+      }
+    ],
+    "attorneys": [
+      "Paul Morris argued the cause for petitioner. With him on the brief was Andrew Boros.",
+      "Richard P. Bress argued the cause for the United States. With him on the brief were Solicitor General Days, Assistant Attorney General Harris, Deputy Solicitor General Dreeben, and Joel M. Gershowitz."
+    ],
+    "corrections": "",
+    "head_matter": "HUBBARD v. UNITED STATES\nNo. 94-172.\nArgued February 21, 1995\nDecided May 15, 1995\nStevens, J., announced the judgment of the Court and delivered the opinion of the Court with respect to Parts I, II, III, and VI, in which Scalia, Kennedy, Thomas, Ginsburg, and Breyer, JJ., joined, and an opinion with respect to Parts IV and V, in which Ginsburg and Breyer, JJ., joined. Scalia, J., filed an opinion concurring in part and concurring in the judgment, in which Kennedy, J., joined, post, p. 716. Rehnquist, C. J., filed a dissenting opinion, in which O\u2019Connor and Souter, JJ., joined, post, p. 718.\nPaul Morris argued the cause for petitioner. With him on the brief was Andrew Boros.\nRichard P. Bress argued the cause for the United States. With him on the brief were Solicitor General Days, Assistant Attorney General Harris, Deputy Solicitor General Dreeben, and Joel M. Gershowitz."
+  },
+  "file_name": "0695-01",
+  "first_page_order": 769,
+  "last_page_order": 798
+}

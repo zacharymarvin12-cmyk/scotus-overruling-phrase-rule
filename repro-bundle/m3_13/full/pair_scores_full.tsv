@@ -1,0 +1,1307 @@
+B0_A	B0_B	B0_P	LLM	R1_A	R1_B	R1_P	R1_cite_only_A	R1_cite_only_B	R1_cite_only_P	R1_noabandon_P	R2_A	R2_B	R2_P	R3_A	R3_B	R3_P	cap_id	id	kind	n_spans	name_only	row	span_type
+True	True	True	False	True	True	True	False	True	False	True	True	True	True	True	True	True	1254843	17-POS-OVERRULED_1	POS	45	False	17	
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	False	1108176	17-NEG-1108176	NEG	3	False	17	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1769241	17-NEG-1769241	NEG	2	False	17	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6168686	17-NEG-6168686	NEG	5	False	17	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8707848	17-NEG-8707848	NEG	1	False	17	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11744357	17-NEG-11744357	NEG	2	False	17	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	8897054	18-POS-OVERRULED_1	POS	55	False	18	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3675723	18-NEG-3675723	NEG	3	False	18	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6175041	18-NEG-6175041	NEG	2	False	18	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8897431	18-NEG-8897431	NEG	2	False	18	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	11299544	18-NEG-11299544	NEG	12	False	18	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	11722250	18-NEG-11722250	NEG	2	False	18	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	6206467	19-POS-OVERRULED_1	POS	129	False	19	
+True	True	True	False	True	True	True	True	True	True	False	False	False	False	False	False	False	10805	19-NEG-10805	NEG	4	False	19	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3677266	19-NEG-3677266	NEG	2	False	19	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3679252	19-NEG-3679252	NEG	2	False	19	US-cite+name
+True	True	True	False	True	True	True	True	True	True	False	True	True	True	False	False	False	6204292	19-NEG-6204292	NEG	10	False	19	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	11340969	19-NEG-11340969	NEG	2	False	19	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	9313023	20-POS-OVERRULED_1	POS	54	False	20	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1229739	20-NEG-1229739	NEG	2	False	20	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9235778	20-NEG-9235778	NEG	1	False	20	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	11164879	20-NEG-11164879	NEG	1	False	20	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	11207468	20-NEG-11207468	NEG	1	False	20	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12027206	20-NEG-12027206	NEG	3	False	20	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	11719655	21-POS-OVERRULED_1	POS	3	False	21	
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	451231	21-POS-OVERRULED_2	POS	6	False	21	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	556357	21-NEG-556357	NEG	1	False	21	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1775031	21-NEG-1775031	NEG	1	False	21	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	5937941	21-NEG-5937941	NEG	4	False	21	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	5984933	21-NEG-5984933	NEG	5	False	21	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	6191150	21-NEG-6191150	NEG	3	False	21	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	3656614	22-POS-OVERRULED_1	POS	37	False	22	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	13771	22-NEG-13771	NEG	21	False	22	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6167411	22-NEG-6167411	NEG	2	False	22	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6168585	22-NEG-6168585	NEG	2	False	22	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6188843	22-NEG-6188843	NEG	3	False	22	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6207619	22-NEG-6207619	NEG	2	False	22	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	True	6211561	23-POS-OVERRULED_1	POS	6	False	23	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3317372	23-NEG-3317372	NEG	1	False	23	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3633143	23-NEG-3633143	NEG	5	False	23	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6109573	23-NEG-6109573	NEG	1	False	23	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	9333580	23-NEG-9333580	NEG	1	False	23	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12140450	23-NEG-12140450	NEG	1	False	23	US-cite
+True	True	True	False	True	True	True	False	False	False	False	True	True	True	True	True	True	6215448	24-POS-OVERRULED_1	POS	25	False	24	
+True	True	True	False	False	False	False	False	False	False	False	True	True	True	False	False	False	636586	24-NEG-636586	NEG	4	False	24	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6169863	24-NEG-6169863	NEG	2	False	24	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6176749	24-NEG-6176749	NEG	2	False	24	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9160737	24-NEG-9160737	NEG	1	False	24	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11549059	24-NEG-11549059	NEG	1	False	24	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	True	1787607	25-POS-OVERRULED_1	POS	20	False	25	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6203741	25-NEG-6203741	NEG	2	False	25	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8908000	25-NEG-8908000	NEG	3	False	25	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11576239	25-NEG-11576239	NEG	1	False	25	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12046557	25-NEG-12046557	NEG	3	False	25	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12136558	25-NEG-12136558	NEG	1	False	25	other-cite
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	6204722	26-POS-OVERRULED_1	POS	44	False	26	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	13076	26-NEG-13076	NEG	2	False	26	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	1108176	26-NEG-1108176	NEG	2	False	26	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	True	True	True	1513763	26-NEG-1513763	NEG	2	False	26	other-cite
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	6137841	26-NEG-6137841	NEG	2	False	26	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	10004304	26-NEG-10004304	NEG	2	False	26	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	6214810	27-POS-OVERRULED_1	POS	10	False	27	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	407817	27-NEG-407817	NEG	2	False	27	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1107767	27-NEG-1107767	NEG	3	False	27	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1782791	27-NEG-1782791	NEG	2	False	27	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6169863	27-NEG-6169863	NEG	3	False	27	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6183794	27-NEG-6183794	NEG	2	False	27	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1230205	28-POS-OVERRULED_1	POS	2	False	28	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1239357	28-NEG-1239357	NEG	1	False	28	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6198928	28-NEG-6198928	NEG	2	False	28	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6210401	28-NEG-6210401	NEG	2	False	28	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10525882	28-NEG-10525882	NEG	1	False	28	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11220527	28-NEG-11220527	NEG	1	False	28	other-cite
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	6218483	29-POS-OVERRULED_1	POS	38	False	29	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	605625	29-NEG-605625	NEG	2	False	29	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1339171	29-NEG-1339171	NEG	2	False	29	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1771581	29-NEG-1771581	NEG	1	False	29	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	6211653	29-NEG-6211653	NEG	2	False	29	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9242041	29-NEG-9242041	NEG	1	False	29	US-cite
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	678699	30-POS-OVERRULED_1	POS	15	False	30	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9981	30-NEG-9981	NEG	2	False	30	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	1148145	30-NEG-1148145	NEG	3	False	30	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	3689766	30-NEG-3689766	NEG	3	False	30	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6177021	30-NEG-6177021	NEG	2	False	30	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9413911	30-NEG-9413911	NEG	6	False	30	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	189376	31-POS-OVERRULED_1	POS	29	False	31	
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	13162	31-NEG-13162	NEG	9	False	31	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	374717	31-NEG-374717	NEG	4	False	31	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5859935	31-NEG-5859935	NEG	1	False	31	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	7414509	31-NEG-7414509	NEG	1	False	31	other-cite
+True	True	True	True	True	True	False	True	True	False	False	False	False	False	True	True	True	11715812	31-NEG-11715812	NEG	10	False	31	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	6178289	32-POS-OVERRULED_1	POS	27	False	32	
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	541334	32-POS-OVERRULED_2	POS	33	False	32	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3328078	32-NEG-3328078	NEG	2	False	32	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6185829	32-NEG-6185829	NEG	2	False	32	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6200100	32-NEG-6200100	NEG	7	False	32	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6206353	32-NEG-6206353	NEG	2	False	32	US-cite+name
+True	True	True	False	True	True	True	True	True	True	False	False	False	False	False	False	False	11710559	32-NEG-11710559	NEG	1	False	32	other-cite
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	6166693	33-POS-OVERRULED_1	POS	39	False	33	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10134	33-NEG-10134	NEG	4	False	33	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10805	33-NEG-10805	NEG	2	False	33	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	548146	33-NEG-548146	NEG	1	False	33	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6164393	33-NEG-6164393	NEG	2	False	33	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12027375	33-NEG-12027375	NEG	2	False	33	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	True	468279	34-POS-OVERRULED_1	POS	4	False	34	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	551477	34-NEG-551477	NEG	2	False	34	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1844648	34-NEG-1844648	NEG	1	False	34	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3897792	34-NEG-3897792	NEG	2	False	34	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	7801990	34-NEG-7801990	NEG	1	False	34	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11190784	34-NEG-11190784	NEG	1	False	34	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	6154176	35-POS-OVERRULED_1	POS	7	False	35	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6165070	35-NEG-6165070	NEG	2	False	35	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6172794	35-NEG-6172794	NEG	2	False	35	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6193045	35-NEG-6193045	NEG	2	False	35	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6931991	35-NEG-6931991	NEG	2	False	35	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12033894	35-NEG-12033894	NEG	2	False	35	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	6200100	36-POS-OVERRULED_1	POS	65	False	36	
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	6199682	36-POS-OVERRULED_2	POS	2	False	36	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	1480969	36-NEG-1480969	NEG	2	False	36	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	1564297	36-NEG-1564297	NEG	2	False	36	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6197411	36-NEG-6197411	NEG	1	False	36	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	7654905	36-NEG-7654905	NEG	1	False	36	other-cite
+True	True	True	False	True	True	False	False	False	False	False	False	False	False	True	True	True	11343282	36-NEG-11343282	NEG	4	False	36	US-cite+name
+True	True	True	True	True	True	False	False	False	False	False	False	False	False	True	True	True	605295	37-POS-OVERRULED_1	POS	19	False	37	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	468219	37-NEG-468219	NEG	2	False	37	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1730053	37-NEG-1730053	NEG	6	False	37	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	1787659	37-NEG-1787659	NEG	6	False	37	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6166718	37-NEG-6166718	NEG	2	False	37	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11338131	37-NEG-11338131	NEG	2	False	37	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6167411	38-POS-OVERRULED_1	POS	45	False	38	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	1590	38-NEG-1590	NEG	2	False	38	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	605341	38-NEG-605341	NEG	2	False	38	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	915883	38-NEG-915883	NEG	2	False	38	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6160359	38-NEG-6160359	NEG	3	False	38	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6188843	38-NEG-6188843	NEG	4	False	38	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	True	True	True	6172250	39-POS-OVERRULED_1	POS	9	False	39	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1976	39-NEG-1976	NEG	5	False	39	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1481163	39-NEG-1481163	NEG	2	False	39	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1510735	39-NEG-1510735	NEG	1	False	39	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1771581	39-NEG-1771581	NEG	2	False	39	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6168492	39-NEG-6168492	NEG	2	False	39	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	8287190	40-POS-OVERRULED_1	POS	14	False	40	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	11729477	40-POS-OVERRULED_2	POS	5	False	40	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	336691	40-NEG-336691	NEG	4	False	40	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1421263	40-NEG-1421263	NEG	2	False	40	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3580554	40-NEG-3580554	NEG	2	False	40	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3649820	40-NEG-3649820	NEG	2	False	40	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12123142	40-NEG-12123142	NEG	3	False	40	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6210086	41-POS-OVERRULED_1	POS	35	False	41	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	430003	41-NEG-430003	NEG	2	False	41	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3612274	41-NEG-3612274	NEG	3	False	41	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6198928	41-NEG-6198928	NEG	4	False	41	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	8288600	41-NEG-8288600	NEG	23	False	41	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	False	False	False	True	True	False	11730243	41-NEG-11730243	NEG	2	False	41	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	6217947	42-POS-OVERRULED_1	POS	27	False	42	
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6165001	42-NEG-6165001	NEG	3	False	42	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6166312	42-NEG-6166312	NEG	3	False	42	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6176512	42-NEG-6176512	NEG	3	False	42	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	11334479	42-NEG-11334479	NEG	2	False	42	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11644378	42-NEG-11644378	NEG	3	False	42	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	6931942	43-POS-OVERRULED_1	POS	40	False	43	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	599613	43-NEG-599613	NEG	3	False	43	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1494465	43-NEG-1494465	NEG	1	False	43	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140919	43-NEG-6140919	NEG	2	False	43	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	6221734	43-NEG-6221734	NEG	2	False	43	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	10529851	43-NEG-10529851	NEG	1	False	43	other-cite
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	True	True	True	3906798	44-POS-OVERRULED_1	POS	13	False	44	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	289605	44-NEG-289605	NEG	1	False	44	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1150782	44-NEG-1150782	NEG	1	False	44	other-cite
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	6170538	44-NEG-6170538	NEG	2	False	44	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6264000	44-NEG-6264000	NEG	1	False	44	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6644481	44-NEG-6644481	NEG	1	False	44	other-cite
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	True	6181341	45-POS-OVERRULED_1	POS	35	False	45	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6174368	45-NEG-6174368	NEG	4	False	45	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6182780	45-NEG-6182780	NEG	15	False	45	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6509792	45-NEG-6509792	NEG	1	False	45	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11335442	45-NEG-11335442	NEG	2	False	45	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11924885	45-NEG-11924885	NEG	2	False	45	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	1765474	47-POS-OVERRULED_1	POS	23	False	47	
+True	True	True	False	True	True	False	False	False	False	False	False	False	False	True	True	True	1108153	47-NEG-1108153	NEG	5	False	47	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	False	6177021	47-NEG-6177021	NEG	4	False	47	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6209907	47-NEG-6209907	NEG	6	False	47	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	True	True	True	11300626	47-NEG-11300626	NEG	7	False	47	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	11336769	47-NEG-11336769	NEG	4	False	47	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	12915	48-POS-OVERRULED_1	POS	13	False	48	
+True	True	True	False	True	True	True	True	True	True	True	True	True	False	True	True	True	6189391	48-POS-OVERRULED_2	POS	4	False	48	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	365087	48-NEG-365087	NEG	2	False	48	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	640823	48-NEG-640823	NEG	5	False	48	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1928739	48-NEG-1928739	NEG	1	False	48	other-cite
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	6217149	48-NEG-6217149	NEG	3	False	48	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10531803	48-NEG-10531803	NEG	1	False	48	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	6183430	49-POS-OVERRULED_1	POS	5	False	49	
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	377335	49-NEG-377335	NEG	2	False	49	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1421263	49-NEG-1421263	NEG	2	False	49	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6174723	49-NEG-6174723	NEG	2	False	49	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6205101	49-NEG-6205101	NEG	2	False	49	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	6209320	49-NEG-6209320	NEG	4	False	49	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	False	True	True	True	1532109	50-POS-OVERRULED_1	POS	27	False	50	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3516335	50-NEG-3516335	NEG	2	False	50	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6168334	50-NEG-6168334	NEG	7	False	50	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6193241	50-NEG-6193241	NEG	5	False	50	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6203538	50-NEG-6203538	NEG	2	False	50	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11298743	50-NEG-11298743	NEG	2	False	50	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	1765582	51-POS-OVERRULED_1	POS	19	False	51	
+True	True	True	False	True	True	False	False	False	False	False	False	False	False	False	False	False	1519804	51-NEG-1519804	NEG	5	False	51	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2102976	51-NEG-2102976	NEG	1	False	51	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2113977	51-NEG-2113977	NEG	1	False	51	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6210736	51-NEG-6210736	NEG	6	False	51	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11306412	51-NEG-11306412	NEG	3	False	51	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	5678343	52-POS-OVERRULED_1	POS	27	False	52	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1992068	52-NEG-1992068	NEG	1	False	52	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3365982	52-NEG-3365982	NEG	2	False	52	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6170595	52-NEG-6170595	NEG	3	False	52	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	6554246	52-NEG-6554246	NEG	1	False	52	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12034084	52-NEG-12034084	NEG	3	False	52	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	605301	53-POS-OVERRULED_1	POS	18	False	53	
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6216766	53-POS-OVERRULED_2	POS	33	False	53	
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	1532109	53-NEG-1532109	NEG	2	False	53	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	1780381	53-NEG-1780381	NEG	2	False	53	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6165107	53-NEG-6165107	NEG	2	False	53	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6166312	53-NEG-6166312	NEG	2	False	53	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	9991675	53-NEG-9991675	NEG	2	False	53	other-cite
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3599681	54-POS-OVERRULED_1	POS	17	False	54	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3499903	54-POS-OVERRULED_2	POS	17	False	54	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5098	54-NEG-5098	NEG	2	False	54	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	530387	54-NEG-530387	NEG	2	False	54	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	631845	54-NEG-631845	NEG	5	False	54	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3503664	54-NEG-3503664	NEG	3	False	54	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6191246	54-NEG-6191246	NEG	2	False	54	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	8289427	55-POS-OVERRULED_1	POS	6	False	55	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1878084	55-NEG-1878084	NEG	1	False	55	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3720076	55-NEG-3720076	NEG	1	False	55	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6173805	55-NEG-6173805	NEG	2	False	55	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6229026	55-NEG-6229026	NEG	1	False	55	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8286681	55-NEG-8286681	NEG	4	False	55	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	1772134	56-POS-OVERRULED_1	POS	15	False	56	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	695347	56-NEG-695347	NEG	1	False	56	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1493889	56-NEG-1493889	NEG	1	False	56	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1519987	56-NEG-1519987	NEG	2	False	56	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1769241	56-NEG-1769241	NEG	2	False	56	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	7578515	56-NEG-7578515	NEG	1	False	56	other-cite
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	12041690	57-POS-OVERRULED_1	POS	4	False	57	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1493409	57-NEG-1493409	NEG	1	False	57	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6178074	57-NEG-6178074	NEG	3	False	57	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6192977	57-NEG-6192977	NEG	5	False	57	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6204804	57-NEG-6204804	NEG	2	False	57	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6424517	57-NEG-6424517	NEG	1	False	57	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6931436	58-POS-OVERRULED_1	POS	24	False	58	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	238552	58-NEG-238552	NEG	1	False	58	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1519355	58-NEG-1519355	NEG	5	False	58	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	6160710	58-NEG-6160710	NEG	2	False	58	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6204792	58-NEG-6204792	NEG	3	False	58	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11299026	58-NEG-11299026	NEG	2	False	58	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	84368	59-POS-OVERRULED_1	POS	12	False	59	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	14048	59-NEG-14048	NEG	1	False	59	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	1519385	59-NEG-1519385	NEG	10	False	59	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4331250	59-NEG-4331250	NEG	2	False	59	other-cite
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6210045	59-NEG-6210045	NEG	39	False	59	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11339397	59-NEG-11339397	NEG	2	False	59	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	304244	60-POS-OVERRULED_1	POS	30	False	60	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3931157	60-POS-OVERRULED_2	POS	32	False	60	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	109059	60-NEG-109059	NEG	1	False	60	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	581169	60-NEG-581169	NEG	1	False	60	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1862010	60-NEG-1862010	NEG	1	False	60	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3656637	60-NEG-3656637	NEG	1	False	60	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12027510	60-NEG-12027510	NEG	20	False	60	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3583743	61-POS-OVERRULED_1	POS	14	False	61	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	10722	61-NEG-10722	NEG	8	False	61	US-cite+name
+True	True	True	False	True	True	True	True	True	True	False	True	True	True	False	False	False	6158106	61-NEG-6158106	NEG	2	False	61	US-cite
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6183325	61-NEG-6183325	NEG	4	False	61	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6931964	61-NEG-6931964	NEG	2	False	61	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11307521	61-NEG-11307521	NEG	1	False	61	US-cite
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	3463590	62-POS-OVERRULED_1	POS	17	False	62	
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	1560654	62-NEG-1560654	NEG	1	False	62	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1787653	62-NEG-1787653	NEG	2	False	62	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6191413	62-NEG-6191413	NEG	1	False	62	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11301409	62-NEG-11301409	NEG	3	False	62	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11329864	62-NEG-11329864	NEG	2	False	62	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	1771589	63-POS-OVERRULED_1	POS	38	False	63	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	3376322	63-NEG-3376322	NEG	3	False	63	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3524765	63-NEG-3524765	NEG	1	False	63	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3554457	63-NEG-3554457	NEG	1	False	63	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3563989	63-NEG-3563989	NEG	1	False	63	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	6136640	63-NEG-6136640	NEG	2	False	63	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	6170495	64-POS-OVERRULED_1	POS	13	False	64	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	6530	64-NEG-6530	NEG	3	False	64	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1512570	64-NEG-1512570	NEG	4	False	64	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6157298	64-NEG-6157298	NEG	5	False	64	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	False	False	False	True	True	False	6192779	64-NEG-6192779	NEG	2	False	64	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6205320	64-NEG-6205320	NEG	6	False	64	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	6166693	65-POS-OVERRULED_1	POS	14	False	65	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1421282	65-NEG-1421282	NEG	4	False	65	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1436158	65-NEG-1436158	NEG	2	False	65	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1531057	65-NEG-1531057	NEG	1	False	65	other-cite
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	3612274	65-NEG-3612274	NEG	2	False	65	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	6179827	65-NEG-6179827	NEG	11	False	65	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	1524661	66-POS-OVERRULED_1	POS	30	False	66	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1727909	66-NEG-1727909	NEG	1	False	66	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3285585	66-NEG-3285585	NEG	1	False	66	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6157029	66-NEG-6157029	NEG	2	False	66	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	6176665	66-NEG-6176665	NEG	3	False	66	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9530719	66-NEG-9530719	NEG	1	False	66	other-cite
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6188807	67-POS-OVERRULED_1	POS	12	False	67	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4702	67-NEG-4702	NEG	1	False	67	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	640823	67-NEG-640823	NEG	3	False	67	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1903939	67-NEG-1903939	NEG	1	False	67	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12103424	67-NEG-12103424	NEG	1	False	67	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12126861	67-NEG-12126861	NEG	6	False	67	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6183325	68-POS-OVERRULED_1	POS	35	False	68	
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	359225	68-NEG-359225	NEG	4	False	68	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	549241	68-NEG-549241	NEG	1	False	68	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1161519	68-NEG-1161519	NEG	1	False	68	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1854964	68-NEG-1854964	NEG	1	False	68	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11346657	68-NEG-11346657	NEG	1	False	68	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	678699	69-POS-OVERRULED_1	POS	38	False	69	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8890	69-NEG-8890	NEG	2	False	69	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	57709	69-NEG-57709	NEG	1	False	69	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6142300	69-NEG-6142300	NEG	4	False	69	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6142353	69-NEG-6142353	NEG	4	False	69	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6167188	69-NEG-6167188	NEG	20	False	69	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	364913	70-POS-OVERRULED_1	POS	17	False	70	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	79683	70-NEG-79683	NEG	8	False	70	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	180512	70-NEG-180512	NEG	1	False	70	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1229803	70-NEG-1229803	NEG	1	False	70	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1242440	70-NEG-1242440	NEG	1	False	70	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2199805	70-NEG-2199805	NEG	1	False	70	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6156305	71-POS-OVERRULED_1	POS	4	False	71	
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	2264	71-NEG-2264	NEG	1	False	71	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1429870	71-NEG-1429870	NEG	3	False	71	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1811615	71-NEG-1811615	NEG	1	False	71	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6139345	71-NEG-6139345	NEG	2	False	71	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6180093	71-NEG-6180093	NEG	2	False	71	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3468334	72-POS-OVERRULED_1	POS	2	False	72	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	268875	72-NEG-268875	NEG	1	False	72	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6182103	72-NEG-6182103	NEG	11	False	72	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6184829	72-NEG-6184829	NEG	2	False	72	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	11293695	72-NEG-11293695	NEG	2	False	72	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11716468	72-NEG-11716468	NEG	2	False	72	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3516839	73-POS-OVERRULED_1	POS	18	False	73	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	525687	73-NEG-525687	NEG	1	False	73	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1765344	73-NEG-1765344	NEG	3	False	73	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4054063	73-NEG-4054063	NEG	1	False	73	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6166718	73-NEG-6166718	NEG	4	False	73	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8288251	73-NEG-8288251	NEG	2	False	73	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	468276	74-POS-OVERRULED_1	POS	4	False	74	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11293	74-NEG-11293	NEG	2	False	74	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1220476	74-NEG-1220476	NEG	2	False	74	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1771616	74-NEG-1771616	NEG	2	False	74	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3463883	74-NEG-3463883	NEG	3	False	74	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11301409	74-NEG-11301409	NEG	5	False	74	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	11317375	75-POS-OVERRULED_1	POS	38	False	75	
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	6165107	75-POS-OVERRULED_2	POS	21	False	75	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	242410	75-NEG-242410	NEG	1	False	75	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6154729	75-NEG-6154729	NEG	4	False	75	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6156920	75-NEG-6156920	NEG	2	False	75	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6178753	75-NEG-6178753	NEG	3	False	75	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	11722820	75-NEG-11722820	NEG	2	False	75	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	8289541	76-POS-OVERRULED_1	POS	10	False	76	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4628226	76-NEG-4628226	NEG	1	False	76	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6183310	76-NEG-6183310	NEG	1	False	76	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6185638	76-NEG-6185638	NEG	2	False	76	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6190926	76-NEG-6190926	NEG	2	False	76	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6931003	76-NEG-6931003	NEG	2	False	76	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	11722820	77-POS-OVERRULED_1	POS	19	False	77	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	341450	77-NEG-341450	NEG	3	False	77	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1318186	77-NEG-1318186	NEG	1	False	77	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1446283	77-NEG-1446283	NEG	2	False	77	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3536165	77-NEG-3536165	NEG	1	False	77	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12052564	77-NEG-12052564	NEG	2	False	77	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	11925862	78-POS-OVERRULED_1	POS	13	False	78	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	353664	78-NEG-353664	NEG	2	False	78	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	434278	78-NEG-434278	NEG	2	False	78	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	3597411	78-NEG-3597411	NEG	3	False	78	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3902497	78-NEG-3902497	NEG	2	False	78	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11735156	78-NEG-11735156	NEG	1	False	78	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	True	3658647	79-POS-OVERRULED_1	POS	19	False	79	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	362847	79-NEG-362847	NEG	2	False	79	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3337896	79-NEG-3337896	NEG	3	False	79	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3571882	79-NEG-3571882	NEG	2	False	79	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6174416	79-NEG-6174416	NEG	2	False	79	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6931357	79-NEG-6931357	NEG	5	False	79	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	6163485	80-POS-OVERRULED_1	POS	31	False	80	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10262	80-NEG-10262	NEG	9	False	80	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	488354	80-NEG-488354	NEG	1	False	80	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3659209	80-NEG-3659209	NEG	1	False	80	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6171394	80-NEG-6171394	NEG	3	False	80	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11715874	80-NEG-11715874	NEG	2	False	80	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	5701158	81-POS-OVERRULED_1	POS	42	False	81	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	551477	81-NEG-551477	NEG	2	False	81	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3365295	81-NEG-3365295	NEG	2	False	81	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3904620	81-NEG-3904620	NEG	10	False	81	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6136936	81-NEG-6136936	NEG	2	False	81	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11311557	81-NEG-11311557	NEG	1	False	81	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6169915	82-POS-OVERRULED_1	POS	12	False	82	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6159871	82-POS-OVERRULED_2	POS	7	False	82	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3942430	82-POS-OVERRULED_3	POS	19	False	82	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1772134	82-NEG-1772134	NEG	2	False	82	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2043500	82-NEG-2043500	NEG	1	False	82	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3658759	82-NEG-3658759	NEG	1	False	82	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6178168	82-NEG-6178168	NEG	2	False	82	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	12047837	82-NEG-12047837	NEG	2	False	82	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	353664	83-POS-OVERRULED_1	POS	5	False	83	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6137691	83-POS-OVERRULED_2	POS	25	False	83	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	79748	83-NEG-79748	NEG	1	False	83	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	1429870	83-NEG-1429870	NEG	4	False	83	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	3651321	83-NEG-3651321	NEG	2	False	83	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6156679	83-NEG-6156679	NEG	6	False	83	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6205003	83-NEG-6205003	NEG	1	False	83	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	6165001	84-POS-OVERRULED_1	POS	41	False	84	
+True	True	True	False	True	True	True	True	True	True	False	False	False	False	False	False	False	1446283	84-NEG-1446283	NEG	3	False	84	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1767335	84-NEG-1767335	NEG	2	False	84	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3451712	84-NEG-3451712	NEG	2	False	84	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6141122	84-NEG-6141122	NEG	2	False	84	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12126991	84-NEG-12126991	NEG	2	False	84	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	11643636	85-POS-OVERRULED_1	POS	21	False	85	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	468196	85-NEG-468196	NEG	10	False	85	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3939222	85-NEG-3939222	NEG	2	False	85	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6165831	85-NEG-6165831	NEG	3	False	85	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	6176310	85-NEG-6176310	NEG	10	False	85	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	12126181	85-NEG-12126181	NEG	7	False	85	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6932011	86-POS-OVERRULED_1	POS	5	False	86	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	541095	86-NEG-541095	NEG	9	False	86	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6136936	86-NEG-6136936	NEG	2	False	86	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6138281	86-NEG-6138281	NEG	1	False	86	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6141370	86-NEG-6141370	NEG	2	False	86	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9731999	86-NEG-9731999	NEG	1	False	86	other-cite
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	6168585	87-POS-OVERRULED_1	POS	4	False	87	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1287	87-NEG-1287	NEG	1	False	87	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	93112	87-NEG-93112	NEG	1	False	87	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	2148475	87-NEG-2148475	NEG	1	False	87	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8286151	87-NEG-8286151	NEG	1	False	87	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	False	False	False	True	True	False	12042295	87-NEG-12042295	NEG	5	False	87	US-cite+name
+True	True	True	True	True	True	False	True	True	False	False	True	True	False	True	True	False	11715808	88-POS-OVERRULED_1	POS	4	False	88	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3316942	88-NEG-3316942	NEG	16	False	88	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3593271	88-NEG-3593271	NEG	2	False	88	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5649056	88-NEG-5649056	NEG	2	False	88	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	6139133	88-NEG-6139133	NEG	2	False	88	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	11337871	88-NEG-11337871	NEG	5	False	88	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	3383405	89-POS-OVERRULED_1	POS	27	False	89	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	135136	89-NEG-135136	NEG	1	False	89	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	450388	89-NEG-450388	NEG	3	False	89	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1771623	89-NEG-1771623	NEG	10	False	89	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3607025	89-NEG-3607025	NEG	2	False	89	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6177891	89-NEG-6177891	NEG	4	False	89	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6160543	90-POS-OVERRULED_1	POS	7	False	90	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	541410	90-NEG-541410	NEG	1	False	90	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3904865	90-NEG-3904865	NEG	2	False	90	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6168187	90-NEG-6168187	NEG	2	False	90	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11334611	90-NEG-11334611	NEG	2	False	90	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11643989	90-NEG-11643989	NEG	2	False	90	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6159838	91-POS-OVERRULED_1	POS	4	False	91	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1111563	91-NEG-1111563	NEG	1	False	91	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6169086	91-NEG-6169086	NEG	2	False	91	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6172250	91-NEG-6172250	NEG	2	False	91	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6930926	91-NEG-6930926	NEG	4	False	91	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11711778	91-NEG-11711778	NEG	2	False	91	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	11713016	92-POS-OVERRULED_1	POS	3	False	92	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	11733438	93-POS-OVERRULED_1	POS	11	False	93	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1136614	93-NEG-1136614	NEG	2	False	93	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1136620	93-NEG-1136620	NEG	1	False	93	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1138858	93-NEG-1138858	NEG	1	False	93	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1144846	93-NEG-1144846	NEG	1	False	93	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9716455	93-NEG-9716455	NEG	1	False	93	other-cite
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	1767776	94-POS-OVERRULED_1	POS	3	False	94	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	94608	94-NEG-94608	NEG	1	False	94	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	379373	94-NEG-379373	NEG	1	False	94	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	1782915	94-NEG-1782915	NEG	1	False	94	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6171764	94-NEG-6171764	NEG	2	False	94	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11334139	94-NEG-11334139	NEG	2	False	94	US-cite+name
+True	True	True	False	True	True	True	True	True	True	False	False	False	False	False	False	False	3939849	95-POS-OVERRULED_1	POS	3	False	95	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1524948	95-NEG-1524948	NEG	5	False	95	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6167669	95-NEG-6167669	NEG	1	False	95	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6170532	95-NEG-6170532	NEG	12	False	95	US-cite+name
+True	True	True	False	True	True	True	True	True	True	False	True	True	True	False	False	False	11302319	95-NEG-11302319	NEG	1	False	95	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	11339678	95-NEG-11339678	NEG	12	False	95	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	1134198	96-POS-OVERRULED_1	POS	18	False	96	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	1429870	96-NEG-1429870	NEG	22	False	96	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3365295	96-NEG-3365295	NEG	3	False	96	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3444319	96-NEG-3444319	NEG	2	False	96	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3654783	96-NEG-3654783	NEG	6	False	96	US-cite+name
+True	True	True	False	True	True	True	True	True	True	False	True	True	True	False	False	False	6156305	96-NEG-6156305	NEG	4	False	96	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	6168633	97-POS-OVERRULED_1	POS	15	False	97	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	84421	97-NEG-84421	NEG	2	False	97	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	541248	97-NEG-541248	NEG	1	False	97	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	True	541589	97-NEG-541589	NEG	8	False	97	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1501270	97-NEG-1501270	NEG	2	False	97	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	11645253	97-NEG-11645253	NEG	4	False	97	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	368211	98-POS-OVERRULED_1	POS	3	False	98	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	304209	98-NEG-304209	NEG	2	False	98	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1782877	98-NEG-1782877	NEG	2	False	98	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3500170	98-NEG-3500170	NEG	1	False	98	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6158602	98-NEG-6158602	NEG	2	False	98	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6370634	98-NEG-6370634	NEG	6	False	98	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	6167820	99-POS-OVERRULED_1	POS	11	False	99	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	364932	99-NEG-364932	NEG	5	False	99	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6168686	99-NEG-6168686	NEG	2	False	99	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	9138802	99-NEG-9138802	NEG	5	False	99	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9745907	99-NEG-9745907	NEG	2	False	99	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11300626	99-NEG-11300626	NEG	3	False	99	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	True	True	True	5677996	100-POS-OVERRULED_1	POS	5	False	100	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	537318	100-NEG-537318	NEG	1	False	100	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1038519	100-NEG-1038519	NEG	1	False	100	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3426920	100-NEG-3426920	NEG	2	False	100	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3432798	100-NEG-3432798	NEG	1	False	100	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3546351	100-NEG-3546351	NEG	2	False	100	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6182491	101-POS-OVERRULED_1	POS	3	False	101	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9143464	101-POS-OVERRULED_2	POS	1	False	101	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12048960	101-POS-OVERRULED_3	POS	8	False	101	
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	False	6177874	101-POS-OVERRULED_4	POS	3	False	101	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1396	101-NEG-1396	NEG	2	False	101	other-cite
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	1230205	101-NEG-1230205	NEG	6	False	101	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6171158	101-NEG-6171158	NEG	3	False	101	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6243904	101-NEG-6243904	NEG	1	False	101	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	8288600	101-NEG-8288600	NEG	18	False	101	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	6158690	102-POS-OVERRULED_1	POS	16	False	102	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	362663	102-NEG-362663	NEG	2	False	102	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2246980	102-NEG-2246980	NEG	2	False	102	other-cite
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	6169325	102-NEG-6169325	NEG	4	False	102	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	8299734	102-NEG-8299734	NEG	3	False	102	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	11316280	102-NEG-11316280	NEG	11	False	102	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3903210	103-POS-OVERRULED_1	POS	8	False	103	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	429851	103-NEG-429851	NEG	1	False	103	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	547995	103-NEG-547995	NEG	1	False	103	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2909546	103-NEG-2909546	NEG	1	False	103	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3657850	103-NEG-3657850	NEG	4	False	103	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11774407	103-NEG-11774407	NEG	1	False	103	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6171859	104-POS-OVERRULED_1	POS	2	False	104	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	641157	104-NEG-641157	NEG	2	False	104	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6137179	104-NEG-6137179	NEG	3	False	104	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6143235	104-NEG-6143235	NEG	2	False	104	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6164349	104-NEG-6164349	NEG	2	False	104	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6166654	104-NEG-6166654	NEG	2	False	104	other-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3904778	105-POS-OVERRULED_1	POS	1	False	105	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1497894	105-NEG-1497894	NEG	3	False	105	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3692813	105-NEG-3692813	NEG	2	False	105	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	6138846	105-NEG-6138846	NEG	2	False	105	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10763670	105-NEG-10763670	NEG	2	False	105	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12043574	105-NEG-12043574	NEG	2	False	105	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	359158	106-POS-OVERRULED_1	POS	9	False	106	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9050	106-NEG-9050	NEG	2	False	106	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	True	6159340	106-NEG-6159340	NEG	2	False	106	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6176786	106-NEG-6176786	NEG	2	False	106	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	11335884	106-NEG-11335884	NEG	5	False	106	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	False	11732825	106-NEG-11732825	NEG	2	False	106	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3929002	107-POS-OVERRULED_1	POS	47	False	107	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	364861	107-NEG-364861	NEG	2	False	107	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	433483	107-NEG-433483	NEG	1	False	107	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1486448	107-NEG-1486448	NEG	2	False	107	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5299336	107-NEG-5299336	NEG	1	False	107	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11410688	107-NEG-11410688	NEG	1	False	107	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	1148061	108-POS-OVERRULED_1	POS	11	False	108	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1148213	108-NEG-1148213	NEG	2	False	108	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3560080	108-NEG-3560080	NEG	2	False	108	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6155867	108-NEG-6155867	NEG	2	False	108	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6165001	108-NEG-6165001	NEG	2	False	108	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12108960	108-NEG-12108960	NEG	1	False	108	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	False	True	True	True	6166312	109-POS-OVERRULED_1	POS	24	False	109	
+True	True	True	False	True	True	True	False	False	False	True	True	True	False	True	True	True	6136730	109-POS-OVERRULED_2	POS	18	False	109	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	614132	109-NEG-614132	NEG	1	False	109	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	621920	109-NEG-621920	NEG	1	False	109	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4210760	109-NEG-4210760	NEG	1	False	109	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6157195	109-NEG-6157195	NEG	2	False	109	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12054824	109-NEG-12054824	NEG	1	False	109	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	6164332	110-POS-OVERRULED_1	POS	8	False	110	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1188218	110-NEG-1188218	NEG	1	False	110	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1989320	110-NEG-1989320	NEG	1	False	110	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10138852	110-NEG-10138852	NEG	1	False	110	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10175389	110-NEG-10175389	NEG	1	False	110	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11435393	110-NEG-11435393	NEG	1	False	110	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	False	6166651	111-POS-OVERRULED_1	POS	2	False	111	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	359230	111-NEG-359230	NEG	4	False	111	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1524833	111-NEG-1524833	NEG	1	False	111	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	2172945	111-NEG-2172945	NEG	1	False	111	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3945477	111-NEG-3945477	NEG	2	False	111	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	6174405	111-NEG-6174405	NEG	3	False	111	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	8299708	112-POS-OVERRULED_1	POS	31	False	112	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1377944	112-NEG-1377944	NEG	1	False	112	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3410965	112-NEG-3410965	NEG	4	False	112	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3640823	112-NEG-3640823	NEG	2	False	112	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3778469	112-NEG-3778469	NEG	1	False	112	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3913318	112-NEG-3913318	NEG	2	False	112	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	407769	113-POS-OVERRULED_1	POS	11	False	113	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	715303	113-NEG-715303	NEG	1	False	113	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1109476	113-NEG-1109476	NEG	1	False	113	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1771609	113-NEG-1771609	NEG	2	False	113	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2280571	113-NEG-2280571	NEG	1	False	113	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3633803	113-NEG-3633803	NEG	7	False	113	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	True	3599681	114-POS-OVERRULED_1	POS	10	False	114	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3593374	114-NEG-3593374	NEG	2	False	114	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5397602	114-NEG-5397602	NEG	1	False	114	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6173428	114-NEG-6173428	NEG	2	False	114	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8486050	114-NEG-8486050	NEG	1	False	114	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11409057	114-NEG-11409057	NEG	1	False	114	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	6140617	115-POS-OVERRULED_1	POS	10	False	115	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1767371	115-NEG-1767371	NEG	4	False	115	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1767723	115-NEG-1767723	NEG	4	False	115	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1937442	115-NEG-1937442	NEG	1	False	115	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2325829	115-NEG-2325829	NEG	1	False	115	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6202883	115-NEG-6202883	NEG	1	False	115	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	81088	116-POS-OVERRULED_1	POS	4	False	116	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	548006	116-NEG-548006	NEG	2	False	116	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1785567	116-NEG-1785567	NEG	2	False	116	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140933	116-NEG-6140933	NEG	2	False	116	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6163673	116-NEG-6163673	NEG	1	False	116	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6169382	116-NEG-6169382	NEG	2	False	116	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	True	362582	117-POS-OVERRULED_1	POS	15	False	117	
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	6157337	117-POS-OVERRULED_2	POS	16	False	117	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	379537	117-NEG-379537	NEG	2	False	117	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	640927	117-NEG-640927	NEG	2	False	117	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	True	3672825	117-NEG-3672825	NEG	8	False	117	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6169223	117-NEG-6169223	NEG	2	False	117	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11731294	117-NEG-11731294	NEG	2	False	117	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	8290208	118-POS-OVERRULED_1	POS	4	False	118	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8758	118-NEG-8758	NEG	2	False	118	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	411261	118-NEG-411261	NEG	1	False	118	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1230173	118-NEG-1230173	NEG	2	False	118	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1276141	118-NEG-1276141	NEG	10	False	118	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11401920	118-NEG-11401920	NEG	3	False	118	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	362379	119-POS-OVERRULED_1	POS	4	False	119	
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	1767365	119-NEG-1767365	NEG	46	False	119	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3489147	119-NEG-3489147	NEG	2	False	119	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3560610	119-NEG-3560610	NEG	2	False	119	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6157658	119-NEG-6157658	NEG	2	False	119	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8291751	119-NEG-8291751	NEG	2	False	119	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6158919	120-POS-OVERRULED_1	POS	7	False	120	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1765361	120-NEG-1765361	NEG	2	False	120	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3341910	120-NEG-3341910	NEG	1	False	120	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3652743	120-NEG-3652743	NEG	2	False	120	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6171208	120-NEG-6171208	NEG	2	False	120	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11334611	120-NEG-11334611	NEG	3	False	120	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	6160420	121-POS-OVERRULED_1	POS	24	False	121	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	87619	121-NEG-87619	NEG	1	False	121	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	481165	121-NEG-481165	NEG	1	False	121	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1488083	121-NEG-1488083	NEG	2	False	121	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2469116	121-NEG-2469116	NEG	1	False	121	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3618515	121-NEG-3618515	NEG	2	False	121	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	6166360	122-POS-OVERRULED_1	POS	11	False	122	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	145291	122-NEG-145291	NEG	3	False	122	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1785580	122-NEG-1785580	NEG	2	False	122	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6172443	122-NEG-6172443	NEG	2	False	122	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6176239	122-NEG-6176239	NEG	2	False	122	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11388675	122-NEG-11388675	NEG	3	False	122	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	True	True	True	5704466	123-POS-OVERRULED_1	POS	7	False	123	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1765333	123-NEG-1765333	NEG	4	False	123	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3912766	123-NEG-3912766	NEG	2	False	123	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6157870	123-NEG-6157870	NEG	4	False	123	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6167274	123-NEG-6167274	NEG	1	False	123	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12031157	123-NEG-12031157	NEG	2	False	123	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	11299429	124-POS-OVERRULED_1	POS	9	False	124	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	456325	124-NEG-456325	NEG	1	False	124	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1019968	124-NEG-1019968	NEG	1	False	124	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1093740	124-NEG-1093740	NEG	1	False	124	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6165005	124-NEG-6165005	NEG	8	False	124	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11416391	124-NEG-11416391	NEG	1	False	124	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	6931675	125-POS-OVERRULED_1	POS	12	False	125	
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	372505	125-POS-OVERRULED_2	POS	14	False	125	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	640647	125-NEG-640647	NEG	1	False	125	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3459254	125-NEG-3459254	NEG	1	False	125	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3658311	125-NEG-3658311	NEG	3	False	125	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8530072	125-NEG-8530072	NEG	1	False	125	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11415976	125-NEG-11415976	NEG	1	False	125	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	3933606	126-POS-OVERRULED_1	POS	42	False	126	
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	True	True	True	10805	126-NEG-10805	NEG	6	False	126	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	631880	126-NEG-631880	NEG	3	False	126	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3668069	126-NEG-3668069	NEG	3	False	126	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140315	126-NEG-6140315	NEG	2	False	126	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11718610	126-NEG-11718610	NEG	2	False	126	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	6161224	127-POS-OVERRULED_1	POS	15	False	127	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	377271	127-NEG-377271	NEG	2	False	127	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3597756	127-NEG-3597756	NEG	3	False	127	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6161306	127-NEG-6161306	NEG	3	False	127	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6161392	127-NEG-6161392	NEG	3	False	127	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11392964	127-NEG-11392964	NEG	1	False	127	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	6166003	128-POS-OVERRULED_1	POS	22	False	128	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	362790	128-NEG-362790	NEG	2	False	128	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1162409	128-NEG-1162409	NEG	1	False	128	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2268949	128-NEG-2268949	NEG	1	False	128	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6159793	128-NEG-6159793	NEG	4	False	128	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	True	True	True	6165134	128-NEG-6165134	NEG	7	False	128	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	368290	129-POS-OVERRULED_1	POS	4	False	129	
+True	True	True	True	True	True	False	True	True	False	False	True	True	False	True	True	False	3903035	129-POS-OVERRULED_2	POS	7	False	129	
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	450611	129-NEG-450611	NEG	2	False	129	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1475449	129-NEG-1475449	NEG	1	False	129	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3557472	129-NEG-3557472	NEG	2	False	129	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	6167071	129-NEG-6167071	NEG	4	False	129	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6172368	129-NEG-6172368	NEG	2	False	129	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	640821	130-POS-OVERRULED_1	POS	15	False	130	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	548006	130-NEG-548006	NEG	2	False	130	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1525344	130-NEG-1525344	NEG	5	False	130	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140933	130-NEG-6140933	NEG	2	False	130	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6160382	130-NEG-6160382	NEG	4	False	130	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6164109	130-NEG-6164109	NEG	5	False	130	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	1285830	131-POS-OVERRULED_1	POS	12	False	131	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2274082	131-NEG-2274082	NEG	2	False	131	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3516335	131-NEG-3516335	NEG	2	False	131	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	6145525	131-NEG-6145525	NEG	3	False	131	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6158398	131-NEG-6158398	NEG	7	False	131	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12034225	131-NEG-12034225	NEG	2	False	131	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	341446	132-POS-OVERRULED_1	POS	16	False	132	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	360366	132-NEG-360366	NEG	3	False	132	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3516335	132-NEG-3516335	NEG	5	False	132	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3680880	132-NEG-3680880	NEG	2	False	132	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6159022	132-NEG-6159022	NEG	2	False	132	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6168959	132-NEG-6168959	NEG	2	False	132	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	6140033	133-POS-OVERRULED_1	POS	5	False	133	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	468276	133-NEG-468276	NEG	5	False	133	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	1525297	133-NEG-1525297	NEG	2	False	133	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1554641	133-NEG-1554641	NEG	1	False	133	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6164855	133-NEG-6164855	NEG	2	False	133	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	11301409	133-NEG-11301409	NEG	2	False	133	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	False	6163569	134-POS-OVERRULED_1	POS	4	False	134	
+True	True	True	True	True	True	False	True	True	False	False	True	True	False	True	True	False	6163994	134-POS-OVERRULED_2	POS	2	False	134	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	374640	134-NEG-374640	NEG	2	False	134	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	875105	134-NEG-875105	NEG	2	False	134	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2266998	134-NEG-2266998	NEG	1	False	134	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2271537	134-NEG-2271537	NEG	1	False	134	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11784192	134-NEG-11784192	NEG	3	False	134	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	6162154	135-POS-OVERRULED_1	POS	19	False	135	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	345076	135-NEG-345076	NEG	2	False	135	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	863450	135-NEG-863450	NEG	2	False	135	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6156607	135-NEG-6156607	NEG	2	False	135	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6930573	135-NEG-6930573	NEG	2	False	135	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11788840	135-NEG-11788840	NEG	3	False	135	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	3630982	136-POS-OVERRULED_1	POS	3	False	136	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	572766	136-NEG-572766	NEG	2	False	136	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3612117	136-NEG-3612117	NEG	3	False	136	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6157870	136-NEG-6157870	NEG	2	False	136	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6165037	136-NEG-6165037	NEG	2	False	136	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11716853	136-NEG-11716853	NEG	2	False	136	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	6166312	137-POS-OVERRULED_1	POS	33	False	137	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	1276199	137-NEG-1276199	NEG	11	False	137	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1421263	137-NEG-1421263	NEG	2	False	137	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6168986	137-NEG-6168986	NEG	3	False	137	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6170367	137-NEG-6170367	NEG	2	False	137	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11809309	137-NEG-11809309	NEG	2	False	137	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	True	True	False	True	True	True	362716	138-POS-OVERRULED_1	POS	8	False	138	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	530387	138-NEG-530387	NEG	4	False	138	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1429818	138-NEG-1429818	NEG	2	False	138	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6137190	138-NEG-6137190	NEG	2	False	138	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6139656	138-NEG-6139656	NEG	11	False	138	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6164032	138-NEG-6164032	NEG	1	False	138	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6163994	139-POS-OVERRULED_1	POS	7	False	139	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6163569	139-POS-OVERRULED_2	POS	9	False	139	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10805	139-NEG-10805	NEG	2	False	139	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	369864	139-NEG-369864	NEG	2	False	139	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6141481	139-NEG-6141481	NEG	2	False	139	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6161235	139-NEG-6161235	NEG	2	False	139	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	False	False	False	6167533	139-NEG-6167533	NEG	6	False	139	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6930835	140-POS-OVERRULED_1	POS	21	False	140	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8889	140-NEG-8889	NEG	8	False	140	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	251028	140-NEG-251028	NEG	1	False	140	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	641905	140-NEG-641905	NEG	1	False	140	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3937819	140-NEG-3937819	NEG	2	False	140	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4372170	140-NEG-4372170	NEG	1	False	140	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	False	365087	141-POS-OVERRULED_1	POS	3	False	141	
+True	True	True	True	True	True	True	False	False	False	True	True	True	False	True	True	True	11926611	141-POS-OVERRULED_2	POS	9	False	141	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	492474	141-NEG-492474	NEG	1	False	141	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3523799	141-NEG-3523799	NEG	2	False	141	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3592880	141-NEG-3592880	NEG	3	False	141	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6169863	141-NEG-6169863	NEG	2	False	141	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11366304	141-NEG-11366304	NEG	2	False	141	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	3498470	142-POS-OVERRULED_1	POS	9	False	142	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1288256	142-NEG-1288256	NEG	1	False	142	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3657997	142-NEG-3657997	NEG	2	False	142	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3693489	142-NEG-3693489	NEG	2	False	142	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6182400	142-NEG-6182400	NEG	1	False	142	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11301350	142-NEG-11301350	NEG	2	False	142	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	6144433	143-POS-OVERRULED_1	POS	15	False	143	
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	5718167	143-POS-OVERRULED_2	POS	23	False	143	
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	8856	143-NEG-8856	NEG	2	False	143	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	345076	143-NEG-345076	NEG	16	False	143	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1951888	143-NEG-1951888	NEG	2	False	143	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3679685	143-NEG-3679685	NEG	2	False	143	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8293486	143-NEG-8293486	NEG	9	False	143	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	377174	144-POS-OVERRULED_1	POS	11	False	144	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1175256	144-NEG-1175256	NEG	3	False	144	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1463617	144-NEG-1463617	NEG	1	False	144	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3504340	144-NEG-3504340	NEG	1	False	144	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6166554	144-NEG-6166554	NEG	8	False	144	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6760011	144-NEG-6760011	NEG	1	False	144	US-cite
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	362663	145-POS-OVERRULED_1	POS	12	False	145	
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	11300626	145-POS-OVERRULED_2	POS	18	False	145	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4645	145-NEG-4645	NEG	1	False	145	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	685197	145-NEG-685197	NEG	1	False	145	other-cite
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6163328	145-NEG-6163328	NEG	15	False	145	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6279843	145-NEG-6279843	NEG	1	False	145	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8290557	145-NEG-8290557	NEG	4	False	145	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	343165	146-POS-OVERRULED_1	POS	7	False	146	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	88735	146-NEG-88735	NEG	1	False	146	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1901660	146-NEG-1901660	NEG	1	False	146	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3915049	146-NEG-3915049	NEG	2	False	146	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3936393	146-NEG-3936393	NEG	2	False	146	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6138846	146-NEG-6138846	NEG	4	False	146	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	368158	147-POS-OVERRULED_1	POS	26	False	147	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1785580	147-NEG-1785580	NEG	2	False	147	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3560950	147-NEG-3560950	NEG	4	False	147	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6165005	147-NEG-6165005	NEG	2	False	147	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	True	True	True	False	False	False	6165134	147-NEG-6165134	NEG	2	False	147	US-cite+name
+True	True	True	False	True	True	True	True	True	True	False	False	False	False	False	False	False	11926611	147-NEG-11926611	NEG	2	False	147	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11299337	148-POS-OVERRULED_1	POS	2	False	148	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	279852	148-NEG-279852	NEG	1	False	148	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	572420	148-NEG-572420	NEG	3	False	148	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3673055	148-NEG-3673055	NEG	2	False	148	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6157415	148-NEG-6157415	NEG	2	False	148	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6931860	148-NEG-6931860	NEG	2	False	148	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	11300626	149-POS-OVERRULED_1	POS	10	False	149	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	215602	149-NEG-215602	NEG	1	False	149	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1980491	149-NEG-1980491	NEG	1	False	149	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3649730	149-NEG-3649730	NEG	4	False	149	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6156783	149-NEG-6156783	NEG	2	False	149	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6167547	149-NEG-6167547	NEG	7	False	149	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	6931824	150-POS-OVERRULED_1	POS	2	False	150	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1886224	150-NEG-1886224	NEG	1	False	150	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6161446	150-NEG-6161446	NEG	2	False	150	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6165494	150-NEG-6165494	NEG	3	False	150	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6174088	150-NEG-6174088	NEG	1	False	150	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6931534	150-NEG-6931534	NEG	2	False	150	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	414131	151-POS-OVERRULED_1	POS	13	False	151	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	15089	151-NEG-15089	NEG	1	False	151	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	53416	151-NEG-53416	NEG	1	False	151	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	81192	151-NEG-81192	NEG	2	False	151	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	False	304120	151-NEG-304120	NEG	2	False	151	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	True	True	True	False	False	False	6245656	151-NEG-6245656	NEG	1	False	151	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3949489	152-POS-OVERRULED_1	POS	27	False	152	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	360366	152-NEG-360366	NEG	2	False	152	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1975095	152-NEG-1975095	NEG	1	False	152	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4373278	152-NEG-4373278	NEG	1	False	152	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6162465	152-NEG-6162465	NEG	2	False	152	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6278852	152-NEG-6278852	NEG	1	False	152	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	8777	153-POS-OVERRULED_1	POS	4	False	153	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8924	153-NEG-8924	NEG	1	False	153	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3662687	153-NEG-3662687	NEG	2	False	153	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3929479	153-NEG-3929479	NEG	2	False	153	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140202	153-NEG-6140202	NEG	2	False	153	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140364	153-NEG-6140364	NEG	2	False	153	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1105266	154-POS-OVERRULED_1	POS	1	False	154	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1105177	154-POS-OVERRULED_2	POS	3	False	154	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4662	154-NEG-4662	NEG	2	False	154	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1129239	154-NEG-1129239	NEG	2	False	154	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3413366	154-NEG-3413366	NEG	2	False	154	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4224922	154-NEG-4224922	NEG	1	False	154	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8296814	154-NEG-8296814	NEG	4	False	154	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	8288734	155-POS-OVERRULED_1	POS	4	False	155	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	348044	155-NEG-348044	NEG	1	False	155	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	987189	155-NEG-987189	NEG	1	False	155	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2241523	155-NEG-2241523	NEG	1	False	155	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3692101	155-NEG-3692101	NEG	4	False	155	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8578248	155-NEG-8578248	NEG	1	False	155	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3915622	156-POS-OVERRULED_1	POS	2	False	156	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	530059	156-NEG-530059	NEG	1	False	156	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1148303	156-NEG-1148303	NEG	2	False	156	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1646561	156-NEG-1646561	NEG	1	False	156	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3924867	156-NEG-3924867	NEG	2	False	156	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6930761	156-NEG-6930761	NEG	2	False	156	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	True	True	True	8286632	157-POS-OVERRULED_1	POS	3	False	157	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2225516	157-NEG-2225516	NEG	2	False	157	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3637997	157-NEG-3637997	NEG	2	False	157	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3929943	157-NEG-3929943	NEG	6	False	157	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	6137179	157-NEG-6137179	NEG	2	False	157	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6138221	157-NEG-6138221	NEG	2	False	157	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3646827	158-POS-OVERRULED_1	POS	2	False	158	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1499406	158-POS-OVERRULED_2	POS	2	False	158	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3414183	158-POS-OVERRULED_3	POS	2	False	158	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1054320	158-NEG-1054320	NEG	1	False	158	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3556613	158-NEG-3556613	NEG	1	False	158	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3646690	158-NEG-3646690	NEG	3	False	158	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3940879	158-NEG-3940879	NEG	4	False	158	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6143120	158-NEG-6143120	NEG	2	False	158	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	6159022	159-POS-OVERRULED_1	POS	6	False	159	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	341446	159-NEG-341446	NEG	2	False	159	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	1175385	159-NEG-1175385	NEG	3	False	159	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	2508672	159-NEG-2508672	NEG	1	False	159	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3516335	159-NEG-3516335	NEG	2	False	159	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3672825	159-NEG-3672825	NEG	4	False	159	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	3916250	160-POS-OVERRULED_1	POS	55	False	160	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	364217	160-NEG-364217	NEG	2	False	160	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	434020	160-NEG-434020	NEG	6	False	160	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	False	True	True	True	434085	160-NEG-434085	NEG	4	False	160	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	1756707	160-NEG-1756707	NEG	1	False	160	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6142936	160-NEG-6142936	NEG	5	False	160	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	377142	161-POS-OVERRULED_1	POS	20	False	161	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	631852	161-NEG-631852	NEG	2	False	161	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1027005	161-NEG-1027005	NEG	1	False	161	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1193149	161-NEG-1193149	NEG	1	False	161	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1288449	161-NEG-1288449	NEG	1	False	161	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4204323	161-NEG-4204323	NEG	1	False	161	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8285078	162-POS-OVERRULED_1	POS	6	False	162	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3642626	162-POS-OVERRULED_2	POS	7	False	162	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	343165	162-NEG-343165	NEG	4	False	162	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1229371	162-NEG-1229371	NEG	1	False	162	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6136513	162-NEG-6136513	NEG	2	False	162	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6138500	162-NEG-6138500	NEG	2	False	162	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8298864	162-NEG-8298864	NEG	3	False	162	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	5720689	163-POS-OVERRULED_1	POS	14	False	163	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3691445	163-POS-OVERRULED_2	POS	11	False	163	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	1484680	163-POS-OVERRULED_3	POS	8	False	163	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3689027	163-POS-OVERRULED_4	POS	13	False	163	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3674303	163-POS-OVERRULED_5	POS	8	False	163	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	333879	163-NEG-333879	NEG	2	False	163	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	336805	163-NEG-336805	NEG	2	False	163	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3426749	163-NEG-3426749	NEG	4	False	163	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3677920	163-NEG-3677920	NEG	19	False	163	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6136404	163-NEG-6136404	NEG	2	False	163	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	False	True	True	True	11725442	164-POS-OVERRULED_1	POS	7	False	164	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1740553	164-NEG-1740553	NEG	1	False	164	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1939616	164-NEG-1939616	NEG	1	False	164	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1947451	164-NEG-1947451	NEG	1	False	164	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1960194	164-NEG-1960194	NEG	1	False	164	other-cite
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	5725635	164-NEG-5725635	NEG	4	False	164	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	11341575	165-POS-OVERRULED_1	POS	1	False	165	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	81175	165-NEG-81175	NEG	1	False	165	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6139176	165-NEG-6139176	NEG	2	False	165	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140572	165-NEG-6140572	NEG	2	False	165	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6142921	165-NEG-6142921	NEG	1	False	165	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6167144	165-NEG-6167144	NEG	1	False	165	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	434270	166-POS-OVERRULED_1	POS	7	False	166	
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	434121	166-POS-OVERRULED_2	POS	10	False	166	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3906090	166-POS-OVERRULED_3	POS	10	False	166	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	301813	166-NEG-301813	NEG	2	False	166	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	366560	166-NEG-366560	NEG	2	False	166	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3657666	166-NEG-3657666	NEG	1	False	166	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4219106	166-NEG-4219106	NEG	1	False	166	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6157264	166-NEG-6157264	NEG	2	False	166	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	3914451	167-POS-OVERRULED_1	POS	4	False	167	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	364422	167-NEG-364422	NEG	1	False	167	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5712006	167-NEG-5712006	NEG	6	False	167	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	False	False	False	False	False	False	6140543	167-NEG-6140543	NEG	5	False	167	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6142676	167-NEG-6142676	NEG	2	False	167	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8636031	167-NEG-8636031	NEG	1	False	167	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3902786	168-POS-OVERRULED_1	POS	5	False	168	
+True	True	True	False	False	False	False	False	False	False	False	True	True	True	False	False	False	1484696	168-NEG-1484696	NEG	4	False	168	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3516950	168-NEG-3516950	NEG	2	False	168	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3820472	168-NEG-3820472	NEG	2	False	168	other-cite
+True	True	True	False	False	False	False	False	False	False	False	True	True	True	False	False	False	3907022	168-NEG-3907022	NEG	1	False	168	US-cite+name
+True	True	True	False	True	True	True	True	True	True	False	True	True	True	False	False	False	3931046	168-NEG-3931046	NEG	2	False	168	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	8289182	169-POS-OVERRULED_1	POS	7	False	169	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1921883	169-NEG-1921883	NEG	1	False	169	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3620202	169-NEG-3620202	NEG	2	False	169	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6138176	169-NEG-6138176	NEG	2	False	169	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140947	169-NEG-6140947	NEG	6	False	169	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	8289237	169-NEG-8289237	NEG	8	False	169	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	333898	170-POS-OVERRULED_1	POS	22	False	170	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	359225	170-NEG-359225	NEG	2	False	170	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	1486115	170-NEG-1486115	NEG	4	False	170	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3412793	170-NEG-3412793	NEG	2	False	170	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3583743	170-NEG-3583743	NEG	2	False	170	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10294739	170-NEG-10294739	NEG	1	False	170	other-cite
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	3445849	171-POS-OVERRULED_1	POS	14	False	171	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	364202	171-NEG-364202	NEG	2	False	171	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3436954	171-NEG-3436954	NEG	2	False	171	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3534419	171-NEG-3534419	NEG	2	False	171	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6142295	171-NEG-6142295	NEG	2	False	171	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8300376	171-NEG-8300376	NEG	1	False	171	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3907637	172-POS-OVERRULED_1	POS	9	False	172	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	333825	172-NEG-333825	NEG	2	False	172	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	359046	172-NEG-359046	NEG	3	False	172	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1479209	172-NEG-1479209	NEG	3	False	172	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3551868	172-NEG-3551868	NEG	2	False	172	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3902352	172-NEG-3902352	NEG	3	False	172	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	368295	173-POS-OVERRULED_1	POS	1	False	173	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	368295	174-POS-OVERRULED_1	POS	8	False	174	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	374637	174-NEG-374637	NEG	4	False	174	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	878000	174-NEG-878000	NEG	1	False	174	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1043283	174-NEG-1043283	NEG	1	False	174	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2053893	174-NEG-2053893	NEG	1	False	174	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4588005	174-NEG-4588005	NEG	1	False	174	other-cite
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6142260	175-POS-OVERRULED_1	POS	6	False	175	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	364276	175-NEG-364276	NEG	5	False	175	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3689027	175-NEG-3689027	NEG	2	False	175	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6136664	175-NEG-6136664	NEG	9	False	175	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	6141099	175-NEG-6141099	NEG	9	False	175	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	6141122	175-NEG-6141122	NEG	2	False	175	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6140479	176-POS-OVERRULED_1	POS	6	False	176	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	364159	176-NEG-364159	NEG	2	False	176	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	434002	176-NEG-434002	NEG	2	False	176	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3693653	176-NEG-3693653	NEG	2	False	176	US-cite+name
+True	True	True	False	True	True	False	True	True	False	False	False	False	False	True	True	True	3933080	176-NEG-3933080	NEG	2	False	176	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1501244	177-POS-OVERRULED_1	POS	2	False	177	
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	3904320	177-NEG-3904320	NEG	2	False	177	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3910985	177-NEG-3910985	NEG	2	False	177	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3918684	177-NEG-3918684	NEG	2	False	177	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6931437	177-NEG-6931437	NEG	2	False	177	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	8297288	177-NEG-8297288	NEG	4	False	177	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	5717781	178-POS-OVERRULED_1	POS	13	False	178	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4702	178-NEG-4702	NEG	1	False	178	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	21623	178-NEG-21623	NEG	1	False	178	other-cite
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3910985	178-NEG-3910985	NEG	4	False	178	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	False	True	True	True	6140141	178-NEG-6140141	NEG	13	False	178	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	11726086	178-NEG-11726086	NEG	8	False	178	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	344922	179-POS-OVERRULED_1	POS	37	False	179	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	434002	179-NEG-434002	NEG	4	False	179	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	631817	179-NEG-631817	NEG	3	False	179	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3620032	179-NEG-3620032	NEG	2	False	179	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3672796	179-NEG-3672796	NEG	3	False	179	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	8297465	179-NEG-8297465	NEG	13	False	179	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1486115	180-POS-OVERRULED_1	POS	5	False	180	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3902629	180-POS-OVERRULED_2	POS	3	False	180	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10722	180-NEG-10722	NEG	3	False	180	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	186298	180-NEG-186298	NEG	3	False	180	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5147608	180-NEG-5147608	NEG	1	False	180	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6138393	180-NEG-6138393	NEG	4	False	180	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6142275	180-NEG-6142275	NEG	2	False	180	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6136936	181-POS-OVERRULED_1	POS	6	False	181	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3500042	181-NEG-3500042	NEG	2	False	181	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3622676	181-NEG-3622676	NEG	2	False	181	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6137947	181-NEG-6137947	NEG	2	False	181	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6138956	181-NEG-6138956	NEG	2	False	181	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8298908	181-NEG-8298908	NEG	1	False	181	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3344630	182-POS-OVERRULED_1	POS	1	False	182	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3578936	182-NEG-3578936	NEG	1	False	182	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3688852	182-NEG-3688852	NEG	2	False	182	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3922861	182-NEG-3922861	NEG	2	False	182	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3934939	182-NEG-3934939	NEG	3	False	182	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6139133	182-NEG-6139133	NEG	1	False	182	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	1484712	183-POS-OVERRULED_1	POS	10	False	183	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3823207	183-NEG-3823207	NEG	1	False	183	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3829647	183-NEG-3829647	NEG	1	False	183	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5698425	183-NEG-5698425	NEG	5	False	183	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5698464	183-NEG-5698464	NEG	2	False	183	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6744341	183-NEG-6744341	NEG	1	False	183	other-cite
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	3902647	184-POS-OVERRULED_1	POS	6	False	184	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	1497894	184-NEG-1497894	NEG	3	False	184	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3922861	184-NEG-3922861	NEG	3	False	184	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	6142623	184-NEG-6142623	NEG	3	False	184	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6143553	184-NEG-6143553	NEG	4	False	184	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	True	True	True	False	False	False	6932013	184-NEG-6932013	NEG	2	False	184	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	341585	185-POS-OVERRULED_1	POS	3	False	185	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3411825	185-NEG-3411825	NEG	2	False	185	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5710622	185-NEG-5710622	NEG	2	False	185	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6138151	185-NEG-6138151	NEG	2	False	185	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6139655	185-NEG-6139655	NEG	2	False	185	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140174	185-NEG-6140174	NEG	3	False	185	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11727460	186-POS-OVERRULED_1	POS	3	False	186	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3463569	186-NEG-3463569	NEG	1	False	186	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3474937	186-NEG-3474937	NEG	2	False	186	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3689505	186-NEG-3689505	NEG	2	False	186	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5708537	186-NEG-5708537	NEG	4	False	186	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11710637	186-NEG-11710637	NEG	1	False	186	other-cite
+True	True	True	True	True	True	True	False	False	False	True	False	False	False	True	True	True	1484699	187-POS-OVERRULED_1	POS	4	False	187	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	13122	187-NEG-13122	NEG	3	False	187	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3630311	187-NEG-3630311	NEG	3	False	187	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3668585	187-NEG-3668585	NEG	6	False	187	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140151	187-NEG-6140151	NEG	1	False	187	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	6141138	187-NEG-6141138	NEG	4	False	187	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5724172	188-POS-OVERRULED_1	POS	4	False	188	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5721387	188-POS-OVERRULED_2	POS	10	False	188	
+True	True	True	False	True	True	False	False	False	False	False	False	False	False	True	True	False	434020	188-NEG-434020	NEG	2	False	188	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1059809	188-NEG-1059809	NEG	1	False	188	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1064425	188-NEG-1064425	NEG	1	False	188	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1175092	188-NEG-1175092	NEG	2	False	188	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1825076	188-NEG-1825076	NEG	1	False	188	other-cite
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	5723730	189-POS-OVERRULED_1	POS	5	False	189	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	423305	189-NEG-423305	NEG	1	False	189	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1479367	189-NEG-1479367	NEG	2	False	189	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3546709	189-NEG-3546709	NEG	2	False	189	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6140933	189-NEG-6140933	NEG	5	False	189	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8287839	189-NEG-8287839	NEG	2	False	189	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3626047	190-POS-OVERRULED_1	POS	5	False	190	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1497894	190-NEG-1497894	NEG	2	False	190	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3902274	190-NEG-3902274	NEG	2	False	190	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5717998	190-NEG-5717998	NEG	1	False	190	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6136581	190-NEG-6136581	NEG	2	False	190	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6141138	190-NEG-6141138	NEG	4	False	190	US-cite+name
+True	True	True	False	True	True	True	True	True	False	True	True	True	True	True	True	True	5721828	191-POS-OVERRULED_1	POS	10	False	191	
+True	True	True	True	True	True	True	True	True	False	True	True	True	False	True	True	True	3412793	191-POS-OVERRULED_2	POS	6	False	191	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4702	191-NEG-4702	NEG	1	False	191	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	79693	191-NEG-79693	NEG	3	False	191	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3365295	191-NEG-3365295	NEG	2	False	191	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	6138393	191-NEG-6138393	NEG	8	False	191	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6142039	191-NEG-6142039	NEG	2	False	191	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	13162	192-POS-OVERRULED_1	POS	2	False	192	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	189376	192-POS-OVERRULED_2	POS	4	False	192	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3470595	192-NEG-3470595	NEG	1	False	192	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3583743	192-NEG-3583743	NEG	4	False	192	US-cite+name
+True	True	True	False	True	True	True	False	False	False	False	False	False	False	False	False	False	11339780	193-POS-OVERRULED_1	POS	17	False	193	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	675078	193-NEG-675078	NEG	4	False	193	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1160376	193-NEG-1160376	NEG	2	False	193	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1276131	193-NEG-1276131	NEG	2	False	193	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1486422	193-NEG-1486422	NEG	5	False	193	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8290682	193-NEG-8290682	NEG	4	False	193	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	102735	194-POS-OVERRULED_1	POS	25	False	194	
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	True	True	True	1138186	194-NEG-1138186	NEG	2	False	194	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1731597	194-NEG-1731597	NEG	1	False	194	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3344471	194-NEG-3344471	NEG	1	False	194	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3569307	194-NEG-3569307	NEG	12	False	194	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3668338	194-NEG-3668338	NEG	2	False	194	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	1175059	195-POS-OVERRULED_1	POS	6	False	195	
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3677920	195-POS-OVERRULED_2	POS	5	False	195	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	79814	195-NEG-79814	NEG	3	False	195	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	434415	195-NEG-434415	NEG	2	False	195	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6932630	195-NEG-6932630	NEG	2	False	195	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8296849	195-NEG-8296849	NEG	2	False	195	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11338440	195-NEG-11338440	NEG	2	False	195	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	6143553	196-POS-OVERRULED_1	POS	33	False	196	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	481707	196-NEG-481707	NEG	1	False	196	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1497974	196-NEG-1497974	NEG	2	False	196	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3622227	196-NEG-3622227	NEG	2	False	196	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6143475	196-NEG-6143475	NEG	2	False	196	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6932013	196-NEG-6932013	NEG	3	False	196	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	1160402	197-POS-OVERRULED_1	POS	7	False	197	
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	3653292	197-POS-OVERRULED_2	POS	7	False	197	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	895210	197-NEG-895210	NEG	1	False	197	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1717453	197-NEG-1717453	NEG	1	False	197	other-cite
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3560080	197-NEG-3560080	NEG	5	False	197	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3563870	197-NEG-3563870	NEG	14	False	197	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	5744501	197-NEG-5744501	NEG	1	False	197	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	189328	198-POS-OVERRULED_1	POS	1	False	198	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	189371	198-POS-OVERRULED_2	POS	1	False	198	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3657172	198-NEG-3657172	NEG	2	False	198	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3933227	198-NEG-3933227	NEG	4	False	198	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6136881	198-NEG-6136881	NEG	1	False	198	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	8286162	198-NEG-8286162	NEG	3	False	198	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	3903160	199-POS-OVERRULED_1	POS	2	False	199	
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	3317609	199-NEG-3317609	NEG	2	False	199	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3634000	199-NEG-3634000	NEG	2	False	199	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3641209	199-NEG-3641209	NEG	2	False	199	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3687568	199-NEG-3687568	NEG	2	False	199	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5645861	199-NEG-5645861	NEG	3	False	199	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	551509	200-POS-OVERRULED_1	POS	3	False	200	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2158602	200-NEG-2158602	NEG	1	False	200	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3543491	200-NEG-3543491	NEG	2	False	200	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3902835	200-NEG-3902835	NEG	2	False	200	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3911201	200-NEG-3911201	NEG	1	False	200	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6141537	200-NEG-6141537	NEG	2	False	200	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	True	11726086	201-POS-OVERRULED_1	POS	5	False	201	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	13137	201-NEG-13137	NEG	3	False	201	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3516975	201-NEG-3516975	NEG	2	False	201	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3658566	201-NEG-3658566	NEG	2	False	201	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3659878	201-NEG-3659878	NEG	2	False	201	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6137485	201-NEG-6137485	NEG	3	False	201	US-cite+name
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	3537788	202-POS-OVERRULED_1	POS	5	False	202	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	80657	202-NEG-80657	NEG	1	False	202	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1673842	202-NEG-1673842	NEG	1	False	202	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1705503	202-NEG-1705503	NEG	1	False	202	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6732125	202-NEG-6732125	NEG	1	False	202	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8658528	202-NEG-8658528	NEG	1	False	202	other-cite
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	3671675	203-POS-OVERRULED_1	POS	2	False	203	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1160783	203-NEG-1160783	NEG	2	False	203	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3695001	203-NEG-3695001	NEG	2	False	203	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6138623	203-NEG-6138623	NEG	2	False	203	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8285511	203-NEG-8285511	NEG	5	False	203	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11925862	203-NEG-11925862	NEG	2	False	203	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	8290575	204-POS-OVERRULED_1	POS	4	False	204	
+True	True	True	False	False	True	False	False	True	False	False	False	True	False	False	True	False	8293612	204-POS-OVERRULED_2	POS	2	False	204	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3555304	204-NEG-3555304	NEG	1	False	204	other-cite
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3584048	204-NEG-3584048	NEG	2	False	204	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3947080	204-NEG-3947080	NEG	1	False	204	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5700807	204-NEG-5700807	NEG	2	False	204	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6734956	204-NEG-6734956	NEG	1	False	204	other-cite
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	3646470	205-POS-OVERRULED_1	POS	4	False	205	
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	5645962	205-POS-OVERRULED_2	POS	4	False	205	
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	3392738	205-NEG-3392738	NEG	6	False	205	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3564356	205-NEG-3564356	NEG	2	False	205	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3673073	205-NEG-3673073	NEG	2	False	205	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8286250	205-NEG-8286250	NEG	2	False	205	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8298997	205-NEG-8298997	NEG	1	False	205	US-cite+name
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	3668927	206-POS-OVERRULED_1	POS	4	False	206	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3559413	206-NEG-3559413	NEG	1	False	206	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3651038	206-NEG-3651038	NEG	2	False	206	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3656614	206-NEG-3656614	NEG	2	False	206	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	True	True	True	True	True	True	3692372	206-NEG-3692372	NEG	4	False	206	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3692764	206-NEG-3692764	NEG	2	False	206	US-cite+name
+True	True	True	False	True	True	True	False	True	False	True	True	True	True	True	True	True	3366123	207-POS-OVERRULED_1	POS	5	False	207	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4662	207-NEG-4662	NEG	2	False	207	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3560080	207-NEG-3560080	NEG	2	False	207	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3563870	207-NEG-3563870	NEG	7	False	207	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3658306	207-NEG-3658306	NEG	3	False	207	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3691882	207-NEG-3691882	NEG	2	False	207	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3668927	208-POS-OVERRULED_1	POS	6	False	208	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	683838	208-NEG-683838	NEG	2	False	208	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3481722	208-NEG-3481722	NEG	2	False	208	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3584283	208-NEG-3584283	NEG	2	False	208	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3651220	208-NEG-3651220	NEG	1	False	208	US-cite+name
+True	True	True	False	False	True	False	False	True	False	False	False	False	False	False	True	False	3783545	208-NEG-3783545	NEG	1	False	208	other-cite
+True	True	True	False	True	True	True	False	True	False	True	False	True	False	True	True	True	8298686	209-POS-OVERRULED_1	POS	6	False	209	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	74236	209-NEG-74236	NEG	1	False	209	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	True	False	2281946	209-NEG-2281946	NEG	1	False	209	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3664215	209-NEG-3664215	NEG	2	False	209	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8288692	209-NEG-8288692	NEG	2	False	209	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8288739	209-NEG-8288739	NEG	2	False	209	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	True	False	True	True	True	3635768	210-POS-OVERRULED_1	POS	2	False	210	
+True	True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	675087	210-NEG-675087	NEG	2	False	210	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3518946	210-NEG-3518946	NEG	2	False	210	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3658975	210-NEG-3658975	NEG	2	False	210	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	3664896	210-NEG-3664896	NEG	2	False	210	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	11343903	210-NEG-11343903	NEG	2	False	210	US-cite+name
+True	True	True	True	True	True	True	False	True	False	True	True	True	True	True	True	True	6141268	211-POS-OVERRULED_1	POS	4	False	211	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3643455	211-NEG-3643455	NEG	2	False	211	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	5646330	212-POS-OVERRULED_1	POS	4	False	212	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1134196	212-NEG-1134196	NEG	2	False	212	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3468705	212-NEG-3468705	NEG	2	False	212	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3640823	212-NEG-3640823	NEG	2	False	212	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	4841115	212-NEG-4841115	NEG	1	False	212	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5711677	212-NEG-5711677	NEG	2	False	212	US-cite+name
+True	True	True	True	False	True	False	False	True	False	False	False	True	False	False	True	False	3492116	213-POS-OVERRULED_1	POS	5	False	213	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8236	213-NEG-8236	NEG	2	False	213	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	1427700	213-NEG-1427700	NEG	1	False	213	other-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1439702	213-NEG-1439702	NEG	3	False	213	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3556200	213-NEG-3556200	NEG	2	False	213	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5645764	213-NEG-5645764	NEG	3	False	213	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6139305	214-POS-OVERRULED_1	POS	6	False	214	
+True	True	True	False	True	True	True	True	True	True	True	True	True	True	True	True	True	3475563	214-POS-OVERRULED_2	POS	14	False	214	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3503307	214-NEG-3503307	NEG	2	False	214	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3532282	214-NEG-3532282	NEG	8	False	214	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	3549453	214-NEG-3549453	NEG	10	False	214	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5647173	214-NEG-5647173	NEG	1	False	214	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5699373	214-NEG-5699373	NEG	7	False	214	US-cite+name
+True	True	True	False	False	True	False	False	True	False	False	False	True	False	False	True	False	8300376	215-POS-OVERRULED_1	POS	3	False	215	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1421263	215-NEG-1421263	NEG	5	False	215	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3376190	215-NEG-3376190	NEG	2	False	215	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3376606	215-NEG-3376606	NEG	1	False	215	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3518928	215-NEG-3518928	NEG	1	False	215	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8649590	215-NEG-8649590	NEG	1	False	215	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	411277	216-POS-OVERRULED_1	POS	4	False	216	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3382432	216-NEG-3382432	NEG	4	False	216	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3425578	216-NEG-3425578	NEG	1	False	216	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3495000	216-NEG-3495000	NEG	8	False	216	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5628288	216-NEG-5628288	NEG	1	False	216	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8299618	216-NEG-8299618	NEG	1	False	216	US-cite+name
+True	True	True	False	True	True	False	False	False	False	False	True	True	False	True	True	False	1421282	217-POS-OVERRULED_1	POS	10	False	217	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3463590	217-NEG-3463590	NEG	4	False	217	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3494083	217-NEG-3494083	NEG	2	False	217	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5628922	217-NEG-5628922	NEG	2	False	217	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5680799	217-NEG-5680799	NEG	2	False	217	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11749177	217-NEG-11749177	NEG	1	False	217	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3425093	218-POS-OVERRULED_1	POS	3	False	218	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3365295	218-NEG-3365295	NEG	2	False	218	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3453960	218-NEG-3453960	NEG	2	False	218	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3509367	218-NEG-3509367	NEG	3	False	218	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3516218	218-NEG-3516218	NEG	2	False	218	other-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3517285	218-NEG-3517285	NEG	1	False	218	US-cite+name
+True	True	True	False	False	True	False	False	True	False	False	False	True	False	False	True	False	3451470	219-POS-OVERRULED_1	POS	12	False	219	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	369082	219-NEG-369082	NEG	1	False	219	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1522312	219-NEG-1522312	NEG	2	False	219	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2105996	219-NEG-2105996	NEG	1	False	219	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3437454	219-NEG-3437454	NEG	3	False	219	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8299939	219-NEG-8299939	NEG	2	False	219	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3483531	220-POS-OVERRULED_1	POS	2	False	220	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1427773	220-NEG-1427773	NEG	1	False	220	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3454810	220-NEG-3454810	NEG	2	False	220	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	5678586	220-NEG-5678586	NEG	2	False	220	US-cite+name
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	6142095	220-NEG-6142095	NEG	4	False	220	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11744921	220-NEG-11744921	NEG	2	False	220	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	3457152	221-POS-OVERRULED_1	POS	2	False	221	
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	6133669	221-NEG-6133669	NEG	1	False	221	other-cite
+True	True	True	False	False	True	False	False	True	False	False	False	True	False	False	True	False	11729899	222-POS-OVERRULED_1	POS	7	False	222	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2003880	222-NEG-2003880	NEG	1	False	222	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2091520	222-NEG-2091520	NEG	1	False	222	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3350446	222-NEG-3350446	NEG	2	False	222	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3383405	222-NEG-3383405	NEG	2	False	222	US-cite+name
+True	True	True	False	True	True	True	False	False	False	True	False	False	False	True	True	True	3426266	222-NEG-3426266	NEG	3	False	222	US-cite+name
+True	True	True	True	False	True	False	False	True	False	False	False	True	False	False	True	False	3433453	223-POS-OVERRULED_1	POS	2	False	223	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3481838	223-NEG-3481838	NEG	2	False	223	US-cite+name
+True	True	True	False	False	True	False	False	True	False	False	False	True	False	False	True	False	3482000	223-NEG-3482000	NEG	3	False	223	US-cite+name
+True	True	True	False	False	True	False	False	True	False	False	False	True	False	False	True	False	8769	224-POS-OVERRULED_1	POS	7	False	224	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	62523	224-NEG-62523	NEG	2	False	224	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	411255	224-NEG-411255	NEG	2	False	224	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2703141	224-NEG-2703141	NEG	1	False	224	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3465392	224-NEG-3465392	NEG	2	False	224	other-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6141817	224-NEG-6141817	NEG	2	False	224	US-cite+name
+True	True	True	True	True	True	True	False	True	False	True	True	True	True	True	True	True	8781	225-POS-OVERRULED_1	POS	3	False	225	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	411268	225-NEG-411268	NEG	6	False	225	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	546104	225-NEG-546104	NEG	1	False	225	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	950302	225-NEG-950302	NEG	1	False	225	other-cite
+True	True	True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	973816	225-NEG-973816	NEG	1	False	225	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2594712	225-NEG-2594712	NEG	1	False	225	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3413124	226-POS-OVERRULED_1	POS	1	False	226	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3470704	226-POS-OVERRULED_2	POS	2	False	226	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3465740	226-POS-OVERRULED_3	POS	2	False	226	
+False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	411253	227-POS-OVERRULED_1	POS	0	False	227	
+True	True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	True	3443990	228-POS-OVERRULED_1	POS	3	False	228	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6757325	228-NEG-6757325	NEG	1	False	228	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6764192	228-NEG-6764192	NEG	2	False	228	other-cite
+True	True	True	False	False	True	False	False	False	False	False	False	True	False	False	True	False	3471531	229-POS-OVERRULED_1	POS	2	False	229	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	683886	230-POS-OVERRULED_1	POS	1	False	230	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	639428	230-NEG-639428	NEG	1	False	230	other-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1410107	230-NEG-1410107	NEG	1	False	230	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1629918	230-NEG-1629918	NEG	1	False	230	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	530388	231-POS-OVERRULED_1	POS	6	False	231	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	572733	231-NEG-572733	NEG	3	False	231	other-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3350919	232-POS-OVERRULED_1	POS	3	False	232	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3351291	232-POS-OVERRULED_2	POS	3	False	232	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3350446	232-POS-OVERRULED_3	POS	3	False	232	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2018782	232-NEG-2018782	NEG	1	False	232	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2037423	232-NEG-2037423	NEG	1	False	232	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	2150275	232-NEG-2150275	NEG	2	False	232	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3488121	232-NEG-3488121	NEG	2	False	232	other-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3488808	232-NEG-3488808	NEG	1	False	232	other-cite+name
+False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3317281	233-POS-OVERRULED_1	POS	0	False	233	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1434769	234-POS-OVERRULED_1	POS	1	False	234	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3344856	234-NEG-3344856	NEG	1	False	234	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3348527	234-NEG-3348527	NEG	1	False	234	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3358890	234-NEG-3358890	NEG	2	False	234	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8300362	234-NEG-8300362	NEG	4	False	234	US-cite+name
+False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3334337	235-POS-OVERRULED_1	POS	0	False	235	
+True	True	True	False	True	True	True	False	False	False	True	False	True	False	True	True	True	1446283	235-POS-OVERRULED_2	POS	8	False	235	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	True	True	True	1427693	235-POS-OVERRULED_3	POS	5	False	235	
+True	True	True	False	True	True	True	True	True	True	True	False	False	False	True	True	True	1446291	235-NEG-1446291	NEG	4	False	235	other-cite+name
+False	True	False	False	False	True	False	False	False	False	False	False	False	False	False	True	False	11336583	236-POS-OVERRULED_1	POS	0	False	236	
+True	True	True	False	False	True	False	False	False	False	False	False	True	False	False	True	False	532338	236-POS-OVERRULED_2	POS	4	False	236	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	533612	236-NEG-533612	NEG	1	False	236	other-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1428694	236-NEG-1428694	NEG	2	False	236	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1446256	236-NEG-1446256	NEG	2	False	236	other-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11738167	237-POS-OVERRULED_1	POS	3	False	237	
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	572744	237-NEG-572744	NEG	1	False	237	other-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	1446279	237-NEG-1446279	NEG	2	False	237	other-cite+name

@@ -1,0 +1,2015 @@
+{
+  "id": 28093,
+  "name": "WELCH v. TEXAS DEPARTMENT OF HIGHWAYS AND PUBLIC TRANSPORTATION, et al.",
+  "name_abbreviation": "Welch v. Texas Department of Highways & Public Transportation",
+  "decision_date": "1987-06-25",
+  "docket_number": "No. 85-1716",
+  "first_page": "468",
+  "last_page": "521",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "483 U.S. 468"
+    },
+    {
+      "type": "parallel",
+      "cite": "97 L. Ed. 2d 389"
+    },
+    {
+      "type": "parallel",
+      "cite": "107 S. Ct. 2941"
+    },
+    {
+      "type": "vendor",
+      "cite": "1987 U.S. LEXIS 2893"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1986-154"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "221 U. S. 636",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3658613
+      ],
+      "year": 1911,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/221/0636-01"
+      ]
+    },
+    {
+      "cite": "450 U. S. 147",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6182613
+      ],
+      "year": 1981,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/450/0147-01"
+      ]
+    },
+    {
+      "cite": "178 U. S. 436",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3612274
+      ],
+      "year": 1900,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/178/0436-01"
+      ]
+    },
+    {
+      "cite": "322 U. S. 47",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6141907
+      ],
+      "year": 1944,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/322/0047-01"
+      ]
+    },
+    {
+      "cite": "172 U. S. 516",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3604660
+      ],
+      "year": 1899,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/172/0516-01"
+      ]
+    },
+    {
+      "cite": "251 U. S. 311",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3681327
+      ],
+      "year": 1920,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/251/0311-01"
+      ]
+    },
+    {
+      "cite": "290 U. S. 18",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3925496
+      ],
+      "year": 1933,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/290/0018-01"
+      ]
+    },
+    {
+      "cite": "323 U. S. 459",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1230205
+      ],
+      "year": 1945,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/323/0459-01"
+      ]
+    },
+    {
+      "cite": "7 Wheat. 283",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        1502999
+      ],
+      "year": 1822,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/20/0283-01"
+      ]
+    },
+    {
+      "cite": "1 Wheat. 238",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        532362
+      ],
+      "year": 1816,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/14/0238-01"
+      ]
+    },
+    {
+      "cite": "7 Cranch 116",
+      "category": "reporters:scotus_early",
+      "reporter": "Cranch",
+      "case_ids": [
+        572751
+      ],
+      "year": 1812,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/11/0116-01"
+      ]
+    },
+    {
+      "cite": "1 Stat. 76",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Stat. 73",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "1973 Tex. Gen. Laws 77",
+      "category": "laws:leg_session",
+      "reporter": "Tex. Gen. Laws",
+      "opinion_index": 0
+    },
+    {
+      "cite": "1969 Tex. Gen. Laws 874",
+      "category": "laws:leg_session",
+      "reporter": "Tex. Gen. Laws",
+      "opinion_index": 0
+    },
+    {
+      "cite": "9 Wheat. 738",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        1421282
+      ],
+      "year": 1824,
+      "pin_cites": [
+        {
+          "page": "857-858"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/22/0738-01"
+      ]
+    },
+    {
+      "cite": "6 Wheat. 264",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        11730243
+      ],
+      "weight": 3,
+      "year": 1821,
+      "pin_cites": [
+        {
+          "page": "382-383, 412"
+        },
+        {
+          "page": "409"
+        },
+        {
+          "page": "394-402"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/19/0264-01"
+      ]
+    },
+    {
+      "cite": "359 U. S. 275",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6164393
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "280-282"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/359/0275-01"
+      ]
+    },
+    {
+      "cite": "380 U. S. 128",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1525179
+      ],
+      "year": 1965,
+      "pin_cites": [
+        {
+          "page": "140-141"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/380/0128-01"
+      ]
+    },
+    {
+      "cite": "297 U. S. 175",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3930437
+      ],
+      "year": 1936,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/297/0175-01"
+      ]
+    },
+    {
+      "cite": "353 U. S. 553",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6161580
+      ],
+      "weight": 2,
+      "year": 1957,
+      "pin_cites": [
+        {
+          "page": "568, n. 16",
+          "parenthetical": "\"The contention of the State that the Eleventh Amendment. . . would bar an employee . . . from enforcing an award ... in a suit against the State in a United States District Court ... is not before us under the facts of this ease\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/353/0553-01"
+      ]
+    },
+    {
+      "cite": "7 Pet. 627",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        1436158
+      ],
+      "year": 1833,
+      "pin_cites": [
+        {
+          "page": "632"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/32/0627-01"
+      ]
+    },
+    {
+      "cite": "1 Pet. 110",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        1432398
+      ],
+      "weight": 4,
+      "year": 1828,
+      "pin_cites": [
+        {
+          "page": "123-124"
+        },
+        {
+          "page": "124"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/26/0110-01"
+      ]
+    },
+    {
+      "cite": "5 Cranch 115",
+      "category": "reporters:scotus_early",
+      "reporter": "Cranch",
+      "case_ids": [
+        1446291,
+        11643662
+      ],
+      "year": 1809,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/9/0115-01",
+        "/dc/5/0115-01"
+      ]
+    },
+    {
+      "cite": "99 U. S. 149",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3375254
+      ],
+      "year": 1879,
+      "pin_cites": [
+        {
+          "page": "150"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/99/0149-01"
+      ]
+    },
+    {
+      "cite": "436 U. S. 658",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1490618
+      ],
+      "weight": 2,
+      "year": 1978,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/436/0658-01"
+      ]
+    },
+    {
+      "cite": "42 U. S. C. \u00a7 1983",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "258 U. S. 574",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1479359
+      ],
+      "year": 1922,
+      "pin_cites": [
+        {
+          "page": "581"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/258/0574-01"
+      ]
+    },
+    {
+      "cite": "2 Dall. 419",
+      "category": "reporters:scotus_early",
+      "reporter": "Dall.",
+      "case_ids": [
+        11749797
+      ],
+      "weight": 2,
+      "year": 1793,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/2/0419-01"
+      ]
+    },
+    {
+      "cite": "292 U. S. 313",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        430003
+      ],
+      "weight": 10,
+      "year": 1934,
+      "pin_cites": [
+        {
+          "page": "323-325"
+        },
+        {
+          "page": "329"
+        },
+        {
+          "page": "328"
+        },
+        {
+          "page": "331"
+        },
+        {
+          "page": "329"
+        },
+        {
+          "page": "329"
+        },
+        {
+          "page": "327"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/292/0313-01"
+      ]
+    },
+    {
+      "cite": "355 U. S. 184",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6164126
+      ],
+      "year": 1957,
+      "pin_cites": [
+        {
+          "page": "215",
+          "parenthetical": "Frankfurter, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/355/0184-01"
+      ]
+    },
+    {
+      "cite": "467 U. S. 203",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6197146
+      ],
+      "weight": 2,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "212"
+        },
+        {
+          "page": "212"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/467/0203-01"
+      ]
+    },
+    {
+      "cite": "4 Va. L. Rev. 95",
+      "category": "journals:journal",
+      "reporter": "Va. L. Rev.",
+      "year": 1916,
+      "pin_cites": [
+        {
+          "page": "97"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "474 U. S. 64",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6198363
+      ],
+      "weight": 2,
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "74",
+          "parenthetical": "Brennan, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/474/0064-01"
+      ]
+    },
+    {
+      "cite": "478 U. S. 265",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6206610
+      ],
+      "weight": 2,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "293",
+          "parenthetical": "Brennan, J., concurring in part and dissenting in part"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/478/0265-01"
+      ]
+    },
+    {
+      "cite": "45 U. S. C. \u00a7 51",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "35 Stat. 65",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 U. S. C. \u00a7 794",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "440 U. S. 332",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6182475
+      ],
+      "weight": 2,
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "342"
+        },
+        {
+          "page": "342"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/440/0332-01"
+      ]
+    },
+    {
+      "cite": "470 U. S. 226",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11299165
+      ],
+      "weight": 2,
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "252"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/470/0226-01"
+      ]
+    },
+    {
+      "cite": "341 U. S. 6",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1148200
+      ],
+      "year": 1951,
+      "pin_cites": [
+        {
+          "page": "17",
+          "parenthetical": "\"The jurisdiction of the federal courts is carefully guarded against expansion by judicial interpretation\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/341/0006-01"
+      ]
+    },
+    {
+      "cite": "427 U. S. 445",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6178587
+      ],
+      "weight": 3,
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "456"
+        },
+        {
+          "page": "456"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/427/0445-01"
+      ]
+    },
+    {
+      "cite": "213 U. S. 151",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8288262
+      ],
+      "weight": 2,
+      "year": 1909,
+      "pin_cites": [
+        {
+          "page": "171"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/213/0151-01"
+      ]
+    },
+    {
+      "cite": "108 U. S. 436",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3502463
+      ],
+      "year": 1883,
+      "pin_cites": [
+        {
+          "page": "447"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/108/0436-01"
+      ]
+    },
+    {
+      "cite": "458 U. S. 670",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        636699
+      ],
+      "weight": 13,
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "683, n. 17",
+          "parenthetical": "plurality opinion of Stevens, J."
+        },
+        {
+          "page": "706-710",
+          "parenthetical": "White, J., concurring in judgment in part and dissenting in part"
+        },
+        {
+          "page": "698-699",
+          "parenthetical": "opinion of Stevens, J."
+        },
+        {
+          "page": "706-710",
+          "parenthetical": "White, J., concurring in judgment in part and dissenting in part"
+        },
+        {
+          "page": "697"
+        },
+        {
+          "page": "698-699",
+          "parenthetical": "plurality opinion of Stevens, J."
+        },
+        {
+          "page": "706-710",
+          "parenthetical": "White, J., concurring in judgment in part and dissenting in part"
+        },
+        {
+          "page": "699"
+        },
+        {
+          "page": "709"
+        },
+        {
+          "page": "709-710"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/458/0670-01"
+      ]
+    },
+    {
+      "cite": "256 U. S. 503",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3679265
+      ],
+      "weight": 4,
+      "year": 1921,
+      "pin_cites": [
+        {
+          "parenthetical": "Eleventh Amendment bars actions in rem against vessel owned by the State and employed exclusively for governmental purposes"
+        },
+        {
+          "page": "511"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/256/0503-01"
+      ]
+    },
+    {
+      "cite": "256 U. S. 490",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3680019
+      ],
+      "weight": 3,
+      "year": 1921,
+      "pin_cites": [
+        {
+          "page": "497",
+          "parenthetical": "Eleventh Amendment bars in personam actions against a State by its citizens"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/256/0490-01"
+      ]
+    },
+    {
+      "cite": "411 U. S. 279",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        10134
+      ],
+      "weight": 9,
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "280"
+        },
+        {
+          "page": "285"
+        },
+        {
+          "page": "281, n. 1"
+        },
+        {
+          "page": "285"
+        },
+        {
+          "page": "291-292",
+          "parenthetical": "Marshall, J., concurring in result"
+        },
+        {
+          "page": "294",
+          "parenthetical": "Marshall, J., concurring in result"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/411/0279-01"
+      ]
+    },
+    {
+      "cite": "415 U. S. 651",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6179827
+      ],
+      "weight": 7,
+      "year": 1974,
+      "pin_cites": [
+        {
+          "page": "662-663"
+        },
+        {
+          "page": "673"
+        },
+        {
+          "page": "673"
+        },
+        {
+          "page": "660-662, n. 9"
+        },
+        {
+          "page": "678"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/415/0651-01"
+      ]
+    },
+    {
+      "cite": "134 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8299056
+      ],
+      "weight": 8,
+      "year": 1890,
+      "pin_cites": [
+        {
+          "page": "10"
+        },
+        {
+          "page": "12-14"
+        },
+        {
+          "page": "14"
+        },
+        {
+          "page": "15"
+        },
+        {
+          "page": "21"
+        },
+        {
+          "page": "19"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/134/0001-01"
+      ]
+    },
+    {
+      "cite": "465 U. S. 89",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11334896
+      ],
+      "weight": 6,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "98",
+          "parenthetical": "Pennhurst II"
+        },
+        {
+          "page": "99",
+          "parenthetical": "emphasis in original"
+        },
+        {
+          "page": "99, n. 9"
+        },
+        {
+          "page": "99"
+        },
+        {
+          "page": "98"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/465/0089-01"
+      ]
+    },
+    {
+      "cite": "479 U. S. 811",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6246754,
+        6246501,
+        6246183,
+        6248073,
+        6245674,
+        6248463,
+        6247760,
+        6245910,
+        6247032,
+        6247391
+      ],
+      "year": 1986,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/479/0811-05",
+        "/us/479/0811-04",
+        "/us/479/0811-03",
+        "/us/479/0811-09",
+        "/us/479/0811-01",
+        "/us/479/0811-10",
+        "/us/479/0811-08",
+        "/us/479/0811-02",
+        "/us/479/0811-06",
+        "/us/479/0811-07"
+      ]
+    },
+    {
+      "cite": "545 S. W. 2d 56",
+      "category": "reporters:state_regional",
+      "reporter": "S.W.2d",
+      "case_ids": [
+        9926863
+      ],
+      "year": 1976,
+      "opinion_index": 0,
+      "case_paths": [
+        "/sw2d/545/0056-01"
+      ]
+    },
+    {
+      "cite": "473 U. S. 234",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6198928
+      ],
+      "weight": 14,
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "242"
+        },
+        {
+          "page": "243"
+        },
+        {
+          "page": "246"
+        },
+        {
+          "page": "246"
+        },
+        {
+          "page": "242"
+        },
+        {
+          "page": "247",
+          "parenthetical": "Brennan, J., dissenting"
+        },
+        {
+          "page": "259",
+          "parenthetical": "dissenting opinion"
+        },
+        {
+          "page": "268, 276-278"
+        },
+        {
+          "page": "302",
+          "parenthetical": "Brennan, J., dissenting"
+        },
+        {
+          "page": "244-245, n. 4"
+        },
+        {
+          "page": "286-287",
+          "parenthetical": "Brennan, J., dissenting"
+        },
+        {
+          "page": "287, n. 40"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/473/0234-01"
+      ]
+    },
+    {
+      "cite": "45 U. S. C. \u00a7\u00a7 51-60",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "53 Stat. 1404",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "377 U. S. 184",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6166693
+      ],
+      "weight": 7,
+      "year": 1964,
+      "pin_cites": [
+        {
+          "page": "186"
+        },
+        {
+          "page": "198-199",
+          "parenthetical": "WHITE, J., dissenting"
+        },
+        {
+          "page": "200, n. 2",
+          "parenthetical": "White, J., dissenting, joined by Douglas, Harlan, and Stewart, JJ."
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/377/0316-01"
+      ]
+    },
+    {
+      "cite": "780 F. 2d 1268",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1531057
+      ],
+      "weight": 3,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "1270"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/780/1268-01"
+      ]
+    },
+    {
+      "cite": "739 F. 2d 1034",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        655009
+      ],
+      "year": 1984,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/739/1034-01"
+      ]
+    },
+    {
+      "cite": "533 F. Supp. 403",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        5654117
+      ],
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "407"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/533/0403-01"
+      ]
+    },
+    {
+      "cite": "46 U. S. C. \u00a7 688",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "(a)"
+        },
+        {
+          "page": "(a)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Stat. 1007",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "359 U. S. 275",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6164393
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "282-283"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/359/0275-01"
+      ]
+    },
+    {
+      "cite": "134 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8299056
+      ],
+      "year": 1890,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/134/0001-01"
+      ]
+    },
+    {
+      "cite": "377 U. S. 184",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6166693
+      ],
+      "year": 1964,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/377/0316-01"
+      ]
+    },
+    {
+      "cite": "13 Wall. 29",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        1134198
+      ],
+      "year": 1872,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/80/0029-01"
+      ]
+    },
+    {
+      "cite": "423 U. S. 276",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176396
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "297-298",
+          "parenthetical": "overruling Loto v. Austin, 13 Wall. 29 (1872), because it ignored the language and objectives of the Import-Export Clause and misread earlier Court precedent"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/423/0276-01"
+      ]
+    },
+    {
+      "cite": "65 B. U. L. Rev. 205",
+      "category": "journals:journal",
+      "reporter": "B.U. L. Rev.",
+      "year": 1985,
+      "opinion_index": 3
+    },
+    {
+      "cite": "1 Wheat. 304",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        532366
+      ],
+      "year": 1816,
+      "pin_cites": [
+        {
+          "page": "334-335"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/14/0304-01"
+      ]
+    },
+    {
+      "cite": "108 U. S. 76",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3502322
+      ],
+      "year": 1883,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/108/0076-01"
+      ]
+    },
+    {
+      "cite": "340 U. S. 135",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6930903
+      ],
+      "year": 1950,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/340/0135-01"
+      ]
+    },
+    {
+      "cite": "481 U. S. 681",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6220447
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "692",
+          "parenthetical": "Scalia, J., dissenting"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/481/0681-01"
+      ]
+    },
+    {
+      "cite": "209 U. S. 123",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8288600
+      ],
+      "year": 1908,
+      "pin_cites": [
+        {
+          "parenthetical": "Amendment does not bar suit if plaintiff names state official, rather than State itself, as defendant"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/209/0123-01"
+      ]
+    },
+    {
+      "cite": "326 U. S. 572",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6158106
+      ],
+      "year": 1946,
+      "pin_cites": [
+        {
+          "page": "582"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/326/0572-01"
+      ]
+    },
+    {
+      "cite": "9 Wheat. 1",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        1421263
+      ],
+      "year": 1824,
+      "pin_cites": [
+        {
+          "page": "196-197"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/22/0001-01"
+      ]
+    },
+    {
+      "cite": "337 U. S. 682",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        572677
+      ],
+      "year": 1949,
+      "pin_cites": [
+        {
+          "page": "708"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/337/0682-01"
+      ]
+    },
+    {
+      "cite": "3 Pet. 433",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        3305738
+      ],
+      "weight": 2,
+      "year": 1830,
+      "pin_cites": [
+        {
+          "page": "446-447",
+          "parenthetical": "neither admiralty nor equity cases were suits in law within the Seventh Amendment jury provision"
+        },
+        {
+          "page": "446-447"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/28/0433-01"
+      ]
+    },
+    {
+      "cite": "1 Pet. 511",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        1432410
+      ],
+      "year": 1828,
+      "pin_cites": [
+        {
+          "page": "545-546"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/26/0511-01"
+      ]
+    },
+    {
+      "cite": "5 How. 441",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        8300362
+      ],
+      "year": 1847,
+      "pin_cites": [
+        {
+          "page": "459-460"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/46/0441-01"
+      ]
+    },
+    {
+      "cite": "18 Wall. 272",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        3426670
+      ],
+      "year": 1874,
+      "pin_cites": [
+        {
+          "page": "302-303"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/85/0272-01"
+      ]
+    },
+    {
+      "cite": "358 U. S. 354",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3652963
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "368"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/358/0354-01"
+      ]
+    },
+    {
+      "cite": "35 Stan. L. Rev. 1033",
+      "category": "journals:journal",
+      "reporter": "Stan. L. Rev.",
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "1080-1081"
+        }
+      ],
+      "opinion_index": 3
+    },
+    {
+      "cite": "7 Wheat. 283",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        1502999
+      ],
+      "year": 1822,
+      "pin_cites": [
+        {
+          "page": "337",
+          "parenthetical": "Story, J."
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/20/0283-01"
+      ]
+    },
+    {
+      "cite": "7 Cranch 116",
+      "category": "reporters:scotus_early",
+      "reporter": "Cranch",
+      "case_ids": [
+        572751
+      ],
+      "year": 1812,
+      "pin_cites": [
+        {
+          "page": "136",
+          "parenthetical": "\"The jurisdiction of the nation within its own territory is necessarily exclusive and absolute. It is susceptible of no limitation not imposed by itself\""
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/11/0116-01"
+      ]
+    },
+    {
+      "cite": "9 Wheat. 738",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        1421282
+      ],
+      "year": 1824,
+      "pin_cites": [
+        {
+          "page": "857-858"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/22/0738-01"
+      ]
+    },
+    {
+      "cite": "6 Wheat. 264",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        11730243
+      ],
+      "weight": 5,
+      "year": 1821,
+      "pin_cites": [
+        {
+          "page": "378"
+        },
+        {
+          "page": "412",
+          "parenthetical": "emphasis added"
+        },
+        {
+          "page": "380"
+        },
+        {
+          "page": "382-383"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/19/0264-01"
+      ]
+    },
+    {
+      "cite": "359 U. S. 275",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6164393
+      ],
+      "weight": 3,
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "282",
+          "parenthetical": "citation omitted"
+        },
+        {
+          "page": "282"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/359/0275-01"
+      ]
+    },
+    {
+      "cite": "297 U. S. 175",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3930437
+      ],
+      "weight": 3,
+      "year": 1936,
+      "pin_cites": [
+        {
+          "page": "185",
+          "parenthetical": "\"'No convincing reason is advanced why interstate commerce and persons and property concerned in it should not receive the protection of the act whenever a state, as well as a privately-owned carrier, brings itself within the sweep of the statute' \""
+        },
+        {
+          "page": "186-187"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/297/0175-01"
+      ]
+    },
+    {
+      "cite": "353 U. S. 553",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6161580
+      ],
+      "year": 1957,
+      "pin_cites": [
+        {
+          "page": "564",
+          "parenthetical": "\"The fact that Congress chose to phrase the coverage of the Act in all-embracing terms indicates that state railroads were included within it\""
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/353/0553-01"
+      ]
+    },
+    {
+      "cite": "1 Pet. 110",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        1432398
+      ],
+      "weight": 2,
+      "year": 1828,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/26/0110-01"
+      ]
+    },
+    {
+      "cite": "5 Cranch 115",
+      "category": "reporters:scotus_early",
+      "reporter": "Cranch",
+      "case_ids": [
+        1446291,
+        11643662
+      ],
+      "weight": 2,
+      "year": 1809,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/9/0115-01",
+        "/dc/5/0115-01"
+      ]
+    },
+    {
+      "cite": "2 Dall. 419",
+      "category": "reporters:scotus_early",
+      "reporter": "Dall.",
+      "case_ids": [
+        11749797
+      ],
+      "weight": 3,
+      "year": 1793,
+      "pin_cites": [
+        {
+          "page": "449"
+        },
+        {
+          "page": "450"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/2/0419-01"
+      ]
+    },
+    {
+      "cite": "292 U. S. 313",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        430003
+      ],
+      "year": 1934,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/292/0313-01"
+      ]
+    },
+    {
+      "cite": "45 U. S. C. \u00a7 51",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "opinion_index": 3
+    },
+    {
+      "cite": "35 Stat. 65",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 3
+    },
+    {
+      "cite": "470 U. S. 226",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11299165
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "252, n. 26",
+          "parenthetical": "Powell, J."
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/470/0226-01"
+      ]
+    },
+    {
+      "cite": "427 U. S. 445",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6178587
+      ],
+      "weight": 2,
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "452"
+        },
+        {
+          "page": "452-453"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/427/0445-01"
+      ]
+    },
+    {
+      "cite": "458 U. S. 670",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        636699
+      ],
+      "weight": 3,
+      "year": 1982,
+      "pin_cites": [
+        {
+          "parenthetical": "opinion of Stevens, J."
+        },
+        {
+          "page": "699"
+        },
+        {
+          "page": "705, 706",
+          "parenthetical": "opinion of White, J., joined by Powell, Rehnquist, and O'Connor, JJ."
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/458/0670-01"
+      ]
+    },
+    {
+      "cite": "256 U. S. 503",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3679265
+      ],
+      "weight": 2,
+      "year": 1921,
+      "pin_cites": [
+        {
+          "page": "511"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/256/0503-01"
+      ]
+    },
+    {
+      "cite": "256 U. S. 490",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3680019
+      ],
+      "year": 1921,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/256/0490-01"
+      ]
+    },
+    {
+      "cite": "415 U. S. 651",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6179827
+      ],
+      "year": 1974,
+      "pin_cites": [
+        {
+          "parenthetical": "Amendment does not bar prospective, but only retrospective, relief"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/415/0651-01"
+      ]
+    },
+    {
+      "cite": "134 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8299056
+      ],
+      "weight": 7,
+      "year": 1890,
+      "pin_cites": [
+        {
+          "page": "12, 13-14, 18-19"
+        },
+        {
+          "page": "12-13"
+        },
+        {
+          "page": "14-15"
+        },
+        {
+          "page": "12, 14, 18-19"
+        },
+        {
+          "page": "12"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/134/0001-01"
+      ]
+    },
+    {
+      "cite": "473 U. S. 234",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6198928
+      ],
+      "weight": 5,
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "248",
+          "parenthetical": "Brennan, J., dissenting"
+        },
+        {
+          "page": "292-293",
+          "parenthetical": "Brennan, J., dissenting"
+        },
+        {
+          "page": "263-280",
+          "parenthetical": "Brennan, J., dissenting"
+        },
+        {
+          "page": "247-304"
+        },
+        {
+          "page": "302",
+          "parenthetical": "dissenting opinion"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/473/0234-01"
+      ]
+    },
+    {
+      "cite": "377 U. S. 184",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6166693
+      ],
+      "weight": 5,
+      "year": 1964,
+      "pin_cites": [
+        {
+          "page": "187, n. 5"
+        },
+        {
+          "page": "188-189"
+        },
+        {
+          "page": "189-190"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/377/0316-01"
+      ]
+    },
+    {
+      "cite": "780 F. 2d 1268",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1531057
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "1269"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/f2d/780/1268-01"
+      ]
+    },
+    {
+      "cite": "533 F. Supp. 403",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        5654117
+      ],
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "404"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/f-supp/533/0403-01"
+      ]
+    },
+    {
+      "cite": "46 U. S. C. \u00a7 688",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 3
+    }
+  ],
+  "analysis": {
+    "cardinality": 2687,
+    "char_count": 111039,
+    "ocr_confidence": 0.695,
+    "pagerank": {
+      "raw": 2.422766806719899e-06,
+      "percentile": 0.9963636876126755
+    },
+    "sha256": "ec32d37f33df2f16adab8c84366ec9299ad06f9621d1b3f8d3e9f7baa4a4eff0",
+    "simhash": "1:bbaef34311fc90f6",
+    "word_count": 18218
+  },
+  "last_updated": "2024-02-27T17:21:05.440491+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Powell, J., announced the judgment of the Court and delivered an opinion in which Rehnquist, C. J., and White and O\u2019Connor, JJ., joined. White, J., filed a concurring opinion, post, p. 495. Scalia, J., filed an opinion concurring in part and concurring in the judgment, post, p. 495. Brennan, J., filed a dissenting opinion, in which Marshall, Blackmun, and Stevens, JJ., joined, post, p. 496.",
+      "Justice Marshall, Justice Blackmun, and Justice Stevens join, dissenting."
+    ],
+    "parties": [
+      "WELCH v. TEXAS DEPARTMENT OF HIGHWAYS AND PUBLIC TRANSPORTATION, et al."
+    ],
+    "opinions": [
+      {
+        "text": "Justice Powell\nannounced the judgment of the Court and delivered an opinion in which The Chief Justice, Justice White, and Justice O\u2019Connor join.\nThe question in this case is whether the Eleventh Amendment bars a state employee from suing the State in federal court under the Jones Act, ch. 250, 41 Stat. 1007, 46 U. S. C. \u00a7 688.\nI\nThe Texas Department of Highways and Public Transportation operates a free automobile and passenger ferry between Point Bolivar and Galveston, Texas. Petitioner Jean Welch, an employee of the State Highway Department, was injured while working on the ferry dock at Galveston. Relying on \u00a7 33 of the Jones Act, 46 U. S. C. \u00a7 688, she filed suit in the Federal District Court for the Southern District of Texas against the Highway Department and the State of Texas.\nThe District Court dismissed the action as barred by the Eleventh Amendment. 533 F. Supp. 403, 407 (1982). A divided panel of the Court of Appeals for the Fifth Circuit reversed, with each judge writing separately. 739 F. 2d 1034 (1984). On rehearing en banc, the Court of Appeals affirmed the judgment of the District Court. 780 F. 2d 1268 (1986). The court recognized that Farden v. Terminal Railway of Alabama Docks Dept., 377 U. S. 184 (1964), held that an employee of a state-operated railroad company may bring an action in federal court under the Federal Employers\u2019 Liability Act (FELA), 53 Stat. 1404, 45 U. S. C. \u00a7\u00a7 51-60. Farden is relevant to this case because the Jones Act applied the remedial provisions of the FELA to seamen. See 46 U. S. C. \u00a7 688(a). The court nevertheless concluded that \u201cthe broad sweep of the Farden decision, although it has not been overruled, has overtly been limited by later decisions as its full implications have surfaced.\u201d 780 F. 2d, at 1270. The court relied on our holding that \u201cCongress may abrogate the States\u2019 constitutionally secured immunity from suit in federal court only by making its intention unmistakably clear in the language of the statute.\u201d Atascadero State Hospital v. Scanlon, 473 U. S. 234, 242 (1985). The Court of Appeals found no unmistakable expression of such an intention in the Jones Act. The court also held that Texas has not consented to suit under the Jones Act. 780 F. 2d, at 1273-1274 (citing Lyons v. Texas A & M University, 545 S. W. 2d 56 (Tex. Civ. App. 1976), writ refused, n.r.e. We granted certiorari, 479 U. S. 811 (1986), and now affirm.\nII\nThe Eleventh Amendment provides:\n\u201cThe Judicial power of the United States shall not be construed to extend to any suit in law or equity, commenced or prosecuted against one of the United States by Citizens of another State, or by Citizens or Subjects of any Foreign State.\u201d\nThe Court has recognized that the significance of the Amendment \u201clies in its affirmation that the fundamental principle of sovereign immunity limits the grant of judicial authority in Art. Ill\u201d of the Constitution. Pennhurst State School and Hospital v. Halderman, 465 U. S. 89, 98 (1984) (Pennhurst II). Accordingly, as discussed more fully in Part V of this opinion, the Court long ago held that the Eleventh Amendment bars a citizen from bringing suit against the citizen\u2019s own State in federal court, even though the express terms of the Amendment refer only to suits by citizens of another State. Hans v. Louisiana, 134 U. S. 1, 10 (1890). See Edelman v. Jordan, 415 U. S. 651, 662-663 (1974); Employees v. Missouri Dept. of Public Health and Welfare, 411 U. S. 279, 280 (1973). For the same reason, the Court has held that the Amendment bars suits in admiralty against the States, even though such suits are not, strictly speaking, \u201csuits in law or equity.\u201d Ex parte New York, No. 1, 256 U. S. 490, 497 (1921) (Eleventh Amendment bars in personam actions against a State by its citizens); Ex parte New York, No. 2, 256 U. S. 503 (1921) (Eleventh Amendment bars actions in rem against vessel owned by the State and employed exclusively for governmental purposes). See Florida Dept. of State v. Treasure Salvors, Inc., 458 U. S. 670, 683, n. 17 (1982) (plurality opinion of Stevens, J.); id., at 706-710 (White, J., concurring in judgment in part and dissenting in part). See infra, at 488-490.\nThe Court has recognized certain exceptions to the reach of the Eleventh Amendment. If a State waives its immunity and consents to suit in federal court, the suit is not barred by the Eleventh Amendment. Clark v. Barnard, 108 U. S. 436, 447 (1883). But, because \u201c[constructive consent is not a doctrine commonly associated with the surrender of constitutional rights,\u201d Edelman v. Jordan, 415 U. S., at 673, the Court will find a waiver by the State \u201conly where stated \u2018by the most express language or by such overwhelming implications from the text as [will] leave no room for any other reasonable construction.\u2019\u201d Ibid, (quoting Murray v. Wilson Distilling Co., 213 U. S. 151, 171 (1909)). Moreover, \u201c[a] State\u2019s constitutional interest in immunity encompasses not merely whether it may be sued, but where it may be sued.\u201d Pennhurst II, 465 U. S., at 99 (emphasis in original). Thus, a State does not waive Eleventh Amendment immunity in federal courts merely by waiving sovereign immunity in its own courts. Id., at 99, n. 9.\nWe also have recognized that the Eleventh Amendment \u201cnecessarily [is] limited by the enforcement provisions of \u00a7 5 of the Fourteenth Amendment.\u201d Fitzpatrick v. Bitzer, 427 U. S. 445, 456 (1976). Consequently, Congress can abrogate the Eleventh Amendment without the States\u2019 consent when it acts pursuant to its power \u201c \u2018to enforce, by appropriate legislation\u2019 the substantive provisions of the Fourteenth Amendment.\u201d Ibid, (quoting U. S. Const., Arndt. 14, \u00a7 5). As the Court of Appeals noted in this case, we have required that \u201cCongress must express its intention to abrogate the Eleventh Amendment in unmistakable language in the statute itself.\u201d Atascadero State Hospital v. Scanlon, 473 U. S., at 243. We have been unwilling to infer that Congress intended to negate the States\u2019 immunity from suit in federal court, given \u201cthe vital role of the doctrine of sovereign immunity in our federal system.\u201d Pennhurst II, supra, at 99. Moreover, the courts properly are reluctant to infer that Congress has expanded our jurisdiction. See American Fire & Casualty Co. v. Finn, 341 U. S. 6, 17 (1951) (\u201cThe jurisdiction of the federal courts is carefully guarded against expansion by judicial interpretation\u201d).\nIll\nWe now apply these principles to the Jones Act. We note that the question whether the State of Texas has waived its Eleventh Amendment immunity is not before us. Both the District Court and the Court of Appeals held that the State has not consented to Jones Act suits in federal court. The petition for certiorari does not address this issue, and we do not regard it as fairly included in the questions on which certiorari was granted. Indeed, at oral argument counsel for petitioner conceded that the question of express waiver by the State \u201cis not before the Court. . . Tr. of Oral Arg. 18. We therefore have no occasion to consider petitioner\u2019s argument in her brief on the merits that the Texas Tort Claims Act, Tex. Rev. Civ. Stat. Ann., Art. 6252-19 (Vernon, 1970, as amended 1973 Tex. Gen. Laws, ch. 50) constitutes an express waiver of the State\u2019s Eleventh Amendment immunity. Brief for Petitioner 29-34. We accept the holdings of the Court of Appeals and the District Court that it does not.\nPetitioner\u2019s remaining argument is that Congress has abrogated the States\u2019 Eleventh Amendment immunity from suit under the Jones Act. We assume, without deciding or intimating a view of the question, that the authority of Congress to subject unconsenting States to suit in federal court is not confined to \u00a7 5 of the Fourteenth Amendment. See County of Oneida v. Oneida Indian Nation of New York, 470 U. S. 226, 252 (1985). Petitioner\u2019s argument fails in any event because Congress has not expressed in unmistakable statutory language its intention to allow States to be sued in federal court under the Jones Act. It is true that the Act extends to \u201c[a]ny seaman who shall suffer personal injury in the course of his employment,\u201d \u00a7 33 (emphasis added). But the Eleventh Amendment marks a constitutional distinction between the States and other employers of seamen. Because of the role of the States in our federal system, \u201c[a] general authorization for suit in federal court is not the kind of unequivocal statutory language sufficient to abrogate the Eleventh Amendment.\u201d Atascadero State Hospital v. Scanlon, supra, at 246. See Quern v. Jordan, 440 U. S. 332, 342 (1979). See also Employees v. Missouri Dept. of Public Health and Welfare, 411 U. S., at 285. In Scanlon the Court held that \u00a7 504 of the Rehabilitation Act of 1973, 29 U. S. C. \u00a7 794, which provides remedies for \u201cany recipient of Federal assistance,\u201d does not contain the unmistakable language necessary to negate the States\u2019 Eleventh Amendment immunity. For the same reasons, we hold today that the general language of the Jones Act does not authorize suits against the States in federal court.\nIV\nIn Parden v. Terminal Railway of Alabama Docks Dept., 377 U. S. 184 (1964), the Court considered whether an employee of a state-owned railroad could sue the State in federal court under the FELA. The Court concluded that the State of Alabama had waived its Eleventh Amendment immunity. Id., at 186. It reasoned that Congress evidenced an intention to abrogate Eleventh Amendment immunity by making the FELA applicable to \u201cevery common carrier by railroad while engaging in commerce between any of the several States____\u201d \u00a7 1, 35 Stat. 65, 45 U. S. C. \u00a7 51. The Court mistakenly relied on cases holding that general language in the Safety Appliance Act, \u00a7\u00a7 2, 6, and the Railway Labor Act, \u00a7 151 et seq., made those statutes applicable to the States. It reasoned that it \u201cshould not presume to say, in the absence of express provision to the contrary, that [Congress] intended to exclude a particular group of [railroad] workers from the benefits conferred by the Act.\u201d Parden v. Terminal Railway of Alabama Docks Dept., supra, at 190. But, as discussed above, the constitutional role of the States sets them apart from other employers and defendants. Atascadero State Hospital v. Scanlon, 473 U. S., at 246; Pennhurst II, 465 U. S., at 99; Edelman v. Jordan, 415 U. S., at 673; Quern v. Jordan, supra, at 342-343; Employees v. Missouri Dept. of Public Health and Welfare, supra. As the dissenting opinion in Parden states:\n\u201cIt should not be easily inferred that Congress, in legislating pursuant to one article of the Constitution, intended to effect an automatic and compulsory waiver of rights arising under another. Only when Congress has clearly considered the problem and expressly declared that any State which undertakes given regulable conduct will be deemed thereby to have waived its immunity should courts disallow the invocation of this defense.\u201d 377 U. S., at 198-199 (WHITE, J., dissenting).\nAlthough our later decisions do not expressly overrule Parden, they leave no doubt that Parden\u2019& discussion of congressional intent to negate Eleventh Amendment immunity is no longer good law. In Employees v. Missouri Dept. of Public Health and Welfare the Court emphasized that \u201cParden was premised on the conclusion that [the State]. . . had consented to suit in the federal courts . . . .\u201d 411 U. S., at 281, n. 1. The Court refused to extend the reasoning of Parden to \u201cinfer that Congress in legislating pursuant to the Commerce Clause, which has grown to vast proportions in its applications, desired silently to deprive the States of an immunity they have long enjoyed under another part of the Constitution.\u201d Id., at 285. In subsequent cases the Court consistently has required an unequivocal expression that Congress intended to override Eleventh Amendment immunity. Atascadero State Hospital v. Scanlon, supra, at 242; Pennhurst II, supra, at 99; Quern v. Jordan, supra, at 342-345. Accordingly, to the extent that Parden v. Terminal Railway, supra, is inconsistent with the requirement that an abrogation of Eleventh Amendment immunity by Congress must be expressed in unmistakably clear language, it is overruled.\nV\nToday, for the fourth time in little more than two years, see Papasan v. Attain, 478 U. S. 265, 293 (1986) (Brennan, J., concurring in part and dissenting in part); Green v. Mansour, 474 U. S. 64, 74 (1985) (Brennan, J., dissenting); Atascadero State Hospital v. Scanlon, supra, at 247 (Brennan, J., dissenting), four Members of the Court urge that we overrule Hans v. Louisiana, 134 U. S. 1 (1890), and the long line of cases that has followed it. The rule of law depends in large part on adherence to the doctrine of stare decisis. Indeed, the doctrine is \u201ca natural evolution from the very nature of our institutions.\u201d Lile, Some Views on the Rule of Stare Decisis, 4 Va. L. Rev. 95, 97 (1916). It follows that \u201cany departure from the doctrine of stare decisis demands special justification.\u201d Arizona v. Rumsey, 467 U. S. 203, 212 (1984). Although the doctrine is not rigidly observed in constitutional cases, \u201c[w]e should not be . . . unmindful, even when constitutional questions are involved, of the principle of stare decisis, by whose circumspect observance the wisdom of this Court as an institution transcending the moment can alone be brought to bear on the difficult problems that confront us.\u201d Green v. United States, 355 U. S. 184, 215 (1957) (Frankfurter, J., dissenting). Despite these time-honored principles, the dissenters \u2014 on the basis of ambiguous historical evidence \u2014 would flatly overrule a number of major decisions of the Court, and cast doubt on others. See n. 27, infra. Once again, the dissenters have placed in issue the fundamental nature of our federal system.\nA\nThe constitutional foundation of state sovereign immunity has been well described by Justice Marshall in his separate opinion in Employees v. Missouri Dept. of Public Health and Welfare, 411 U. S. 279 (1973):\n\u201cIt had been widely understood prior to ratification of the Constitution that the provision in Art. Ill, \u00a7 2, concerning \u2018Controversies . . . between a State and Citizens of another State\u2019 would not provide a mechanism for making States unwilling defendants in federal court. The Court in Chisholm, however, considered the plain meaning of the constitutional provision to be controlling. The Eleventh Amendment served effectively to reverse the particular holding in Chisholm, and, more generally, to restore the original understanding, see, e. g., Hans v. Louisiana .... Thus, despite the narrowness of the language of the Amendment, its spirit has consistently guided this Court in interpreting the reach of the federal judicial power generally, and \u2018it has become established by repeated decisions of this court that the entire judicial power granted by the Constitution does not embrace authority to entertain a suit brought by private parties against a State without consent given: not one brought by citizens of another State, or by citizens or subjects of a foreign State, because of the Eleventh Amendment; and not even one brought by its own citizens, because of the fundamental rule of which the Amendment is but an exemplification.\u2019\u201d Id., at 291-292 (Marshall, J., concurring in result) (citations omitted).\nAlthough the dissent rejects the Court\u2019s reading of the historical record, there is ample support for the Court\u2019s rationale, which has provided the basis for many important decisions.\n1\nJustice Brennan has argued at length that \u201c[a] close examination of the historical records\u201d demonstrates that \u201c[tjhere simply is no constitutional principle of state sovereign immunity.\u201d Atascadero State Hospital v. Scanlon, 473 U. S., at 259 (dissenting opinion). In his dissent today, he repeats and expands this historical argument. Post, at 504-516. The dissent concedes, as it must, that three of the most prominent supporters of the Constitution \u2014 Madison, Hamilton, and Marshall \u2014 took the position that unconsenting States would not be subject to suit in federal court. The Court has relied on these statements in the past. See Edelman v. Jordan, 415 U. S., at 660-662, n. 9; Monaco v. Mississippi, 292 U. S. 313, 323-325 (1934); Hans v. Louisiana, 134 U. S., at 12-14. Although the dissenters would read these statements to apply only to cases in which no federal question is presented, see post, at 504-509; Atascadero State Hospital v. Scanlon, supra, at 268, 276-278, the statements themselves do not suggest such a limitation. Moreover, the delicate problem of enforcing judgments against the States, that was raised by both Federalists and anti-Federalists, would have arisen in cases presenting a federal question as well as in other cases.\nIt is true, as the Court observed in Hans, supra, at 14, that opinions on this question differed during the ratification debates. Among those who disagreed with Madison, Hamilton, and Marshall were Edmund Randolph and James Wilson, both of whom supported ratification. Opponents of ratification, including Patrick Henry, George Mason, and Richard Henry Lee, feared that the Constitution would make unconsenting States subject to suit in federal court. Despite the strong rhetoric in the dissent, these statements fall far short of demonstrating a consensus that ratification of the Constitution would abrogate the sovereign immunity of the States. Indeed, the representations of Madison, Hamilton, and Marshall that the Constitution did not abrogate the States\u2019 sovereign immunity may have been essential to ratification. For example, the New York Convention appended to its ratification resolution a declaration of understanding that \"the Judicial Power of the United States in cases in which a State may be a party, does not extend to criminal Prosecutions, or to authorize any Suit by any Person against a State.\u201d 2 Documentary History of the Constitution of the United States of America 194 (1894). At most, then, the historical materials show that \u2014 to the extent this question was debated \u2014 the intentions of the Framers and Ratifiers were ambiguous.\n2\nNo one doubts that the Eleventh Amendment nullified the Court\u2019s decision in Chisholm v. Georgia, 2 Dall. 419 (1793). Chisholm was an original action in assumpsit, filed by the South Carolina executor of a South Carolina estate, to recover money owed to the estate by Georgia. The Court held, over a dissent by Justice Iredell, that it had jurisdiction. The reaction to Chisholm was swift and hostile. The Eleventh Amendment passed both Houses of Congress by large majorities in 1794. Within two years of the Chisholm decision, the Eleventh Amendment was ratified by the necessary 12 States.\nThe dissent, observing that jurisdiction in Chisholm itself was based solely on the fact that Chisholm was not a citizen of Georgia, argues that the Eleventh Amendment does not apply to cases presenting a federal question. The text of the Amendment states that \u201c[t]he Judicial power of the United States shall not be construed to extend to any suit in law or equity, commenced or prosecuted against one of the United States by Citizens of another State, or by Citizens or SubjectsofanyForeignState.\u201d (Emphasisadded.) Federal-question actions unquestionably are suits \u201cin law or equity\u201d; thus the plain language of the Amendment refutes this argument. Nor does the dissenting opinion offer any satisfactory explanation for the rejection, by an overwhelming margin, of an amendment offered by Senator Gallatin that would have allowed citizens to sue the States for causes of action arising under treaties.\n3\nThe Court\u2019s unanimous decision in Hans v. Louisiana, 134 U. S. 1 (1890), firmly established that the Eleventh Amendment embodies a broad constitutional principle of sovereign immunity. Hans, a citizen of Louisiana, brought an action against the State in federal court alleging that its failure to pay interest on certain bonds violated the Contract Clause. The Court considered substantially the same historical materials relied on by the dissent and unanimously held that the action was barred by the doctrine of sovereign immunity. Justice Bradley\u2019s opinion for the Court observed:\n\u201cSuppose that Congress, when proposing the Eleventh Amendment, had appended to it a proviso that nothing therein contained should prevent a State from being sued by its own citizens in cases arising under the Constitution or laws of the United States: can we imagine that it would have been adopted by the States? The supposition that it would is almost an absurdity on its face.\u201d Id., at 15.\nIn a short concurring opinion, Justice Harlan agreed with the other eight Members of the Court that \u201ca suit directly against a State by one of its own citizens is not one to which the judicial power of the United States extends, unless the State itself consents to be sued.\u201d Id., at 21.\nContrary to the suggestion in the dissent, post, at 519, the fundamental principle enunciated in Hans has been among the most stable in our constitutional jurisprudence. Moreover, the dissent is simply wrong in asserting that the doctrine lacks a clear rationale, post, at 519. Because of the sensitive problems \u201cinherent in making one sovereign appear against its will in the courts of the other,\u201d Employees v. Missouri Dept. of Public Health and Welfare, 411 U. S., at 294 (Marshall, J., concurring in result), the doctrine of sovereign immunity plays a vital role in our federal system. The contours of state sovereign immunity are determined by the structure and requirements of the federal system. The rationale has been set out most completely in the Court\u2019s unanimous opinion, per Chief Justice Hughes, in Monaco v. Mississippi, 292 U. S. 313 (1934). First, the United States may sue a State, because that is \u201cinherent in the Constitutional plan.\u201d Id., at 329. Absent such a provision, \u201c\u2018the permanence of the Union might be endangered.\u2019\u201d Ibid, (quoting Oklahoma v. Texas, 258 U. S. 574, 581 (1922)). Second, States may sue other States, because a federal forum for suits between States is \u201cessential to the peace of the Union.\u201d Monaco v. Mississippi, supra, at 328. Third, States may not be sued by foreign states, because \u201c[controversies between a State and a foreign State may involve international questions in relation to which the United States has a sovereign prerogative.\u201d 292 U. S., at 331. Fourth, the Eleventh Amendment established \u201can absolute bar\u201d to suits by citizens of other States or foreign states. Id., at 329. Finally, \u201c[protected by the same fundamental principle [of sovereign immunity], the States, in the absence of consent, are immune from suits brought against them by their own citizens . . . .\u201d Ibid. The Court has never questioned this basic framework set out in Monaco v. Mississippi.\nThe dissenters offer their unsupported view that the principle of sovereign immunity is \u201c\u2018pernicious\u2019\u201d because it assertedly protects States from the consequences of their illegal conduct and prevents Congress from \u201c\u2018tak[ing] steps it deems necessary and proper to achieve national goals within its constitutional authority.\u2019\u201d Post, at 521 (quoting Atascadero State Hospital v. Scanlon, 473 U. S., at 302 (Brennan, J., dissenting)). Of course, the dissent\u2019s assertion that our cases construing the Eleventh Amendment deprive Congress of some of its constitutional power is simply question-begging. Moreover, as noted supra, at 475, Congress clearly has authority to limit the Eleventh Amendment when it acts to enforce the Fourteenth Amendment. Fitzpatrick v. Bitzer, 427 U. S., at 456. The dissent\u2019s statement that sovereign immunity \u201cprotect[s] the States from the consequences of their illegal conduct\u201d erroneously suggests that aggrieved individuals are left with no remedy for harmful state actions. Relief often may be obtained through suits against state officials rather than the State itself, or through injunctive or other prospective remedies. Edelman v. Jordan, 415 U. S. 651 (1974). Municipalities and other local government agencies may be sued under 42 U. S. C. \u00a7 1983. Monell v. New York City Dept. of Social Services, 436 U. S. 658 (1978). In addition, the States may provide relief by waiving their immunity from suit in state court on state-law claims. That States are not liable in other circumstances is a necessary consequence of their role in a system of dual sovereignties. Although the dissent denies that sovereign immunity is \u201c\u2018required by the structure of the federal system,\u2019\u201d post, at 520 (quoting Atascadero, supra, at 302), the principle has been deeply embedded in our federal system from its inception.\nB\nAs a fallback position, the dissent argues that the doctrine of sovereign immunity has no application to suits in admiralty against unconsenting States. Post, at 497-504. This argument also is directly contrary to long-settled authority, as well as the Court\u2019s recognition that the Eleventh Amendment affirms \u201cthe fundamental principle of sovereign immunity,\u201d Pennhurst II, 465 U. S., at 98; Monaco v. Mississippi, supra, at 329.\n1\nIn Ex parte New York, No. 1, 256 U. S. 490 (1921), a unanimous Court held that unconsenting States are immune from in personam suits in admiralty brought by private citizens. Today the dissent asserts that the Court\u2019s opinion in Ex parte New York, No. 1, \u201cdid not attempt to justify its obliteration\u201d of the traditional distinction between admiralty cases and cases in law or equity. Post, at 500. On the contrary, the Court expressly recognized the distinction, see 256 U. S., at 497, and provided a reasoned basis for its holding:\n\u201cThat a State may not be sued without its consent is a fundamental rule of jurisprudence having so important a bearing upon the construction of the Constitution of the United States that it has become established by repeated decisions of this court that the entire judicial power granted by the Constitution does not embrace authority to entertain a suit brought by private parties against a State without consent given: not one brought by citizens of another State, or by citizens or subjects of a foreign State, because of the Eleventh Amendment; and not even one brought by its own citizens, because of the fundamental rule of which the Amendment is but an exemplification.\u201d Ibid, (citations omitted).\nThe Court has adhered to this rule in subsequent cases. In re New York, No. 2, 256 U. S. 503 (1921), held that a private citizen may not bring an admiralty action in rem against a vessel owned by a State. The Court concluded that \u201c \u2018[t]o permit a creditor to seize and sell [a government-owned vessel] to collect his debt would be to permit him in some degree to destroy the government itself.\u2019\u201d Id., at 511 (quoting Klein v. New Orleans, 99 U. S. 149, 150 (1879)). More recently, in Florida Dept. of State v. Treasure Salvors, Inc., 458 U. S. 670 (1982), eight Members of the Court reaffirmed the settled rule that the Eleventh Amendment bars admiralty actions against the State or its officials seeking damages to be paid from the state treasury. Id., at 698-699 (opinion of Stevens, J.); id., at 706-710 (White, J., concurring in judgment in part and dissenting in part). To be sure, Justice Stevens\u2019 opinion states that \u201cwe need not decide the extent to which a federal district court exercising admiralty in rem jurisdiction over property before the court may adjudicate the rights of claimants to that property as against sovereigns that did not appear and voluntarily assert any claim that they had to the res.\u201d Id., at 697. Of course, that statement has no application to an action in personam, such as Welch\u2019s suit under the Jones Act.\n2\nThe dissent suggests that In re New York, No. 1, decided in 1921, overruled settled law to the effect that the Constitution does not bar private citizens from bringing admiralty suits against the States. Post, at 500. The dissent concedes that the Court \u201c \u2018did not pass on the applicability of the Eleventh Amendment in admiralty\u2019\u201d prior to 1921. Post, at 499 (citation omitted). It nevertheless asserts that dicta in United States v. Peters, 5 Cranch 115 (1809), and Governor of Georgia v. Madrazo, 1 Pet. 110 (1828), support the \u201cholding\u201d of United States v. Bright, 24 Fed. Cas. 1232 (No. 14,647) (CC Pa. 1809), that the Eleventh Amendment does not apply to suits in admiralty. In fact these early cases cast considerable doubt on the dissent\u2019s position.\nUnited States v. Peters was a suit against the heirs of David Rittenhouse, who had served as treasurer of the State of Pennsylvania during the Revolutionary War. While Rittenhouse was treasurer, the State had seized a British vessel and sold it as a prize of war. Rittenhouse had deposited most of the proceeds in his own account, and had not turned them over to the State at the time of his death. Chief Justice Marshall\u2019s opinion for the Court turned on the facts that \u201cthe suit was not instituted against the state, or its treasurer, but against the executrixes of David Rittenhouse,\u201d and that the State \u201chad neither possession of, nor right to, the property.\u201d 5 Cranch, at 139-141. Indeed, language in the Court\u2019s opinion suggests that an action against the State would have been barred by the Eleventh Amendment:\n\u201cThe [eleventh] amendment simply provides, that no suit shall be commenced or prosecuted against a state. The state cannot be made a defendant to a suit brought by an individual; but it remains the duty of the courts of the United States to decide all cases brought before them by citizens of one state against citizens of a different state, where a state is not necessarily a defendant.\u201d Id., at 139.\nThus, Peters does not support the dissenters\u2019 position.\nThe dissent\u2019s reliance on Governor of Georgia v. Madrazo, supra, also is misplaced. Madrazo, a Spanish subject, sued the Governor of Georgia in admiralty to obtain possession of a cargo of slaves or the proceeds from their sale. Chief Justice Marshall\u2019s opinion for the Court held that the Eleventh Amendment applies \u201cwhere the chief magistrate of a state is sued, not by his name, but by his style of office, and the claim made upon him is entirely in his official character.\u201d Id., at 123-124. Although Madrazo argued that the Eleventh Amendment does not apply to suits in admiralty, the Court carefully avoided the question. Instead, it held that the District Court where the action was filed had no jurisdiction regardless of whether the Eleventh Amendment applied.\nMadrazo then filed an original admiralty proceeding directly against Georgia in this Court. Once again the Court avoided the question whether the Eleventh Amendment applies to suits in admiralty. Instead, the Court concluded that the case was not an admiralty action, but was \u201ca mere personal suit against a state, to recover proceeds in its possession.\u201d Ex parte Madrazzo, 7 Pet. 627, 632 (1833). This rather strained conclusion was contrary to \u201cthe assumption of all concerned\u201d that the action was maritime in nature. D. Currie, The Constitution and the Supreme Court, 1789-1888, p. 105, n. 98 (1985).\nOn balance, the early cases in fact indicate that unconsenting States were immune from suits in admiralty. At the very least, they demonstrate that the dissent errs in suggesting that the amenability of States to suits in admiralty was \u201csettled,\u201d post, at 499. We therefore decline to overrule precedents that squarely reject the dissenters\u2019 position.\nC\nIn deciding yet another Eleventh Amendment case, we do not write on a clean slate. The general principle of state sovereign immunity has been adhered to without exception by this Court for almost a century. The dissent nevertheless urges the Court to ignore stare decisis and overrule the long and unbroken series of precedents reaffirming this principle. If the Court were to overrule these precedents, a number of other major decisions also would have to reconsidered. As we have stated, supra, at 478-479, the doctrine of stare decisis is of fundamental importance to the rule of law. For this reason, \u201cany departure from the doctrine . . . demands special justification.\u201d Arizona v. Rumsey, 467 U. S., at 212. The arguments made in the dissent fall far short of justifying such a drastic repudiation of this Court\u2019s prior decisions.\nVI\nFor the reasons we have stated, the judgment of the Court of Appeals for the Fifth Circuit is affirmed.\nIt is so ordered.\nSection 33 of the Jones Act provides in part:\n\u201cAny seaman who shall suffer personal injury in the course of his employment may, at his election, maintain an action for damages at law, with the right of trial by jury, and in such action all statutes of the United States modifying or extending the common-law right or remedy in cases of personal injury to railway employees shall apply .... Jurisdiction in such actions shall be under the court of the district in which the defendant employer resides or in which his principal office is located.\u201d 46 U. S. C. \u00a7 688(a).\nThe question in Scanlon was whether \u00a7 504 of the Rehabilitation Act of 1973, 29 U. S. C. \u00a7 794, makes state agencies subject to suits for retroactive monetary relief in federal court. The Rehabilitation Act was passed pursuant to \u00a7 5 of the Fourteenth Amendment. Atascadero State Hospital v. Scanlon, 473 U. S. 234, 244-245, n. 4 (1985). Congress therefore had the power to subject unconsenting States to suit in federal court. See Fitzpatrick v. Bitzer, 427 U. S. 445 (1976).\nIn Florida Dept. of State v. Treasure Salvors, Inc., 458 U. S. 670 (1982), eight Members of the Court agreed that the Eleventh Amendment bars suits in admiralty brought to recover damages from the State or its officials. Id., at 698-699 (plurality opinion of Stevens, J.); id., at 706-710 (White, J., concurring in judgment in part and dissenting in part). An action under the Jones Act unquestionably is an action to recover damages from the State.\nThe questions presented in the petition for certiorari are:\n\u201c1. Whether the State Department of Highways and the State of Texas are immune from a Jones Act suit in U. S. District Court by a state employee/seaman by operation of the Eleventh Amendment to the U. S. Constitution.\n\u201c2. Whether the doctrine of implied waiver of sovereign immunity as set forth in Parden v. Terminal R. R. Co., 377 U. S. 184 (1964) is still viable.\u201d Pet. for Cert, i (parallel citations omitted).\nThe argument for such an authority starts from the proposition that the Constitution authorizes Congress to regulate matters within the admiralty and maritime jurisdiction, either under the Commerce Clause or the Necessary and Proper Clause. See D. Robertson, Admiralty and Federalism 142-145 (1970). By ratifying the Constitution, the argument runs, the States necessarily consented to suit in federal court with respect to enactments under either Clause.\nBecause Eleventh Amendment immunity \u201cpartakes of the nature of a jurisdictional bar,\u201d Edelman v. Jordan, 415 U. S. 651, 678 (1974), we have no occasion to consider the State\u2019s additional argument that Congress did not intend to afford seamen employed by the States a remedy under the Jones Act.\nAs the dissenting opinion in Parden observed, these cases do not support the Court\u2019s holding on the Eleventh Amendment issue. 377 U. S., at 200, n. 2 (White, J., dissenting, joined by Douglas, Harlan, and Stewart, JJ.). California v. Taylor, 353 U. S. 553 (1957), was a suit against the National Railroad Adjustment Board that expressly reserved the Eleventh Amendment question. Id., at 568, n. 16 (\u201cThe contention of the State that the Eleventh Amendment. . . would bar an employee . . . from enforcing an award ... in a suit against the State in a United States District Court ... is not before us under the facts of this ease\u201d). United States v. California, 297 U. S. 175 (1936), was a suit brought by the United States, against which the States are not entitled to assert sovereign immunity. See United States v. Mississippi, 380 U. S. 128, 140-141 (1965). Finally, Petty v. Tennessee-Missouri Bridge Comm\u2019n, 359 U. S. 275, 280-282 (1959), involved an interstate compact that expressly permitted the bistate corporation to sue and be sued.\nAs discussed, supra, at 475 and n. 5, we have no occasion in this case to consider the validity of the additional holding in Parden, that Congress has the power to abrogate the States\u2019 Eleventh Amendment immunity under the Commerce Clause to the extent that the States are engaged in interstate commerce.\nWe address today only two principal arguments raised by the dissent: that citizens may bring federal-question actions against the States in federal court, see infra, at 480-488, and that citizens may bring admiralty suits against the States, see infra, at 488-493.\nMadison, Hamilton, and Marshall took this position in response to suggestions that the Clause in Article III, \u00a7 2, extended the federal judicial power to controversies \u201cbetween a State and Citizens of another State.\u201d James Madison, often described as the \u201cfather of the Constitution,\u201d addressed the effect of the first Clause during the Virginia Convention:\n\u201c[The Supreme Court\u2019s] jurisdiction in controversies between a state and citizens of another state is much objected to, and perhaps without reason. It is not in the power of individuals to call any state into court. The only operation [the Clause] can have, is that, if a state should wish to bring a suit against a citizen, it must be brought before the federal court.\n\u201cIt appears to me that this [Clause] can have no operation but this \u2014 to give a citizen a right to be heard in the federal courts; and if a state should condescend to be a party, this court may take cognizance of it.\u201d 3 J. Elliot, The Debates in the Several State Conventions on the Adoption of the Federal Constitution 533 (2d ed. 1861).\nThe same day, John Marshall said to the Virginia Convention:\n\u201cI hope that no gentleman will think that a state will be called to the bar of the federal court. Is there no such case at present? Are there not many cases in which the legislature of Virginia is a party, and yet the state is not sued? It is not rational to suppose that the sovereign power should be dragged before a court. The intent is, to enable states to recover claims of individuals residing in other states. I contend this construction is warranted by the words. ... I see a difficulty in making a state defendant, which does not prevent its being plaintiff.\u201d Id., at 555-556.\nLater that year, Alexander Hamilton wrote in The Federalist:\n\u201cIt is inherent in the nature of sovereignty not to be amenable to the suit of an individual without its consent. This is the general sense, and the general practice of mankind; and the exemption, as one of the attributes of sovereignty, is now enjoyed by the government of every State in the Union. . . . [T]here is no color to pretend that the State governments would, by the adoption of that plan, be divested of the privilege of paying their own debts in their own way, free from every constraint but that which flows from the obligations of good faith. ... To what purpose would it be to authorize suits against States for the debts they owe? How could recoveries be enforced? It is evident, it could not be done without waging war against the contracting State; and to ascribe to the federal courts, by mere implication, and in destruction of a pre-existing right of the State governments, a power which would involve such a consequence, would be altogether forced and unwarrantable.\u201d The Federalist No. 81, pp. 548-549 (J. Cooke ed. 1961) (emphasis in original).\nThe dissent relies heavily on later statements in Chief Justice Marshall\u2019s opinions for the Court in Cohens v. Virginia, 6 Wheat. 264, 382-383, 412 (1821), and Osborn v. Bank of the United States, 9 Wheat. 738, 857-858 (1824). Of course the possibility that Marshall changed his views on sovereign immunity after the Constitution was ratified, or espoused a broader view of sovereign immunity only to secure ratification, does not imply that the views he expressed at the Virginia Convention should be disregarded. In any event, the dissent places too much weight on Cohens and Osborn. In Cohens, it was the State that began criminal proceedings against the Cohenses. It had long been understood that sovereign immunity did not prevent persons convicted of crimes from appealing. See D. Currie, The Constitution and the Supreme Court, 1789-1888, p. 99 (1985). Accordingly, Chief Justice Marshall\u2019s opinion in Cohens distinguished a writ of error, which is but \u201ca continuation of the same suit,\u201d from an independent suit against the State. 6 Wheat., at 409. Thus, as the Court properly noted in both Hans v. Louisiana, 134 U. S. 1, 19 (1890), and Monaco v. Mississippi, 292 U. S. 313, 327 (1934), the statements quoted in today\u2019s dissent were unnecessary to the decision in Cohens. In Osborn, the Court held that the Eleventh Amendment did not apply to a suit against a state official, a holding that is not at issue today. Thus, the statement quoted by the dissent, post, at 509, is dictum.\nBoth Wilson and Randolph had served on the Committee of Detail that added the Clause in Article III, \u00a7 2, extending the judicial power to controversies between a State and citizens of another State. As a Member of the Court, Wilson sided with the majority in Chisholm v. Georgia, 2 Dall. 419 (1793). Randolph, while Attorney General of the United States, argued the ease for Chisholm.\nA leading historian has concluded:\n\u201cThe right of the Federal Judiciary to summon a State as defendant and to adjudicate its rights and liabilities had been the subject of deep apprehension and of active debate at the time of the adoption of the Constitution; but the existence of any such right had been disclaimed by many of the most eminent advocates of the new Federal Government, and it was largely owing to their successful dissispation of the fear of the existence of such Federal power that the Constitution was finally adopted.\u201d 1 C. Warren, The Supreme Court in United States History 91 (1923).\nThe New York Convention also stated its understanding that \u201cevery Power, Jurisdiction and right, which is not by the said Constitution clearly delegated to the Congress of the United States, or the departments of the Government thereof, remains to the People of the several States, or to their respective State Governments to whom they may have granted the same.\u201d 2 Documentary History of the Constitution of the United States of America 191 (1894). This view later was embodied in the Tenth Amendment, which reserves to the States, or to the people, powers not delegated to the United States by the Constitution. Of course, the Constitution does not expressly abrogate the sovereign immunity of the States. Thus the principle that States cannot be sued without their consent is broadly consistent with the Tenth Amendment.\nPresident Adams did not notify Congress that the Amendment had been ratified by the necessary three-fourths of the States until January 1798. 1 J. Richardson, Messages and Papers of the Presidents 260 (1899).\nThe dissent states that Justice Iredell\u2019s dissenting opinion in Chisholm v. Georgia is \u201cgenerally regarded as embodying the rationale of the Eleventh Amendment.\u201d Post, at 513. As the dissent itself observes, post, at 515-516, Justice Iredell\u2019s opinion rests primarily on the absence of a statutory provision conferring jurisdiction on the Court in cases such as Chisholm\u2019s. To the extent that Justice Iredell discussed the constitutional question, his opinion is consistent with the more recent decisions of this Court:\n\u201cSo much, however, has been said on the Constitution, that it may not be improper to intimate that my present opinion is strongly against any construction of it, which will admit, under any circumstances, a compulsive suit against the State for the recovery of money.\u201d 2 Dall., at 449 (emphasis added).\nThe dissent does not attempt to explain these remarks, except to observe that they were unnecessary to Justice Iredell\u2019s decision.\nThe dissent\u2019s principal textual argument rests on the similarity between the language of the Amendment and the language of the State-Citizen Diversity Clauses in Article III. See Atascadero State Hospital v. Scanlon, 473 U. S., at 286-287 (Brennan, J., dissenting). This argument cannot explain why Congress chose to apply the Amendment to \u201cany suit in law or equity\u201d rather than any suit where jurisdiction is predicated solely on diversity of citizenship. Instead, the dissent reads the Amendment to accomplish even less than its plain language suggests. As the Court long has recognized, the speed and vigor of the Nation\u2019s response to Chisholm suggests that the Eleventh Amendment should be construed broadly so as to further the federal interests that the Court misapprehended in Chisholm. The dissent also has some difficulty explaining the Clause in Article III, \u00a72, that extends the federal judicial power \u201cto Controversies to which the United States shall be a Party.\u201d Although arguments analogous to those in the dissent would suggest that this Clause abrogated the sovereign immunity of the United States, the dissent stops short of such an extreme conclusion.\nIn an effort to explain the overwhelming rejection of Gallatin\u2019s amendment, the dissent suggests that Congress would have enumerated all the Article III heads of jurisdiction if it had intended to bar federal-question actions against the States. Atascadero State Hospital v. Scanlon, 473 U. S., at 287, n. 40. The dissent also speculates, without citing a shred of historical evidence, that the Senate may have rejected the proposed amendment to avoid giving the impression that it was barring federal-question actions not based on a treaty. Finally, the dissent observes that federal courts had no general original federal-question jurisdiction under the Judiciary Act of 1789. The dissent thus implies that the question was regarded as unimportant at the time. But the dissent also concedes that Senator Gallatin\u2019s proposed amendment was so unpopular that its adoption might have resulted in a constitutional convention. Ibid. This concession hardly is consistent with the dissent\u2019s assertion that adoption of the Gallatin amendment would have had no practical significance.\nIn this ease, for example, Welch is not without a remedy: She may file a workers\u2019 compensation claim against the State under the Texas Tort Claims Act, ch. 292, 1969 Tex. Gen. Laws 874, amended by ch. 50, 1973 Tex. Gen. Laws 77. See Brief for Respondents 34-35.\nThe opinion was written by Justice Pitney for a strong Court that included Justices Holmes and Brand\u00e9is. Chief Justice White, who died 13 days before the decision was announced, presumably concurred in the result and the reasoning.\nThe dissent insists that In re New York, No. 2, does not support our holding. Post, at 500-501, n. 5. As noted supra, at 473, n. 3, eight Members of the Court recently have thought otherwise. In Florida Dept. of State v. Treasure Salvors, Inc., 458 U. S. 670 (1982), Justice Stevens\u2019 opinion, joined by Chief Justice Burger and Justices Marshall and Blackmun, explains that In re New York, No. 2, holds:\n\u201c[A]n action \u2014 otherwise barred as an in personam action against the State \u2014 cannot be maintained through seizure of property owned by the State. Otherwise, the Eleventh Amendment could easily be circumvented; an action for damages could be brought simply by first attaching property that belonged to the State and then proceeding in rem.\u201d 458 U. S., at 699.\nJustice White\u2019s- opinion in Treasure Salvors, joined by Justices Powell, Rehnquist, and O\u2019Connor, reads In re New York, No. 2, even more broadly, as holding that \u201csovereign immunity bars process against a res in the hands of state officers.\u201d 458 U. S., at 709.\nThe dissent suggests that a distinction may exist between admiralty suits based on a statute and other admiralty suits against the States. The only argument the dissent advances in favor of this distinction is that \u201cadmiralty is not mentioned in the Eleventh Amendment.\u201d Post, at 502, But that observation \u2014 as well as the arguments that the Eleventh Amendment embodies a principle of sovereign immunity \u2014 applies to ail admiralty suits. The perceived distinction is simply unsound.\nThe trial in United States v. Bright, 24 Fed. Cas. 1232 (No. 14,647) (CC Pa. 1809), occurred after the Court\u2019s decision in Peters. Peters therefore cannot possibly have \u201csupported\u201d the holding of Bright in the sense of approval or endorsement. Bright was an officer of the Pennsylvania state militia who defended the Rittenhouse home against federal soldiers attempting to enforce the judgment in Peters. Circuit Justice Washington\u2019s remarks, that the dissent characterizes as the \u201cholding\u201d of the case, post, at 498, actually were part of his charge to the jury. The Court had no opportunity to consider Justice Washington\u2019s statements, because it lacked jurisdiction to hear an appeal from Bright\u2019s conviction.\nThe Court noted that the action was between a State and a foreign subject, an action within the Court\u2019s original jurisdiction under Article III, \u00a7 2, of the Constitution and \u00a7 13 of the Judiciary Act of 1789, 1 Stat. 73, 80. Thus, the Court concluded that, \u201cif the 11th amendment. . . does not extend to proceedings in admiralty, it was a case for the original jurisdiction of the Supreme Court,\u201d Governor of Georgia v. Madrazo, 1 Pet., at 124, because it was a suit between a State and a foreign subject. This conclusion is surprising in view of the fact that the Judiciary Act of 1789, ch. 20, \u00a7 13, 1 Stat. 73, 80, conferred original, but not exclusive, jurisdiction of such actions on the Court. Congress had conferred admiralty jurisdiction on the district courts in \u00a7 9 of the Judiciary Act, 1 Stat. 76-77. Moreover, Chief Justice Marshall\u2019s opinion for the Court in Cohens v. Virginia, 6 Wheat., at 394-402, already had indicated that the Court\u2019s original jurisdiction under Article III is not exclusive. See D. Currie, The Constitution and the Supreme Court, 1789-1888, p. 105, n. 98 (1985).\nIt is of course true, as the dissent observes, that Justice Story\u2019s treatise on the Constitution observed that a suit in admiralty is not, strictly speaking, a suit in law or equity. Post, at 499 (quoting 3 J. Story, Commentaries on the Constitution of the United States 560-561 (1833)). Justice Story, however, merely observed that \u201c[i]t has been doubted whether [the eleventh] amendment extends to cases of admiralty and maritime jurisdiction,\u201d id,., at 560, and cited only the cases discussed above. Moreover, Justice Story was noted for his expansive view of the admiralty jurisdiction of federal courts. See, e. g., De Lovio v. Boit, 7 Fed. Cas. 418 (No. 3,776) (CC Mass. 1815); Note, 37 Am. L. Rev. 911, 916 (1903) (\u201cIt was said of the late Justice Story, that if a bucket of water were brought into his court with a corn cob floating in it, he would at once extend the admiralty jurisdiction of the United States over it\u201d).\nIn addition, the dissent accords little weight to early cases applying the general admiralty principle that maritime property belonging to a sovereign cannot be seized. E. g., The Schooner Exchange v. McFaddon, 7 Cranch 116 (1812); L'Invincible, 1 Wheat. 238 (1816); The Santissima Trinidad, 7 Wheat. 283 (1822). See Florida Dept. of State v. Treasure Salvors, Inc., 458 U. S., at 709-710, and n. 6 (opinion of White, J.).\nThe dissent is written as if the slate had been clean since Ham was decided 97 years ago. As noted above, Ham has been reaffirmed in case after case, often unanimously and by exceptionally strong Courts. The two principal holdings of Ham that the dissent challenges are that the federal judicial power does not extend either to suits against States that arise under federal law, or to suits brought against a State by its own citizens. If these holdings were rejected, the Court would overrule at least 17 cases, in addition to Ham itself. Twelve of these cases relied on both of these principles. See Papasan v. Attain, 478 U. S. 265 (1986); Green v. Mansour, 474 U. S. 64 (1985); Atascadero State Hospital v. Scanlon, 473 U. S. 234 (1985); Edelman v. Jordan, 415 U. S. 651 (1974); Quern v. Jordan, 440 U. S. 332, 342 (1979); Employees v. Missouri Dept. of Public Health and Welfare, 411 U. S. 279 (1973); Ford Motor Co. v. Department of Treasury of Indiana, 323 U. S. 459 (1945); Missouri v. Fiske, 290 U. S. 18 (1933); Ex parte New York, No. 1, 256 U. S. 490 (1921); Ex parte New York, No. 2, 256 U. S. 503 (1921); Duhne v. New Jersey, 251 U. S. 311 (1920); Fitts v. McGhee, 172 U. S. 516 (1899). Four of them rested on the principles Hans established for determining when Congress has extended the federal judicial power to include actions against States under federal law. County of Oneida v. Oneida Indian Nation of New York, 470 U. S. 226 (1985); Great Northern Life Insurance Co. v. Read, 322 U. S. 47 (1944); Murray v. Wilson Distilling Co., 213 U. S. 151 (1909); Smith v. Reeves, 178 U. S. 436 (1900). Finally, one would be overruled only to the extent the Court rejected the principle that the federal judicial power does not extend to suits against States by their own citizens. Pennhurst State School and Hospital v. Halderman, 465 U. S. 89 (1984).\nRepudiation of these principles also might justify reconsideration of a variety of other cases that were concerned with this Court\u2019s traditional treatment of sovereign immunity. E. g., Florida Dept. of Health and Rehabilitative Services v. Florida Nursing Home Assn., 450 U. S. 147 (1981); Monell v. New York City Dept. of Social Services, 436 U. S. 658 (1978); Monaco v. Mississippi, 292 U. S. 313 (1934); Hopkins v. Clemson Agricultural College, 221 U. S. 636 (1911).\nApart from rhetoric, the dissent relies on two arguments: (i) the \u201chistorical record,\u201d and (ii) the perceived \u201cpernicious[ness]\u201d of the principle of sovereign immunity. As we have noted, the fragments of historical evidence at the time of the adoption of the Constitution are as supportive of Hans v. Louisiana as they are of the dissent. In attaching weight to this ambiguous history, it is not immaterial that we are a century further removed from the events at issue than were the Justices who unanimously agreed in Hans. Not one of the 17 cases the dissent would overrule concludes that the historical evidence calls into question the principle of state sovereign immunity or justifies the ignoring of stare decisis. As for the view that it would be \u201cpernicious\u201d to protect States from liability for their \u201cunlawful conduct,\u201d we have noted above that an aggrieved citizen such as petitioner in fact has a bundle of possible remedies. See supra, at 488, and n. 19.",
+        "type": "majority",
+        "author": "Justice Powell"
+      },
+      {
+        "text": "Justice White,\nconcurring.\nThe Court expressly stops short of addressing the issue whether the Jones Act affords a remedy to seamen employed by the States. See ante, at 476, n. 6. The Court, however, has already construed the Jones Act to extend remedies to such seamen. Petty v. Tennessee-Missouri Bridge Comm\u2019n, 359 U. S. 275, 282-283 (1959). Congress has not disturbed this construction, and the Court, as I understand it, does not now purport to do so.",
+        "type": "concurrence",
+        "author": "Justice White,"
+      },
+      {
+        "text": "Justice Scalia,\nconcurring in part and concurring in the judgment.\nPetitioner in this case did not assert as a basis for reversing the judgment that Hans v. Louisiana, 134 U. S. 1 (1890), had been wrongly decided. That argument was introduced by an amicus, addressed only briefly in respondents\u2019 brief, and touched upon only lightly at oral argument. I find both the correctness of Hans as an original matter, and the feasibility, if it was wrong, of correcting it without distorting what we have done in tacit reliance upon it, complex enough questions that I am unwilling to address them in a case whose presentation focused on other matters.\nI find it unnecessary to do so in any event. Regardless of what one may think of Hans, it has been assumed to be the law for nearly a century. During that time, Congress has enacted many statutes \u2014 including the Jones Act and the provisions of the Federal Employers\u2019 Liability Act (FELA) which it incorporates \u2014 on the assumption that States were immune from suits by individuals. Even if we were now to find that assumption to have been wrong, we could not, in reason, interpret the statutes as though the assumption never existed. Thus, although the terms of the Jones Act (through its incorporation of the FELA) apply to all common carriers by water, I do not read them to apply to States. For the same reason, I do not read the FELA to apply to States, and therefore agree with the Court that Parden v. Terminal Railway of Alabama Docks Dept., 377 U. S. 184 (1964), should be overruled. Whether or not, as Hans appears to have held, Article III of the Constitution contains an implicit limitation on suits brought by individuals against States by virtue of a nearly universal \u201cunderstanding\u201d that the federal judicial power could not extend to such suits, such an understanding clearly underlay the Jones Act and the FELA.",
+        "type": "concurrence",
+        "author": "Justice Scalia,"
+      },
+      {
+        "text": "Justice Brennan,\nwith whom\nJustice Marshall, Justice Blackmun, and Justice Stevens join, dissenting.\nThe Court overrules Parden v. Terminal Railway of Alabama Docks Dept., 377 U. S. 184 (1964), and thereby continues aggressively to expand its doctrine of Eleventh Amendment sovereign immunity. I adhere to my belief that the doctrine \u201crests on flawed premises, misguided history, and an untenable vision of the needs of the federal system it purports to protect.\u201d Atascadero State Hospital v. Scanlon, 473 U. S. 234, 248 (1985) (Brennan, J., dissenting). In my view, the Eleventh Amendment does not bar the District Court\u2019s jurisdiction over the Jones Act suit by Jean Welch against the State of Texas and the Texas Highway Department for four independent reasons. First, the Amendment does not limit federal jurisdiction over suits in admiralty. Second, the Amendment bars only actions against a State by citizens of another State or of a foreign nation. Third, the Amendment applies only to diversity suits. Fourth, even assuming the Eleventh Amendment were applicable to the present case, Congress abrogated state immunity from suit under the Jones Act, which incorporates the Federal Employers\u2019 Liability Act (FELA). I therefore dissent.\nI\nArticle III provides that the \u201cjudicial power\u201d assigned to federal courts extends not only to \u201cCases in Law and Equity,\u201d but also \u201cto all Cases of admiralty and maritime Jurisdiction. \u201d In the instant case, the District Court stated that the \u201cplaintiff brought this suit in admiralty.\u201d 533 F. Supp. 403, 404 (SD Tex. 1982). The Eleventh Amendment limits the \u201cJudicial power\u201d in certain suits \u201cin law or equity.\u201d Therefore, even if the Eleventh Amendment does bar federal jurisdiction over cases in which a State is sued by its own citizen, its express language reveals that it does so only in \u201cCases in Law and Equity,\u201d and not in \u201cCases of admiralty and maritime Jurisdiction.\u201d\nThe leading case on the relationship between admiralty jurisdiction and the Eleventh Amendment for over a century was United States v. Bright, 24 Fed. Cas. 1232 (No. 14,647) (CC Pa. 1809), which was written by Circuit Justice Bushrod Washington. It held that the Eleventh Amendment does not bar a suit in admiralty against a State. Justice Washington acknowledged that a suit against a State raised sensitive issues, but believed himself bound by the fact that the Amendment does not refer to suits in admiralty. Furthermore, he noted that a court usually possesses the subject matter of the suit (i. e., the ship) in an admiralty in rem proceeding, and thereby avoids the \u201cdelicate\u201d issue of confronting a State with a decree commanding it to relinquish certain property. Id., at 1236. This was not a controversial holding in its day. While the Court during Chief Justice Marshall\u2019s tenure did not have an opportunity to reach this issue, its dictum in United States v. Peters, 5 Cranch 115 (1809), and Governor of Georgia v. Madraza, 1 Pet. 110 (1828), supported the holding of Bright. See Atascadero State Hospital v. Scanlon, supra, at 292-293 (Brennan, J., dissenting).\n\u201cAlthough the Supreme Court did not pass on the applicability of the Eleventh Amendment in admiralty until more than a century later, it was assumed by bench and bar in the meantime that Bright was correctly reasoned.\u201d J. Orth, The Judicial Power of the United States 37 (1987). Justice Joseph Story wrote in 1833 that:\n\u201c[T]he language of the amendment is, that \u2018the judicial power of the United States shall not be construed to extend to any suit in law or equity. \u2019 But a suit in the admiralty is not, correctly speaking, a suit in law or in equity; but is often spoken of in contradistinction to both.\u201d 3 J. Story, Commentaries on the Constitution of the United States 560-561 (1833) (emphasis in original), citing United States v. Peters, supra; United States v. Bright, supra; Governor of Georgia v. Madrazo, supra.\nNineteenth-century commentators regarded Bright as having settled the matter. Peter du Ponceau, in his lectures to the Law Academy of Philadelphia in 1834 simply stated: \u201cIt has been held that this restriction [by the Eleventh Amendment] does not extend to cases of admiralty and maritime jurisdiction.\u201d P. du Ponceau, A Brief View of the Constitution of the United States 37-38 (1834). See Fletcher, A Historical Interpretation of the Eleventh Amendment: A Narrow Construction of an Affirmative Grant of Jurisdiction Rather than a Prohibition Against Jurisdiction, 35 Stan. L. Rev. 1033, 1080-1081 (1983).\nIn 1921, Bright was disapproved of, at least in part, by Ex parte New York, No. 1, 256 U. S. 490 (1921). Ex parte New York, No. 1, involved libel actions against a state official in his official capacity in connection with vessels operated by the State of New York. The Court held that a State was immune under the Eleventh Amendment from an in personam suit in admiralty brought by a private individual without the State\u2019s consent.\nThe Court did not attempt to justify its obliteration of Bright\u2019s distinction between cases in admiralty and cases in law or equity, but simply referred in passing to Hans v. Louisiana, 134 U. S. 1 (1890). 256 U. S., at 497-498. Merely citing to Hans is plainly an inadequate justification. Hans was a suit based on federal-question jurisdiction and, moreover, relied primarily on materials that justified the application of the Eleventh Amendment to cases in diversity jurisdiction. See infra, at 509-516. It did not address the effect of the Eleventh Amendment on the extension of judicial power in Article III to admiralty suits.\nThe distinction between admiralty cases and ordinary cases in law or equity was not a casual or technical one from the viewpoint of the Framers of the Constitution. Admiralty was a highly significant, perhaps the most important, subject-matter area for federal jurisdiction at the end of the 18th century. \u201cMaritime commerce was then the jugular vein of the Thirteen States. The need for a body of law applicable throughout the nation was recognized by every shade of opinion in the Constitutional Convention.\u201d F. Frankfurter & J. Landis, The Business of the Supreme Court 7 (1927). Alexander Hamilton noted in the Federalist No. 80: \u201cThe most bigoted idolizers of state authority have not thus far shewn a disposition to deny the national judiciary the cognizance of maritime causes.\u201d The Federalist No. 80, p. 538 (J. Cooke ed. 1961). Outside of Ex parte New York, No. 1, the Court has not ignored this legal distinction between admiralty and other cases in any other instance of constitutional and statutory interpretation. See, e. g., Romero v. Interna tional Terminal Operating Co., 358 U. S. 354, 368 (1959); Atkins v. The Disintegrating Co., 18 Wall. 272, 302-303 (1874); Waring v. Clarke, 5 How. 441, 459-460 (1847); American Insurance Co. v. Canter, 1 Pet. 511, 545-546 (1828). Cf. Parsons v. Bedford, 3 Pet. 433, 446-447 (1830) (neither admiralty nor equity cases were suits in law within the Seventh Amendment jury provision).\nEven if the Court is not prepared to overrule Ex parte New York, No. 1, that case can and should be distinguished here. It involved a suit based on the common law of admiralty and state law. In contrast, the present admiralty suit seeks to enforce a federal statute, the Jones Act. Although the Jones Act is deemed not to satisfy the Court\u2019s requirement that Congress use \u201cunmistakable language\u201d to abrogate a State\u2019s sovereign immunity, it does explicitly provide for federal jurisdiction for suits under the statute. Congress specifically indicated in the Jones Act that \u201cany seaman\u201d may maintain an action for personal injury under the Act and that \u201c[jjurisdiction in such actions shall be under the court of the district in which the defendant employer resides or in which his principal office is located.\u201d 46 U. S. C. \u00a7688. Whatever the merits of the \u201cunmistakable language\u201d requirement in cases of law and equity, it is completely out of place in admiralty cases resting on federal statute, in light of the fact that admiralty is not mentioned in the Eleventh Amendment. Accordingly, in admiralty cases involving federal legislation, any bar implied by Ex parte New York, No. 1, against common-law suits in admiralty is inapplicable.\nThus, a narrow holding allowing federal jurisdiction over Welch\u2019s suit in admiralty under the Jones Act against the State of Texas is consistent with precedent and the will of Congress, and prevents further erosion of a legal distinction which is difficult, if not impossible, to rationalize. It is patently improper to extend the Eleventh Amendment doctrine of sovereign immunity any further.\nII\nThe Eleventh Amendment does not bar a suit under the Jones Act by a Texas citizen against the State of Texas. The part of Article III, \u00a7 2, that was affected by the Amendment provides: \u201cThe judicial Power shall extend ... to Controversies . . . between a State and Citizens of another State\u201d and \u201cbetween a State . . . and foreign . . . Citizens or Subjects\u201d (emphasis added). The Amendment uses language identical to that in Article III to bar the extension of the judicial power to a suit \u201cagainst one of the United States by Citizens of another State, or by Citizens or Subjects of any Foreign State\u201d (emphasis added). The congruence of the language suggests that the Amendment specifically limits only the jurisdiction conferred by the above-referenced part of Article III. Thus, the Amendment bars only federal actions brought against a State by citizens of another State or by aliens.\nContrary to the Court\u2019s view, ante, at 480-484, a proper assessment of the historical record of the Constitutional Convention and the debates surrounding the state ratification conventions confirms this interpretation. See Atascadero State Hospital v. Scanlon, 473 U. S., at 263-280 (Brennan, J., dissenting). The Court exclusively relies on the remarks of Madison, Hamilton, and Marshall at the Virginia Convention to support its contrary position. Ante, at 480-484. But these statements must be considered in context. At the Virginia Convention, discussion focused on the question of Virginia\u2019s liability for debts that arose under state law, and which could be brought into federal court only through diversity suits by citizens of another State. See 3 J. Elliot, The Debates in the Several State Conventions on the Adoption of the Federal Constitution 533 (2d ed. 1861) (hereinafter Elliot\u2019s Debates) (Madison) (\u201c[Federal] jurisdiction in controversies between a state and citizens of another state is much objected to, and perhaps without reason . . .\u201d) (emphasis added); The Federalist No. 81, p. 548 (J. Cooke ed. 1961) (Hamilton) (\u201cIt has been suggested that an assignment of the public securities of one State to the citizens of another, would enable them to prosecute that state in the federal courts for the amount of those securities . . .\u201d) (emphasis added); 3 Elliot\u2019s Debates 555 (Marshall) (\u201cWith respect to disputes between a state and the citizens of another state, its jurisdiction has been decried with unusual vehemence . . .\u201d) (emphasis added).\nThus, the delegates to the Virginia Convention were not objecting to suits initiated by citizens of the same State; what concerned them were suits by citizens of other States. The majority of the delegates who spoke at the Virginia Convention, including Mason, Henry, Pendleton, and Randolph, did not believe that state sovereign immunity provided protection against suits initiated by citizens of other States. See Atascadero, supra, at 264-280. Moreover, those attending the Virginia Convention evidently were not persuaded by the rhetoric of Madison, Hamilton, and Marshall cited by the Court. The Convention endorsed an amendment that would have explicitly denied the federal judiciary authority over controversies between a State and citizens of other States. 3 Elliot\u2019s Debates 660-661. The felt need for this amendment shows that the delegates did not believe that state sovereign immunity barred all suits against States.\nThere is little evidence that Madison or Hamilton believed that Article III failed to authorize diversity or federal-question suits brought by citizens against States. We know Marshall\u2019s understanding of Article III from his opinions written for the Court. The Chief Justice, in Cohens v. Vir]ginia, 6 Wheat. 264 (1821), interpreted the effect of Article III on the Court\u2019s jurisdiction to review an appeal involving, as parties, a State and a citizen of the same State. The State of Virginia was sued for a writ of error in the United States Supreme Court. The writ challenged a criminal conviction obtained in a Virginia state court. The Court rejected the State\u2019s contention that the Constitution denied federal jurisdiction over the appeal. It concluded that Article III provides federal jurisdiction \u201cto all [federal-question cases] without making in its terms any exception whatever, and without any regard to the condition of party.\u201d Id., at 378. The Chief Justice then considered whether, in the face of Article Ill\u2019s clear language, a general principle of state sovereign immunity could be implied. He concluded:\n\u201cFrom this general grant of jurisdiction [in federal-question cases], no exception is made of those cases in which a State may be a party. When we consider the situation of the government of the Union and of a State, in relation to each other; the nature of our constitution; the subordination of the state governments to that constitution; the great purpose for which jurisdiction over all cases arising under the constitution and laws of the United States, is confided to the judicial department; are we at liberty to insert in this general grant, an exception of those cases in which a State may be a party? Will the spirit of the constitution justify this attempt to control its words? We think it will not. We think a case arising under the constitution or laws of the United States, is cognizable in the Courts of the Union, whoever may be the parties to that case\u201d (emphasis added). Id,., at 382-383.\nThe Court in Cohens also clearly revealed its understanding that the Eleventh Amendment was inapplicable to a suit brought by a citizen against his or her own State. After concluding that the petition for a writ of error was not properly understood as a suit commenced or prosecuted against a State, the Chief Justice stated an alternative holding:\n\u201cBut should we in this be mistaken, the error does not affect the case now before the Court. If this writ of error be a suit in the sense of the 11th amendment, it is not a suit commenced or prosecuted \u2018by a citizen of another State, or by a citizen or subject of any foreign State.\u2019 It is not then within the amendment, but is governed entirely by the constitution as originally framed, and we have already seen, that in its origin, the judicial power was extended to all cases arising under the constitution or laws of the United States, without respect to parties.\u201d Id., at 412 (emphasis added).\nChief Justice Marshall reaffirmed this view of the Eleventh Amendment when he wrote for the Court in Osborn v. Bank of the United States, 9 Wheat. 738, 857-858 (1824):\n\u201cThe amendment has its full effect, if the constitution be construed as it would have been construed, had the jurisdiction of the court never been extended to suits brought against a State, by the citizens of another State, or by aliens.\u201d\nThe Court, however, chooses to ignore the clear meaning of the Constitution text based on speculation that the intentions of a few of the Framers and Ratifiers might have been otherwise. The evidence available reveals that the views of Madison and Hamilton on the issue are at best ambiguous, see nn. 12 and 13, supra, and that Marshall\u2019s understanding runs directly counter to the Court\u2019s position. Thus, the Eleventh Amendment only bars a federal suit initiated by citizens of another State. Moreover, as Part III demonstrates, the Amendment only bars a particular type of federal suit\u2014 an action based on diversity jurisdiction.\nIll\nIn my view, the Eleventh Amendment applies only to diversity suits and not to federal-question or admiralty suits. The parallel between the language in Article Ill\u2019s grant of diversity jurisdiction (\u201cto Controversies . . . between a State and Citizens of another State . . . and between a State . . . and foreign States, Citizens or Subjects\u201d) and the language in the Eleventh Amendment (\u201cany suit in law or equity . . . by Citizens of another State or by Citizens or Subjects of any Foreign State\u201d) supports this view. The Amendment prohibits federal jurisdiction over all such suits in law or equity which are based on diversity jurisdiction. Since Congress had not granted federal-question jurisdiction to federal courts prior to the Amendment\u2019s ratification, the Amendment was not intended to restrict that type of jurisdiction. Furthermore, the controversy among the Ratifiers cited by the Court today, ante, at 480-484, involved only diversity suits. Moreover, the Court recognizes that the immediate impetus for adoption of the Eleventh Amendment was Chisholm v. Georgia, 2 Dall. 419 (1793). Ante, at 484. Chisholm was a diversity case brought in federal court upon a state cause of action against the State of Georgia by a citizen of South Carolina. The Court relies on Hans v. Louisiana, 134 U. S. 1 (1890), to hold that the Eleventh Amendment bars Welch\u2019s suit in admiralty.\nHans, however, was a federal-question suit brought by a Louisiana citizen against his own State. Ignoring this fact, the Court in Hans relied on materials that primarily addressed the question of state sovereign immunity in diversity cases, and not on federal-question or admiralty cases. It is plain from the face of the Hans opinion that the Court misunderstood those materials. In particular, the Court in Hans heavily relied on two sources: a statement by Hamilton in The Federalist No. 81 and the views of Justice Iredell, who wrote the dissent in Chisholm. 134 U. S., at 12, 13-14, 18-19. A close examination of both these sources indicates that they cannot serve as support for the holding of Hans or of the Court today.\nA\nThe Court today relies on the same quotation of Hamilton in The Federalist No. 81 cited by the Court in Hans. Compare 134 U. S., at 12-13, with ante, at 480-481, n. 10. The Court in Hans used this quotation as proof that all suits brought by individuals against States were barred, absent their consent. 134 U. S., at 14-15. But, in that passage, Hamilton was discussing cases of diversity jurisdiction, not of federal-question jurisdiction:\n\u201cIt has been suggested that an assignment of the public securities of one state to the citizens of another, would enable them to prosecute that state in the federal courts for the amount of those securities. A suggestion which the following considerations prove to be without foundation.\u201d The Federalist No. 81, p. 548 (J. Cooke ed. 1961) (emphasis added).\nIn the ensuing discussion, Hamilton described the circumstances in which States can claim sovereign immunity. He began with the general principle of sovereign immunity.\n\u201cIt is inherent in the nature of sovereignty not to be amenable to the suit of an individual without its consent. This is the general sense and the general practice of mankind; and the exemption, as one of the attributes of sovereignty, is now enjoyed by the government of every state in the union.\u201d Id., at 548-549.\nHamilton believed that the States surrendered at least part of their sovereign immunity when they agreed to the Constitution. The States, however, retained their sovereign authority over state-created causes of action. \u201cUnless, therefore, there is a surrender of this immunity in the plan of the convention, it will remain with the states and the danger intimated must be merely ideal.\u201d Id., at 549. Thus, the States retained their sovereign authority over diversity suits involving the state assignment of public securities to citizens of other States.\n\u201cA recurrence to the principles there established will satisfy us that there is no color to pretend that the State governments would, by the adoption of that plan, be divested of the privilege of paying their own debts in their own way, free from every constraint but that which flows from the obligations of good faith. The contracts between a nation and individuals are only binding on the conscience of the sovereign, and have no pretensions to a compulsive force. They confer no right of action independent of the sovereign will. To what purpose would it be to authorize suits against States for the debts they owe? How could recoveries be enforced? It is evident, that it could not be done without waging war against the contracting state; and to ascribe to the federal courts, by mere implication, and in destruction of a pre-existing right of the state governments, a power which would involve such a consequence, would be altogether forced and unwarrantable.\u201d Ibid.\nHamilton therefore believed that States could not be sued in federal court by citizens to collect debts in diversity actions. A careful reading of this passage demonstrates that it does not support the general principle of sovereign immunity against all suits brought by individuals against States, contrary to the Court\u2019s views in Hans and in the present case.\nB\nThe Court in Hans also heavily relied on the rationale stated by Justice Iredell in Chisholm. The Court in Chisholm held that the case was within the jurisdiction of the Federal District Court. The Eleventh Amendment was thereafter enacted with \u201cvehement speed,\u201d displacing the Chisholm ruling. Larson v. Domestic & Foreign Commerce Corp., 337 U. S. 682, 708 (1949). The dissent of Justice Iredell is generally regarded as embodying the rationale of the Eleventh Amendment by those who broadly construe it. See Hans v. Louisiana, supra, at 12, 14, 18-19; see also Fletcher, 35 Stan. L. Rev., at 1077; Field, The Eleventh Amendment and Other Sovereign Immunity Doctrines: Part One, 126 Pa. L. Rev. 515, 541 (1978). Nevertheless, I think it plain that Justice Iredell\u2019s conception of state sovereign immunity supports the notion that States should not be immune from suit in federal court in federal-question or admiralty cases.\nJustice Iredell\u2019s dissent focused on whether the States delegated part of their sovereignty to the Federal Government upon entering into the Union and agreeing to the Constitution.\n\u201cEvery State in the Union in every instance where its sovereignty has not been delegated to the United States, I consider to be as completely sovereign, as the United States are in respect to the powers surrendered. The United States are sovereign as to all the powers of Government actually surrendered. Each State in the Union is sovereign as to all the powers reserved.\u201d 2 Dall., at 435.\nJustice Iredell defined the powers surrendered by the States in terms of the authority that resides in the Congress and the Executive Branch.\n\u201cThe powers of the general Government, either of a Legislative or executive nature, or which particularly concern Treaties with Foreign Powers, do for the most part (if not wholly) affect individuals, and not States. They require no aid from any State authority. This is the great leading distinction between the old articles of confederation, and the present constitution.\u201d Ibid.\nHe then defined the \u201cjudicial power\u201d of Article III. Justice Iredell found that the federal judicial power \u201cis of a peculiar kind\u201d because of its hybrid nature. Ibid. His conception of state sovereign immunity centered on the dual sources of federal judicial authority. First, he delineated the portion of federal jurisdiction that \u201cis indeed commensurate with the ordinary Legislature and Executive powers of the general government, and the Power which concerns treaties.\u201d Ibid. This category encompasses matters wholly within the federal sovereignty. Justice Iredell plainly was describing the federal-question and admiralty jurisdiction where federal courts have jurisdiction based on the federal subject matter of the cases.\nJustice Iredell then stated: \u201cBut [the judicial power] also goes further.\u201d Ibid. It was in the further extension of judicial power that the sovereign immunity of the States was implicated. In diversity cases, the federal judiciary was not dealing with subject matter within the realm of federal sovereignty, but was instead providing a neutral forum for the resolution of state-law issues over which the States had not given up their sovereignty.\n\u201cWhere certain parties are concerned, although the subject in controversy does not relate to any of the special objects of authority of the general Government, wherein the separate sovereignties of the States are blended in one common mass of supremacy, yet the general Government has a Judicial Authority in regard to such subjects of controversy, and the Legislature of the United States may pass all laws necessary to give such Judicial Authority its proper effect. So far as States under the Constitution can be made legally liable to this authority, so far to be sure they are subordinate to the authority of the United States, and their individual sovereignty is in this respect limited. But it is limited no farther than the necessary execution of such authority requires.\u201d Id., at 435-436.\nJustice Iredell was concerned with \u201cthe limit of our authority\u201d in the diversity case before the Court, since \u201cwe can exercise no authority in the present instance consistently with the clear intention of the [Judiciary Act], but such as a proper State Court would have been at least competent to exercise at the time the act was passed.\u201d Id., at 436-437.\n\u201cIf therefore, no new remedy be provided (as plainly is the case), and consequently we have no other rule to govern us but the principles of the pre-existent [state] laws, which must remain in force till superceded by others, then it is incumbent upon us to enquire, whether previous to the adoption of the Constitution ... an action of the nature like this before the Court could have been maintained against one of the States in the. Union upon the principles of the common law, which I have shown to be alone applicable. If it could, I think it is now maintainable here: If it could not, I think, as the law stands at present, it is not maintainable . . . .\u201d Id., at 437.\nThus, Justice Iredell\u2019s dissenting opinion rested on a conception of state sovereignty that justified the incorporation of the sovereign-immunity doctrine through the state common law, but only in diversity suits. His opinion traditionally has been cited as key to the underlying meaning of the Eleventh Amendment. See Hans v. Louisiana, 134 U. S., at 12. Yet it provides no more support for the result in Hans than does the plain language of the Eleventh Amendment.\nI will not repeat the exhaustive evidence presented in my dissent in Atascadero that further buttresses my view of the Eleventh Amendment sovereign immunity. See Atascadero, 473 U. S., at 247-304. I adhere to the view that a suit brought under a federal law against a State is not barred.\nIV\nThe Court today overrules, in part, Parden v. Terminal Railway of Alabama Docks Dept., 377 U. S. 184 (1964). It rejects the holding in Parden that Congress evidenced an intention to abrogate Eleventh Amendment immunity by making FELA applicable to \u201cevery common carrier by railroad while engaging in commerce between any of the several States____\u201d \u00a7 1, 35 Stat. 65, 45 U. S. C. \u00a7 51. The Court instead concludes that Congress did not abrogate the sovereign immunity of States, because it did not express this intent in unmistakably clear language.\nThe Court\u2019s departure from normal rules of statutory construction frustrates the will of Congress. The Court\u2019s holding in Parden that Congress intended to abrogate the sovereign immunity of States in FELA has not been disturbed by Congress for the past two decades. In FELA, Congress not only indicated that \u201cevery common carrier . . . shall be liable in damages to any person suffering injury while he is employed by such carrier in such commerce,\u201d but also expressed in unequivocal language that the \u201caction may be brought in a district court of the United States.\u201d 45 U. S. C. \u00a7\u00a7 51,56. The Court in Parden noted that the legislative history of FELA revealed that Congress meant to extend the scope to apply to \u201call commerce,\u201d without exception for state-owned carriers. 377 U. S., at 187, n. 5.\nIn Parden, the Court also comprehensively reviewed other federal statutes regulating railroads in interstate commerce, which used similar terminology. It found that we had consistently interpreted those statutes to apply to state-owned railroads. Id., at 188-189, quoting United States v. California, 297 U. S. 175, 185 (1936) (\u201c\u2018No convincing reason is advanced why interstate commerce and persons and property concerned in it should not receive the protection of the act whenever a state, as well as a privately-owned carrier, brings itself within the sweep of the statute\u2019 \u201d); California v. Taylor, 353 U. S. 553, 564 (1957) (\u201cThe fact that Congress chose to phrase the coverage of the Act in all-embracing terms indicates that state railroads were included within it\u201d). This conclusion confirmed the Court\u2019s determination in Petty v. Tennessee-Missouri Bridge Comm\u2019n, 359 U. S. 275 (1959): \u201cIn [Taylor] we reviewed at length federal legislation governing employer-employee relationships and said, \u2018When Congress wished to exclude state employees, it expressly so provided.\u2019\u201d Id., at 282 (citation omitted).\nThe Court today repeatedly relies on a bare assertion that \u201cthe constitutional role of the States sets them apart from other employers and defendants.\u201d Ante, at 477. This may be true in many contexts, but it is not applicable in the sphere of interstate commerce. Congress has plenary authority in regulating this area. In Gibbons v. Ogden, 9 Wheat. 1, 196-197 (1824), the Court stated:\n\u201cIf, as has always been understood, the sovereignty of congress, though limited to specified objects is plenary as to those objects, the power over commerce with foreign nations, and among the several States, is vested in congress as absolutely as it would be in a single government, having in its constitution the same restrictions on the exercise of the power as are found in the constitution of the United States.\u201d\nThus, the Court in Parden concluded that the decision to regulate employers of interstate workers, be they private individuals or States, was for Congress to make:\n\u201cWhile a State\u2019s immunity from suit by a citizen without its consent has been said to be rooted in \u2018the inherent nature of sovereignty,\u2019. . . the States surrendered a portion of their sovereignty when they granted Congress the power to regulate commerce.\n\u201cIf Congress made the judgment that, in view of the dangers of railroad work and the difficulty of recovering for personal injuries under existing rules, railroad workers in interstate commerce should be provided with the right of action created by the FELA, we should not presume to say, in the absence of express provision to the contrary, that it intended to exclude a particular group of such workers from the benefits conferred by the Act.\u201d 377 U. S., at 189-190.\nUntil today, Parden has been repeatedly cited by the Court as an established approach \u201cto the test of waiver of the Eleventh Amendment.\u201d County of Oneida v. Oneida Indian Nation of New York, 470 U. S. 226, 252, n. 26 (1985) (Powell, J.); see, e. g., Fitzpatrick v. Bitzer, 427 U. S. 445, 452 (1976). I believe that Parden was correctly decided. \u201c[B]y engaging in the railroad business a State cannot withdraw the railroad from the power of the federal government to regulate commerce.\u201d New York v. United States, 326 U. S. 572, 582 (1946). In my view, Congress abrogated state immunity to suits under FELA, a statute incorporated by the Jones Act.\nV\nSound precedent should produce progeny whose subsequent application of principle in light of experience confirms the original wisdom. Tested by this standard, Hans has proved to be unsound. The doctrine has been unstable, because it lacks a textual anchor, an established historical foundation, or a clear rationale. We should not forget that the irrationality of the doctrine has its costs. It has led to the development of a complex set of rules to avoid unfair results. See, e. g., Ex parte Young, 209 U. S. 123 (1908) (Amendment does not bar suit if plaintiff names state official, rather than State itself, as defendant); Edelman v. Jordan, 415 U. S. 651 (1974) (Amendment does not bar prospective, but only retrospective, relief). The doctrine, based on a notion of kingship, intrudes impermissibly on Congress\u2019 lawmaking power. I adhere to my belief that:\n\u201c[T]he doctrine that has thus been created is pernicious. In an era when sovereign immunity has been generally recognized by courts and legislatures as an anachronistic and unnecessary remnant of a feudal legal system, . . . the Court has aggressively expanded its scope. If this doctrine were required to enhance the liberty of our people in accordance with the Constitution\u2019s protections, I could accept it. If the doctrine were required by the structure of the federal system created by the Framers, I could accept it. Yet the current doctrine intrudes on the ideal of liberty under law by protecting the States from the consequences of their illegal conduct. And the decision obstructs the sound operation of our federal system by limiting the ability of Congress to take steps it deems necessary and proper to achieve national goals within its constitutional authority.\u201d Atascadero State Hospital v. Scanlon, 473 U. S., at 302 (dissenting opinion) (citations omitted).\nBy clinging to Hans, the Court today erases yet another traditional legal distinction and overrules yet another principle that defined the limits of that decision. In my view, we should at minimum confine Hans to its current domain. More fundamentally, however, it is time to begin a fresh examination of Eleventh Amendment jurisprudence without the weight of that mistaken precedent. I therefore dissent.\nArticle III, \u00a7 2, provides:\n\u201cThe judicial power shall extend to all Cases, in Law and Equity, arising under this Constitution, the Laws of the United States, and Treaties made, or which shall be made, under their Authority; \u2014 to all Cases affecting Ambassadors, other public Ministers and Consuls; \u2014 to all Cases of admiralty and maritime Jurisdiction; \u2014 to Controversies to which the United States shall be a Party; \u2014 to Controversies between two or more States; between a State and Citizens of another State; \u2014 between Citizens of different States; \u2014 between Citizens of the same State claiming Lands under Grants of different States, and between a State, or the Citizens thereof, and foreign States, Citizens or Subjects.\u201d\nThe Eleventh Amendment provides:\n\u201cThe Judicial power of the United States shall not be construed to extend to any suit in law or equity, commenced or prosecuted against one of the United States by Citizens of another State, or by Citizens or Subjects of any Foreign State.\u201d\nNone of these Marshall Court cases casts any doubt on the correctness of United States v. Bright, 24 Fed. Cas. 1232 (No. 14,647) (CC Pa. 1809). The Court, however, asserts that language in United States v. Peters, 5 Cranch, at 139-141, supports its viewpoint. The language it cites, ante, at 491, is taken out of context. In Peters, the Court found that the suit was not instituted against the State, but against a state official, as an individual party. 5 Cranch, at 139. Thus, the suit was not barred because \u201c[t]he amendment simply provides, that no suit shall be commenced or prosecuted against a state.\u201d Ibid. The Court was focusing only on the identity of the defendant and not on the identity of the plaintiff. Indeed, the suit was brought by the United States Government, and States are not immune from actions brought by the United States. Ante, at 487. Read in context, the quotation from Peters cited by the Court provides no support for the Court\u2019s position.\nThe Court in Peters heavily relied on the Amendment\u2019s plain language to justify its view that the Amendment applied only to States and not to state officials. 5 Cranch, at 139. The Bright case resulted from an attempt to enforce the judgment rendered in Peters. As indicated, supra, at 498, the court in Bright also heavily relied on the plain language of the Amendment in holding that the Amendment did not affect admiralty suits.\nThe universal acceptance of Bright\u2019s holding suggests that States were not accorded status equal to foreign sovereigns in the early 19th century. See, e. g., The Schooner Exchange v. McFaddon, 7 Cranch 116, 136 (1812) (\u201cThe jurisdiction of the nation within its own territory is necessarily exclusive and absolute. It is susceptible of no limitation not imposed by itself\u201d). The early admiralty cases cited today by the Court, ante, at 493, n. 25, indicate that foreign countries were accorded sovereign immunity based on the international consequences of a federal court\u2019s intervention. See, e. g., The Santissima Trinidad, 7 Wheat. 283, 337 (1822) (Story, J.) (\u201cThe government of the United States has recognized the existence of a civil war between Spain and her colonies, and has avowed a determination to remain neutral between the parties, and to allow to each the same rights of asylum and hospitality and intercourse\u201d).\nThe Court also cites two other cases that do not support its holding on the Eleventh Amendment issue. In Ex parte New York, No. 2, 256 U. S. 503 (1921), the Court held that an in rem action against a State was barred by the common-law principle that \u201cproperty and revenue necessary for the exercise of powers [by government] are to be considered as part of the machinery of government exempt from seizure and sale under process against the city . . . .\u201d Id., at 511.\nIn Florida Dept. of State v. Treasure Salvors, Inc., 458 U. S. 670 (1982) (opinion of Stevens, J.), a four-Justice plurality held that the Eleventh Amendment did not bar the process issued by the District Court to secure possession of artifacts held by state officials. The plurality distinguished the Ex parte New York cases because the \u201caction [was] not an in personam action brought to recover damages from the State.\u201d 458 U. S., at 699. The Court carefully emphasized the narrowness of its holding: \u201cIn ruling that the Eleventh Amendment does not bar execution of the warrant, we need not decide the extent to which a federal district court exercising admiralty in rem jurisdiction over property before the court may adjudicate the rights of claimants to that property against sovereigns that did not appear and voluntarily assert any claim that they had to the res.\u201d Id,., at 697. Four Justices dissented in part from the judgment on the ground that the action was a suit against the State and therefore barred by the Eleventh Amendment. Id., at 705, 706 (opinion of White, J., joined by Powell, Rehnquist, and O\u2019Connor, JJ.).\nWelch\u2019s \u201cstatus as a \u2018seaman\u2019 under the Jones Act is assumed and is not at issue.\u201d 780 F. 2d 1268, 1269 (CA5 1986).\nIn my view, there is no reason to depart from normal rules of statutory construction to determine Congress\u2019 intent regarding admiralty suits against States in federal court. The Court has applied normal rules of statutory construction when Congress exercises its authority under an Amendment that expressly contemplates limitations on States\u2019 authority, see Fitzpatrick v. Bitzer, 427 U. S. 445, 452-453 (1976), despite the Eleventh Amendment\u2019s express jurisdictional bar against certain suits in law or equity. A fortiori, we should apply normal statutory construction when Congress exercises its express authority to extend federal jurisdiction over admiralty cases and the Eleventh Amendment does not expressly bar the exercise of that authority.\nIt seems odd for the Court to impose an \u201cunmistakable language\u201d requirement on the Jones Act, especially based on an interpretation of the Eleventh Amendment that incorporates words that are not there. Departing from normal rules of statutory construction inevitably will frustrate the will of Congress. When the Jones Act was enacted, Bright was the prevailing precedent. Moreover, in my view, Congress expressed its intent in unmistakable language when it extended liability to employers of \u201cany seaman\u201d and explicitly provided for federal jurisdiction over such actions.\nIn addition, as Part IV discusses, infra, at 517-519, we should be especially hesitant to incorporate the concept of state sovereign immunity with respect to those subjects over which the Constitution expressly grants authority to the National Government. Foreign and interstate commerce, which necessarily encompasses matters of admiralty, is obviously such a subject area. As we said in United States v. California, 297 U. S. 175 (1936), in rejecting an argument that a State was not subject in its sovereign capacity to a federal statute regulating interstate commerce:\n\u201cWe can perceive no reason for extending [the canon of construction that a sovereign is presumptively not intended to be bound by a statute unless named in it] as to exempt a business carried on by a state from the otherwise applicable provisions of an act of Congress, all-embracing in scope and national in its purpose, which is capable of being obstructed by state as by individual action. Language and objectives so plain are not to be thwarted by resort to a rule of construction whose purpose is but to resolve doubts, and whose application in the circumstances would be highly artificial.\u201d Id., at 186-187.\nIn Petty v. Tennessee-Missouri Bridge Comm\u2019n, 359 U. S. 275, 282 (1959), the Court considered the substantive applicability of the Jones Act to state employees: \u201c \u2018When Congress wished to exclude state employees, it expressly so provided.\u2019 . . . The Jones Act . . . has no exceptions from the broad sweep of the words \u2018Any seaman who shall suffer personal injury in the course of his employment may\u2019 etc.\u201d (citations omitted). The Court today does not disturb this holding. See ante, at 495 (White, J., concurring).\nCf. United States v. Johnson, 481 U. S. 681, 692 (1987) (Scalia, J., dissenting) (arguing against extension of the Feres doctrine (Feres v. United States, 340 U. S. 135 (1950)) in order to \u201climit our clearly wrong decision in Feres and confine the unfairness and irrationality that decision has bred\u201d).\nSimilar proposals submitted in New York, North Carolina, and Rhode Island urged amendments depriving federal courts of jurisdiction over cases instituted against a State by a citizen of another State or by an alien. See C. Jacobs, The Eleventh Amendment and Sovereign Immunity 64 (1972).\nMadison\u2019s view of this issue is not clear. As legal historian Clyde Jacobs concluded, \u201c[w]hether Madison thought that federal courts should possess any jurisdiction over suits instituted against a state by citizens of another state or by foreigners must remain a matter of some conjecture; indeed there is no direct evidence that he considered the question at all. ...\u201d Id., at 12. Professor Jacobs also noted:\n\u201cMadison and other nationalists believed that the federal judiciary should be armed with powers not only to maintain the supremacy of national law but also to review state judicial decisions that might have interstate or foreign ramifications. Thus one of the principal reasons nationalists advanced for extending the federal judicial power \u2014 the maintenance of international peace and domestic harmony \u2014 would appear to necessitate national jurisdiction in cases where the good faith of the states vis-a-vis foreigners and citizens of other states had been engaged. If, however, this proposed federal judicial jurisdiction were qualified by the doctrine of state immunity, a broad avenue would have been left open to defeat every claim made upon them by citizens of other states and by aliens. The exception to the jurisdiction would have made the proposed jurisdiction futile or, at least, negligible.\u201d Id., at 13-14.\nHamilton\u2019s writings in The Federalist, No. 80, suggest that he did not believe that Article III barred all suits against States:\n\u201cIt may be esteemed the basis of the union, that \u2018the citizens of each state shall be entitled to all the privileges and immunities of citizens of the several states.\u2019 And if it be a just principle that every government ought to possess the means of executing its own provisions by its own authority, it will follow, that in order to the inviolable maintenance of that equality of privileges and immunities to which the citizens of the union will be entitled, the national judiciary ought to preside in all cases in which one state or its citizens are opposed to another state or its citizens. To secure the full effect of so fundamental a provision against all evasion and subterfuge, it is necessary that its construction should be committed to that tribunal, which, having no local attachments, will be likely to be impartial between the different states and their citizens, and which, owing its official existence to the union, will never be likely to feel any bias inauspicious to the principles on which it is founded.\u201d The Federalist No. 80, pp. 537-538 (J. Cooke ed. 1961) (first emphasis in original; second emphasis added).\nIn Cohens, Chief Justice Marshall explained in detail the effect of the general principle of sovereign immunity on the scope of Article III:\n\u201cThe Counsel for the [State] . . . have laid down the general proposition, that a sovereign independent state is not suable except by its own consent.\n\u201cThis general proposition will not be controverted. But its consent is not requisite in each particular case. It may be given in a general law. And if a state has surrendered any portion of its sovereignty, the question whether a liability to suit be a part of this portion, depends on the instrument by which the surrender is made. If, upon a just construction of that instrument, it shall appear that the state has submitted to be sued, then it has parted with this sovereign right of judging in every case on the justice of its own pretensions, and has entrusted that power to a tribunal in whose impartiality it confides.\u201d Cohens v. Virginia, 6 Wheat., at 380.\nThe Court then found that in agreeing to the Constitution, the States had surrendered a significant measure of their sovereignty. It stated that the Supremacy Clause is evidence of this surrender. Id,., at 380-381. The Court therefore found that Article III extended jurisdiction to all federal-question suits and that \u201cno exception is made of those cases in which a state may be party.\u201d Id., at 382-383.\nSee generally Brief of the American Federation of Labor and Congress of Industrial Organizations as Amicus Curiae 11-23.\nA legal historian, Professor John Orth, recently described the historical approach taken by the Court in Hans:\n\u201cIn Hans v. Louisiana, . . . Justice Bradley rewrote the history of the Eleventh Amendment. . . . Only half a dozen years before, in [New Hampshire v. Louisiana, 108 U. S. 76 (1883),] written by Chief Justice Waite and joined by Justice Bradley, the Court had accepted Chisholm as a correct interpretation of the Constitution as it then stood. . . .\n\u201cHow did Justice Bradley suddenly attain such unhedged certitude about the original understanding and the Eleventh Amendment? No surprising discoveries about the historical record had been made in the decade of the 1880s. The Justice himself merely rehashed the familiar quotations from Madison, Marshall, and Hamilton. With regard to Chisholm Bradley declaimed: \u2018In view of the manner in which that decision was received by the country, the adoption of the Eleventh Amendment, the light of history and the reason of the thing, we think we are at liberty to prefer Justice Iredell\u2019s views . . . .\u2019 Yet Iredell\u2019s dissent was manhandled. . . . Attributing sovereign immunity to the states, Bradley began the confusion that still prevails between federal and state sovereignty.\n\u201cNothing had arisen since the decision of the New Hampshire case to change Bradley\u2019s view of the past \u2014 except the pressing need for a new rationale to justify a new result. If sovereign immunity had not existed, the Justice would have had to invent it. As it was, all that was required was to rewrite a little history.\u201d J. Orth, The Judicial Power of the United States 74-75 (1987) (Orth).\nJustice Story later drew the same distinction between federal subject-matter jurisdiction and federal diversity jurisdiction as did Justice Iredell: \u201cThe vital importance of all the cases enumerated in the first class to the national sovereignty, might warrant such a distinction. In the first place, as to cases arriving under the constitution, laws, and treaties of the United States. Here the state courts could not ordinarily possess a direct jurisdiction. The jurisdiction over such cases could not exist in the state courts previous to the adoption of the constitution, and it could not afterwards be directly conferred on them; for the constitution expressly requires the judicial powers to be vested in courts ordained and established by the United States. . . . The same remarks may be urged as to cases affecting ambassadors, other public ministers, and consuls . . . and as to cases of admiralty and maritime jurisdiction .... All these eases, then, enter into the national policy, affect the national rights, and may compromise the national sovereignty. . . .\n\u201cA different policy might well be adopted in reference .to the second class of eases . . . .\u201d Martin v. Hunter\u2019s Lessee, 1 Wheat. 304, 334-335 (1816). See generally Amar, A Neo-Federalist View of Article III: Separating the Two Tiers of Federal Jurisdiction, 65 B. U. L. Rev. 205 (1985).\nJustice Iredell avoided committing himself on the broader constitutional question concerning whether suits, other than those in diversity, were barred by the Eleventh Amendment. He noted: \u201cSo much, however, has been said on the Constitution, that it may not be improper to intimate that my present opinion is strongly against any construction of it, which will admit, under any circumstances, a compulsive suit against a State for the recovery of money.\u201d Chisholm v. Georgia, 2 Dall. 419, 449 (1793). Nonetheless, he conceded, \u201c[t]his opinion I hold, however, with all the reserve proper for one, which, according to my sentiments in this case, may be deemed in some measure extra-judicial.\u201d Id., at 450.\nToday only four Members of the Court advocate adherence to Hans. Three factors counsel against continued reliance upon Hans. First, Hans misinterpreted the intent of the Framers and those who ratified the Eleventh Amendment. Cf. Michelin Tire Corp. v. Wages, 423 U. S. 276, 297-298 (1976) (overruling Loto v. Austin, 13 Wall. 29 (1872), because it ignored the language and objectives of the Import-Export Clause and misread earlier Court precedent). Second, the progeny of Hans has produced erratic and irrational results. If a general principle of state sovereign immunity is based on the sensitive problems inherent in making one sovereign appear against its will in the courts of other sovereigns, ante, at 486-487, then it is inexplicable why States can be sued in some cases (by other States, by the Federal Government, or when prospective relief is sought) and not in other instances (by foreign countries, by citizens of the same State, or when retrospective relief is sought). The Court\u2019s recital of the rules of sovereign immunity in Monaco v. Mississippi, 292 U. S. 313 (1934), indicates the crazy-quilt pattern of the Hans doctrine. Ante, at 487. Third, the Eleventh Amendment doctrine creates inconsistencies in constitutional interpretation. For example, under the Seventh Amendment, the Court has stated that a right to a jury trial does not extend to admiralty cases because these suits in admiralty are distinguishable from suits in law. See Parsons v. Bedford, 3 Pet. 433, 446-447 (1830). Yet today the Court ignores the distinction between suits in admiralty and in law in arriving at its decision.\nAs Professor Orth concludes:\n\u201cBy the late twentieth century the law of the Eleventh Amendment exhibited a baffling complexity. . . . \u2018The case law of the eleventh amendment is replete with historical anomalies, internal inconsistencies, and senseless distinctions.\u2019 Marked by its history as were few other branches of constitutional law, interpretation of the Amendment has become an arcane specialty of lawyers and federal judges.\u201d Orth 11 (citation omitted).",
+        "type": "dissent",
+        "author": "Justice Brennan,"
+      }
+    ],
+    "attorneys": [
+      "Michael D. Cucullu argued the cause and filed a brief for petitioner.",
+      "F. Scott McCown, Special Assistant Attorney General of Texas, argued the cause for respondents. With him on the brief were Jim Mattox, Attorney General, Mary F. Keller, Executive Assistant Attorney General, and Dudley Fowler, Assistant Attorney General."
+    ],
+    "corrections": "",
+    "head_matter": "WELCH v. TEXAS DEPARTMENT OF HIGHWAYS AND PUBLIC TRANSPORTATION, et al.\nNo. 85-1716.\nArgued March 4, 1987\nDecided June 25, 1987\nPowell, J., announced the judgment of the Court and delivered an opinion in which Rehnquist, C. J., and White and O\u2019Connor, JJ., joined. White, J., filed a concurring opinion, post, p. 495. Scalia, J., filed an opinion concurring in part and concurring in the judgment, post, p. 495. Brennan, J., filed a dissenting opinion, in which Marshall, Blackmun, and Stevens, JJ., joined, post, p. 496.\nMichael D. Cucullu argued the cause and filed a brief for petitioner.\nF. Scott McCown, Special Assistant Attorney General of Texas, argued the cause for respondents. With him on the brief were Jim Mattox, Attorney General, Mary F. Keller, Executive Assistant Attorney General, and Dudley Fowler, Assistant Attorney General.\nRobert M. Weinberg, Julia Penny Clark, David M. Silberman, Laurence Gold, and George Kaufmann filed a brief for the American Federation of Labor and Congress of Industrial Organizations as amicus curiae urging reversal.\nBenna Ruth Solomon, Beate Bloch, and Clifton S. Elgarten filed a brief for the Council of State Governments et al. as amici curiae urging affirmance."
+  },
+  "file_name": "0468-01",
+  "first_page_order": 518,
+  "last_page_order": 571
+}

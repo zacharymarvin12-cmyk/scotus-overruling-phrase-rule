@@ -1,0 +1,15 @@
+This paper — the files under paper/ (PAPER.md, PAPER.tex, PAPER.pdf, CITATIONS.md, references.bib, fig1_recall_fpr.png and the NUMBER_* files) — is licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright © 2026 Zachary Marvin
+
+You are free to share and adapt the material for any purpose, even
+commercially, under the terms of that licence. You must give appropriate
+credit, provide a link to the licence, and indicate if changes were made.
+
+Licence deed:  https://creativecommons.org/licenses/by/4.0/
+Legal code:    https://creativecommons.org/licenses/by/4.0/legalcode
+
+This licence covers the paper text and figures only. The code in this
+package is MIT (see LICENSE). Third-party data and documents keep their
+own terms (see NOTICE).

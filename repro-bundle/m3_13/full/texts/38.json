@@ -1,0 +1,869 @@
+{
+  "id": 11470447,
+  "name": "STATE OIL CO. v. KHAN et al.",
+  "name_abbreviation": "State Oil Co. v. Khan",
+  "decision_date": "1997-11-04",
+  "docket_number": "No. 96-871",
+  "first_page": "3",
+  "last_page": "22",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "522 U.S. 3"
+    },
+    {
+      "type": "parallel",
+      "cite": "139 L. Ed. 2d 199"
+    },
+    {
+      "type": "parallel",
+      "cite": "118 S. Ct. 275"
+    },
+    {
+      "type": "vendor",
+      "cite": "1997 U.S. LEXIS 6705"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1997-002"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "490 U.S. 477",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        605341
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "480-481"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/490/0477-01"
+      ]
+    },
+    {
+      "cite": "491 U. S. 164",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6211653
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "173"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/491/0164-01"
+      ]
+    },
+    {
+      "cite": "516 U. S. 284",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        327837
+      ],
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "295"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/516/0284-01"
+      ]
+    },
+    {
+      "cite": "310 U. S. 141",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6137572
+      ],
+      "year": 1940,
+      "pin_cites": [
+        {
+          "page": "147"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/310/0141-01"
+      ]
+    },
+    {
+      "cite": "483 U. S. 350",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        28213
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "372-373",
+          "parenthetical": "Stevens, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/483/0350-01"
+      ]
+    },
+    {
+      "cite": "435 U. S. 679",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        2377
+      ],
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "688"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/435/0679-01"
+      ]
+    },
+    {
+      "cite": "431 U. S. 720",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1590
+      ],
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "736"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/431/0720-01"
+      ]
+    },
+    {
+      "cite": "501 U. S. 808",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1108176
+      ],
+      "weight": 3,
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "827"
+        },
+        {
+          "page": "828"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/501/0808-01"
+      ]
+    },
+    {
+      "cite": "285 U. S. 393",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1175059
+      ],
+      "year": 1932,
+      "pin_cites": [
+        {
+          "page": "406",
+          "parenthetical": "Brandeis, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/285/0393-01"
+      ]
+    },
+    {
+      "cite": "521 U. S. 203",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        915883
+      ],
+      "year": 1997,
+      "pin_cites": [
+        {
+          "page": "235",
+          "parenthetical": "quoting Burnet v. Coronado Oil & Gas Co., 285 U. S. 393, 406 (1932) (Brandeis, J., dissenting)"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/521/0203-01"
+      ]
+    },
+    {
+      "cite": "15 U. S. C. \u00a7 2801",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "et seq."
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "92 Stat. 322",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "407 U. S. 258",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9137923
+      ],
+      "weight": 2,
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "282"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/407/0258-01"
+      ]
+    },
+    {
+      "cite": "346 U. S. 356",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931306
+      ],
+      "year": 1953,
+      "pin_cites": [
+        {
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/346/0356-01"
+      ]
+    },
+    {
+      "cite": "467 U. S. 752",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6207619
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "777"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/467/0752-01"
+      ]
+    },
+    {
+      "cite": "19 F. 3d 745",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        10510512
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "753",
+          "parenthetical": "Breyer, C. J."
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/19/0745-01"
+      ]
+    },
+    {
+      "cite": "71 Geo. L. J. 1487",
+      "category": "journals:journal",
+      "reporter": "Geo. L.J.",
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "1490, n. 17"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "44 Vand. L. Rev. 1007",
+      "category": "journals:journal",
+      "reporter": "Vand. L. Rev.",
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "1034"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "475 U. S. 574",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6205783
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "594"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/475/0574-01"
+      ]
+    },
+    {
+      "cite": "485 U. S. 717",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        13771
+      ],
+      "weight": 3,
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "726"
+        },
+        {
+          "page": "727, n. 2"
+        },
+        {
+          "page": "732"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/485/0717-01"
+      ]
+    },
+    {
+      "cite": "48 U. Chi. L. Rev. 886",
+      "category": "journals:journal",
+      "reporter": "U. Chi. L. Rev.",
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "887-890"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Vand. L. Rev. 1539",
+      "category": "journals:journal",
+      "reporter": "Vand. L. Rev.",
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "1553"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "479 U. S. 335",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6216099
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "341-342"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/479/0335-01"
+      ]
+    },
+    {
+      "cite": "75 Colum. L. Rev. 282",
+      "category": "journals:journal",
+      "reporter": "Colum. L. Rev.",
+      "year": 1975,
+      "opinion_index": 0
+    },
+    {
+      "cite": "438 U. S. 36",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "weight": 5,
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "58-59"
+        },
+        {
+          "page": "47-49"
+        },
+        {
+          "page": "47-48"
+        },
+        {
+          "page": "53, n. 21"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "388 U. S. 365",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6168585
+      ],
+      "weight": 5,
+      "year": 1967,
+      "pin_cites": [
+        {
+          "page": "379"
+        },
+        {
+          "page": "379-380"
+        },
+        {
+          "page": "380"
+        },
+        {
+          "page": "392",
+          "parenthetical": "Stewart, J., concurring in part and dissenting in part"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/388/0365-01"
+      ]
+    },
+    {
+      "cite": "372 U. S. 253",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1765340
+      ],
+      "weight": 2,
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "263"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/372/0253-01"
+      ]
+    },
+    {
+      "cite": "340 U. S. 211",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931150
+      ],
+      "weight": 2,
+      "year": 1951,
+      "pin_cites": [
+        {
+          "page": "213"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/340/0211-01"
+      ]
+    },
+    {
+      "cite": "310 U. S. 150",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6137769
+      ],
+      "year": 1940,
+      "pin_cites": [
+        {
+          "page": "223"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/310/0150-01"
+      ]
+    },
+    {
+      "cite": "220 U. S. 373",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3656614
+      ],
+      "year": 1911,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/220/0373-01"
+      ]
+    },
+    {
+      "cite": "476 U. S. 447",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12639
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "458-459"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/476/0447-01"
+      ]
+    },
+    {
+      "cite": "441 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1780334
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "19, n. 33"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/441/0001-01"
+      ]
+    },
+    {
+      "cite": "356 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6160359
+      ],
+      "year": 1958,
+      "pin_cites": [
+        {
+          "page": "5"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/356/0001-01"
+      ]
+    },
+    {
+      "cite": "246 U. S. 231",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8286151
+      ],
+      "year": 1918,
+      "pin_cites": [
+        {
+          "page": "238"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/246/0231-01"
+      ]
+    },
+    {
+      "cite": "171 U. S. 505",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3601017
+      ],
+      "year": 1898,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/171/0505-01"
+      ]
+    },
+    {
+      "cite": "457 U. S. 332",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6188843
+      ],
+      "weight": 5,
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "342-343",
+          "parenthetical": "citing United States v. Joint Traffic Assn., 171 U. S. 505 (1898)"
+        },
+        {
+          "page": "343"
+        },
+        {
+          "page": "344"
+        },
+        {
+          "page": "348, n. 18"
+        },
+        {
+          "page": "348"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/457/0332-01"
+      ]
+    },
+    {
+      "cite": "519 U. S. 1107",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11771809,
+        11771657,
+        11771722,
+        11771948,
+        11771855,
+        11771985,
+        11771901
+      ],
+      "year": 1997,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/519/1107-03",
+        "/us/519/1107-01",
+        "/us/519/1107-02",
+        "/us/519/1107-06",
+        "/us/519/1107-04",
+        "/us/519/1107-07",
+        "/us/519/1107-05"
+      ]
+    },
+    {
+      "cite": "495 U. S. 328",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        633671
+      ],
+      "weight": 6,
+      "year": 1990,
+      "pin_cites": [
+        {
+          "parenthetical": "ARCO"
+        },
+        {
+          "page": "335, n. 5"
+        },
+        {
+          "page": "348"
+        },
+        {
+          "page": "343, n. 13"
+        },
+        {
+          "page": "336, n. 6"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/495/0328-01"
+      ]
+    },
+    {
+      "cite": "93 F. 3d 1358",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        7638911
+      ],
+      "weight": 6,
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "1360"
+        },
+        {
+          "page": "1363"
+        },
+        {
+          "page": "1362"
+        },
+        {
+          "page": "1363"
+        },
+        {
+          "page": "1362"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/93/1358-01"
+      ]
+    },
+    {
+      "cite": "390 U. S. 145",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6167411
+      ],
+      "weight": 16,
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "152-154"
+        },
+        {
+          "page": "152"
+        },
+        {
+          "page": "152-153"
+        },
+        {
+          "page": "153"
+        },
+        {
+          "page": "156-168"
+        },
+        {
+          "page": "165-166"
+        },
+        {
+          "page": "165"
+        },
+        {
+          "page": "168"
+        },
+        {
+          "page": "152"
+        },
+        {
+          "page": "152-153"
+        },
+        {
+          "page": "153"
+        },
+        {
+          "page": "153"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/390/0145-01"
+      ]
+    },
+    {
+      "cite": "15 U. S. C. \u00a7 1",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Stat. 209",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    }
+  ],
+  "analysis": {
+    "cardinality": 1694,
+    "char_count": 35289,
+    "ocr_confidence": 0.515,
+    "pagerank": {
+      "raw": 2.888849700207049e-06,
+      "percentile": 0.9972635470253285
+    },
+    "sha256": "4126ca7254ebdba4cb078e42ef595d0c3c087ed11f4b763f1671ca5529d2760d",
+    "simhash": "1:6b00311f4d0fa77f",
+    "word_count": 5578
+  },
+  "last_updated": "2024-02-27T18:14:18.553223+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "O\u2019Connor, J., delivered the opinion for a unanimous Court."
+    ],
+    "parties": [
+      "STATE OIL CO. v. KHAN et al."
+    ],
+    "opinions": [
+      {
+        "text": "Justice O\u2019Connor\ndelivered the opinion of the Court.\nUnder \u00a7 1 of the Sherman Act, 26 Stat. 209, as amended, 15 U. S. C. \u00a7 1, \u201c[e]very contract, combination..., or conspiracy, in restraint of trade\u201d is illegal. In Albrecht v. Herald Co., 390 U. S. 145 (1968), this Court held that vertical maximum price fixing is a per se violation of that statute. In this ease, we are asked to reconsider that decision in light of subsequent decisions of this Court. We conclude that Albrecht should be overruled.\nRespondents, Barkat U. Khan and his corporation, entered into an agreement with petitioner, State Oil Company, to lease and operate a gas station and convenience store owned by State Oil. The agreement provided that respondents would obtain the station\u2019s gasoline supply from State Oil at a price equal to a suggested retail price set by State Oil, less a margin of B.25 cents per gallon. ' 'Under the agreement, respondents could charge any amount for gasoline sold to the station\u2019s customers, but if the price charged was higher than > State Oil\u2019s suggested retail price, the excess was to be rebated to State Oil. Respondents could sell gasoline for less than State Oil\u2019s suggested retail price, but any such decrease would reduce their 3.25 cents-per-gallon margin.\nAbout a year after respondents began operating the gas station, they fell behind in lease payments. State Oil then gave notice of its intent to terminate the agreement and commenced a state court proceeding to evict respondents. At State Oil\u2019s request, the state court appointed a receiver to operate the gas station. The receiver operated the station for several months without being subject to the price restraints in respondents\u2019 agreement with State Oil. According to respondents, the receiver obtained an overall profit margin in excess of 3.25 cents per gallon by lowering the price of regular-grade gasoline and raising the price of premium grades.\nRespondents sued State Oil in the United States District Court for the Northern District of Illinois, alleging in part that State Oil had engaged in price fixing in violation of \u00a7 1 of the Sherman Act by preventing respondents from raising or lowering retail gas prices. According to the complaint, but for the agreement with State Oil, respondents could have charged different prices based on the grades of gasoline, in the same way that the receiver had, thereby achieving increased sales and profits. State Oil responded that the agreement did not actually prevent respondents from setting gasoline prices, and that, in substance, respondents did not allege a violation of antitrust laws by their claim that State Oil\u2019s suggested retail price was not optimal.\nThe District Court found that the allegations in the complaint did not state a per se violation of the Sherman Act because they did not establish the sort of \u201cmanifestly anti-competitive implications or pernicious effect on competition\u201d that would justify per se prohibition of State Oil\u2019s conduct. App. 43-44. Subsequently, in ruling on cross-motions for summary judgment, the District Court concluded that respondents had failed to demonstrate antitrust injury or harm to competition. App. to Pet. for Cert. 37a. The District Court held that respondents had not shown that a difference in gasoline pricing would have increased the station\u2019s sales; nor had they shown that State Oil had market power or that its pricing provisions affected competition in a relevant market. Id., at 37a, 40a. Accordingly, the District Court entered summary judgment for State Oil on respondents\u2019 Sherman Act claim. Id., at 40a.\nThe Court of Appeals for the Seventh Circuit reversed. 93 F. 3d 1358 (1996). The court first noted that the agreement between respondents and State Oil did indeed fix maximum gasoline prices by making it \u201cworthless\u201d for respondents to exceed the suggested retail prices. Id., at 1360. After reviewing legal and economic aspects of price fixing, the court concluded'that State Oil\u2019s pricing scheme was a per se antitrust violation under Albrecht v. Herald Co., supra. Although the Court of Appeals characterized Albrecht as \u201cunsound when decided\u201d and \u201cinconsistent with later decisions\u201d of this Court, it felt constrained to follow that decision. 93 F. 3d, at 1363. In light of Albrecht and Atlantic Richfield Co. v. USA Petroleum Co., 495 U. S. 328 (1990) (ARCO), the court found that respondents could have suffered antitrust injury from not being able to adjust gasoline prices.\nWe granted certiorari to consider two questions, whether State Oil\u2019s conduct constitutes a per se violation of the Sherman Act and whether respondents are entitled to recover damages based on that conduct. 519 U. S. 1107 (1997).\nII\nA\nAlthough the Sherman Act, by its terms, prohibits every agreement \u201cin restraint of trade,\u201d this Court has long recognized that Congress intended to outlaw only unreasonable restraints. See, e. g., Arizona v. Maricopa County Medical Soc., 457 U. S. 332, 342-343 (1982) (citing United States v. Joint Traffic Assn., 171 U. S. 505 (1898)). As a consequence, most antitrust claims are analyzed under a \u201crule of reason,\u201d according to which the finder of fact must decide whether the questioned practice imposes an unreasonable restraint on competition, taking into account a variety of factors, including specific information about the relevant business, its condition before and after the restraint was imposed, and the restraint\u2019s history, nature, and effect. 457 U. S., at 343, and n. 13 (citing Board of Trade of Chicago v. United States, 246 U. S. 231, 238 (1918)).\nSome types of restraints, however, have such predictable and pernicious anticompetitive effect, and such limited potential for proeompetitive benefit, that they are deemed unlawful per se. Northern Pacific R. Co. v. United States, 356 U. S. 1, 5 (1958). Per se treatment is appropriate \u201c[ojnce experience with a particular kind of restraint enables the Court to predict with confidence that the rule of reason will condemn it.\u201d Maricopa County, supra, at 344; see also Broadcast Music, Inc. v. Columbia Broadcasting System, Inc., 441 U. S. 1, 19, n. 33 (1979). Thus, we have expressed reluctance to adopt per se rules with regard to \u201crestraints imposed in the context of business relationships where the economic impact of certain practices is not immediately obvious.\u201d FTC v. Indiana Federation of Dentists, 476 U. S. 447, 458-459 (1986).\nA review of this Court\u2019s decisions leading up to and beyond Albrecht is relevant to our assessment of the continuing validity of the per se rule established in Albrecht. Beginning with Dr. Miles Medical Co. v. John D. Park & Sons Co., 220 U. S. 373 (1911), the Court recognized the illegality of agreements under which manufacturers or suppliers set the minimum resale prices to be charged by their distributors. By 1940, the Court broadly declared all business combinations \u201cformed for the purpose and with the effect of raising, depressing, fixing, pegging, or stabilizing the price of a commodity in interstate or foreign commerce\u201d illegal per se. United States v. Socony-Vacuum Oil Co., 310 U. S. 150, 223 (1940). Accordingly, the Court condemned an agreement between two affiliated liquor distillers to limit the maximum price charged by retailers in Kiefer-Stewart Co. v. Joseph E. Seagram & Sons, Inc., 340 U. S. 211 (1951), noting that agreements to fix maximum prices, \u201cno less than those to fix minimum prices, cripple the freedom of traders and thereby restrain their ability to sell in accordance with their own judgment.\u201d Id., at 213.\nIn subsequent cases, the Court\u2019s attention turned to arrangements through which suppliers imposed restrictions on dealers with respect to matters other than resale price. In White Motor Co. v. United States, 372 U. S. 253 (1963), the Court considered the validity of a manufacturer\u2019s assignment of exclusive territories to its distributors and dealers. The Court determined that too little was known about the competitive impact of such vertical limitations to warrant treating them as per se unlawful. Id., at 263. Four years later, in United States v. Arnold, Schwinn & Co., 388 U. S. 365 (1967), the Court reconsidered the status of exclusive dealer territories and held that, upon the transfer of title to goods to a distributor, a supplier\u2019s imposition of territorial restrictions on the distributor was \u201cso obviously destructive of competition\u201d as to constitute a per se violation of the Sherman Act. Id., at 379. In Schwinn, the Court acknowledged that some vertical restrictions, such as the conferral of territorial rights or franchises, could have procompetitive benefits by allowing smaller enterprises to compete, and that such restrictions might avert vertical integration in the distribution process. Id., at 379-380. The Court drew the line, however, at permitting manufacturers to control product marketing once dominion over the goods had passed to dealers. Id., at 380.\nAlbrecht, decided the following Term, involved a newspaper publisher who had granted exclusive territories to independent carriers subject to their adherence to a maximum price on resale of the newspapers to the public. Influenced by its decisions in Socony-Vacuum, Kiefer-Stewart, and Schwinn, the Court concluded that it was per se unlawful for the publisher to fix the maximum resale price of its newspapers. 390 U. S., at 152-154. The Court acknowledged that \u201c[mjaximum and minimum price fixing may have different consequences in many situations,\u201d but nonetheless condemned maximum price fixing for \u201csubstituting the perhaps erroneous judgment of a seller for the forces of the competitive market.\u201d Id., at 152.\nAlbrecht was animated in part by the fear that vertical maximum price fixing could allow suppliers to discriminate against certain dealers, restrict the services that dealers could afford to offer customers, or disguise minimum price fixing schemes. Id., at 152-153. The Court rejected the notion (both on the record of that case and in the abstract) that, because the newspaper publisher \u201cgranted exclusive territories, a price ceiling was necessary to protect the public from price gouging by dealers who had monopoly power in their own territories.\u201d Id., at 153.\nIn a vigorous dissent, Justice Harlan asserted that the majority had erred in equating the effects of maximum and minimum price fixing. Id., at 156-168. Justice Harlan pointed out that, because the majority was establishing a per se rule, the proper inquiry was \u201cnot whether dictation of maximum prices is ever illegal, but whether it is always illegal.\u201d Id., at 165-166. He also faulted the majority for conclusively listing \u201ccertain unfortunate consequences that maximum price dictation might have in other cases,\u201d even as it rejected evidence that the publisher\u2019s practice of fixing maximum prices counteracted potentially anticompetitive actions by its distributors. Id., at 165. Justice Stewart also dissented, asserting that the publisher\u2019s maximum price fixing scheme should be properly viewed as promoting competition, because it protected consumers from dealers such as Albrecht, who, as \u201cthe only person who could sell for home delivery the city\u2019s only daily morning newspaper,\u201d was \u201ca monopolist within his own territory.\u201d Id., at 168.\nNine years later, in Continental T. V., Inc. v. GTE Sylvania Inc., 438 U. S. 36 (1977), the Court overruled Schwinn, thereby rejecting application of a per se rule in the context of vertical nonprice restrictions. The Court acknowledged the principle of stare decisis, but explained that the need for clarification in the law justified reconsideration of Schwinn:\n\u201cSine\u00e9 its announcement, Schwinn has been the subject of continuing controversy and confusion, both in the scholarly journals and in the federal courts. The great weight of scholarly opinion has been critical of the decision, and a number of the federal courts confronted with analogous vertical restrictions have sought to limit its reach. In our view, the experience of the past 10 years should be brought to bear on this subject of considerable commercial importance.\u201d 433 U. S., at 47-49 (footnotes omitted).\nThe Court considered the historical context of Schwinn, noting that Schwinn\u2019s per se rule against vertical nonpriee restrictions came only four years after the Court had refused to endorse a similar rule in White Motor Co., and that the decision neither explained the \u201csudden change in position,\u201d nor referred to the accepted requirements for per se violations set forth in Northern Pacific R. Co. 433 U. S., at 51-52. The Court then reviewed scholarly works supporting the economic utility of vertical nonprice restraints. See id., at 54-57 (citing, e. g., Posner, Antitrust Policy and the Supreme Court: An Analysis of the Restricted Distribution, Horizontal Merger and Potential Competition Decisions, 75 Colum. L. Rev. 282 (1975); Preston, Restrictive Distribution Arrangements: Economic Analysis and Public Policy Standards, 30 Law & Contemp. Prob. 506 (1965)). The Court concluded that, because \u201cdeparture from the rule-of-reason standard must be based upon demonstrable economic effect rather than \u2014 as in Schwinn \u2014 upon formalistic line drawing,\u201d the appropriate course would be \u201cto return to the rule of reason that governed vertical restrictions prior to Schwinn.\u201d GTE Sylvania, supra, at 58-59.\nIn GTE Sylvania, the Court declined to comment on Albrechts per se treatment of vertical maximum price restrictions, noting that the issue \u201cinvolve[d] significantly different questions of analysis and policy.\u201d 483 U. S., at 51, n. 18. Subsequent decisions of the Court, however, have hinted that the analytical underpinnings of Albrecht were substantially weakened by GTE Sylvania. We noted in Mari-copa County that vertical restraints are generally more defensible than horizontal restraints. See 457 U. S., at 348, n. 18. And we explained in 324 Liquor Corp. v. Duffy, 479 U. S. 335, 341-342 (1987), that decisions such as GTE Sylvania \u201crecognize the possibility that a vertical restraint imposed by a single manufacturer or wholesaler may stimulate interbrand competition even as it reduces intrabrand competition.\u201d\nMost recently, in ARCO, 495 U. S. 328 (1990), although Al-brecht\u2019s continuing validity was not squarely before the Court, some disfavor with that decision was signaled by our statement that we would \u201cassume, arguendo, that Albrecht correctly held that vertical, maximum price fixing is subject to the per se rule.\u201d 495 U. S., at 335, n. 5. More significantly, we specifically acknowledged that vertical maximum price fixing \u201cmay have procompetitive interbrand effects,\u201d and pointed out that, in the wake of GTE Sylvania, \u201c[t]he proeompetitive potential of a vertical maximum price restraint is more evident. . . than it was when Albrecht was decided, because exclusive territorial arrangements and other nonprice restrictions were unlawful per se in 1968.\u201d 495 U. S., at 348, n. 13 (citing several commentators identifying proeompetitive effects of vertical maximum price fixing, including, e. g., P. Areeda & H. Hovenkamp, Antitrust Law \u00b6 340.30b, p. 378, n. 24 (1988 Supp.); Blair & Harrison, Rethinking Antitrust Injury, 42 Vand. L. Rev. 1539, 1553 (1989); Easterbrook, Maximum Price Fixing, 48 U. Chi. L. Rev. 886, 887-890 (1981)) (hereinafter Easterbrook).\nB\nThus, our reconsideration of Albrecht\u2019s continuing validity is informed by several of our decisions, as well as a considerable body of scholarship discussing the effects of vertical restraints. Our analysis is also guided by our general view that the primary purpose of the antitrust laws is to protect interbrand competition. See, e. g., Business Electronics Corp. v. Sharp Electronics Corp., 485 U. S. 717, 726 (1988). \u201cLow prices,\u201d we have explained, \u201cbenefit consumers regardless of how those prices are set, and so long as they are above predatory levels, they do not threaten competition.\u201d ARCO, supra, at 340. Our interpretation of the Sherman Act also incorporates the notion that condemnation of practices resulting in lower prices to consumers is \u201cespecially costly\u201d because \u201ccutting prices in order to increase business often is the very essence of competition.\u201d Matsushita Elec. Industrial Co. v. Zenith Radio Corp., 475 U. S. 574, 594 (1986).\nSo informed, we find it difficult to maintain that vertically imposed maximum prices could harm consumers or competition to the extent necessary to justify their per se invalidation. As Chief Judge Posner wrote for the Court of Appeals in this ease:\n\u201cAs for maximum resale price fixing, unless the supplier is a monopsonist he cannot squeeze his dealers\u2019 margins below a competitive level; the attempt to do so would just drive the dealers into the arms of a competing supplier. A supplier might, however, fix a maximum resale price in order to prevent his dealers from exploiting a monopoly position.... [Sjuppose that State Oil, perhaps to encourage ... dealer services ... has spaced its dealers sufficiently far apart to limit competition among them (or even given each of them an exclusive territory); and suppose further that Union 76 is a sufficiently distinctive and popular brand to give the dealers in it at least a modicum of monopoly power. Then State Oil might want to place a ceiling on the dealers\u2019 resale prices in order to prevent them from exploiting that monopoly power folly. It would do this not out of disinterested malice, but in its commercial self-interest. The higher the price at which gasoline is resold, the smaller the volume sold, and so the lower the profit to the supplier if the higher profit per gallon at the higher price is being snared by the dealer.\u201d 93 F. 3d, at 1362.\nSee also R. Bork, The Antitrust Paradox 281-282 (1978) (\u201cThere could, of course, be no anticonsumer effect from [the type of price fixing considered in Albrecht], and one suspects that the paper has a legitimate interest in keeping subscriber prices down in order to increase circulation and maximize revenues from advertising\u201d).\nWe recognize that the Albrecht decision presented a number of theoretical justifications for a per se rule against vertical maximum price fixing. But criticism of those premises abounds. The Albrecht decision was grounded in the fear that maximum price fixing by suppliers could interfere with dealer freedom. 390 U. S., at 152. In response, as one commentator has pointed out, \u201cthe ban on maximum resale price limitations declared in Albrecht in the name of \u2018dealer freedom\u2019 has actually prompted many suppliers to integrate forward into distribution, thus eliminating the very independent trader for whom Albrecht professed solicitude.\u201d 8 P. Areeda, Antitrust Law \u00b6 1635, p. 395 (1989) (hereinafter Areeda). For example, integration in the newspaper industry since Albrecht has given rise to litigation between independent distributors and publishers. See P. Areeda & H. Hovenkamp, supra, \u00b6 729.7, pp. 599-614 (1996 Supp.).\nThe Albrecht Court also expressed the concern that maximum prices may be set too low for dealers to offer consumers essential or desired services. 390 U. S., at 152-153. But such conduct, by driving away customers, would seem likely to harm manufacturers as well as dealers and consumers, making it unlikely that a supplier would set such a price as a matter of business judgment. See, e. g., Lopatka, Stephen Breyer and Modern Antitrust: A Snug Fit, 40 Antitrust Bull. 1, 60 (1995); Blair & Lang, Albrecht After ARCO: Maximum Resale Price Fixing Moves Toward the Rule of Reason, 44 Vand. L. Rev. 1007, 1034 (1991). In addition, Albrecht noted that vertical maximum price fixing could effectively channel distribution through large or specially advantaged dealers. 390 U. S., at 153. It is unclear, however, that a supplier would profit from limiting its market by excluding potential dealers. See, e. g., Easterbrook 905-908. Further, although vertical maximum price fixing might limit the viability of inefficient dealers, that consequence is not necessarily harmful to competition and consumers. See, e. g., id., at 907; Lopatka, supra, at 60.\nFinally, Albrecht reflected the Court\u2019s fear that maximum price fixing could be used to disguise arrangements to fix minimum prices, 390 U. S., at 153, which remain illegal per se. Although we have acknowledged the possibility that maximum pricing might mask minimum pricing, see Maricopa County, 457 U. S., at 348, we believe that such conduct \u2014 as with the other concerns articulated in Albrecht\u2014 can be appropriately recognized and punished under the rule of reason. See, e. g., Easterbrook 901-904; see also Pitofsky, In Defense of Discounters: The No-Frills Case for a Per Se Rule Against Vertical Price Fixing, 71 Geo. L. J. 1487, 1490, n. 17 (1983).\nNot only are the potential injuries cited in Albrecht less serious than the Court imagined, the per se rule established therein could in fact exacerbate problems related to the unrestrained exercise of market power by monopolist-dealers. Indeed, both courts and antitrust scholars have noted that Albrecht\u2019s rule may actually harm consumers and manufacturers. See, e. g., Caribe BMW, Inc. v. Bayerische Motoren Werke Aktiengesellschaft, 19 F. 3d 745, 753 (CA1 1994) (Breyer, C. J.); Areeda \u00b6 1636a, at 395; G. Mathewson & R. Winter, Competition Policy and Vertical Exchange 13-14 (1985). Other commentators have also explained that Al-brecht\u2019s per se rule has even more potential for deleterious effect on competition after our decision in GTE Sylvania, because, now that vertical nonprice restrictions are not unlawful per se, the likelihood of dealer monopoly power is increased. See, e. g., Easterbrook 890, n. 20; see also ARCO, 495 U. S., at 343, n. 13. We do not intend to suggest that dealers generally possess sufficient market power to exploit a monopoly situation. Such retail market power may in fact be uncommon. See, e. g., Business Electronics, 485 U. S., at 727, n. 2; GTE Sylvania, 433 U. S., at 54. Nor do we hold that a ban on vertical maximum price fixing inevitably has anticompetitive consequences in the exclusive dealer context.\nAfter reconsidering Albrecht\u2019s rationale and the substantial criticism the decision has received, however, we conclude that there is insufficient economic justification for per se invalidation of vertical maximum price fixing. That is so not only because it is difficult to accept the assumptions underlying Albrecht, but also because Albrecht has little or no relevance to ongoing enforcement of the Sherman Act. See Copperweld Corp. v. Independence Tube Corp., 467 U. S. 752, 777, and n. 25 (1984). Moreover, neither the parties nor any of the amici curiae have called our attention to any cases in which enforcement efforts have been directed solely against the conduct encompassed by AlbrecMs, per se rule.\nRespondents argue that reconsideration of Albrecht should require \u201cpersuasive, expert testimony establishing that the per se rule has distorted the market.\u201d Brief for Respondents 7. Their reasoning ignores the fact that Albrecht itself relied solely upon hypothetical effects of vertical maximum price fixing. Further, Albrecht\u2019s, dire predictions have not been borne out, even though manufacturers and suppliers appear to have fashioned schemes to get around the per se rule against vertical maximum price fixing. In these circumstances, it is the retention of the rule of Albrecht, and not, as respondents would have it, the rule\u2019s elimination, that lacks adequate justification. See, e. g., GTE Sylvania, supra, at 58-59.\nRespondents\u2019 reliance on Toolson v. New York Yankees, Inc., 346 U. S. 356 (1953) (per curiam), and Flood v. Kuhn, 407 U. S. 258 (1972), is similarly misplaced, because those decisions are clearly inapposite, having to do with the antitrust exemption for professional baseball, which this Court has described as \u201can aberration ... resting] on a recognition and an acceptance of baseball\u2019s unique characteristics and needs,\u201d id., at 282. In the context of this ease, we infer little meaning from the fact that Congress has not reacted legislatively to Albrecht. In any event, the history of various legislative proposals regarding price fixing seems neither clearly to support nor to denounce the per se rule of Albrecht. Respondents are of course free to seek legislative protection from gasoline suppliers of the sort embodied in the Petroleum Marketing Practices Act, 92 Stat. 322, 15 U. S. C. \u00a7 2801 et seq. For the reasons we have noted, however, the remedy for respondents\u2019 dispute with State Oil should not come in the form of a per se rule affecting the conduct of the entire marketplace.\nc\nDespite what Chief Judge Posner aptly described as Al-brechts \"infirmities, [and] its increasingly wobbly, moth-eaten foundations,\u201d 93 F. 3d, at 1363, there remains the question whether Albrecht deserves continuing respect under the doctrine of stare decisis. The Court of Appeals was correct in applying that principle despite disagreement with Al-brecht, for it is this Court\u2019s prerogative alone to overrule one of its precedents.\nWe approach the reconsideration of decisions of this Court with the utmost caution. Stare decisis reflects \u201ca policy judgment that fin most matters it is more important that the applicable rule of law be settled than that it be settled right.\u2019\u201d Agostini v. Felton, 521 U. S. 203, 235 (1997) (quoting Burnet v. Coronado Oil & Gas Co., 285 U. S. 393, 406 (1932) (Brand\u00e9is, J., dissenting)). It \"is the preferred course because it promotes the evenhanded, predictable, and consistent development of legal principles, fosters reliance on judicial decisions, and contributes to the actual and perceived integrity of the judicial process.\u201d Payne v. Tennessee, 501 U. S. 808, 827 (1991). This Court has expressed its reluctance to overrule decisions involving statutory interpretation, see, e. g., Illinois Brick Co. v. Illinois, 431 U. S. 720, 736 (1977), and has acknowledged that stare decisis concerns are at their acme in eases involving property and contract rights, see, e. g., Payne, 501 U. S., at 828. Both of those concerns are arguably relevant in this case.\nBut \u201c[sjtare decisis is not an inexorable command.\u201d Ibid. In the area of antitrust law, there is a competing interest, well represented in this Court\u2019s decisions, in recognizing and adapting to changed circumstances and the lessons of accumulated experience. Thus, the general presumption that legislative changes should be left to Congress has less force with respect to the Sherman Act in light of the accepted view that Congress \u201cexpected the courts to give shape to the statute\u2019s broad mandate by drawing on common-law tradition.\u201d National Soc. of Professional Engineers v. United States, 435 U. S. 679, 688 (1978). As we have explained, the term \u201crestraint of trade,\u201d as used in \u00a7 1, also \u201cinvokes the common law itself, and not merely the static content that the common law had assigned to the term in 1890.\u201d Business Electronics, 485 U. S., at 732; see also GTE Sylvania, 433 U. S., at 53, n. 21; McNally v. United States, 483 U. S. 350, 372-373 (1987) (Stevens, J., dissenting). Accordingly, this Court has reconsidered its decisions construing the Sherman Act when the theoretical underpinnings of those decisions are called into serious question. See, e. g., Copperweld Corp., supra, at 777; GTE Sylvania, supra, at 47-49; cf. Tigner v. Texas, 310 U. S. 141, 147 (1940).\nAlthough we do not \u201clightly assume that the economic realities underlying earlier decisions have changed, or that earlier judicial perceptions of those realities were in error,\u201d we have noted that \u201cdifferent sorts of agreements\u201d may amount to restraints of trade \u201cin varying times and circumstances,\u201d and \u201c[i]t would make no sense to create out of the single term \u2018restraint of trade\u2019 a chronologically schizoid statute, in which a \u2018rule of reason\u2019 evolves with new circumstances and new wisdom, but a line of per se illegality remains forever fixed where it was.\u201d Business Electronics, supra, at 731-732. Just as Schwinn was \u201cthe subject of continuing controversy and confusion\u201d under the \u201cgreat weight\u201d of scholarly criticism, GTE Sylvania, supra, at 47-48, Albrecht has been widely criticized since its inception. With the views underlying Albrecht eroded by this Court\u2019s precedent, there is not much of that decision to salvage. See, e. g., Neal v. United States, 516 U. S. 284, 295 (1996); Patterson v. McLean Credit Union, 491 U. S. 164, 173 (1989); Rodriguez de Quijas v. Shearson/American Express, Inc., 490 U.S. 477, 480-481 (1989).\nAlthough the rule of Albrecht has been in effect for some time, the inquiry we must undertake requires considering \u201c \u2018the effect of the antitrust laws upon vertical distributional restraints in the American economy today.\u2019\u201d GTE Sylvania, supra, at 53, n. 21 (quoting Schwinn, 388 U. S., at 392 (Stewart, J., concurring in part and dissenting in part)). As the Court noted in ARCO, 495 U. S., at 336, n. 6, there has not been another ease since Albrecht in which this Court has \u201cconfronted an unadulterated vertical, maximum-price-fixing arrangement.\u201d Now that we confront Albrecht directly, we find its conceptual foundations gravely weakened.\nIn overruling Albrecht, we of course do not hold that all vertical maximum price fixing is per se lawful. Instead, vertical maximum priee fixing, like the majority of commercial arrangements subject-to the antitrust laws, should be evaluated under the rule of reason. In our view, rule-of-reason analysis will effectively identify those situations in which vertical maximum price fixing amounts to anticompetitive conduct.\nThere remains the question whether respondents are entitled to recover damages based on State Oil\u2019s conduct. Although the Court of Appeals noted that \u201cthe district judge was right to conclude that if the rule of reason is applicable, Khan loses,\u201d 93 F. 3d, at 1362, its consideration of this case was necessarily premised on Albrecht's per se rule. Under the circumstances, the matter should be reviewed by the Court of Appeals in the first instance. We therefore vacate the judgment of the Court of Appeals and remand the ease for further proceedings consistent with this opinion.\nIt is so ordered.",
+        "type": "majority",
+        "author": "Justice O\u2019Connor"
+      }
+    ],
+    "attorneys": [
+      "John Baumgartner argued the cause for petitioner. With him on the briefs was Paul Kalinich",
+      "Acting Assistant Attorney General Klein argued the cause for the United States et al. as amici curiae urging reversal. With him on the brief were Acting Solicitor General Dellinger, Deputy Solicitor General Wallace, Deputy Assistant Attorney General Melamed, Edward C. DuMont, Catherine G. O\u2019Sullivan, and David Seidman.",
+      "Anthony S. DiVincenzo argued the cause and filed a brief for respondents. '",
+      "Pamela Jones Harbour, Deputy Attorney General of New York, argued the cause for the state parties as amici curiae urging affirmance. With her on the brief were Dennis C. Vacco, Attorney General of New York, Barbara Gott Billet, Solicitor General, and Stephen D. Houck, Robert L. Hubbard, Darrell M. Joseph, and John A. Ioannou, Assistant Attorneys General, Bruce M. Botelho, Attorney General of Alaska, and Daveed A. Schwartz, Assistant Attorney General, Grant Woods, Attorney General of Arizona, Winston Bryant, Attorney General of Arkansas, and J. Jordan Abbott, Assistant Attorney General, Richard Blumenthal, Attorney General of Connecticut, M. Jane Brady, Attorney General of Delaware, Robert A. Butterworth, Attorney General of Florida, and Patricia A. Conners, Assistant Attorney General, Calvin E. Halloway, Sr., Attorney General of Guam, Margery S. Bron-ster, Attorney General of Hawaii, Alan G. Lance, Attorney General of Idaho, and Brett T DeLcmge, Deputy Attorney General, Jim Ryan, Attorney General of Illinois, and Barbara Preiner, Solicitor General, Thomas J. Miller, Attorney General of Iowa, and Elizabeth M. Osenbaugh, Solicitor General, Carla J. Stovall, Attorney General of Kansas, and John W. Campbell, Deputy Attorney General, J. Joseph Curran, Jr., Attorney General of Maryland, and Ellen S. Cooper, Assistant Attorney General, Frank J. Kelley, Attorney General of Michigan, and Fredrick H. Hoffecker, Hubert H. Humphrey III, Attorney General of Minnesota, Mike Moore, Attorney General of Mississippi, and James F. Steel, Deputy Attorney General, Joseph P. Mazurek, Attorney General of Montana, Frankie Sue Bel Papa, Attorney General of Nevada, Steven M. Houran, Acting Attorney General of New Hampshire, and Walter L. Maroney, Senior Assistant Attorney General, Peter Verniero, Attorney General of New Jersey, and Laurel A. Price, Deputy Attorney General, Tom Udall, Attorney General of New Mexico, and Susan G. White, Assistant Attorney General, Michael F. Easley, Attorney General of North Carolina, and K. D. Sturgis, Assistant Attorney General, Heidi Heitkamp, Attorney General of North Dakota, and Laurie J. Loveland, Solicitor General, D. Michael Fisher, Attorney General of Pennsylvania, and James A. Donahue III, Acting Chief Deputy Attorney General, Jeffrey B. Pine, Attorney General of Rhode Island, Mark Barnett, Attorney General of South Dakota, 'John Knox Walkup, Attorney General of Tennessee, Michael E. Moore, Solicitor General, and Dennis Garvey, Interim Deputy Attorney General, Dan Morales, Attorney General of Texas, Jorge Vega, First Assistant Attorney General, and Laquita A. Hamilton, Deputy Attorney General, James S. Gilmore III, Attorney General of \"Virginia, and Frank Seales, Jr., Senior Assistant Attorney General, Christine 0. Gregoire, Attorney General of Washington, and Jon P. Ferguson, Darrell V. McGraw, Jr., Attorney General of West Virginia, James E. Doyle, Attorney General of Wisconsin, and Kevin J. O\u2019Connor, Assistant Attorney General, and William U. Hill, Attorney General of Wyoming."
+    ],
+    "corrections": "",
+    "head_matter": "STATE OIL CO. v. KHAN et al.\nNo. 96-871.\nArgued October 7, 1997\nDecided November 4, 1997\nO\u2019Connor, J., delivered the opinion for a unanimous Court.\nJohn Baumgartner argued the cause for petitioner. With him on the briefs was Paul Kalinich\nActing Assistant Attorney General Klein argued the cause for the United States et al. as amici curiae urging reversal. With him on the brief were Acting Solicitor General Dellinger, Deputy Solicitor General Wallace, Deputy Assistant Attorney General Melamed, Edward C. DuMont, Catherine G. O\u2019Sullivan, and David Seidman.\nAnthony S. DiVincenzo argued the cause and filed a brief for respondents. '\nPamela Jones Harbour, Deputy Attorney General of New York, argued the cause for the state parties as amici curiae urging affirmance. With her on the brief were Dennis C. Vacco, Attorney General of New York, Barbara Gott Billet, Solicitor General, and Stephen D. Houck, Robert L. Hubbard, Darrell M. Joseph, and John A. Ioannou, Assistant Attorneys General, Bruce M. Botelho, Attorney General of Alaska, and Daveed A. Schwartz, Assistant Attorney General, Grant Woods, Attorney General of Arizona, Winston Bryant, Attorney General of Arkansas, and J. Jordan Abbott, Assistant Attorney General, Richard Blumenthal, Attorney General of Connecticut, M. Jane Brady, Attorney General of Delaware, Robert A. Butterworth, Attorney General of Florida, and Patricia A. Conners, Assistant Attorney General, Calvin E. Halloway, Sr., Attorney General of Guam, Margery S. Bron-ster, Attorney General of Hawaii, Alan G. Lance, Attorney General of Idaho, and Brett T DeLcmge, Deputy Attorney General, Jim Ryan, Attorney General of Illinois, and Barbara Preiner, Solicitor General, Thomas J. Miller, Attorney General of Iowa, and Elizabeth M. Osenbaugh, Solicitor General, Carla J. Stovall, Attorney General of Kansas, and John W. Campbell, Deputy Attorney General, J. Joseph Curran, Jr., Attorney General of Maryland, and Ellen S. Cooper, Assistant Attorney General, Frank J. Kelley, Attorney General of Michigan, and Fredrick H. Hoffecker, Hubert H. Humphrey III, Attorney General of Minnesota, Mike Moore, Attorney General of Mississippi, and James F. Steel, Deputy Attorney General, Joseph P. Mazurek, Attorney General of Montana, Frankie Sue Bel Papa, Attorney General of Nevada, Steven M. Houran, Acting Attorney General of New Hampshire, and Walter L. Maroney, Senior Assistant Attorney General, Peter Verniero, Attorney General of New Jersey, and Laurel A. Price, Deputy Attorney General, Tom Udall, Attorney General of New Mexico, and Susan G. White, Assistant Attorney General, Michael F. Easley, Attorney General of North Carolina, and K. D. Sturgis, Assistant Attorney General, Heidi Heitkamp, Attorney General of North Dakota, and Laurie J. Loveland, Solicitor General, D. Michael Fisher, Attorney General of Pennsylvania, and James A. Donahue III, Acting Chief Deputy Attorney General, Jeffrey B. Pine, Attorney General of Rhode Island, Mark Barnett, Attorney General of South Dakota, 'John Knox Walkup, Attorney General of Tennessee, Michael E. Moore, Solicitor General, and Dennis Garvey, Interim Deputy Attorney General, Dan Morales, Attorney General of Texas, Jorge Vega, First Assistant Attorney General, and Laquita A. Hamilton, Deputy Attorney General, James S. Gilmore III, Attorney General of \"Virginia, and Frank Seales, Jr., Senior Assistant Attorney General, Christine 0. Gregoire, Attorney General of Washington, and Jon P. Ferguson, Darrell V. McGraw, Jr., Attorney General of West Virginia, James E. Doyle, Attorney General of Wisconsin, and Kevin J. O\u2019Connor, Assistant Attorney General, and William U. Hill, Attorney General of Wyoming.\nBriefs of amid curiae urging reversal were filed for the American Automobile Manufacturers Association et al. by Stephen M. Shapiro, Roy T. Englert, Jr., Donald M. Falk, Phillip D. Brady, and Charles H. Lockwood II; for the American Petroleum Institute by Edwin M. Zimmerman, Robert A. Long, Jr., G. William Frick, Harry M. Ng, and Douglas W. Morris; for the Business Roundtable by Thomas B. Leary and Robert C. Weinbaum; and for the Newspaper Association of America et al. by William T. Lifland, Patricia Farren, David S. J. Brown, Rene P. Milam, Peter C. Gould, Andrew Merdek, William T. Garcia, Cristina L. Mendoza, and George Freeman.\nBriefs of amici curiae were filed for the Association of the Bar of the City of New York by Richard M. Steuer; for the Coalition for Fair Consumer Pricing by Steven B. Feirman, Barry M. Heller, H. Bret Lowell, Philip F. Zeidman, and Stanley J. Adelman; for the Minnesota Service Station and Convenience Store Association et al. by Gary E. Persian and Paul E. Slater; for the National Association of Manufacturers by Mark L. Davidson, Jan S. Amundson, and Quentin Riegel; for the National Automobile Dealers Association by Paul R. Norman; for the National Beer Wholesalers Association, Inc., by Ernest Gellhorn, Donald I. Baker, and W. Todd Miller; and for the Service Station Dealers of America by Peter H. Gunst."
+  },
+  "file_name": "0003-01",
+  "first_page_order": 179,
+  "last_page_order": 198
+}

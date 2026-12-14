@@ -1,0 +1,1168 @@
+{
+  "id": 636682,
+  "name": "SPORHASE et al. v. NEBRASKA ex rel. DOUGLAS, ATTORNEY GENERAL",
+  "name_abbreviation": "Sporhase v. Nebraska ex rel. Douglas",
+  "decision_date": "1982-07-02",
+  "docket_number": "No. 81-613",
+  "first_page": "941",
+  "last_page": "965",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "458 U.S. 941"
+    },
+    {
+      "type": "parallel",
+      "cite": "73 L. Ed. 2d 1254"
+    },
+    {
+      "type": "parallel",
+      "cite": "102 S. Ct. 3456"
+    },
+    {
+      "type": "vendor",
+      "cite": "1982 U.S. LEXIS 13"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1981-176"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "26 Stat. 313",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 Stat. 1084",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "297 U. S. 431",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3929711
+      ],
+      "year": 1936,
+      "pin_cites": [
+        {
+          "parenthetical": "Hawes-Cooper Act, 45 Stat. 1084"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/297/0431-01"
+      ]
+    },
+    {
+      "cite": "53 Stat. 1391",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "326 U. S. 310",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6157001
+      ],
+      "year": 1945,
+      "pin_cites": [
+        {
+          "parenthetical": "\u00a7 1606(a) of the Internal Revenue Code, 53 Stat. 1391"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/326/0310-01"
+      ]
+    },
+    {
+      "cite": "59 Stat. 33",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "320 U. S. 383",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6142023
+      ],
+      "year": 1943,
+      "pin_cites": [
+        {
+          "page": "392"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/320/0383-01"
+      ]
+    },
+    {
+      "cite": "424 U. S. 366",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12026548
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "379-381"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/424/0366-01"
+      ]
+    },
+    {
+      "cite": "340 U. S. 179",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931003
+      ],
+      "year": 1950,
+      "pin_cites": [
+        {
+          "page": "188",
+          "parenthetical": "\"Insofar as conservation is concerned, the national interest and the interest of producing states may well tend to coincide\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/340/0179-01"
+      ]
+    },
+    {
+      "cite": "456 U. S. 228",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6185638
+      ],
+      "year": 1982,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/456/0228-01"
+      ]
+    },
+    {
+      "cite": "451 U. S. 648",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6190926
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "652-653"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/451/0648-01"
+      ]
+    },
+    {
+      "cite": "455 U. S. 130",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11304385
+      ],
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "155, n. 21"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/455/0130-01"
+      ]
+    },
+    {
+      "cite": "328 U. S. 408",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        377335
+      ],
+      "weight": 2,
+      "year": 1946,
+      "pin_cites": [
+        {
+          "page": "427"
+        },
+        {
+          "parenthetical": "McCarran-Ferguson Act, 59 Stat. 33"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/328/0408-01"
+      ]
+    },
+    {
+      "cite": "57 Stat. 86",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "438 U. S. 645",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1769214
+      ],
+      "weight": 3,
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "648"
+        },
+        {
+          "page": "653"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/438/0645-01"
+      ]
+    },
+    {
+      "cite": "447 U. S. 27",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6180812
+      ],
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "49"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/447/0027-01"
+      ]
+    },
+    {
+      "cite": "455 U. S. 331",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11305448
+      ],
+      "weight": 2,
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "341"
+        },
+        {
+          "page": "343"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/455/0331-01"
+      ]
+    },
+    {
+      "cite": "32 Stat. 390",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "340 U. S. 349",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931384
+      ],
+      "year": 1951,
+      "pin_cites": [
+        {
+          "page": "354"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/340/0349-01"
+      ]
+    },
+    {
+      "cite": "447 U. S. 429",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6185616
+      ],
+      "year": 1980,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/447/0429-01"
+      ]
+    },
+    {
+      "cite": "353 U. S. 953",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6188808,
+        6188567
+      ],
+      "year": 1957,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/353/0953-02",
+        "/us/353/0953-01"
+      ]
+    },
+    {
+      "cite": "336 U. S. 525",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3936028
+      ],
+      "year": 1949,
+      "pin_cites": [
+        {
+          "page": "533"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/336/0525-01"
+      ]
+    },
+    {
+      "cite": "437 U. S. 518",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6182058
+      ],
+      "weight": 2,
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "534"
+        },
+        {
+          "page": "533-534"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/437/0518-01"
+      ]
+    },
+    {
+      "cite": "Neb. Rev. Stat. \u00a746-658",
+      "category": "laws:leg_statute",
+      "reporter": "Neb. Rev. Stat.",
+      "weight": 2,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "(1)"
+        },
+        {
+          "page": "68-69"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "397 U. S. 137",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12050581
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "142",
+          "parenthetical": "citation omitted"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/397/0137-01"
+      ]
+    },
+    {
+      "cite": "12 How. 299",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3365295
+      ],
+      "year": 1852,
+      "pin_cites": [
+        {
+          "page": "319"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/53/0299-01"
+      ]
+    },
+    {
+      "cite": "322 U. S. 533",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6144782
+      ],
+      "year": 1944,
+      "pin_cites": [
+        {
+          "page": "548-549"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/322/0533-01"
+      ]
+    },
+    {
+      "cite": "325 U. S. 761",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6157855
+      ],
+      "weight": 2,
+      "year": 1945,
+      "pin_cites": [
+        {
+          "page": "766-767"
+        },
+        {
+          "page": "766-770"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/325/0761-01"
+      ]
+    },
+    {
+      "cite": "437 U. S. 617",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6183310
+      ],
+      "weight": 2,
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "621-623"
+        },
+        {
+          "page": "627-628"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/437/0617-01"
+      ]
+    },
+    {
+      "cite": "373 U. S. 546",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11719749
+      ],
+      "year": 1963,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/373/0546-01"
+      ]
+    },
+    {
+      "cite": "140 U. S. 545",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3554276
+      ],
+      "weight": 2,
+      "year": 1891,
+      "pin_cites": [
+        {
+          "page": "558"
+        },
+        {
+          "parenthetical": "Wilson Act, 26 Stat. 313"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/140/0545-01"
+      ]
+    },
+    {
+      "cite": "179 Neb. 783",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        2588980
+      ],
+      "weight": 2,
+      "year": 1966,
+      "opinion_index": 0,
+      "case_paths": [
+        "/neb/179/0783-01"
+      ]
+    },
+    {
+      "cite": "431 U. S. 265",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        2133
+      ],
+      "year": 1977,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/431/0265-01"
+      ]
+    },
+    {
+      "cite": "436 U. S. 371",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1490425
+      ],
+      "weight": 2,
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "384-387"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/436/0371-01"
+      ]
+    },
+    {
+      "cite": "334 U. S. 385",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6158252
+      ],
+      "year": 1948,
+      "pin_cites": [
+        {
+          "page": "402"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/334/0385-01"
+      ]
+    },
+    {
+      "cite": "441 U. S. 322",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1780381
+      ],
+      "weight": 3,
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "334",
+          "parenthetical": "quoting Toomer v. Witsell, 334 U. S. 385, 402 (1948)"
+        },
+        {
+          "page": "336"
+        },
+        {
+          "page": "337"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/441/0322-01"
+      ]
+    },
+    {
+      "cite": "248 N. W. 304",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "year": 1933,
+      "pin_cites": [
+        {
+          "page": "308"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "124 Neb. 802",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        4628226
+      ],
+      "year": 1933,
+      "pin_cites": [
+        {
+          "page": "811"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/neb/124/0802-01"
+      ]
+    },
+    {
+      "cite": "453 U. S. 490",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11723119
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "499"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/453/0490-01"
+      ]
+    },
+    {
+      "cite": "262 U. S. 553",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6143168
+      ],
+      "weight": 4,
+      "year": 1923,
+      "pin_cites": [
+        {
+          "page": "603"
+        },
+        {
+          "page": "598"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/262/0553-01"
+      ]
+    },
+    {
+      "cite": "221 U. S. 229",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3658772
+      ],
+      "weight": 3,
+      "year": 1911,
+      "pin_cites": [
+        {
+          "page": "262"
+        },
+        {
+          "page": "255"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/221/0229-01"
+      ]
+    },
+    {
+      "cite": "385 U. S. 35",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11333705,
+        11333637
+      ],
+      "year": 1966,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/385/0035-02",
+        "/us/385/0035-01"
+      ]
+    },
+    {
+      "cite": "255 F. Supp. 828",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        1546118
+      ],
+      "weight": 6,
+      "pin_cites": [
+        {
+          "page": "833, n. 8"
+        },
+        {
+          "page": "830"
+        },
+        {
+          "page": "839"
+        },
+        {
+          "page": "839-840"
+        },
+        {
+          "page": "840"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/255/0828-01"
+      ]
+    },
+    {
+      "cite": "161 U. S. 519",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        5701158
+      ],
+      "weight": 4,
+      "year": 1896,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/161/0519-01"
+      ]
+    },
+    {
+      "cite": "209 U. S. 349",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8289541
+      ],
+      "weight": 6,
+      "year": 1908,
+      "pin_cites": [
+        {
+          "page": "357"
+        },
+        {
+          "page": "353"
+        },
+        {
+          "page": "354"
+        },
+        {
+          "page": "356"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/209/0349-01"
+      ]
+    },
+    {
+      "cite": "208 Neb. 703",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        5311228
+      ],
+      "weight": 10,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "705"
+        },
+        {
+          "page": "616"
+        },
+        {
+          "page": "713"
+        },
+        {
+          "page": "620"
+        },
+        {
+          "page": "705"
+        },
+        {
+          "page": "617"
+        },
+        {
+          "page": "708"
+        },
+        {
+          "page": "618"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/neb/208/0703-01"
+      ]
+    },
+    {
+      "cite": "Neb. Rev. Stat. \u00a746-613.01",
+      "category": "laws:leg_statute",
+      "reporter": "Neb. Rev. Stat.",
+      "weight": 2,
+      "year": 1978,
+      "opinion_index": 0
+    },
+    {
+      "cite": "185 U. S. 125",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3625160
+      ],
+      "year": 1902,
+      "pin_cites": [
+        {
+          "page": "142, 145-146"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/185/0125-01"
+      ]
+    },
+    {
+      "cite": "206 U. S. 230",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931344
+      ],
+      "year": 1907,
+      "pin_cites": [
+        {
+          "page": "237"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/206/0230-01"
+      ]
+    },
+    {
+      "cite": "317 U. S. 111",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        303868
+      ],
+      "year": 1942,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/317/0111-01"
+      ]
+    },
+    {
+      "cite": "452 U. S. 264",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1313944
+      ],
+      "weight": 2,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "281-283"
+        },
+        {
+          "page": "310-313",
+          "parenthetical": "Rehnquist, J., concurring in judgment"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/452/0264-01"
+      ]
+    },
+    {
+      "cite": "234 U. S. 342",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        675072
+      ],
+      "year": 1914,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/234/0342-01"
+      ]
+    },
+    {
+      "cite": "312 U. S. 100",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        359225
+      ],
+      "year": 1941,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/312/0100-01"
+      ]
+    },
+    {
+      "cite": "316 U. S. 517",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        368176
+      ],
+      "weight": 2,
+      "year": 1942,
+      "pin_cites": [
+        {
+          "page": "522"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/316/0517-01"
+      ]
+    },
+    {
+      "cite": "353 U. S. 953",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6188808,
+        6188567
+      ],
+      "year": 1957,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/353/0953-02",
+        "/us/353/0953-01"
+      ]
+    },
+    {
+      "cite": "441 U. S. 322",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1780381
+      ],
+      "year": 1979,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/441/0322-01"
+      ]
+    },
+    {
+      "cite": "248 N. W. 304",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "year": 1933,
+      "pin_cites": [
+        {
+          "page": "308"
+        }
+      ],
+      "opinion_index": 1
+    },
+    {
+      "cite": "124 Neb. 802",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        4628226
+      ],
+      "year": 1933,
+      "pin_cites": [
+        {
+          "page": "811"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/neb/124/0802-01"
+      ]
+    },
+    {
+      "cite": "262 U. S. 553",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6143168
+      ],
+      "year": 1923,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/262/0553-01"
+      ]
+    },
+    {
+      "cite": "221 U. S. 229",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3658772
+      ],
+      "year": 1911,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/221/0229-01"
+      ]
+    },
+    {
+      "cite": "385 U. S. 35",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11333705,
+        11333637
+      ],
+      "year": 1966,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/385/0035-02",
+        "/us/385/0035-01"
+      ]
+    },
+    {
+      "cite": "255 F. Supp. 828",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        1546118
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "833, n. 8"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f-supp/255/0828-01"
+      ]
+    },
+    {
+      "cite": "208 Neb. 703",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        5311228
+      ],
+      "weight": 2,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "710"
+        },
+        {
+          "page": "619"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/neb/208/0703-01"
+      ]
+    },
+    {
+      "cite": "Neb. Rev. Stat. \u00a746-613.01",
+      "category": "laws:leg_statute",
+      "reporter": "Neb. Rev. Stat.",
+      "weight": 4,
+      "year": 1978,
+      "opinion_index": 1
+    }
+  ],
+  "analysis": {
+    "cardinality": 1830,
+    "char_count": 50396,
+    "ocr_confidence": 0.725,
+    "pagerank": {
+      "raw": 8.740709308694432e-07,
+      "percentile": 0.9776087331732468
+    },
+    "sha256": "4860caef2ffcff015d667b17ef58a35058197a3d4551a358d7d0cfae1b8408de",
+    "simhash": "1:bb26a3f2dded4a48",
+    "word_count": 8237
+  },
+  "last_updated": "2024-02-27T21:13:27.133312+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Stevens, J., delivered the opinion of the Court, in which Burger, C. J., and Brennan, White, Marshall, Blackmun, and Powell, JJ., joined. Rehnquist, J., filed a dissenting opinion, in which O\u2019Connor, J., joined, post, p. 961.",
+      "with whom Justice O\u2019Connor joins,"
+    ],
+    "parties": [
+      "SPORHASE et al. v. NEBRASKA ex rel. DOUGLAS, ATTORNEY GENERAL"
+    ],
+    "opinions": [
+      {
+        "text": "Justice Stevens\ndelivered the opinion of the Court.\nAppellants challenge the constitutionality of a Nebraska statutory restriction on the withdrawal of ground water from any well within Nebraska intended for use in an adjoining State. The challenge presents three questions under the Commerce Clause: (1) whether ground water is an article of commerce and therefore subject to congressional regulation; (2) whether the Nebraska restriction on the interstate transfer of ground water imposes an impermissible burden on commerce; and (3) whether Congress has granted the States permission to engage in ground water regulation that otherwise would be impermissible.\nAppellants jointly own contiguous tracts of land in Chase County, Nebraska, and Phillips County, Colorado. A well physically located on the Nebraska tract pumps ground water for irrigation of both the Nebraska tract and the Colorado tract. Previous owners of the land registered the well with the State of Nebraska in 1971, but neither they nor the present owners applied for the permit required by Neb. Rev. Stat. \u00a746-613.01 (1978). That section provides:\n\u201cAny person, firm, city, village, municipal corporation or any other entity intending to withdraw ground water from any well or pit located in the State of Nebraska and transport it for use in an adjoining state shall apply to the Department of Water Resources for a permit to do so. If the Director of Water Resources finds that the withdrawal of the ground water requested is reasonable, is not contrary to the conservation and use of ground water, and is not otherwise detrimental to the public welfare, he shall grant the permit if the state in which the water is to be used grants reciprocal rights to withdraw and transport ground water from that state for use in the State of Nebraska.\u201d\nAppellee brought this action to enjoin appellants from transferring the water across the border without a permit. The trial court rejected the defense that the statute imposed an undue burden on interstate commerce and granted the injunction. The Nebraska Supreme Court affirmed. 208 Neb. 703, 305 N. W. 2d 614 (1981). It held that, under Nebraska law, ground water is not \u201ca market item freely transferable for value among private parties, and therefore [is] not an article of commerce.\u201d Id., at 705, 305 N. W. 2d, at 616. The Chief Justice, while agreeing that the statutory criteria governing the transfer of water to an adjoining State did not violate the Commerce Clause, dissented on the narrow ground that appellee violated both the Federal and Nebraska Constitutions by attempting \u201cto absolutely prohibit the transfer of water, without regard to its need or availability, based solely upon the acts of another state oyer which citizens of this state have no control.\u201d Id., at 713, 305 N. W. 2d, at 620.\nI\nIn holding that ground water is not an article of commerce, the Nebraska Supreme Court and appellee cite as controlling precedent Hudson County Water Co. v. McCarter, 209 U. S. 349 (1908). In that case a New Jersey statute prohibited the interstate transfer of any surface water located within the State. The Hudson County Water Co. nevertheless contracted with New York City to supply one of its boroughs with water from the Passaic River in New Jersey. The State Attorney General sought from the New Jersey courts an injunction against fulfillment of the contract. Over the water company\u2019s objections that the statute impaired the obligation of contract, took property without just compensation, interfered with interstate commerce, denied New York citizens the privileges afforded New Jersey citizens, and denied New York citizens the equal protection of the laws, the injunction was granted. This Court, in an opinion by Justice Holmes, affirmed.\nMost of the Court\u2019s opinion addresses the just compensation claim. Justice Holmes refused to ground the Court\u2019s holding, as did the New Jersey state courts, on \u201cthe more or less attenuated residuum of title that the State may be said to possess.\u201d Id,., at 355. For the statute was justified as a regulatory measure that, on balance, did not amount to a taking of property that required just compensation. Putting aside the \u201cproblems of irrigation,\u201d the State\u2019s interest in preserving its waters was well within its police power. That interest was not dependent on any demonstration that the State\u2019s water resources were inadequate for present or future use. The State \u201cfinds itself in possession of what all admit to be a great public good, and what it has it may keep and give no one a reason for its will.\u201d Id., at 357.\nHaving disposed of the just compensation claim, Justice Holmes turned very briefly to the other constitutional challenges. In one paragraph, he rejected the Contract Clause claim. In the remaining paragraph of the opinion, he rejected all the other defenses. His treatment of the Commerce Clause challenge consists of three sentences: \u201cA man cannot acquire a right to property by his desire to use it in commerce among the States. Neither can he enlarge his otherwise limited and qualified right to the same end. The case is covered in this respect by Geer v. Connecticut, 161 U. S. 519 [(1896)].\u201d Ibid.\nWhile appellee relies upon Hudson County, appellants rest on our summary affirmance of a three-judge District Court judgment in City of Altus v. Carr, 255 F. Supp. 828 (WD Tex.), summarily aff\u2019d, 385 U. S. 35 (1966). The city of Altus is located near the southern border of Oklahoma. Large population increases rendered inadequate its source of municipal water. It consequently obtained from the owners of land in an adjoining Texas county the contractual right to pump the ground water underlying that land and to transport it across the border. The Texas Legislature thereafter enacted a statute that forbade the interstate exportation of ground water without the approval of that body. The city filed suit in Federal District Court, claiming that the statute violated the Commerce Clause.\nThe city relied upon West v. Kansas Natural Gas Co., 221 U. S. 229 (1911), which invalidated an Oklahoma statute that prevented the interstate transfer of natural gas produced within the State, and Pennsylvania v. West Virginia, 262 U. S. 553 (1923), which invalidated a West Virginia statute that accorded a preference to the citizens of that State in the purchase of natural gas produced therein. The Texas Attorney General defended the statute on two grounds. First, he asserted that its purpose was to conserve and protect the State\u2019s water resources by regulating the withdrawal of ground water. The District Court rejected that defense because similar conservation claims had met defeat in West v. Kansas Natural Gas Co., supra, and Pennsylvania v. West Virginia, supra. Second, the State argued that the statute regulated ground water and that ground water is not an article of commerce, citing Geer v. Connecticut, 161 U. S. 519 (1896), and Hudson County Water Co. v. McCarter, 209 U. S. 349 (1908). The court rejected this argument since the statute directly regulated the interstate transportation of water that had been pumped from the ground, and under Texas law such water was an article of commerce. The court then had little difficulty in concluding that the statute imposed an impermissible burden on interstate commerce.\nIn summarily affirming the District Court in City of Altus, we did not necessarily adopt the court\u2019s reasoning. Our affirmance indicates only our agreement with the result reached by the District Court. Metromedia, Inc. v. San Diego, 453 U. S. 490, 499 (1981). That result is not necessarily inconsistent with the Nebraska Supreme Court\u2019s holding in this case. For Texas law differs significantly from Nebraska law regarding the rights of a surface owner to ground water that he has withdrawn. According to the District Court in City ofAltus, the \u201crule in Texas was that an owner of land could use all of the percolating water he could capture from the wells on his land for whatever beneficial purposes he needed it, on or off the land, and could likewise sell it to others for use on or off the land and outside the basin where produced, just as he could sell any other species of property.\u201d 255 F. Supp., at 833, n. 8. Since ground water, once withdrawn, may be freely bought and sold in States that follow this rule, in those States ground water is appropriately regarded as an article of commerce. In Nebraska the surface owner has no comparable interest in ground water. As explained by the Nebraska Supreme Court, \u201c \u2018the owner of land is entitled to appropriate subterranean waters found under his land, but he cannot extract and appropriate them in excess of a reasonable and beneficial use upon the land which he owns, especially if such use is injurious to others who have substantial rights to the waters, and if the natural underground supply is insufficient for all owners, each is entitled to a reasonable proportion of the whole.\u2019\u201d 208 Neb., at 705, 305 N. W. 2d, at 617 (quoting Olson v. City of Wahoo, 124 Neb. 802, 811, 248 N. W. 304, 308 (1933)).\nCity of Altus, however, is inconsistent with Hudson County. For in the latter case the Court found Geer v. Connecticut, supra, to be controlling on the Commerce Clause issue. Geer, which sustained a Connecticut ban on the interstate transportation of game birds captured in that State, was premised on the theory that the State owned its wild animals and therefore was free to qualify any ownership interest it might recognize in the persons who capture them. One such restriction is a prohibition against interstate transfer of the captured animals. This theory of public ownership was advanced as a defense in City of Altus. The State argued that it owned all subterranean water and therefore could recognize ownership in the surface owner who withdraws the water, but restrict that ownership to use of the water within the State. That theory, upon which the Commerce Clause issue in Hudson County was decided, was rejected by the District Court in City of Altus. In expressly overruling Geer three years ago, this Court traced the demise of the public ownership theory and definitively recast it as \u201c \u2018but a fiction expressive in legal shorthand of the importance to its people that a State have power to preserve and regulate the exploitation of an important resource.\u2019\u201d Hughes v. Oklahoma, 441 U. S. 322, 334 (1979) (quoting Toomer v. Witsell, 334 U. S. 385, 402 (1948)). See also Baldwin v. Montana Fish and Game Comm\u2019n, 436 U. S. 371, 384-387 (1978); Douglas v. Seacoast Products, Inc., 431 U. S. 265, 284r-285 (1977). In Hughes the Court found the State\u2019s interests insufficient to sustain a ban on the interstate transfer of natural minnows seined from waters within the State.\nAppellee insists, however, that Nebraska water is distinguishable from other natural resources. The surface owner who withdraws Nebraska ground water enjoys a lesser ownership interest in the water than the captor of game birds in Connecticut or minnows in Oklahoma or ground water in Texas, for in Geer, Hughes, and City of Altus the States permitted intrastate trade in the natural resources once they were captured. Although appellee\u2019s greater ownership interest may not be irrelevant to Commerce Clause analysis, it does not absolutely remove Nebraska ground water from such scrutiny. For appellee\u2019s argument is still based on the legal fiction of state ownership. The fiction is illustrated by municipal water supply arrangements pursuant to which ground water is withdrawn from rural areas and transferred to urban areas. Such arrangements are permitted in Nebraska, see Metropolitan Utilities District v. Merritt Beach Co., 179 Neb. 783, 140 N. W. 2d 626 (1966), but the Nebraska Supreme Court distinguished them on the ground that the transferor was only permitted to charge as a price for the water his costs of distribution and not the value of the water itself. 208 Neb., at 708, 305 N. W. 2d, at 618. Unless demand is greater than supply, however, this reasoning does not distinguish minnows, the price of which presumably is derived from the costs of seining and of transporting the catch to market. Even in cases of shortage, in which the seller of the natural resource can demand a price that exceeds his costs, the State\u2019s rate structure that requires the price to be cost-justified is economically comparable to price regulation. A State\u2019s power to regulate prices or rates has never been thought to depend on public ownership of the controlled commodity. It would be anomalous if federal power to regulate economic transactions in natural resources depended on the characterization of the payment as compensation for distribution services, on the one hand, or as the price of goods, on the other. Cf. In re Rahrer, 140 U. S. 545, 558 (1891).\nThe second asserted distinction is that water, unlike other natural resources, is essential for human survival. Appellee, and the amici curiae that are vitally interested in conserving and preserving scarce water resources in the arid Western States, have convincingly demonstrated the desirability of state and local management of ground water. But the States\u2019 interests clearly have an interstate dimension. Although water is indeed essential for human survival, studies indicate that over 80% of our water supplies is used for agricultural purposes. The agricultural markets supplied by irrigated farms are worldwide. They provide the archtypical example of commerce among the several States for which the Framers of our Constitution intended to authorize federal regulation. The multistate character of the Ogallala aquifer \u2014 underlying appellants\u2019 tracts of land in Colorado and Nebraska, as well as parts of Texas, New Mexico, Oklahoma, and Kansas \u2014 confirms the view that there is a significant federal interest in conservation as well as in fair allocation of this diminishing resource. Cf. Arizona v. California, 373 U. S. 546 (1963).\nThe Western States\u2019 interests, and their asserted superior competence, in conserving and preserving scarce water resources are not irrelevant in the Commerce Clause inquiry. Nor is appellee\u2019s claim to public ownership without significance. Like Congress\u2019 deference to state water law, see infra, at 958-960, these factors inform the determination whether the burdens on commerce imposed by state ground water regulation are reasonable or unreasonable. But appellee\u2019s claim that Nebraska ground water is not an article of commerce goes too far: it would not only exempt Nebraska ground water regulation from burden-on-commerce analysis, it would also curtail the affirmative power of Congress to implement its own policies concerning such regulation. See Philadelphia v. New Jersey, 437 U. S. 617, 621-623 (1978). If Congress chooses to legislate in this area under its commerce power, its regulation need not be more limited in Nebraska than in Texas and States with similar property laws. Ground water overdraft is a national problem and Congress has the power to deal with it on that scale.\nII\nOur conclusion that water is an article of commerce raises, but does not answer, the question whether the Nebraska statute is unconstitutional. For the existence of unexercised federal regulatory power does not foreclose state regulation of its water resources, of the uses of water within the State, or indeed, of interstate commerce in water. Southern Pacific Co. v. Arizona ex rel. Sullivan, 325 U. S. 761, 766-767 (1945); United States v. South-Eastern Underwriters Assn., 322 U. S. 533, 548-549 (1944); Cooley v. Board of Wardens, 12 How. 299, 319 (1852). Determining the validity of state statutes affecting interstate commerce requires a more careful inquiry:\n\u201cWhere the statute regulates evenhandedly to effectuate a legitimate local public interest, and its effects on interstate commerce are only incidental, it will be upheld unless the burden imposed on such commerce is clearly excessive in relation to the putative local benefits. If a legitimate local purpose is found, then the question becomes one of degree. And the extent of the burden that will be tolerated will of course depend on the nature of the local interest involved, and on whether it could be promoted as well with a lesser impact on interstate activities.\u201d Pike v. Bruce Church, Inc., 397 U. S. 137, 142 (1970) (citation omitted).\nThe only purpose that appellee advances for \u00a746-613.01 is to conserve and preserve diminishing sources of ground water. The purpose is unquestionably legitimate and highly important, and the other aspects of Nebraska\u2019s ground water regulation demonstrate that it is genuine. Appellants\u2019 land in Nebraska is located within the boundaries of the Upper Republican Ground Water Control Area, which was designated as such by the Director of the Nebraska Department of Water Resources based upon a determination that there is \u201c[a]n inadequate ground water supply to meet present or reasonably foreseeable needs for beneficial use of such water supply.\u201d Neb. Rev. Stat. \u00a746-658(1) (Supp. 1981); see App. 56-60. Pursuant to \u00a746-666(1), the Upper Republican Natural Resources District has promulgated special rules and regulations governing ground water withdrawal and use. See App. 61-82. The rules and regulations define as \u201ccritical\u201d those townships in the control area in which the annual decline of the ground water table exceeds a fixed percentage; appellants\u2019 Nebraska tract is located within a critical township. The rules and regulations require the installation of flow meters on every well within the control area, specify the amount of water per acre that may be used for irrigation, and set the spacing that is required between wells. They also strictly limit the intrastate transfer of ground water: transfers are only permitted between lands controlled by the same ground water user, and all transfers must be approved by the District Board of Directors. Id., at 68-69.\nThe State\u2019s interest in conservation and preservation of ground water is advanced by the first three conditions in \u00a746-613.01 for the withdrawal of water for an interstate transfer. Those requirements are \u201cthat the withdrawal of the ground water requested is reasonable, is not contrary to the conservation and use of ground water, and is not otherwise detrimental to the public welfare.\u201d Although Commerce Clause concerns are implicated by the fact that \u00a746-613.01 applies to interstate transfers but not to intrastate transfers, there are legitimate reasons for the special treatment accorded requests to transport ground water across state lines. Obviously, a State that imposes severe withdrawal and use restrictions on its own citizens is not discriminating against interstate commerce when it seeks to prevent the uncontrolled transfer of water out of the State. An exemption for interstate transfers would be inconsistent with the ideal of evenhandedness in regulation. At least in the area in which appellants\u2019 Nebraska tract is located, the first three standards of \u00a746-613.01 may well be no more strict in application than the limitations upon intrastate transfers imposed by the Upper Republican Natural Resources District.\nMoreover, in the absence of a contrary view expressed by Congress, we are reluctant to condemn as unreasonable, measures taken by a State to conserve and preserve for its own citizens this vital resource in times of severe shortage. Our reluctance stems from the \u201cconfluence of [several] realities.\u201d Hicklin v. Orbeck, 437 U. S. 518, 534 (1978). First, a State\u2019s power to regulate the use of water in times and places of shortage for the purpose of protecting the health of its citizens \u2014 and not simply the health of its economy \u2014 is at the core of its police power. For Commerce Clause purposes, we have long recognized a difference between economic protectionism, on the one hand, and health and safety regulation, on the other. See H. P. Hood & Sons v. Du Mond, 336 U. S. 525, 533 (1949). Second, the legal expectation that under certain circumstances each State may restrict water within its borders has been fostered over the years not only by our equitable apportionment decrees, see, e. g., Wyoming v. Colorado, 353 U. S. 953 (1957), but also by the negotiation and enforcement of interstate compacts. Our law therefore has recognized the relevance of state boundaries in the allocation of scarce water resources. Third, although appellee\u2019s claim to public ownership of Nebraska ground water cannot justify a total denial of federal regulatory power, it may support a limited preference for its own citizens in the utilization of the resource. See Hicklin v. Orbeck, supra, at 533-534. In this regard, it is relevant that appellee\u2019s claim is logically more substantial than claims to public ownership of other natural resources. See supra, at 950-951. Finally, given appellee\u2019s conservation efforts, the continuing availability of ground water in Nebraska is not simply happenstance; the natural resource has some indicia of a good publicly produced and owned in which a State may favor its own citizens in times of shortage. See Reeves, Inc. v. Stake, 447 U. S. 429 (1980); cf. Philadelphia v. New Jersey, 437 U. S., at 627-628, and n. 6; Baldwin v. Montana Fish and Game Comm\u2019n, 436 U. S. 371 (1978). A facial examination of the first three conditions set forth in \u00a746-613.01 does not, therefore, indicate that they impermissibly burden interstate commerce. Appellants, indeed, seem to concede their reasonableness.\nAppellants, however, do challenge the requirement that \u201cthe state in which the water is to be used grants reciprocal rights to withdraw and transport ground water from that state for use in the State of Nebraska\u201d \u2014 the reciprocity provision that troubled the Chief Justice of the Nebraska Supreme Court. Because Colorado forbids the exportation of its ground water, the reciprocity provision operates as an explicit barrier to commerce between the two States. The State therefore bears the initial burden of demonstrating a close fit between the reciprocity requirement and its asserted local purpose. Hughes v. Oklahoma, 441 U. S., at 336; Dean Milk Co. v. City of Madison, 340 U. S. 349, 354 (1951).\nThe reciprocity requirement fails to clear this initial hurdle. For there is no evidence that this restriction is narrowly tailored to the conservation and preservation rationale. Even though the supply of water in a particular well may be abundant, or perhaps even excessive, and even though the most beneficial use of that water might be in another State, such water may not be shipped into a neighboring State that does not permit its water to be used in Nebraska. If it could be shown that the State as a whole suffers a water shortage, that the intrastate transportation of water from areas of abundance to areas of shortage is feasible regardless of distance, and that the importation of water from adjoining States would roughly compensate for any exportation to those States, then the conservation and preservation purpose might be credibly advanced for the reciprocity provision. A demonstrably arid State conceivably might be able to marshal evidence to establish a close means-end relationship between even a total ban on the exportation of water and a purpose to conserve and preserve water. Appellee, however, does not claim that such evidence exists. We therefore are not persuaded that the reciprocity requirement \u2014 when superimposed on the first three restrictions in the statute \u2014 significantly advances the State\u2019s legitimate conservation and preservation interest; it surely is not narrowly tailored to serve that purpose. The reciprocity requirement does not survive the \u201cstrictest scrutiny\u201d reserved for facially discriminatory legislation. Hughes v. Oklahoma, supra, at 337.\nIII\nAppellee\u2019s suggestion that Congress has authorized the States to impose otherwise impermissible burdens on interstate commerce in ground water is not well founded. The suggestion is based on 37 statutes in which Congress has deferred to state water law, and on a number of interstate compacts dealing with water that have been approved by Congress.\nAbstracts of the relevant sections of the 37 statutes relied upon by appellee were submitted in connection with the Hearings on S. 1275 before the Subcommittee on Irrigation and Reclamation of the Senate Committee on Interior and Insular Affairs, 88th Cong., 2d Sess., 302-310 (1964). Appellee refers the Court to that submission but only discusses \u00a7 8 of the Reclamation Act of 1902, 32 Stat. 390. That section, it turns out, is typical of the other 36 statutes. It contains two parts. The first provides that \u201cnothing in this Act shall be construed as affecting or intended to affect or to in any way interfere with the laws of any State or Territory relating to the control, appropriation, use, or distribution of water used in irrigation.\u201d Such language defines the extent of the federal legislation\u2019s pre-emptive effect on state law. New England Power Co. v. New Hampshire, 455 U. S. 331, 341 (1982); Lewis v. BT Investment Managers, Inc., 447 U. S. 27, 49 (1980). The second part provides that \u201cthe Secretary of the Interior, in carrying out the provisions of this Act, shall proceed in conformity with such laws.\u201d Such language mandates that questions of water rights that arise in relation to a federal project are to be determined in accordance with state law. See California v. United States, 438 U. S. 645 (1978).\nThe interstate compacts to which appellee refers are agreements among States regarding rights to surface water. See The Council of State Governments, Interstate Compacts and Agencies 25-29, 31-32 (1979). Appellee emphasizes a compact between Nebraska and Colorado involving water rights to the South Platte River, see 44 Stat. (part 2) 195, and a compact among Nebraska, Colorado, and Kansas involving water rights to the Republican River, see 57 Stat. 86.\nAlthough the 37 statutes and the interstate compacts demonstrate Congress\u2019 deference to state water law, they do not indicate that Congress wished to remove federal constitutional constraints on such state laws. The negative implications of the Commerce Clause, like the mandates of the Fourteenth Amendment, are ingredients of the valid state law to which Congress has deferred. Neither the fact that Congress has chosen not to create a federal Water law to govern water rights involved in federal projects, nor the fact that Congress has been willing to let the States settle their differences over water rights through mutual agreement, constitutes persuasive evidence that Congress consented to the unilateral imposition of unreasonable burdens on commerce. In the instances in which we have found such consent, Congress\u2019 \u201c \u2018intent and policy\u2019 to sustain state legislation from attack under the Commerce Clause\u201d was \u201c\u2018expressly stated.\u2019\u201d New England Power Co. v. New Hampshire, supra, at 343 (quoting Prudential Ins. Co. v. Benjamin, 328 U. S. 408, 427 (1946)). Cf. Merrion v. Jicarilla Apache Tribe, 455 U. S. 130, 155, n. 21 (1982).\nThe reciprocity requirement of Neb. Rev. Stat. \u00a746-613.01 (1978) violates the Commerce Clause. We leave to the state courts the question whether the invalid portion is severable. The judgment of the Nebraska Supreme Court is reversed, and the case is remanded for proceedings not inconsistent with this opinion.\nIt is so ordered.\nArticle I, \u00a78, cl. 3, of the United States Constitution provides: \u201cThe Congress shall have Power ... To regulate Commerce with foreign Nations, and among the several States, and with the Indian Tribes.\u201d For general explanations of Commerce Clause analysis, see, e. g., Western & Southern Life Insurance Co. v. State Board of Equalization, 451 U. S. 648, 652-653 (1981); Southern Pacific Co. v. Arizona ex rel. Sullivan, 325 U. S. 761, 766-770 (1945).\nBecause of the reciprocity requirement of \u00a7 46-613.01, appellants would not have been granted a permit had they applied for one. Their failure to submit an application therefore does not deprive them of standing to challenge the legality of the reciprocity requirement. Cf. Larson v. Valente, 456 U. S. 228 (1982).\nThe Nebraska Supreme Court also rejected appellants\u2019 equal protection and due process challenges. Appellants renew those challenges before this Court, but we need not reach these issues in light of our disposition of the Commerce Clause claim.\nThe Court quoted the statute: \u201c \u2018It shall be unlawful for any person or corporation to transport or carry, through pipes, conduits, ditches or canals, the waters of any fresh water lake, pond, brook, creek, river or stream of this State into any other State, for use therein.\u2019 \u201d 209 U. S., at 353.\n\u201cThe Courts below assumed or decided and we shall assume that the defendant represents the rights of a riparian proprietor, and on the other hand, that it represents no special chartered powers that give it greater rights than those. On these assumptions the Court of Errors and Appeals pointed out that a riparian proprietor has no right to divert waters for more than a reasonable distance from the body of the stream or for other than the well-known ordinary uses, and that for any purpose anywhere he is narrowly limited in amount. It went on to infer that his only right in the body of the stream is to have the flow continue, and that there is a residuum of public ownership in the State. It reinforced the State\u2019s rights by the State\u2019s title to the bed of the stream where flowed-by the tide, and concluded from the foregoing and other considerations that, as against the rights of riparian owners merely as such, the State was warranted in prohibiting the acquisition of the title to water on a larger scale.\u201d Id., at 354.\n\u201cThe problems of irrigation have no place here. Leaving them on one side, it appears to us that few public interests are more obvious, indisputable and independent of particular theory than the interest of the public of a State to maintain the rivers that are wholly within it substantially undiminished, except by such drafts upon them as the guardian of the public welfare may permit for the purpose of turning them to a more perfect use.\u201d Id., at 356.\nThe District Court quoted the statute: \u2018\u201cNo one shall withdraw water from any underground source in this State for use in any other state by drilling a well in Texas and transporting the water outside the boundaries of the State unless the same be specifically authorized by an Act of the Texas Legislature and thereafter as approved by it.\u2019\u201d 255 F. Supp., at 830.\nJustiee Holmes, the author of the Court\u2019s opinion in Hudson County, noted his dissent. See 221 U. S., at 262.\nJustice Holmes dissented, expressing the view that the Court\u2019s decision was inconsistent with Hudson County. See 262 U. S., at 603.\nThe District Court opinion, 255 F. Supp., at 839, included these quotations from the two cases:\n\u201cThe statute of Oklahoma recognizes [natural gas] to be a subject of intrastate commerce, but seeks to prohibit it from being the subject of interstate commerce, and this is the purpose of its conservation. In other words, the purpose of its conservation is in a sense commercial \u2014 the business welfare of the State, as coal might be, or timber. Both of these products might be limited in amount, and the same consideration of the public welfare which would confine gas to the use of the inhabitants of a State would confine them to the inhabitants of the State. If the States have such power a singular situation might result. Pennsylvania might keep its coal, the Northwest its timber, the mining States their minerals. And why may not the products of the field be brought within the principle?\u201d West v. Kansas Natural Gas Co., 221 U. S., at 255.\n\u201cAnother consideration advanced to the same end is that natural gas is a natural product of the State and has become a necessity therein, that the supply is waning and no longer sufficient to satisfy local needs and be used abroad, and that the act is therefore a legitimate measure of conservation in the interest of the people of the State. If the situation be as stated, it affords no ground for the assumption by the State of the power to regulate interstate commerce, which is what the act attempts to do. That power is lodged elsewhere.\u201d Pennsylvania v. West Virginia, 262 U. S., at 598.\n\u201cConsidering the statute in question only with regard to whether it regulates the transportation and use of water after it has been withdrawn from a well and becomes personal property, such statute constitutes an unreasonable burden upon and interference with interstate commerce. Moreover, on the facts of this case it appear[s] to us that [the Texas statute] does not have for its purpose, nor does it operate to conserve water resources of the State of Texas except in the sense that it does so for her own benefit to the detriment of her sister States as in the case of West v. Kansas Natural Gas Co. In the name of conservation, the statute seeks to prohibit interstate shipments of water while indulging in the substantial discrimination of permitting the unrestricted intrastate production and transportation of water between points within the State, no matter how distant; for example, from Wilbarger County to El Paso County, Texas. Obviously, the statute had little relation to the cause of conservation.\u201d 255 F. Supp., at 839-840.\n\u201cThis statute, however, seeks to prohibit the production of underground water for the purpose of transporting same in interstate commerce, and has the effect of prohibiting the interstate transportation of such water after it has become personal property. Whether a statute by its phraseology prohibits the interstate transportation of an article of commerce after it has become the personal property of someone as in the Pennsylvania and West cases, or prohibits the withdrawal of such substance where the intent is to transport such in interstate commerce, the result upon interstate commerce is the same. In both situations, the purpose and intent of the statute and the end result thereof is to prohibit the interstate transportation of an article of commerce.\u201d Id., at 840.\nIn California v. United States, 438 U. S. 645, 648 (1978), we explained some of the circumstances that support a general policy of local water management under differing legal systems:\n\u201cThe very vastness of our territory as a Nation, the different times at which it was acquired and settled, and the varying physiographic and climate regimes which obtain in its different parts have all but necessitated the recognition of legal distinctions corresponding to these differences. Those who first set foot in North America from ships sailing the tidal estuaries of Virginia did not confront the same problems as those who sailed flat boats down the Ohio River in search of new sites to farm. Those who cleared the forests in the old Northwest Territory faced totally different physiographic problems from those who built sod huts on the Great Plains. The final expansion of our Nation in the 19th century into the arid lands beyond the hundredth meridian of longitude, which had been shown on early maps as the \u2018Great American Desert,\u2019 brought the participants in that expansion face to face with the necessity for irrigation in a way that no previous territorial expansion had.\u201d\nSoil Conservation Service, U. S. Dept. of Agriculture, America\u2019s Soil and Water: Conditions and Trends 21 (1980).\nComptroller General, Report to Congress, Ground Water Overdrafting Must Be Controlled 7-8 (1980).\nSee Cities Service Gas Co. v. Peerless Oil & Gas Co., 340 U. S. 179, 188 (1950) (\u201cInsofar as conservation is concerned, the national interest and the interest of producing states may well tend to coincide\u201d).\nColorado Rev. Stat. \u00a7 37-90-136 (1973) provides as follows:\n\u201cFor the purpose of aiding and preserving unto the state of Colorado and all its citizens the use of all ground waters of this state, whether tributary or nontributary to a natural stream, which waters are necessary for the health and prosperity of all the citizens of the state of Colorado, and for the growth, maintenance, and general welfare of the state, it is unlawful for any person to divert, carry, or transport by ditches, canals, pipelines, conduits, or any other manner any of the ground waters of this state, as said waters are in this section defined, into any other state for use therein.\u201d\nThe reciprocity requirement cannot, of course, be justified as a response to another State\u2019s unreasonable burden on commerce. Great Atlantic & Pacific Tea Co. v. Cottrell, 424 U. S. 366, 379-381 (1976).\n\u201cThe history of the relationship between the Federal Government and the States in the reclamation of the arid lands of the Western States is both long and involved, but through it runs the consistent thread of purposeful and continued deference to state water law by Congress.\u201d California v. United States, 438 U. S., at 653.\nSimilarly, this Court has encouraged States to resolve their water disputes through interstate compacts rather than by equitable apportionment adjudication. See Colorado v. Kansas, 320 U. S. 383, 392 (1943).\nSee, e. g., Prudential Ins. Co. v. Benjamin, 328 U. S. 408 (1946) (McCarran-Ferguson Act, 59 Stat. 33); International Shoe Co. v. Washington, 326 U. S. 310 (1945) (\u00a7 1606(a) of the Internal Revenue Code, 53 Stat. 1391); Whitfield v. Ohio, 297 U. S. 431 (1936) (Hawes-Cooper Act, 45 Stat. 1084); In re Rahrer, 140 U. S. 545 (1891) (Wilson Act, 26 Stat. 313).",
+        "type": "majority",
+        "author": "Justice Stevens"
+      },
+      {
+        "text": "Justice Rehnquist,\nwith whom Justice O\u2019Connor joins,\ndissenting.\nThe issue presented by this case, and the only issue, is whether the existence of the Commerce Clause of the United States Constitution by itself, in the absence of any action by Congress, invalidates some or all of Neb. Rev. Stat. \u00a746-613.01 (1978), which relates to ground water. But instead of confining its opinion to this question, the Court first quite gratuitously undertakes to answer the question of whether the authority of Congress to regulate interstate commerce, conferred by the same provision of the Constitution, would enable it to legislate with respect to groundwater overdraft in some or all of the States.\nThat these two questions are quite distinct leaves no room for doubt. Congress may regulate not only the stream of commerce itself, but also activities which affect interstate commerce, including wholly intrastate activities. See, e. g., Kirschbaum Co. v. Walling, 316 U. S. 517 (1942); United States v. Darby, 312 U. S. 100 (1941); Houston & Texas R. Co. v. United States, 234 U. S. 342 (1914). The activity upon which the regulatory effect of the congressional statute falls in many of these cases does not directly involve articles of commerce at all. For example, in Kirschbaum, the employees were engaged in the operation and maintenance of a loft building in which large quantities of goods for interstate commerce were produced; no one contended that these employees themselves, or the work which they actually performed, dealt with articles of commerce. Nonetheless, the provisions of the Fair Labor Standards Act were applied to them because Congress extended the terms of the Act not only to those who were \u201cengaged in commerce\u201d but also to those who were engaged \u201cin the production of goods for commerce.\u201d 316 U. S., at 522.\nThus, the authority of Congress under the power to regulate interstate commerce may reach a good deal further than the mere negative impact of the Commerce Clause in the absence of any action by Congress. Upon a showing that ground-water overdraft has a substantial economic effect on interstate commerce, for example, Congress arguably could regulate ground-water overdraft, even if ground water is not an \u201carticle of commerce\u201d itself. See, e. g., Hodel v. Virginia Surface Mining & Reclamation Assn., 452 U. S. 264, 281-283 (1981); id., at 310-313 (Rehnquist, J., concurring in judgment); Wickard v. Filburn, 317 U. S. 111 (1942). It is therefore wholly unnecessary to decide whether Congress could regulate ground-water overdraft in order to decide this case; since Congress has not undertaken such a regulation, I would leave the determination of its validity until such time as it is necessary to decide that question.\nThe question actually involved in this case is whether Neb. Rev. Stat. \u00a746-613.01 (1978) runs afoul of the unexercised authority of Congress to regulate interstate commerce. While the Court apparently agrees that our equitable apportionment decrees in cases such as Wyoming v. Colorado, 353 U. S. 953 (1957), and the execution and approval of interstate compacts apportioning water have given rise to \u201cthe legal expectation that under certain circumstances each State may restrict water within its borders,\u201d ante, at 956, it insists on an elaborate balancing process in which the State\u2019s \u201cinterest\u201d is weighed under traditional Commerce Clause analysis.\nI think that in more than one of our cases in which a State has invoked our original jurisdiction, the unsoundness of the Court\u2019s approach is manifest. For example, in Georgia v. Tennessee Copper Co., 206 U. S. 230, 237 (1907), the Court said:\n\u201cThis is a suit by a State for an injury to it in its capacity of gwcm-sovereign. In that capacity the State has an interest independent of and behind the titles of its citizens, in all the earth and air within its domain. It has the last word as to whether its mountains shall be stripped of their forests and its inhabitants shall breathe pure air.\u201d\nFive years earlier, in Kansas v. Colorado, 185 U. S. 125, 142, 145-146 (1902), the Court had made clear that a State\u2019s quasi-sovereign interest in the flow of surface and subterranean water within its borders was of the same magnitude as its interest in pure air or healthy forests.\nIn my view, these cases appropriately recognize the traditional authority of a State over resources within its boundaries which are essential not only to the well-being but often to the very lives of its citizens. In the exercise of this authority, a State may so regulate a natural resource as to preclude that resource from attaining the status of an \u201carticle of commerce\u201d for the purposes of the negative- impact of the Commerce Clause. It is difficult, if not impossible, to conclude that \u201ccommerce\u201d exists in an item that cannot be reduced to possession under state law and in which the State recognizes only a usufructuary right. \u201cCommerce\u201d cannot exist in a natural resource that cannot be sold, rented, traded, or transferred, but only used.\nOf course, a State may not discriminate against interstate commerce when it regulates even such a resource. If the State allows indiscriminate intrastate commercial dealings in a particular resource, it may have a difficult task proving that an outright prohibition on interstate commercial dealings is not such a discrimination. I had thought that this was the basis for this Court\u2019s decisions in Hughes v. Oklahoma, 441 U. S. 322 (1979), Pennsylvania v. West Virginia, 262 U. S. 553 (1923), and West v. Kansas Natural Gas Co., 221 U. S. 229 (1911). In each case, the State permitted a natural resource to be reduced to private possession, permitted an intrastate market to exist in that resource, and either barred interstate commerce entirely or granted its residents a commercial preference.\nBy contrast, Nebraska so regulates ground water that it cannot be said that the State permits any \u201ccommerce,\u201d intrastate or interstate, to exist in this natural resource. As with almost all of the Western States, Nebraska does- not recognize an absolute ownership interest in ground water, but grants landowners only a right to use ground water on the land from which it has been extracted. Moreover, the landowner\u2019s right to use ground water is limited. Nebraska landowners may not extract ground water \u201cin excess of a reasonable and beneficial use upon the land in which he owns, especially if such use is injurious to others who have substantial rights to the waters, and if the natural underground supply is insufficient for all owners, each is entitled to a reasonable proportion of the whole.\u201d Olson v. City of Wahoo, 124 Neb. 802, 811, 248 N. W. 304, 308 (1933). With the exception of municipal water systems, Nebraska forbids any transportation of ground water off the land owned or controlled by the person who has appropriated the water from its subterranean source. 208 Neb. 703, 710, 305 N. W. 2d 614, 619 (1981). See App. 68-69.\nNebraska places additional restrictions on ground-water users within certain areas, such as the portion of appellants\u2019 land situated in Nebraska, where the shortage of ground water is determined to be critical. Water users in appellants\u2019 district are permitted only to irrigate the acreage irrigated in 1977, or the average number of acres irrigated between 1972 and 1976, whichever is greater, and must obtain permission from the water district\u2019s board before any additional acreage may be placed under irrigation. The amount of ground water that may be extracted is strictly limited on an acre-inch-per-irrigated-acre basis. There are also detailed regulations as to the spacing of wells and the use and operation of flow meters. Id., at 71-82.\nSince Nebraska recognizes only a limited right to use ground water on land owned by the appropriator, it cannot be said that \u201ccommerce\u201d in ground water exists as far as Nebraska is concerned. Therefore, it cannot be said that Neb. Rev. Stat. \u00a746-613.01 (1978) either discriminates against, or \u201cburdens,\u201d interstate commerce. Section 46-613.01 is simply a regulation of the landowner\u2019s right to use ground water extracted from lands he owns within Nebraska. Unlike the Court, I cannot agree that Nebraska\u2019s limitation upon a landowner\u2019s right to extract water from his land situated in Nebraska for his own use on land he owns in an adjoining State runs afoul of Congress\u2019 unexercised authority to regulate interstate commerce.\nSimilarly, in City of Altus v. Carr, 255 F. Supp. 828 (WD Tex.), summarily aff\u2019d, 385 U. S. 35 (1966), Texas placed no restrictions upon the use or the intrastate sale of ground water. The \u201crule in Texas was that an owner of land could use all of the percolating water he could capture from the wells on his land for whatever beneficial purposes he needed it, on or off the land, and could likewise sell it to others for use on or off the land and outside the basin where produced, just as he could sell any other species of property.\u201d 255 F. Supp., at 833, n. 8. Texas\u2019 absolute ownership rule is an anomaly among the Western States. See 5 R. Clark, Waters and Water Rights \u00a7441 (1972 and 1978 Supp.). In Nebraska, as in most of the Western States, ground water is not treated as \u201cany other species of property.\u201d\nUnlike several other Western States, Nebraska does not entirely forbid ground water extracted in Nebraska to be used in other States. See Brief for City of El Paso as Amicus Curiae 2, n. 3. As noted by the Court, Nebraska merely places conditions on such a use of the State\u2019s ground water. A permit must be obtained from the Nebraska Department of Water Resources. If the requested withdrawal of ground water is determined to be \u201creasonable,. . . not contrary to the conservation and use of ground water, and . . . not otherwise detrimental to the public welfare,\u201d a permit will be issued so long as the \u201cstate in which the water is to be used grants reciprocal rights to withdraw and transport ground water from that state for use in the State of Nebraska.\u201d Neb. Rev. Stat. \u00a7 46-613.01 (1978).\nThe Court today invalidates only the reciprocity provision in \u00a7 46-613.01. Ante, at 957-958. Appellants, however, have never applied for the permit required by the Nebraska statute. I see nothing in the Court\u2019s opinion that would preclude the Nebraska Department of Water Resources from prohibiting appellants from transporting ground water into the Colorado portion of their land until they obtain the permit required by the statute. I also see nothing in the Court\u2019s opinion that would preclude the Department of Water Resources from denying appellants a permit because of a failure to satisfy the remaining conditions in the statute.",
+        "type": "dissent",
+        "author": "Justice Rehnquist,"
+      }
+    ],
+    "attorneys": [
+      "Richard A. Dudden argued the cause and filed a brief for appellants.",
+      "G. Roderic Anderson, Assistant Attorney General of Nebraska, argued the cause for appellee. With him on the brief was Paul L. Douglas, Attorney General, and Steven C. Smith, Special Assistant Attorney General."
+    ],
+    "corrections": "",
+    "head_matter": "SPORHASE et al. v. NEBRASKA ex rel. DOUGLAS, ATTORNEY GENERAL\nNo. 81-613.\nArgued March 30, 1982 \u2014\nDecided July 2, 1982\nStevens, J., delivered the opinion of the Court, in which Burger, C. J., and Brennan, White, Marshall, Blackmun, and Powell, JJ., joined. Rehnquist, J., filed a dissenting opinion, in which O\u2019Connor, J., joined, post, p. 961.\nRichard A. Dudden argued the cause and filed a brief for appellants.\nG. Roderic Anderson, Assistant Attorney General of Nebraska, argued the cause for appellee. With him on the brief was Paul L. Douglas, Attorney General, and Steven C. Smith, Special Assistant Attorney General.\nBriefs of amici curiae urging affirmance were filed by Jeff Bing aman, Attorney General, and Richard A. Simms, Jeffrey L. Fomaciari, and Stephen D. Dillon, Special Assistant Attorneys General, for the State of New Mexico; by John P. Frank and William L. Lutz for the Elephant Butte Irrigation District et al.; by Jon T. Brown, William B. Bonvillian, and Stephen E. Roady for the National Agricultural Lands Center et al.; and by Patrick A. Parenteau for the National Wildlife Federation et al.\nBriefs of amici curiae were filed for the State of California by George Deukmejian, Attorney General, R. H. Connett, Assistant Attorney General, and Roderick Walston and Gregory K. Wilkinson, Deputy Attorneys General; for the State of Colorado et al. by J. D. MacFarlane, Attorney General of Colorado, Richard F. Hennessey, Deputy Attorney General, Mary J. Mullarkey, Solicitor General, and Dennis M. Montgomery and William A. Paddock, Assistant Attorneys General, Steven F. Freudenthal, Attorney General of Wyoming, Walter Perry, Senior Assistant Attorney General, and Laurrance J. Wolfe, Assistant Attorney General, Robert T. Stephan, Attorney General of Kansas, Mark D. Meierhenry, Attorney General of South Dakota, John Ashcroft, Attorney General of Missouri, Richard H. Bryan, Attorney General of Nevada, and George Campbell, Deputy Attorney General, Robert O. Wefald, Attorney General of North Dakota, and David L. Wilkinson, Attorney General of Utah; and for the City of El Paso by Harry M. Reasoner and Charles J. Meyers."
+  },
+  "file_name": "0941-01",
+  "first_page_order": 979,
+  "last_page_order": 1003
+}

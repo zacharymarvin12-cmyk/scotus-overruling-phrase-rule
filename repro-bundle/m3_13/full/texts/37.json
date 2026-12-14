@@ -1,0 +1,1476 @@
+{
+  "id": 11470872,
+  "name": "HUDSON et al. v. UNITED STATES",
+  "name_abbreviation": "Hudson v. United States",
+  "decision_date": "1997-12-10",
+  "docket_number": "No. 96-976",
+  "first_page": "93",
+  "last_page": "117",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "522 U.S. 93"
+    },
+    {
+      "type": "parallel",
+      "cite": "139 L. Ed. 2d 450"
+    },
+    {
+      "type": "parallel",
+      "cite": "118 S. Ct. 488"
+    },
+    {
+      "type": "vendor",
+      "cite": "1997 U.S. LEXIS 7497"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1997-009"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "519 U. S. 867",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11638308,
+        11637799,
+        11637960,
+        11638151,
+        11637705,
+        11637839,
+        11638064,
+        11638257,
+        11637884,
+        11638007,
+        11638106,
+        11638204,
+        11637918,
+        11637759
+      ],
+      "year": 1996,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/519/0867-14",
+        "/us/519/0867-03",
+        "/us/519/0867-07",
+        "/us/519/0867-11",
+        "/us/519/0867-01",
+        "/us/519/0867-04",
+        "/us/519/0867-09",
+        "/us/519/0867-13",
+        "/us/519/0867-05",
+        "/us/519/0867-08",
+        "/us/519/0867-10",
+        "/us/519/0867-12",
+        "/us/519/0867-06",
+        "/us/519/0867-02"
+      ]
+    },
+    {
+      "cite": "82 F. 3d 639",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        7642963
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/82/0639-01"
+      ]
+    },
+    {
+      "cite": "102 F. 3d 1334",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        7643130
+      ],
+      "year": 1996,
+      "pin_cites": [
+        {
+          "parenthetical": "challenge to eviction from federally subsidized housing based on guilty plea to possession of drug paraphernalia as violative of double jeopardy"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/102/1334-01"
+      ]
+    },
+    {
+      "cite": "108 F. 3d 67",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        7624422
+      ],
+      "year": 1997,
+      "pin_cites": [
+        {
+          "parenthetical": "challenge to criminal fraud prosecution as foreclosed by previous debarment from Government contracting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/108/0067-01"
+      ]
+    },
+    {
+      "cite": "109 F. 3d 151",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        833964
+      ],
+      "year": 1997,
+      "pin_cites": [
+        {
+          "parenthetical": "challenge to criminal drug prosecution following general military discharge for same conduct as violative of double jeopardy"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/109/0151-01"
+      ]
+    },
+    {
+      "cite": "115 F. 3d 1173",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        11991126
+      ],
+      "year": 1997,
+      "pin_cites": [
+        {
+          "parenthetical": "challenge to SEC debarment proceeding as violative of double jeopardy"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/115/1173-01"
+      ]
+    },
+    {
+      "cite": "119 F. 3d 1077",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        199860
+      ],
+      "year": 1997,
+      "pin_cites": [
+        {
+          "parenthetical": "challenge to \"Megan's Law\" as violative of double jeopardy"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/119/1077-01"
+      ]
+    },
+    {
+      "cite": "1997 WL 623648",
+      "category": "reporters:specialty_west",
+      "reporter": "WL",
+      "year": 1997,
+      "pin_cites": [
+        {
+          "parenthetical": "challenge to FAA revocation of a commercial pilot's license as violative of double jeopardy"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1005",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "516 U. S. 442",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        324233
+      ],
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "452",
+          "parenthetical": "\"[Forfeiture . . . serves a deterrent purpose distinct from any punitive purpose\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/516/0442-01"
+      ]
+    },
+    {
+      "cite": "509 U. S. 688",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "704",
+          "parenthetical": "rejecting \"same-conduct\" test for double jeopardy purposes"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "363 U. S. 603",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6166718
+      ],
+      "year": 1960,
+      "pin_cites": [
+        {
+          "page": "617"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/363/0603-01"
+      ]
+    },
+    {
+      "cite": "163 U. S. 228",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        468219
+      ],
+      "year": 1896,
+      "pin_cites": [
+        {
+          "page": "235",
+          "parenthetical": "holding that quintessential criminal punishments may be imposed only \"by a judicial trial\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/163/0228-01"
+      ]
+    },
+    {
+      "cite": "343 U. S. 169",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11338131
+      ],
+      "year": 1952,
+      "pin_cites": [
+        {
+          "page": "178",
+          "parenthetical": "Jackson, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/343/0169-01"
+      ]
+    },
+    {
+      "cite": "509 U. S. 602",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        355668
+      ],
+      "year": 1993,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/509/0602-01"
+      ]
+    },
+    {
+      "cite": "509 U. S. 544",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        355858
+      ],
+      "year": 1993,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/509/0544-01"
+      ]
+    },
+    {
+      "cite": "348 U. S. 483",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931894
+      ],
+      "year": 1955,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/348/0483-01"
+      ]
+    },
+    {
+      "cite": "518 U. S. 267",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1730053
+      ],
+      "weight": 5,
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "284-285, n. 2"
+        },
+        {
+          "page": "290"
+        },
+        {
+          "page": "292"
+        },
+        {
+          "page": "270-271"
+        },
+        {
+          "page": "292"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/518/0267-01"
+      ]
+    },
+    {
+      "cite": "511 U. S. 767",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1147262
+      ],
+      "weight": 4,
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "777, n. 14"
+        },
+        {
+          "page": "781"
+        },
+        {
+          "page": "780-783"
+        },
+        {
+          "page": "784"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/511/0767-01"
+      ]
+    },
+    {
+      "cite": "31 U.S.C. \u00a7\u00a7 3729-3731",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 287",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "372 U. S. 144",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1765344
+      ],
+      "weight": 5,
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "168-169"
+        },
+        {
+          "page": "169"
+        },
+        {
+          "page": "169"
+        },
+        {
+          "page": "169"
+        },
+        {
+          "page": "169"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/372/0144-01"
+      ]
+    },
+    {
+      "cite": "350 U. S. 148",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12031774
+      ],
+      "year": 1956,
+      "pin_cites": [
+        {
+          "page": "154"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/350/0148-01"
+      ]
+    },
+    {
+      "cite": "459 U. S. 359",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6196436
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "366"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/459/0359-01"
+      ]
+    },
+    {
+      "cite": "421 U. S. 519",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        541745
+      ],
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "528",
+          "parenthetical": "\"In the constitutional sense, jeopardy describes the risk that is traditionally associated with a criminal prosecution\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/421/0519-01"
+      ]
+    },
+    {
+      "cite": "303 U. S. 391",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6141190
+      ],
+      "weight": 6,
+      "year": 1938,
+      "pin_cites": [
+        {
+          "page": "399"
+        },
+        {
+          "page": "399"
+        },
+        {
+          "page": "399",
+          "parenthetical": "emphasis added"
+        },
+        {
+          "page": "402"
+        },
+        {
+          "page": "399"
+        },
+        {
+          "page": "400"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/303/0391-01"
+      ]
+    },
+    {
+      "cite": "14 How. 13",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3478517
+      ],
+      "year": 1852,
+      "pin_cites": [
+        {
+          "page": "19"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/55/0013-01"
+      ]
+    },
+    {
+      "cite": "317 U. S. 537",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        304067
+      ],
+      "weight": 2,
+      "year": 1943,
+      "pin_cites": [
+        {
+          "page": "549",
+          "parenthetical": "quoting Moore v. Illinois, 14 How. 13, 19 (1852)"
+        },
+        {
+          "page": "548-549",
+          "parenthetical": "\"Only\" \"criminal punishment\" \"subjeet[s] the defendant to 'jeopardy within the constitutional meaning\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/317/0537-01"
+      ]
+    },
+    {
+      "cite": "520 U. S. 1165",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11686787,
+        11686819,
+        11686949,
+        11686700,
+        11686574,
+        11686544,
+        11686672,
+        11686640,
+        11686870,
+        11686904,
+        11686617,
+        11686751
+      ],
+      "year": 1997,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/520/1165-08",
+        "/us/520/1165-09",
+        "/us/520/1165-12",
+        "/us/520/1165-06",
+        "/us/520/1165-02",
+        "/us/520/1165-01",
+        "/us/520/1165-05",
+        "/us/520/1165-04",
+        "/us/520/1165-10",
+        "/us/520/1165-11",
+        "/us/520/1165-03",
+        "/us/520/1165-07"
+      ]
+    },
+    {
+      "cite": "92 F. 3d 1026",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        7635349
+      ],
+      "weight": 2,
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "1028, n. 3"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/92/1026-01"
+      ]
+    },
+    {
+      "cite": "14 F. 3d 536",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        10526437
+      ],
+      "weight": 2,
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "539"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/14/0536-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7371",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "12 U. S. C. \u00a7\u00a7 93",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 7,
+      "pin_cites": [
+        {
+          "page": "(b)(2)"
+        },
+        {
+          "page": "(b)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "12 CFR \u00a7\u00a7 31.2",
+      "category": "laws:admin_compilation",
+      "reporter": "C.F.R.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "(b)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "12 U. S. C. \u00a7\u00a7 84",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "(a)(1)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "448 U. S. 242",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1787659
+      ],
+      "weight": 4,
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "248-249"
+        },
+        {
+          "page": "248"
+        },
+        {
+          "page": "248-249"
+        },
+        {
+          "page": "249",
+          "parenthetical": "internal quotation marks omitted"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/448/0242-01"
+      ]
+    },
+    {
+      "cite": "490 U. S. 435",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        605295
+      ],
+      "weight": 6,
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "448"
+        },
+        {
+          "page": "438-439"
+        },
+        {
+          "page": "448"
+        },
+        {
+          "page": "448-449",
+          "parenthetical": "emphasis added"
+        },
+        {
+          "page": "447"
+        },
+        {
+          "page": "448-449"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/490/0435-01"
+      ]
+    },
+    {
+      "cite": "511 U. S. 767",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1147262
+      ],
+      "weight": 3,
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "802-803"
+        },
+        {
+          "page": "803-805"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/511/0767-01"
+      ]
+    },
+    {
+      "cite": "521 U. S. 346",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        916116
+      ],
+      "weight": 3,
+      "year": 1997,
+      "pin_cites": [
+        {
+          "page": "370"
+        },
+        {
+          "page": "369"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/521/0346-01"
+      ]
+    },
+    {
+      "cite": "297 U. S. 288",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3929479
+      ],
+      "year": 1936,
+      "pin_cites": [
+        {
+          "page": "345-348",
+          "parenthetical": "Brandeis, J., concurring"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/297/0288-01"
+      ]
+    },
+    {
+      "cite": "196 U. S. 283",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8291686
+      ],
+      "year": 1905,
+      "pin_cites": [
+        {
+          "page": "295"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/196/0283-01"
+      ]
+    },
+    {
+      "cite": "355 U. S. 184",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6164126
+      ],
+      "year": 1957,
+      "pin_cites": [
+        {
+          "page": "187"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/355/0184-01"
+      ]
+    },
+    {
+      "cite": "282 U. S. 568",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6932821
+      ],
+      "year": 1931,
+      "pin_cites": [
+        {
+          "page": "574-575"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/282/0568-01"
+      ]
+    },
+    {
+      "cite": "914 F. Supp. 85",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        7790564
+      ],
+      "year": 1996,
+      "opinion_index": 2,
+      "case_paths": [
+        "/f-supp/914/0085-01"
+      ]
+    },
+    {
+      "cite": "517 U. S. 292",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11744570
+      ],
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "297"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/517/0292-01"
+      ]
+    },
+    {
+      "cite": "509 U.S. 688",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "696, 704"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "284 U. S. 299",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        5719289
+      ],
+      "year": 1932,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/284/0299-01"
+      ]
+    },
+    {
+      "cite": "119 F. 3d 1077",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        199860
+      ],
+      "year": 1997,
+      "opinion_index": 2,
+      "case_paths": [
+        "/f3d/119/1077-01"
+      ]
+    },
+    {
+      "cite": "509 U. S. 688",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "704-705"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "518 U. S. 267",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1730053
+      ],
+      "weight": 2,
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "285, n. 2"
+        },
+        {
+          "page": "273"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/518/0267-01"
+      ]
+    },
+    {
+      "cite": "511 U. S. 767",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1147262
+      ],
+      "year": 1994,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/511/0767-01"
+      ]
+    },
+    {
+      "cite": "372 U. S. 144",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1765344
+      ],
+      "weight": 2,
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "168-169"
+        },
+        {
+          "page": "168-169"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/372/0144-01"
+      ]
+    },
+    {
+      "cite": "303 U. S. 391",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6141190
+      ],
+      "year": 1938,
+      "pin_cites": [
+        {
+          "page": "398-399"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/303/0391-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7371",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 2
+    },
+    {
+      "cite": "12 CFR \u00a7\u00a7 31.2",
+      "category": "laws:admin_compilation",
+      "reporter": "C.F.R.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "(b)"
+        },
+        {
+          "page": "(b)"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "12 U. S. C. \u00a7\u00a7 84",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "(a)(1)"
+        },
+        {
+          "page": "(a)(1)"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "490 U. S. 435",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        605295
+      ],
+      "weight": 2,
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "449"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/490/0435-01"
+      ]
+    },
+    {
+      "cite": "501 U. S. 957",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1107767
+      ],
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "979, n. 9",
+          "parenthetical": "opinion of Scalia, J."
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/501/0957-01"
+      ]
+    },
+    {
+      "cite": "510 U. S. 43",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        230623
+      ],
+      "weight": 3,
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "81-82",
+          "parenthetical": "Thomas, J., concurring in part and dissenting in part"
+        },
+        {
+          "page": "56, n. 2",
+          "parenthetical": "opinion of the Court"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/510/0043-01"
+      ]
+    },
+    {
+      "cite": "409 U. S. 232",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6173738
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "237",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/409/0232-01"
+      ]
+    },
+    {
+      "cite": "465 U. S. 354",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11335902
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "362-366"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/465/0354-01"
+      ]
+    },
+    {
+      "cite": "284 U. S. 299",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        5719289
+      ],
+      "year": 1932,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/284/0299-01"
+      ]
+    },
+    {
+      "cite": "509 U. S. 688",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "year": 1993,
+      "opinion_index": 3
+    },
+    {
+      "cite": "363 U. S. 603",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6166718
+      ],
+      "weight": 3,
+      "year": 1960,
+      "pin_cites": [
+        {
+          "page": "617"
+        },
+        {
+          "page": "617"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/363/0603-01"
+      ]
+    },
+    {
+      "cite": "518 U. S. 267",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1730053
+      ],
+      "weight": 2,
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "284-285, n. 2"
+        },
+        {
+          "page": "300",
+          "parenthetical": "Stevens, J., concurring in judgment in part and dissenting in part"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/518/0267-01"
+      ]
+    },
+    {
+      "cite": "372 U. S. 144",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1765344
+      ],
+      "weight": 2,
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "168-169"
+        },
+        {
+          "page": "168-169"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/372/0144-01"
+      ]
+    },
+    {
+      "cite": "350 U. S. 148",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12031774
+      ],
+      "year": 1956,
+      "pin_cites": [
+        {
+          "page": "154"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/350/0148-01"
+      ]
+    },
+    {
+      "cite": "448 U. S. 242",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1787659
+      ],
+      "weight": 2,
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "248-249"
+        },
+        {
+          "page": "254",
+          "parenthetical": "\"[I]t would be quite anomalous to hold that [the statute] created a criminal penalty for the purposes of the Self-Incrimination Clause but a civil penalty for all other purposes\""
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/448/0242-01"
+      ]
+    },
+    {
+      "cite": "490 U. S. 435",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        605295
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "449",
+          "parenthetical": "\"What we announce now is a rule for the rare case\""
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/490/0435-01"
+      ]
+    },
+    {
+      "cite": "509 U. S. 544",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        355858
+      ],
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "558-559"
+        }
+      ],
+      "opinion_index": 4,
+      "case_paths": [
+        "/us/509/0544-01"
+      ]
+    },
+    {
+      "cite": "511 U. S. 767",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1147262
+      ],
+      "weight": 2,
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "781-784"
+        }
+      ],
+      "opinion_index": 4,
+      "case_paths": [
+        "/us/511/0767-01"
+      ]
+    },
+    {
+      "cite": "372 U. S. 144",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1765344
+      ],
+      "weight": 3,
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "168-169"
+        },
+        {
+          "page": "169"
+        },
+        {
+          "page": "169"
+        }
+      ],
+      "opinion_index": 4,
+      "case_paths": [
+        "/us/372/0144-01"
+      ]
+    },
+    {
+      "cite": "448 U. S. 242",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1787659
+      ],
+      "weight": 2,
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "248"
+        },
+        {
+          "page": "249"
+        }
+      ],
+      "opinion_index": 4,
+      "case_paths": [
+        "/us/448/0242-01"
+      ]
+    },
+    {
+      "cite": "490 U. S. 435",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        605295
+      ],
+      "weight": 4,
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "447"
+        },
+        {
+          "page": "439, 452",
+          "parenthetical": "finding that $130,000 penalty was \"sufficiently disproportionate\" to $585 loss plus approximately $16,000 in Government expenses caused by Halper's fraud to constitute a second punishment in violation of double jeopardy"
+        },
+        {
+          "page": "449",
+          "parenthetical": "emphasizing that Halper was \"the rare case\" in which there was an \"overwhelmingly disproportionate\" fine"
+        }
+      ],
+      "opinion_index": 4,
+      "case_paths": [
+        "/us/490/0435-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1930,
+    "char_count": 47045,
+    "ocr_confidence": 0.512,
+    "pagerank": {
+      "raw": 7.634204833647902e-06,
+      "percentile": 0.9993835547941212
+    },
+    "sha256": "e5bb6440c2700ac2e720c84b2233c644ace607dd6c658fd32469f32236d936c8",
+    "simhash": "1:10e8b78c2a8e76b3",
+    "word_count": 7620
+  },
+  "last_updated": "2024-02-27T18:14:18.553223+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Rehnquist, C. J., delivered the opinion of the Court, in which O\u2019Con-nor, Scaua, Kennedy, and Thomas, JJ., joined. Scalia, J., filed a concurring opinion, in which Thomas, X, joined, post, p. 106. Stevens, X, post, p. 106, and Souter, X, post, p. 112, filed opinions concurring in the judgment. Breyer, X, filed an opinion concurring in the judgment, in which Ginsburg, X, joined, post, p. 115.",
+      "with whom Justice Thomas joins,",
+      "with whom Justice Ginsburg joins,"
+    ],
+    "parties": [
+      "HUDSON et al. v. UNITED STATES"
+    ],
+    "opinions": [
+      {
+        "text": "CHIEF Justice Rehnquist\ndelivered the opinion of the Court.\nThe Government administratively imposed monetary penalties and occupational debarment on petitioners for violation of federal banking statutes, and later criminally indicted them for essentially the same conduct. We hold that the Double Jeopardy Clause of the Fifth Amendment is not a bar to the later criminal prosecution because the administrative proceedings were civil, not criminal. Our reasons for so holding in large part disavow the method of analysis used in United States v. Halper, 490 U. S. 435, 448 (1989), and reaffirm the previously established rule exemplified in United States v. Ward, 448 U. S. 242, 248-249 (1980).\nDuring the early and mid-1980\u2019s, petitioner John Hudson was the chairman and controlling shareholder of the First National Bank of Tipton (Tipton) and the First National Bank of Hammon (Hammon). During the same period, petitioner Jack Rackley was president of Tipton and a member of the board of directors of Hammon, and petitioner Larry Baresel was a member of the board of directors of both Tipton and Hammon.\nAn examination of Tipton and Hammon led the Office of the Comptroller of the Currency (OCC) to conclude that petitioners had used their bank positions to arrange a series of loans to third parties in violation of various federal banking statutes and regulations. According to the OCC, those loans, while nominally made to third parties, were in reality made to Hudson in order to enable him to redeem bank stock that he had pledged as collateral on defaulted loans.\nOn February 13,1989, OCC issued a \u201cNotice of Assessment of Civil Money Penalty.\u201d The notice alleged that petitioners had violated 12 U. S. C. \u00a7\u00a7 84(a)(1) and 375b (1982 ed.) and 12 CFR \u00a7\u00a7 31.2(b) and 215.4(b) (1986) by causing the banks with which they were associated to make loans to nominee borrowers in a maimer that unlawfully allowed Hudson to receive the benefit of the loans. App. to Pet. for Cert. 89a. The notice also alleged that the illegal loans resulted in losses to Tipton and Hammon of almost $900,000 and contributed to the failure of those banks. Id., at 97a. However, the notice contained no allegation of any harm to the Government as a result of petitioners\u2019 conduct. \u201cAfter taking into account the size of the financial resources and the good faith of [petitioners], the gravity of the violations, the history of previous violations and other matters as justice may require, as required by 12 U. S. C. \u00a7\u00a7 93(b)(2) and 504(b),\u201d OCC assessed penalties of $100,000 against Hudson and $50,000 each against Raekley and Baresel. Id., at 89a. On August 31, 1989, OCC also issued a \u201cNotice of Intention to Prohibit Further Participation\u201d against each petitioner. Id., at 99a. These notices, which were premised on the identical allegations that formed the basis for the previous notices, informed petitioners that OCC intended to bar them from further participation in the conduct of \u201cany insured depository institution.\u201d Id., at 100a.\nIn October 1989, petitioners resolved the OCC proceedings against them by each entering into a \u201cStipulation and Consent Order.\u201d These consent orders provided that Hudson, Baresel, and Raekley would pay assessments of $16,500, $15,000, and $12,500 respectively. Id., at 130a, 140a, 135a. In addition, each petitioner agreed not to \u201cparticipate in any manner\u201d in the affairs of any banking institution without the written authorization of the OCC and all other relevant regulatory agencies. Id., at 131a, 141a, 136a.\nIn August 1992, petitioners were indicted in the Western District of Oklahoma in a 22-eount indictment on charges of conspiracy, 18 U. S. C. \u00a7371, misapplication of bank funds, \u00a7\u00a7656 and 2, and making false bank entries, \u00a71005. The violations charged in the indictment rested on the same lending transactions that formed the basis for the prior administrative actions brought by OCC. Petitioners moved to dismiss the indictment on double jeopardy grounds, but the District Court denied the motions. The Court of Appeals affirmed the District Court\u2019s holding on the nonparticipation sanction issue, but vacated and remanded to the District Court on the money sanction issue. 14 F. 3d 536 (CA10 1994). The District Court on remand granted petitioners\u2019 motion to dismiss the indictments. This time the Government appealed, and the Court of Appeals reversed. 92 F. 3d 1026 (1996). That court held, following HaVper, that the actual fines imposed by the Government were not so grossly disproportional to the proved damages to the Government as to render the sanctions \u201cpunishment\u201d for double jeopardy purposes. We granted certiorari, 520 U. S. 1165 (1997), because of concerns about the wide variety of novel double jeopardy claims spawned in the wake of Halper. We now affirm, but for different reasons.\nThe Double Jeopardy Clause provides that no \u201cperson [shall] be subject for the same offence to be twice put in jeopardy of life or limb.\u201d We have long recognized that the Double Jeopardy Clause does not prohibit the imposition of all additional sanctions that could, \u201c\u2018in common parlance,\u2019\u201d be described as punishment. United States ex rel. Marcus v. Hess, 317 U. S. 537, 549 (1943) (quoting Moore v. Illinois, 14 How. 13, 19 (1852)). The Clause protects only against the imposition of multiple criminal punishments for the same offense, Helvering v. Mitchell, 303 U. S. 391, 399 (1938); see also Hess, supra, at 548-549 (\u201cOnly\u201d \u201ccriminal punishment\u201d \u201csubjeet[s] the defendant to \u2018jeopardy within the constitutional meaning\u201d); Breed v. Jones, 421 U. S. 519, 528 (1975) (\u201cIn the constitutional sense, jeopardy describes the risk that is traditionally associated with a criminal prosecution\u201d), and then only when such occurs in successive proceedings, see Missouri v. Hunter, 459 \u00da. S. 359, 366 (1983).\nWhether a particular punishment is criminal or civil is, at least initially, a matter of statutory construction. Helvering, supra, at 399. A court must first ask whether the legislature, \u201cin establishing the penalizing mechanism, indicated either expressly or impliedly a preference for one label or the other.\u201d Ward, 448 U. S., at 248. Even in those eases where the legislature \u201chas indicated an intention to establish a civil penalty, we have inquired further whether the statutory scheme was so punitive either in purpose or effect,\u201d id., at 248-249, as to \u201ctransfor[m] what was clearly intended as a civil remedy into a criminal penalty,\u201d Rex Trailer Co. v. United States, 350 U. S. 148, 154 (1956).\nIn making this latter determination, the factors listed in Kennedy v. Mendoza-Martinez, 372 U. S. 144, 168-169 (1963), provide useful guideposts, including: (1) \u201c[wjhether the sanction involves an affirmative disability or restraint\u201d; (2) \u201cwhether it has historically been regarded as a punishment\u201d; (3) \u201cwhether it comes into play only on a finding of scienter (4) \u201cwhether its operation will promote the traditional aims of punishment \u2014 retribution and deterrence\u201d; (5) \u201cwhether the behavior to which it applies is already a crime\u201d; (6) \u201cwhether an alternative purpose to which it may rationally be connected is assignable for it\u201d; and (7) \u201cwhether it appears excessive in relation to the alternative purpose assigned.\u201d It is important to note, however, that \u201cthese factors must be considered in relation to the statute on its face,\u201d id., at 169, and \u201conly the clearest proof\u201d will suffice to override legislative intent and transform what has been denominated a civil remedy into a criminal penalty, Ward, supra, at 249 (internal quotation marks omitted).\nOur opinion in United States v. Halper marked the first time we applied the Double Jeopardy Clause to a sanction without first determining that it was criminal in nature. In that case, Irwin Halper was convicted of, inter alia, violating the criminal false claims statute, 18 U. S. C. \u00a7 287, based on his submission of 65 inflated Medicare claims each of which overcharged the Government by $9. He was sentenced to two years\u2019 imprisonment and fined $5,000. The Government then brought an action against Halper under the civil False Claims Act, 31 U.S.C. \u00a7\u00a7 3729-3731 (1982 ed., Supp. II). The remedial provisions of the False Claims Act provided that a violation of the Act rendered one \u201cliable to the United States Government for a civil penalty of $2,000, an amount equal to 2 times the amount of damages the Government sustains because of the act of that person, and costs of the civil action.\u201d Id., \u00a7 3729. Given Halper\u2019s 65 separate violations of the Act, he appeared to be liable for a penalty of $130,000, despite the fact he actually defrauded the Government of less than $600. However, the District Court, concluded that a penalty of this magnitude would violate the Double Jeopardy Clause in light of Halper\u2019s previous criminal conviction. While explicitly recognizing that the statutory damages provision of the Act \u201cwas not itself a criminal punishment,\u201d the District Court nonetheless concluded that application of the full penalty to Halper would constitute a second \u201cpunishment\u201d in violation of the Double Jeopardy Clause. 490 U. S., at 438-439.\nOn direct appeal, this Court affirmed. As the Halper Court saw it, the imposition of \u201cpunishment\u201d of any kind was subject to double jeopardy constraints, and whether a sanction constituted \u201cpunishment\u201d depended primarily on whether it served the traditional \u201cgoals of punishment,\u201d namely, \u201cretribution and deterrence.\u201d Id., at 448. Any sanction that was so \u201coverwhelmingly disproportionate\u201d to the injury caused that it could not \u201cfairly be said solely to serve [the] remedial purpose\u201d of compensating the Government for its loss, was thought to be explainable only as \u201cserving either retributive or deterrent purposes.\u201d See id., at 448-449 (emphasis added).\nThe analysis applied by the Halper Court deviated from our traditional double jeopardy doctrine in two key respects. First, the Halper Court bypassed the threshold question: whether the successive punishment at issue is a \u201ccriminal\u201d punishment. Instead, it focused on whether the sanction, regardless of whether it was civil or criminal, was so grossly disproportionate to the harm caused as to constitute \u201cpunishment.\u201d In so doing, the Court elevated a single Kennedy factor \u2014 whether the sanction appeared excessive in relation to its nonpunitive purposes \u2014 to dispositive status. But as we emphasized in Kennedy itself, no one factor should be considered controlling as they \u201cmay often point in differing directions.\u201d 372 U. S., at 169. The second significant departure in Halper. was the Court\u2019s decision to \u201casses[s] the character of the actual sanctions imposed,\u201d 490 U. S., at 447, rather than, as Kennedy demanded, evaluating the \u201cstatute on its face\u201d to determine whether it provided for what amounted to a criminal sanction, 372 U. S., at 169.\nWe believe that Halper\u2019s deviation from longstanding double jeopardy principles was ill considered. AlS subsequent eases have demonstrated, Hamper\u2019s test for determining whether a particular sanction is \u201cpunitive,\u201d and thus subject to the strictures of the Double Jeopardy Clause, has proved unworkable. We have since recognized that all civil penalties have some deterrent effect. See Department of Revenue of Mont. v. Kurth Ranch, 511 U. S. 767, 777, n. 14 (1994); United States v. Ursery, 518 U. S. 267, 284-285, n. 2 (1996). If a sanction must be \u201csolely\u201d remedial (i. e., entirely nonde-terrent) to avoid implicating the Double Jeopardy Clause, then no civil penalties are beyond the scope of the Clause. Under Halper\u2019s method of analysis, a court must also look at the \u201csanction actually imposed\u201d to determine whether the Double Jeopardy Clause is implicated. Thus, it will not be possible to determine whether the Double Jeopardy Clause is violated until a defendant has proceeded through a trial to judgment. But in those eases where the civil proceeding follows the criminal proceeding, this approach flies in the face of the notion that the Double Jeopardy Clause forbids the government from even \u201cattempting a second time to punish criminally.\u201d Helvering, 303 U. S., at 399 (emphasis added).\nFinally, it should be noted that some of the ills at which Halper was directed are addressed by other constitutional provisions. The Due Process and Equal Protection Clauses already protect individuals from sanctions which are downright irrational. Williamson v. Lee Optical of Okla., Inc., 348 U. S. 483 (1955). The Eighth Amendment protects against excessive civil fines, including forfeitures. Alexander v. United States, 509 U. S. 544 (1993); Austin v. United States, 509 U. S. 602 (1993). The additional protection afforded by extending double jeopardy protections to proceedings heretofore thought to be civil is more than offset by the confusion created by attempting to distinguish between \u201cpunitive\u201d and \u201cnonpunitive\u201d penalties.\nApplying traditional double jeopardy principles to the facts of this ease, it is clear that the criminal prosecution of these petitioners would not. violate the Double Jeopardy Clause. It is evident that Congress intended the OCC money penalties and debarment sanctions imposed for violations of 12 U. S. C. \u00a7\u00a7 84 and 375b to be civil in nature. As for the money penalties, both \u00a7\u00a7 93(b)(1) and 504(a), which authorize the imposition of monetary penalties for violations of \u00a7\u00a7 84 and 375b respectively, expressly provide that such penalties are \u201ccivil.\u201d While the provision authorizing debarment contains no language explicitly denominating the sanction as civil, we think it significant that the authority to issue debarment orders is conferred upon the \u201cappropriate Federal banking agencies].\u201d \u00a7\u00a7 1818(e)(1)-(3). That such authority was conferred upon administrative agencies is prima facie evidence that Congress intended to provide for a civil sanction. See Helvering, supra, at 402; United States v. Spector, 343 U. S. 169, 178 (1952) (Jackson, J., dissenting) (\u201cAdministrative determinations of liability to deportation have been sustained as constitutional only by considering them to be-exclusively civil in nature, with no criminal consequences or connotations\u201d); Wong Wing v. United States, 163 U. S. 228, 235 (1896) (holding that quintessential criminal punishments may be imposed only \u201cby a judicial trial\u201d).\nTurning to the second stage of the Ward test, we find-that there is little evidence, much less the clearest proof that we require, suggesting that either OCC money penalties or debarment sanctions are \u201cso punitive in form and effect as to render them criminal despite Congress\u2019 intent to the contrary.\u201d Ursery, supra, at 290. First, neither money penalties nor debarment has historically been viewed as punishment. We have long recognized that \u201crevocation of a privilege voluntarily granted,\u201d such as a debarment, \u201cis characteristically free of the punitive criminal element.\u201d Helvering, 303 U. S., at 399, and n. 2. Similarly, \u201cthe payment of fixed or variable sums of money [is a] sanction which ha[s] been recognized as enforeible by civil proceedings since the original revenue law of 1789.\u201d Id., at 400.\nSecond, the sanctions imposed not an tive disability or restraint,\u201d as that term is normally understood. While petitioners have been prohibited from further participating in the banking industry, this is \u201ccertainly nothing approaching the 'infamous punishment\u2019 of imprisonment.\u201d Flemming v. Nestor, 363 U. S. 603, 617 (1960). Third, neither sanction comes into play \u201conly\u201d on a finding of scienter. The provisions under which the money penalties were imposed, 12 U. S. C. \u00a7\u00a7 93(b) and 504, allow for the assessment of a penalty against any person \u201cwho violates\u201d any of the underlying banking statutes, without regard to the violator\u2019s state of mind. \u201cGood faith\u201d is considered by OCC in determining the amount of the penalty to be imposed, \u00a7 93(b)(2), but a penalty ean be imposed even in the absence of bad faith. The fact that petitioners\u2019 \u201cgood faith\u201d was considered in determining the amount of the penalty to be imposed in this case is irrelevant, as we look only'to \u201cthe statute on its face\u201d to determine whether a penalty is criminal in nature. Kennedy, 372 U. S., at 169. Similarly, while debarment may be imposed for a \u201cwillful\u201d disregard \u201cfor the safety or soundness of [an] insured depository institution,\u201d willfulness is not a prerequisite to debarment; it is sufficient that the disregard for the safety and soundness of the institution was \u201ccontinuing.\" \u00a7 1818(e)(1)(C)(ii).\nFourth, the conduct for which OCC sanctions are imposed may also be criminal (and in this ease formed the basis for petitioners\u2019 indictments). This fact is insufficient to render the money penalties and debarment sanctions criminally punitive, Ursery, 518 U. S., at 292, particularly in the double jeopardy context, see United States v. Dixon, 509 U. S. 688, 704 (1993) (rejecting \u201csame-conduct\u201d test for double jeopardy purposes).\nFinally, we recognize that the imposition of both money penalties and debarment sanctions will deter others from emulating petitioners\u2019 conduct, a traditional goal of criminal punishment. But the mere presence of this purpose is insufficient to render a sanction criminal, as deterrence \u201cmay serve civil as well as criminal goals.\u201d Ursery, supra, at 292; see also Bennis v. Michigan, 516 U. S. 442, 452 (1996) (\u201c[Forfeiture . . . serves a deterrent purpose distinct from any punitive purpose\u201d). For example, the sanctions at issue here, while intended to deter future wrongdoing, also serve to promote the stability of the banking industry. To hold that the mere presence of a deterrent purpose renders such sanctions \u201ccriminal\u201d for double jeopardy purposes would severely undermine the Government\u2019s ability to engage in effective regulation of institutions sueh as banks.\nIn sum, there simply is very little showing, to say nothing of the \u201cclearest proof \u201d required by Ward, that OCC money penalties and debarment sanctions are criminal.. The Double Jeopardy Clause is therefore no obstacle to their trial on the pending indictments, and it may proceed.\nThe judgment of the Court of Appeals for the Tenth Circuit is accordingly\nAffirmed.\nTipton and Hammon are two very small towns in western Oklahoma.\nThe consent orders also contained language providing that they did not constitute \"a waiver of any right, power, or authority of any other representatives of the United States, or agencies thereof, to bring other actions deemed appropriate.\u201d App. to Pet. for Cert. 133a, 143a, 138a. The Court of Appeals ultimately held that this provision was not a waiver of petitioners\u2019 double jeopardy claim. 14 F. 3d 536, 539 (CA10 1994).\nOnly petitioner Raekley was indicted for making false bank entries in violation of 18 U. S. C. \u00a7 1005.\nE. g., Zukas v. Hinson, 1997 WL 623648 (CA11, Oet. 21, 1997) (challenge to FAA revocation of a commercial pilot\u2019s license as violative of double jeopardy); E. B. v. Verniero, 119 F. 3d 1077 (CA3 1997) (challenge to \u201cMegan\u2019s Law\u201d as violative of double jeopardy); Jones v. Securities & Exchange Comm\u2019n, 115 F. 3d 1173 (CA4 1997) (challenge to SEC debarment proceeding as violative of double jeopardy); United States v. Rice, 109 F. 3d 151 (CA3 1997) (challenge to criminal drug prosecution following general military discharge for same conduct as violative of double jeopardy); United States v. Hatfield, 108 F. 3d 67 (CA4 1997) (challenge to criminal fraud prosecution as foreclosed by previous debarment from Government contracting); Taylor v. Cisneros, 102 F. 3d 1334 (CA3 1996) (challenge to eviction from federally subsidized housing based on guilty plea to possession of drug paraphernalia as violative of double jeopardy); United States v. Galan, 82 F. 3d 639 (CA5) (challenge to prosecution for prison escape following prison disciplinary proceeding as violative of double jeopardy), cert. denied, 519 U. S. 867 (1996).\nIn his concurrence, Justice Stevens criticizes us for reexamining our Halper opinion rather than deciding the case on what he believes is the narrower Blockburger grounds. But the question upon which we granted certiorari in this ease is \u201cwhether imposition upon petitioners of monetary-fines as in personam civil penalties by the Department of the Treasury, together with other sanctions, is \u2018punishment\u2019 for purposes of the Double Jeopardy Clause.\u201d Pet. for Cert. i. It is this question, and not the Blockburger issue, upon which there is a conflict among the Courts of Appeals. Indeed, the Court of Appeals for the Tenth Circuit in this case did not even pass upon the Bloekbwrger question, finding it unnecessary to do so. 92 F. 3d, at 1028, n. 3.\nIn Kurth Ranch, we held that the presence a purpose effect is not dispositive of the double jeopardy question. 511 U. S., at 781. Rather, we applied a Kennedy-like test, see 511 U. S., at 780-783, before concluding that Montana\u2019s dangerous drug tax was \u201cthe functional equivalent of a successive criminal prosecution,\u201d id., at 784. Similarly, in Ursery, we rejected the notion that civil in rem forfeitures violate the Double Jeopardy Clause. 518 U. S., at 270-271. We upheld such forfeitures, relying on the historical support for the notion that such forfeitures are civil and thus do not implicate double jeopardy. Id., at 292.\n\u201cWe... hold that under the Double Jeopardy Clause a defendant who already has been punished in a criminal prosecution may not be subjected to an additional civil sanction to the extent that the second sanction may not fairly be characterized as remedial, but only as a deterrent or retribution.\u201d United States v. Halper, 490 U. S. 435, 448-449 (1989).",
+        "type": "majority",
+        "author": "CHIEF Justice Rehnquist"
+      },
+      {
+        "text": "Justice Scalia,\nwith whom Justice Thomas joins,\nconcurring.\nI wholly agree with the Court\u2019s conclusion that Halper\u2019s test for whether a sanction is \u201cpunitive\u201d was ill considered and unworkable. Ante, at 101-102. Indeed, it was the absurdity of trying to force the Halper analysis upon the Montana tax scheme at issue in Department of Revenue of Mont v. Kurth Ranch, 511 U. S. 767 (1994), that prompted me to focus on the prior question whether the Double Jeopardy Clause even contains a multiple-punishments prong. See id., at 802-803. That evaluation led me to the conclusion that the Double Jeopardy Clause prohibits successive prosecution, not successive punishment, and that we should therefore \u201cput the Halper genie back in the bottle.\u201d Id., at 803-805. Today\u2019s opinion uses a somewhat different bottle than I would, returning the law to its state immediately prior to Halper \u2014 which acknowledged a constitutional prohibition of multiple punishments but required successive criminal prosecutions. So long as that requirement is maintained, our multiple-punishments jurisprudence essentially duplicates what I believe to be the correct double jeopardy law, and will be as harmless in the future as it was pre-Halper. Accordingly, I am pleased to concur.",
+        "type": "concurrence",
+        "author": "Justice Scalia,"
+      },
+      {
+        "text": "Justice Stevens,\nconcurring in the judgment.\nThe maxim that \u201chard cases make bad law\u201d may also apply to easy eases. As I shall explain, this case could easily be decided by the straightforward application of well-established precedent. Neither such a disposition, nor anything in the opinion of the Court of Appeals, would require a reexamination of the central holding in United States v. Halper, 490 U. S. 435 (1989), or of the language used in that unanimous opinion. Any proper concern about the danger that that opinion might be interpreted too expansively would be more appropriately addressed in a ease that was either incorrectly decided or that at least raised a close or difficult question. In my judgment it is most unwise to use this case as a vehicle for the substitution of a rather open-ended attempt to define the concept of punishment for the portions of the opinion in Halper that trouble the Court. Accordingly, while I have no hesitation about concurring in the Court\u2019s judgment, I do not join its opinion.\nAs is evident from the first sentence of the Court\u2019s opinion, this is an extremely easy case. It has been settled since the decision in Blockburger v. United States, 284 U. S. 299 (1932), that the Double Jeopardy Clause is not implicated simply because a criminal charge involves \u201cessentially the same conduct\u201d for which a defendant has previously been punished. See, e.g., United States v. Dixon, 509 U.S. 688, 696, 704 (1993); Rutledge v. United States, 517 U. S. 292, 297 (1996). Unless a seeond proceeding involves the \u201csame offense\u201d as the first, there is no double jeopardy. The two proceedings at issue here involved different offenses that were not even arguably the same under Blockburger.\nUnder Blockburger\u2019s \u201csame-elements\u201d test, two provisions are not the \u201csame offense\u201d if each contains an element not included in the other. Dixon, 509 U. S., at 696. The penalties imposed on the petitioners in 1989 were based on violations of 12 U. S. C. \u00a7\u00a7 84(a)(1) and 375b (1982 ed.) and 12 CFR \u00a7\u00a7 31.2(b) and 215.4(b) (1986). Each of these provisions required proof that extensions of credit exceeding certain limits were made, but did not require proof of an intent to defraud or the making of any false entries in bank records. The 1992 indictment charged violations of 18 U. S. C. \u00a7\u00a7 371, 656, and 1005 and alleged a conspiracy to willfully misapply bank funds and to make false banking entries, as well as the making of such entries; none of those charges required proof that any lending limit had been exceeded.\nThus, I think it would a ease double jeopardy claim that would be any easier to decide than this one.\nII\nThe Court not only ignores the most obvious and straightforward basis for affirming the judgment of the Court of Appeals; it also has nothing to say about that court\u2019s explanation of why the reasoning in our opinion in United States v. Halper supported a rejection of petitioners\u2019 double jeopardy claim. Instead of granting certiorari to consider a possible error in the Court of Appeals\u2019 reasoning or its judgment, the Court candidly acknowledges that it was motivated by \u201cconcerns about the wide variety of novel double jeopardy claims spawned in the wake of Halper\u201d Ante, at 98.\nThe Court\u2019s opinion seriously of those concerns. Its list of eases illustrating the problem cites seven cases decided in the last two years. Ante, at 98, n. 4. In every one of those cases, however, the Court of Appeals rejected the double jeopardy claim. The only ruling by any court favorable to any of these \u201cnovel\u201d claims was a preliminary injunction entered by a District Court postponing implementation of New Jersey\u2019s novel, controversial \u201cMegan\u2019s Law.\u201d E. B. v. Poritz, 914 F. Supp. 85 (NJ 1996), rev\u2019d, E. B. v. Verniero, 119 F. 3d 1077 (CA3 1997). Thus, the eases cited by the Court surely do not indicate any need to revisit Halper.\nThe Court also claims that two practical flaws in the Halper opinion warrant a prompt adjustment in our double jeopardy jurisprudence. First, the Court asserts that Halper\u2019s test is unworkable because it permits only successive sanctions that are \u201csolely\u201d remedial. Ante, at 102. Though portions of Halper were consistent with such a reading, the express statement of its holding was much narrower. Of greater importance, the Court has since clarified this very point:\n\u201cWhether a particular sanction \u2018cannot fairly be said solely to serve a remedial purpose\u2019 is an inquiry radically different from that we have traditionally employed in order to determine whether, as a categorical matter, a civil sanction is subject to the Double Jeopardy Clause. Yet nowhere in Halper does the Court purport to make such a sweeping change in the law, instead emphasizing repeatedly the narrow scope of its decision.\u201d United States v. Ursery, 518 U. S. 267, 285, n. 2 (1996).\nHaving just recently emphasized Halper\u2019s narrow rule in Ursery, it is quite odd for the Court now to suggest that its overbreadth has created some sort of judicial emergency.\nSecond, the Court expresses the concern that when a civil proceeding follows a criminal punishment, Halper would require a court to wait until judgment is imposed in the successive proceeding before deciding whether the latter sanction violates double jeopardy. Ante, at 102. That concern is wholly absent in this ease, however, because the criminal indictment followed administrative sanctions. There can be no doubt that any fine or sentence imposed on the criminal counts would be \u201cpunishment.\u201d If the indictment charged the same offense for which punishment had already been imposed, the prosecution itself would be barred by the Double Jeopardy Clause no matter how minor the criminal sanction sought in the second proceeding.\nThus, the concerns that the Court identifies merely emphasize the accuracy of the comment in Halper itself that it announced \u201ca rule for the rare ease .. . where a fixed-penalty provision subjects a prolific but small-gauge offender to a sanction overwhelmingly disproportionate to the damages he has caused.\u201d 490 U. S., at 449.\nIll\nDespite my disagreement with the Court\u2019s decision to use this case as a rather lame excuse for writing a gratuitous essay about punishment, I do agree with its reaffirmation of the central holding of Halper and Department of Revenue of Mont. v. Kurth Ranch, 511 U. S. 767 (1994). Both of those cases held that sanctions imposed in civil proceedings constituted \u201cpunishment\u201d barred by the Double Jeopardy Clause. Those holdings reconfirmed the settled proposition that the Government cannot use the \u201ccivil\u201d label to escape entirely the Double Jeopardy Clause\u2019s command, as we have recognized for at least six decades. See United States v. La Franca, 282 U. S. 568, 574-575 (1931); Helvering v. Mitchell, 303 U. S. 391, 398-399 (1938). That proposition is extremely important because the States and the Federal Government have an enormous array of civil administrative sanctions at their disposal that are capable of being used to punish persons repeatedly for the same offense, violating the bedrock double jeopardy principle of finality. \u201cThe underlying idea, one that is deeply ingrained in at least the Anglo-American system of jurisprudence, is that the State with all its resources and power should not be allowed to make repeated attempts to convict an individual for an alleged offense, thereby subjecting him to embarrassment, expense and ordeal and compelling him to live in a continuing state of anxiety and insecurity ....\u201d Green v. United States, 355 U. S. 184, 187 (1957). However the Court chooses to recalibrate the meaning of punishment for double jeopardy purposes, our doctrine still limits multiple sanctions of the rare sort contemplated by Halper.\nIV\nToday, as it did in Halper itself, the Court relies on the sort of multifactor approach to the definition of punishment that we used in Kennedy v. Mendoza-Martinez, 372 U. S. 144, 168-169 (1963), to identify situations in which a civil sanction is punitive. Whether the Court\u2019s reformulation of Halper\u2019s test will actually affect the outcome of any cases remains to be seen. Perhaps it will not, since the Court recommends consideration of whether a sanction\u2019s \u201c \u2018operation will promote the traditional aims of punishment \u2014 retribution and deterrence,\u2019\u201d and \u201c\u2018whether it appears excessive in relation to the alternative [nonpunitive] purpose assigned.\u2019\u201d Ante, at 99-100 (quoting Kennedy, 372 U. S., at 168-169). Those factors look awfully similar to the reasoning in Halper, and while we are told that they are never by themselves disposi-tive, ante, at 101, they should be capable of tipping the balance in extreme eases. The danger in changing approaches midstream, rather than refining our established approach on an incremental basis, is that the Government and lower courts may be unduly influenced by the Court\u2019s new attitude, rather than its specific prescribed test.\nIt is, of course, entirely appropriate for the Court to perform a lawmaking function as a necessary incident to its Article III responsibility for the decision of \u201cCases\u201d and \u201cControversies.\u201d In my judgment, however, a desire to reshape the law does not provide a legitimate basis for issuing what amounts to little more than an advisory opinion that, at best, will have the precedential value of pure dictum and may in time unduly restrict the protections of the Double Jeopardy Clause. \u201cIt is not the habit of the Court to decide questions of a constitutional nature unless absolutely necessary to a decision of the case.\u201d Burton v. United States, 196 U. S. 283, 295 (1905); see also Ashwander v. TVA, 297 U. S. 288, 345-348 (1936) (Brand\u00e9is, J., concurring). Accordingly, while I concur in the judgment of affirmance, I do not join the Court\u2019s opinion.\nTitle 12 U. S. C. \u00a7 84(a)(1) prohibits total loans and extensions of credit by a national banking association to any one borrower from exceeding 15 percent of the bank\u2019s unimpaired capital and surplus. Title 12 U. S. C. \u00a7 375b and 12 CFR \u00a7\u00a7 31.2(b) and 215.4(b) (1986) impose similar lending limits on loans to bank officers and other insiders.\nPetitioners challenge this conclusion by relying on dicta from Kansas v. Hendricks, 521 U. S. 346, 370 (1997). There, after rejecting a double jeopardy challenge to Kansas\u2019 Sexually Violent Predator Act, the Court added: \u201cThe Blockburger test, however, simply does not apply outside of the successive prosecution context.\u201d Ibid. This statement, pure dictum, was unsupported by any authority and contradicts the earlier ruling in United States v. Dixon, 509 U. S. 688, 704-705 (1993), that the Blockburger analysis applies to claims of successive punishment as well as successive prosecution. See also 509 U. S., at 745-746 (Souter, J., concurring in judgment in part and dissenting in part) (explaining why the Blockburger test applies in the multiple punishments context). I cannot imagine a good reason why Blockburger should not apply here.\nOther recent double jeopardy decisions have also recognized that double jeopardy protection is not limited to multiple prosecutions. See United States v. Ursery, 518 U. S. 267, 273 (1996); Kansas v. Hendricks, 521 U. S., at 369. Otherwise, it would have been totally unnecessary to determine whether the civil forfeitures in Ursery and the involuntary civil commitment in Hendricks imposed \u201cpunishment\u201d for double jeopardy purposes, for neither sanction was implemented via criminal proceedings.",
+        "type": "concurrence",
+        "author": "Justice Stevens,"
+      },
+      {
+        "text": "Justice Soutee,\nconcurring in the judgment.\nI concur in the Court\u2019s judgment and with much of its opinion. As the Court notes, ante, at 102, we have already recognized that Halper\u2019s statements of standards for identifying what is criminally punitive under the Fifth Amendment needed revision, United States v. Ursery, 518 U. S. 267, 284-285, n. 2 (1996), and there is obvious sense in employing common criteria to point up the criminal nature of a statute for purposes of both the Fifth and Sixth Amendments. See United States v. One Assortment of 89 Firearms, 465 U. S. 354, 362-366 (1984); United States v. Ward, 448 U. S. 242, 248-249 (1980); Kennedy v. Mendoza-Martinez, 372 U. S. 144, 168-169 (1963); see also Ward, supra, at 254 (\u201c[I]t would be quite anomalous to hold that [the statute] created a criminal penalty for the purposes of the Self-Incrimination Clause but a civil penalty for all other purposes\u201d).\nApplying the Court\u2019s Kennedy-Ward criteria leads me directly to the conclusion of Justice Stevens\u2019s opinion eon-earring in the judgment. The fifth criterion calls for a court to determine whether \u201cthe behavior to which [the penalty] applies is already a crime.\u201d Kennedy v. Mendoza-Martinez, supra, at 168-169. The efficient starting point for identifying constitutionally relevant \u201cbehavior,\u201d when considering an objection to a successive prosecution, is simply to apply the same-elements test as originally stated in Blockburger v. United States, 284 U. S. 299 (1932). See United States v. Dixon, 509 U. S. 688 (1993). When application of Block-burger under Kennedy-Ward shows that a successive prosecution is permissible even on the assumption that each penalty is criminal, the issue is necessarily settled. Such is the ease here, as Justice Stevens explains. See ante, at 107 (opinion concurring in judgment). Applying the Kennedy-Ward criteria, therefore, I would stop just where Justice Stevens stops.\nMy acceptance of the Kennedy-Ward analytical scheme is subject to caveats, however. As the Court points out, under Ward, once it is understood that a legislature intended a penalty to be treated as civil in character, that penalty may be held criminal for Fifth Amendment purposes (and, for like reasons, under the Sixth Amendment) only on the \u201cclearest proof\u201d of its essentially criminal proportions. While there are good and historically grounded reasons for using that phrase to impose a substantial burden on anyone claiming that an apparently civil penalty is in truth criminal, what may be clear enough to be \u201cclearest\u201d is necessarily dependent on context, as indicated by the cases relied on as authority for adopting the standard in Ward. Flemming v. Nestor, 363 U. S. 603 (1960), used the quoted language to describe the burden of persuasion necessary to demonstrate a criminal and punitive purpose unsupported by \u201cobjective manifestations\u201d of legislative intent. Id., at 617. Rex Trailer Co. v. United States, 350 U. S. 148, 154 (1956), cited as secondary authority, required a defendant to show that a \u201cmeasure of recovery\u201d was \u201cunreasonable or excessive\u201d before \u201cwhat was clearly intended as a civil remedy [would be treated as] a criminal penalty.\u201d One Lot Emerald Cut Stones v. United States, 409 U. S. 232, 237 (1972) (per curiam), cited Rex Trailer for that standard and relied on the case as exemplifying a provision for liquidated damages as distinct from criminal penalty. I read the requisite \u201cclearest proof\u201d of criminal character, then, to be a function of the strength of the countervailing indications of civil nature (including the presumption of constitutionality enjoyed by an ostensibly civil statute making no provision for the safeguards guaranteed to criminal defendants. See Flemming, supra, at 617).\nI add the further caution, to be wary of reading est proof\u201d requirement as a guarantee that such a demonstration is likely to be as rare in the future as it has been in the past. See United States v. Halper, 490 U. S. 435, 449 (1989) (\u201cWhat we announce now is a rule for the rare case\u201d). We have noted elsewhere the expanding use of ostensibly civil forfeitures and penalties under the exigencies of the current drug problems, see Ursery, supra, at 300 (Stevens, J., concurring in judgment in part and dissenting in part) (\u201cIn recent years, both Congress and the state legislatures have armed their law enforcement authorities with new powers to forfeit property that vastly exceed their traditional tools\u201d); United States v. James Daniel Good Real Property, 510 U. S. 43, 81-82 (1993) (Thomas, J., concurring in part and dissenting in part), a development doubtless spurred by the increasingly inviting prospect of its profit to the Government. See id., at 56, n. 2 (opinion of the Court) (describing the Government's financial stake in drug forfeiture); see also id., at 56 (citing Harmelin v. Michigan, 501 U. S. 957, 979, n. 9 (1991) (opinion of Scalia, J.) for the proposition that \u201cit makes sense to scrutinize governmental action more closely when the State stands to benefit\u201d). Hence, on the infrequency of \u201cclearest proof,\u201d history may not be repetitive.",
+        "type": "concurrence",
+        "author": "Justice Soutee,"
+      },
+      {
+        "text": "Justice Breyer,\nwith whom Justice Ginsburg joins,\nconcurring in the judgment.\nI agree with the majority and with Justice Souter that United States v. Halper, 490 U. S. 435 (1989), does not provide proper guidance for distinguishing between criminal and noncriminal sanctions and proceedings. I also agree that United States v. Ward, 448 U. S. 242, 248 (1980), and Kennedy v. Mendoza-Martinez, 372 U. S. 144, 168-169 (1963), set forth the proper approach.\nI do not join the Court\u2019s opinion, however, because I disagree with its reasoning in two respects. First, unlike the Court I would not say that \u201c\u2018only the clearest proof will \u201ctransform\u201d into a criminal punishment what a legislature calls a \u201ccivil remedy.\u201d Ante, at 100. I understand that the Court has taken this language from earlier cases. See Ward, supra, at 249. But the limitation that the language suggests is not consistent with what the Court has actually done. Rather, in fact if not in theory, the Court has simply applied factors of the Kennedy variety to the matter at hand. In Department of Revenue of Mont. v. Kurth Ranch, 511 U. S. 767 (1994), for example, the Court held that the collection of a state tax imposed on the possession and storage of drugs was \u201cthe functional equivalent of a successive criminal prosecution\u201d because, among other things, the tax was \u201cremarkably high\u201d; it had \u201can obvious deterrent purpose\u201d; it was \u201cconditioned on the commission of a crime\u201d; it was \u201cexacted only after the taxpayer ha[d] been arrested for the precise conduct that gives rise to the tax obligation\u201d; its alternative function of raising revenue could be equally well served by increasing the fine imposed on the activity; and it departed radically from \u201cnormal revenue laws\u201d by taxing contraband goods perhaps destroyed before the tax was imposed. Id., at 781-784. This reasoning tracks the nonexclusive list of factors set forth in Kennedy, and it is, I believe, the proper approach. The \u201cclearest proof\u201d language is consequently misleading, and I would consign it to the same legal limbo where Halper now rests.\nSecond, I would not decide now that a ate a statute only \u201c \u2018on its face,\u2019 \u201d ante, at 100 (quoting Kennedy, supra, at 169), rather than \u201cassessing the character of the actual sanctions imposed,\u201d Halper, supra, at 447; ante, at 101. Halper involv\u00e9d an ordinary civil-fine statute that as normally applied would not have created any \u201cdouble jeopardy\u201d problem. It was not the statute itself, but rather the disproportionate relation between fine and conduct as the statute was applied in the individual case that led this Court, unanimously, to find that the \u201ccivil penalty\u201d was, in those circumstances, a second \u201cpunishment\u201d that constituted double jeopardy. See 490 U. S., at 439, 452 (finding that $130,000 penalty was \u201csufficiently disproportionate\u201d to $585 loss plus approximately $16,000 in Government expenses caused by Halper\u2019s fraud to constitute a second punishment in violation of double jeopardy). Of course, the Court in Halper might have reached the same result through application of the constitutional prohibition of \u201cexcessive fines.\u201d See ante, at 103; Alexander v. United States, 509 U. S. 544, 558-559 (1993); Halper, supra, at 449 (emphasizing that Halper was \u201cthe rare case\u201d in which there was an \u201coverwhelmingly disproportionate\u201d fine). But that is not what the Court there said. And nothing in the majority\u2019s opinion today explains why we should abandon this aspect of Hamper's holding. Indeed, in context, the language of Kennedy that suggests that the Court should consider the statute on its face does not suggest that there may not be further analysis of a penalty as it is applied in a particular case. See 372 U. S., at 169. Most of the lower court confusion and criticism of Halper appears to have focused on the problem of characterizing \u2014 by examining the face of the statute \u2014 the purposes of a civil penalty as punishment, not on the application of double jeopardy analysis to the penalties that are imposed in particular cases. It seems to me quite possible that a statute that provides for a punishment that normally is civil in nature could nonetheless amount to a criminal punishment as applied in special circumstances. And I would not now hold to the contrary.\nThat said, an analysis of the Kennedy factors still leads me to the conclusion that the statutory penalty in this case is not on its face a criminal penalty. Nor, in my view, does the application of the statute to the petitioners in this ease amount to criminal punishment. I therefore concur in the judgment.",
+        "type": "concurrence",
+        "author": "Justice Breyer,"
+      }
+    ],
+    "attorneys": [
+      "Bernard J. Rothbaum argued the cause for petitioners. With him on the briefs were Jack L. Neville, Jr., Lawrence S. Robbins, C. Merle Gile, James A. Rolfe, and Lynn Pringle.",
+      "Deputy Solicitor the United States.- With him on the briefs were Acting Solicitor General Dellinger, Acting Assistant Attorney General Keeney, and Paul R. Q. Wolfson."
+    ],
+    "corrections": "",
+    "head_matter": "HUDSON et al. v. UNITED STATES\nNo. 96-976.\nArgued October 8, 1997\nDecided December 10, 1997\nRehnquist, C. J., delivered the opinion of the Court, in which O\u2019Con-nor, Scaua, Kennedy, and Thomas, JJ., joined. Scalia, J., filed a concurring opinion, in which Thomas, X, joined, post, p. 106. Stevens, X, post, p. 106, and Souter, X, post, p. 112, filed opinions concurring in the judgment. Breyer, X, filed an opinion concurring in the judgment, in which Ginsburg, X, joined, post, p. 115.\nBernard J. Rothbaum argued the cause for petitioners. With him on the briefs were Jack L. Neville, Jr., Lawrence S. Robbins, C. Merle Gile, James A. Rolfe, and Lynn Pringle.\nDeputy Solicitor the United States.- With him on the briefs were Acting Solicitor General Dellinger, Acting Assistant Attorney General Keeney, and Paul R. Q. Wolfson.\nBriefs of amicus curiae urging reversal were filed for the National Association of Criminal Defense Lawyers by Arthur F. Mathews and Lisa Kemler; and for the Washington Legal Foundation by Daniel J. Pepeo.\nA brief of amici curiae urging affirmance was filed for 48 States and Territories by Betty D. Montgomery, Attorney General of Ohio, Jeffrey S. Sutton, State Solicitor, and David M. Gormley, Assistant Attorney General, Jan Graham, Attorney General of Utah, Carol Clawson, Solicitor General, and Marian Decker, Assistant Attorney General, John M. Bailey, Chief States Attorney of Connecticut, Jo Anne Robinson, Interim Corporation Counsel of the District of Columbia, and by the Attorneys General for their respective jurisdictions as follows: Bill Pryor of Alabama, Bruce M. Botelho of Alaska, Toetagata A. Mialo of American Samoa, Grant Woods of Arizona, Winston Bryant of Arkansas, Daniel E. Lungren of California, Gale A Norton of Colorado, M. Jane Brady of Delaware, Robert A Butterworth of Florida, Michael J. Bowers of Georgia, Margery S. Bronster of Hawaii, Alan G. Lance of Idaho, James E. Ryan of Illinois, Jeffrey A Modisett of Indiana, Thomas J. Miller of Iowa, Carla J. Stovall of Kansas, Richard P. Ieyoub of Louisiana, J. Joseph Curran, Jr., of Maryland, Frank J. Kelley of Michigan, Hubert H. Humphrey III of Minnesota, Michael G. Moore of Mississippi, Joseph P. Mazurek of Montana, Don Stenberg of Nebraska, Frankie Sue Del Papa of Nevada, Philip T. McLaughlin of New Hampshire, Peter Vemiero of New Jersey, Tom Udall of New Mexico, Dennis C. Vacco of New York, Michael F. Easley of North Carolina, Robert B. Dunlap II of the Northern Mariana Islands, W. A Drew Edmondson of Oklahoma, Hardy Myers of Oregon, D. Michael Fisher of Pennsylvania, Jose Fuentes-Agosiini of Puerto Rico, Jeffrey B. Pine of Rhode Island, Charles M. Condon of South Carolina, Mark W. Barnett of South Dakota, John Knox Walkup of Tennessee, Dan Morales of Texas, William H. Sorrell of Vermont, Julio A Brady of the Virgin Islands, Richard Cullen of Virginia, Christine 0. Gregoire of Washington, and William U. Hill of Wyoming."
+  },
+  "file_name": "0093-01",
+  "first_page_order": 269,
+  "last_page_order": 293
+}

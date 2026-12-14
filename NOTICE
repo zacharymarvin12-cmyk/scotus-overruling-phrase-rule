@@ -1,0 +1,43 @@
+NOTICE — third-party data and attributions
+
+Package code is MIT and the paper text/figures are CC BY 4.0, both
+Copyright © 2026 Zachary Marvin (see LICENSE and LICENSE-paper).
+Neither licence covers third-party material, which keeps its own terms.
+Terms were checked from the official public pages on 14 December 2026; the
+quotes and URLs are repeated below.
+
+1. Caselaw Access Project (Harvard Law School Library Innovation Lab), court opinion texts and metadata,
+   fetched from https://static.case.law/ in December 2026 (220 case-text JSON files, hash-pinned in
+   repro-bundle/m3_13/full/TEXTS_FULL.sha256, and a metadata extract repro-bundle/m3_13/linkage/cap_meta_us.json).
+   Terms (https://case.law/terms/, "Effective: March 13, 2024", checked 14 December 2026): "Harvard makes the caselaw data
+   and metadata on this site (the "Caselaw Data") available for public use under the CC0 1.0 Public Domain Designation".
+   Harvard also requests (a community norm, not a legal condition) attribution to Harvard University and the Caselaw
+   Access Project, and that improvements be shared on the same terms. Attribution: Caselaw Data by President and Fellows
+   of Harvard College, CC0 1.0, https://case.law/.
+
+2. Table of Supreme Court Decisions Overruled by Subsequent Decisions (Constitution Annotated, Library of Congress /
+   Congress.gov), https://constitution.congress.gov/resources/decisions-overruled/ , snapshot of 22 September 2026
+   (Internet Archive). The package ships only the study's own parse of it (case names, U.S. citations and years;
+   repro-bundle/m3_13/linkage/table_parsed.json), not the page text. The official Congress.gov terms pages answered
+   HTTP 403 (Cloudflare challenge) to the lab on 14 December 2026 and no challenge was bypassed, so the explicit
+   terms were NOT verified; the table is a Library of Congress / Congressional Research Service work. If you hold
+   rights in it or know its terms, tell the author.
+
+3. Qwen2.5-7B-Instruct (GGUF Q4_K_M; model-card licence tag apache-2.0) and llama.cpp b12438 (MIT) produced the
+   LLM-arm answers. Neither is shipped; only the answers file is.
+
+Other third-party material:
+- paper/ieee.csl, "IEEE Reference Guide version 11.29.2023", from the Citation Style Language repository
+  (http://www.zotero.org/styles/ieee), licensed Creative Commons Attribution-ShareAlike 3.0
+  (http://creativecommons.org/licenses/by-sa/3.0/). It keeps that licence.
+- The PDF was built with pandoc 3.14, tectonic 0.17.0 and system fonts; none is shipped and each keeps its own licence.
+- Saved third-party web pages used for the citation check are not shipped (NOT_SHIPPED.tsv); CITATIONS.md has the URLs.
+
+Historical labels inside the frozen record (paper/ and repro-bundle/): kept byte-identical for hash integrity. They contain
+"internal preprint draft", "licence TBD" and "private pre-release / do not push" wording (superseded by LICENSE,
+LICENSE-paper and the README), the lab's internal role labels for its AI agents (Critic, Scout, Analyst, Engineer, Writer,
+Lead Innovator), lab-machine path literals such as /workspace/lab and /home/box, and, in two files (RESULTS.md and AMENDMENTS.md), an
+internal storage-mount path (/cursor/stores/store-...; an identifier, not a credential). No tokens, keys or passwords were
+found (scanned 14 December 2026).
+
+Personal data note: one Caselaw Access Project case caption (volume 571, CAP id 12703834) contains an email address that the litigant used as an alias in the public court record. It is shipped unmodified inside the hash-pinned CAP metadata extract (repro-bundle/m3_13/linkage/cap_meta_us.json); no other email address of a person was found.

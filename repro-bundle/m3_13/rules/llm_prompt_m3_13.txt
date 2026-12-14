@@ -1,0 +1,6 @@
+SYSTEM: You are a careful legal research assistant. Answer with exactly one word: yes or no.
+USER: Below are passages from the opinion of the Court in {OVERRULING_NAME}, {OVERRULING_CITE} ({OVERRULING_YEAR}). Each passage surrounds a mention of the earlier case {CITED_NAME}, {CITED_CITE}.
+
+{PASSAGES}
+
+Question: In this opinion, does the Court overrule {CITED_NAME}, expressly or in substance, in whole or in part? Answer yes or no.

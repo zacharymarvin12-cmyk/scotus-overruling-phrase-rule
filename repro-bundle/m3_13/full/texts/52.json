@@ -1,0 +1,667 @@
+{
+  "id": 6228361,
+  "name": "EXXON CORP. v. CENTRAL GULF LINES, INC., et al.",
+  "name_abbreviation": "Exxon Corp. v. Central Gulf Lines, Inc.",
+  "decision_date": "1991-06-03",
+  "docket_number": "No. 90-34",
+  "first_page": "603",
+  "last_page": "613",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "500 U.S. 603"
+    },
+    {
+      "type": "parallel",
+      "cite": "114 L. Ed. 2d 649"
+    },
+    {
+      "type": "parallel",
+      "cite": "111 S. Ct. 2071"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1990-093"
+    },
+    {
+      "type": "vendor",
+      "cite": "1991 U.S. LEXIS 3022"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "12 How. 443",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3365982
+      ],
+      "year": 1852,
+      "pin_cites": [
+        {
+          "page": "456-457",
+          "parenthetical": "rejecting the English tide-water doctrine that \"measureplj the jurisdiction of the admiralty by the tide\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/53/0443-01"
+      ]
+    },
+    {
+      "cite": "5 How. 441",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        8300362
+      ],
+      "year": 1847,
+      "pin_cites": [
+        {
+          "page": "464-459",
+          "parenthetical": "holding that the constitutional grant of admiralty jurisdiction did not adopt the statutory and judicial rules limiting admiralty jurisdiction in England"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/46/0441-01"
+      ]
+    },
+    {
+      "cite": "10 Wall. 204",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        3435758
+      ],
+      "year": 1870,
+      "pin_cites": [
+        {
+          "page": "217",
+          "parenthetical": "distinguishing Minturn and allowing agents who had advanced funds for repairs and supplies for a vessel to sue in admiralty where it was \"expressly agreed that the advances should be furnished on the credit of the steamer\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/77/0204-01"
+      ]
+    },
+    {
+      "cite": "661 F. 2d 310",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1181952
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "312",
+          "parenthetical": "espousing a \"general proposition of law\" that a general agent may not invoke admiralty jurisdiction while a special agent can"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/661/0310-01"
+      ]
+    },
+    {
+      "cite": "290 F. 2d 697",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1992068
+      ],
+      "year": 1961,
+      "pin_cites": [
+        {
+          "page": "703-704",
+          "parenthetical": "holding an agency contract for management and operation of a vessel within admiralty jurisdiction and limiting Minturn to actions for \"an accounting as such\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/290/0697-01"
+      ]
+    },
+    {
+      "cite": "498 F. 2d 411",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        169365
+      ],
+      "weight": 2,
+      "year": 1974,
+      "pin_cites": [
+        {
+          "page": "411-412",
+          "parenthetical": "per curiam"
+        },
+        {
+          "page": "412",
+          "parenthetical": "arguably limiting Minturn to general agency as opposed to special agency contracts"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/498/0411-01"
+      ]
+    },
+    {
+      "cite": "815 F. 2d 660",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        519543
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "662-665",
+          "parenthetical": "general agency contracts for performance of preliminary services excluded from admiralty jurisdiction"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/815/0660-01"
+      ]
+    },
+    {
+      "cite": "51 F. 2d 1010",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1821187
+      ],
+      "year": 1931,
+      "pin_cites": [
+        {
+          "page": "1012",
+          "parenthetical": "explaining Minturn as involving a preliminary services contract"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/51/1010-01"
+      ]
+    },
+    {
+      "cite": "10 F. 848",
+      "category": "reporters:federal",
+      "reporter": "F.",
+      "case_ids": [
+        6735726
+      ],
+      "year": 1881,
+      "pin_cites": [
+        {
+          "parenthetical": "\"The distinction between preliminary services leading to a maritime contract and such contracts themselves have [sic] been affirmed in this country from the first, and not yet departed from\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f/10/0848-01"
+      ]
+    },
+    {
+      "cite": "46 U. S. C. \u00a7 31342",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "284 U. S. 682",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "year": 1932,
+      "opinion_index": 0
+    },
+    {
+      "cite": "52 F. 2d 397",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1817907
+      ],
+      "year": 1931,
+      "pin_cites": [
+        {
+          "parenthetical": "entertaining an action in admiralty for the value of fuel oil furnished to a vessel"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/52/0397-01"
+      ]
+    },
+    {
+      "cite": "290 U. S. 117",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3927099
+      ],
+      "year": 1933,
+      "pin_cites": [
+        {
+          "page": "124",
+          "parenthetical": "\"Admiralty is not concerned with the form of the action, but with its substance\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/290/0117-01"
+      ]
+    },
+    {
+      "cite": "365 U. S. 731",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6170595
+      ],
+      "weight": 2,
+      "year": 1961,
+      "pin_cites": [
+        {
+          "page": "735-738"
+        },
+        {
+          "page": "735-738",
+          "parenthetical": "analogizing the substance of the contract at issue to established types of \"maritime\" obligations and finding the contract within admiralty jurisdiction"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/365/0731-01"
+      ]
+    },
+    {
+      "cite": "293 U. S. 21",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3931231
+      ],
+      "year": 1934,
+      "pin_cites": [
+        {
+          "page": "47-48"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/293/0021-01"
+      ]
+    },
+    {
+      "cite": "249 U. S. 119",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3686692
+      ],
+      "year": 1919,
+      "pin_cites": [
+        {
+          "page": "126"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/249/0119-01"
+      ]
+    },
+    {
+      "cite": "17 Conn. L. Rev. 595",
+      "category": "journals:journal",
+      "reporter": "Conn. L. Rev.",
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "597-598"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "9 F. Cas. 1192",
+      "category": "reporters:federal",
+      "reporter": "F. Cas.",
+      "case_ids": [
+        11657547,
+        11657511
+      ],
+      "pin_cites": [
+        {
+          "page": "1195",
+          "parenthetical": "D. Pa. 1806"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-cas/9/1192-02",
+        "/f-cas/9/1192-01"
+      ]
+    },
+    {
+      "cite": "350 U. S. 532",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12034084
+      ],
+      "weight": 3,
+      "year": 1956,
+      "pin_cites": [
+        {
+          "page": "534",
+          "parenthetical": "\"A line of authorities emerged to the effect that admiralty had no jurisdiction to grant relief in such cases\""
+        },
+        {
+          "page": "536"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/350/0532-01"
+      ]
+    },
+    {
+      "cite": "11 Pet. 175",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        3344856
+      ],
+      "year": 1837,
+      "pin_cites": [
+        {
+          "page": "182"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/36/0175-01"
+      ]
+    },
+    {
+      "cite": "457 U. S. 668",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6193223
+      ],
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "674"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/457/0668-01"
+      ]
+    },
+    {
+      "cite": "497 U. S. 358",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6216115
+      ],
+      "weight": 2,
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "367"
+        },
+        {
+          "page": "364, n. 2",
+          "parenthetical": "\"the demand for tidy rules can go too far, and when that demand entirely divorces the jurisdictional inquiry from the purposes that support the exercise of jurisdiction, it has gone too far\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/497/0358-01"
+      ]
+    },
+    {
+      "cite": "11 Wall. 1",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        3413765
+      ],
+      "weight": 4,
+      "year": 1871,
+      "pin_cites": [
+        {
+          "page": "24"
+        },
+        {
+          "page": "26"
+        },
+        {
+          "page": "26"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/78/0001-01"
+      ]
+    },
+    {
+      "cite": "498 U. S. 1045",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6554246,
+        6554476,
+        6554511,
+        6554288,
+        6554448,
+        6554320,
+        6554160,
+        6554201
+      ],
+      "year": 1991,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/498/1045-03",
+        "/us/498/1045-07",
+        "/us/498/1045-08",
+        "/us/498/1045-04",
+        "/us/498/1045-06",
+        "/us/498/1045-05",
+        "/us/498/1045-01",
+        "/us/498/1045-02"
+      ]
+    },
+    {
+      "cite": "904 F. 2d 33",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "year": 1990,
+      "opinion_index": 0
+    },
+    {
+      "cite": "717 F. Supp. 1029",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        7395661
+      ],
+      "weight": 2,
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "1031-1037"
+        },
+        {
+          "page": "1036"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/717/1029-01"
+      ]
+    },
+    {
+      "cite": "470 U. S. 1031",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11312457,
+        11311946,
+        11312365,
+        11311789,
+        11312279,
+        11312190,
+        11312569,
+        11311866,
+        11311709,
+        11312030
+      ],
+      "weight": 2,
+      "year": 1985,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/470/1031-09",
+        "/us/470/1031-04",
+        "/us/470/1031-08",
+        "/us/470/1031-02",
+        "/us/470/1031-07",
+        "/us/470/1031-06",
+        "/us/470/1031-10",
+        "/us/470/1031-03",
+        "/us/470/1031-01",
+        "/us/470/1031-05"
+      ]
+    },
+    {
+      "cite": "739 F. 2d 798",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        655013
+      ],
+      "weight": 2,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "parenthetical": "all general agency contracts excluded"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/739/0798-01"
+      ]
+    },
+    {
+      "cite": "707 F. Supp. 155",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        7384780
+      ],
+      "weight": 5,
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "158"
+        },
+        {
+          "page": "159-161"
+        },
+        {
+          "page": "161"
+        },
+        {
+          "page": "161"
+        },
+        {
+          "page": "161-162"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/707/0155-01"
+      ]
+    },
+    {
+      "cite": "46 U. S. C. \u00a7971",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 How. 477",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        5678343
+      ],
+      "weight": 3,
+      "year": 1855,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/58/0477-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 937,
+    "char_count": 19441,
+    "ocr_confidence": 0.687,
+    "pagerank": {
+      "raw": 1.0172176057993626e-06,
+      "percentile": 0.9832463205383789
+    },
+    "sha256": "11ec494285295a7ac7aea35578fdfcf5c9955ef0a7354642dc732602fc43c3b1",
+    "simhash": "1:1d0ea4f34fce5ef3",
+    "word_count": 3190
+  },
+  "last_updated": "2024-02-27T23:59:20.465027+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Marshall, J., delivered the opinion for a unanimous Court."
+    ],
+    "parties": [
+      "EXXON CORP. v. CENTRAL GULF LINES, INC., et al."
+    ],
+    "opinions": [
+      {
+        "text": "Justice Marshall\ndelivered the opinion of the Court.\nThis case raises the question whether admiralty jurisdiction extends to claims arising from agency contracts. In Minturn v. Maynard, 17 How. 477 (1855), this Court held that an agent who had advanced funds for repairs and supplies necessary for a vessel could not bring a claim in admiralty against the vessel\u2019s owners. Minturn has been interpreted by some lower courts as establishing a per se rule excluding agency contracts from admiralty. We now consider whether Minium should be overruled.\nI\u2014\nThis case arose over an unpaid bill for fuels acquired for the vessel, Green Harbour ex William Hooper (Hooper). The Hooper is owned by respondent Central Gulf Lines, Inc. (Central Gulf) and was chartered by the Waterman Steamship Corporation (Waterman) for use in maritime commerce. Petitioner Exxon Corporation (Exxon) was Waterman\u2019s exclusive worldwide supplier of gas and bunker fuel oil for some 40 years.\nIn 1983, Waterman and Exxon negotiated a marine fuel requirements contract. Under the terms of the contract, upon request, Exxon would supply Waterman\u2019s vessels with marine fuels when the vessels called at ports where Exxon could supply the fuels directly. Alternatively, in ports where Exxon had to rely on local suppliers, Exxon would arrange for the local supplier to provide Waterman vessels with fuel. In such cases, Exxon would pay the local supplier for the fuel and then invoice Waterman. Thus, while Exxon\u2019s contractual obligation was to provide Waterman\u2019s vessels with fuel when Waterman placed an order, it met that obligation sometimes in the capacity of \u201cseller\u201d and other times in the capacity of \u201cagent.\u201d\nIn the transaction at issue here, Exxon acted as Waterman\u2019s agent, procuring bunker fuel for the Hooper from Arabian Marine Operating Co. (Arabian Marine) of Jeddah, Saudi Arabia. In October 1983, Arabian Marine delivered over 4,000 tons of fuel to the Hooper in Jeddah and invoiced Exxon for the cost of the fuel. Exxon paid for the fuel and invoiced Waterman, in turn, for $763,644. Shortly thereafter, Waterman sought reorganization under Chapter 11 of the Bankruptcy Code; Waterman never paid the full amount of the fuel bill. During the reorganization proceedings, Central Gulf agreed to assume personal liability for the unpaid bill if a court were to hold the Hooper liable in rem for that cost.\nSubsequently, Exxon commenced this litigation in federal district court against Central Gulf in personam and against the Hooper in rem. Exxon claimed to have a maritime lien on the Hooper under the Federal Maritime Lien Act, 46 U. S. C. \u00a7971 (1982 ed.). The District Court noted that \u201c[a] prerequisite to the existence of a maritime lien based on a breach of contract is that the subject matter of the contract must fall within the admiralty jurisdiction.\u201d 707 F. Supp. 155, 158 (SDNY 1989). Relying on the Second Circuit\u2019s decision in Peralta Shipping Corp. v. Smith & Johnson (Shipping) Corp., 739 F. 2d 798 (CA2 1984), cert. denied, 470 U. S. 1031 (1985), the District Court concluded that it did not have admiralty jurisdiction over the claim. See 707 F. Supp., at 159-161. In Peralta, the Second Circuit held that it was constrained by this Court's decision in Minturn v. Maynard, supra, and by those Second Circuit cases faithfully adhering to Minturn, to follow a per se rule excluding agency contracts from admiralty jurisdiction. See Peralta, supra, at 802-804. The District Court also rejected the argument that Exxon should be excepted from the Minturn rule because it had provided credit necessary for the Hooper to purchase the fuel and thus was more than a mere agent. To create such an exception, the District Court reasoned, \u201c\u2018would blur, if not obliterate, a rather clear admiralty distinction.\u2019\u201d 707 F. Supp., at 161, quoting Peralta, supra, at 804.\nThe District Court denied Exxon\u2019s motion for reconsideration. The court first rejected Exxon\u2019s claim that in procuring fuel for Waterman it was acting as a.seller rather than an agent. Additionally, the District Court declined Exxon\u2019s invitation to limit the Minturn rule to either general agency or preliminary service contracts. Finally, the District Court determined that even if it were to limit Minturn, Exxon\u2019s contract with Waterman was both a general agency contract and a preliminary services contract and thus was excluded from admiralty jurisdiction under either exception. See 717 F. Supp. 1029, 1031-1037 (SDNY 1989).\nThe Court of Appeals for the Second Circuit summarily affirmed the judgment of the District Court \u201csubstantially for the reasons given\u201d in the District Court\u2019s two opinions. App. to Pet. for Cert. A2, judgt. order reported at 904 F. 2d 33 (1990). We granted certiorari to resolve a conflict among the Circuits as to the scope of the Minturn decision and to consider whether Minturn should be overruled. 498 U. S. 1045 (1991). Today we are constrained to overrule Minturn and hold that there is no per se exception of agency contracts from admiralty jurisdiction.\nII\nSection 1333(1) of Title 28 U. S. C. grants federal district courts jurisdiction over \u201c[a]ny civil case of admiralty or maritime jurisdiction.\u201d In determining the boundaries of admiralty jurisdiction, we look to the purpose of the grant. See Insurance Co. v. Dunham, 11 Wall. 1, 24 (1871). As we recently reiterated, the \u201cfundamental interest giving rise to maritime jurisdiction is \u2018the protection of maritime commerce.\u2019\u201d Sisson v. Ruby, 497 U. S. 358, 367 (1990), quoting Foremost Ins. Co. v. Richardson, 457 U. S. 668, 674 (1982). This case requires us to determine whether the limits set upon admiralty jurisdiction in Minturn are consistent with that interest.\nThe decision in Minturn has confounded many, and we think the character of that three-paragraph opinion is best appreciated when viewed in its entirety:\n\u201cThe respondents were sued in admiralty, by process in personam. The libel charges that they are owners of the steamboat Gold Hunter; that they had appointed the libellant their general agent or broker; and exhibits a bill, showing a balance of accounts due libellant for money paid, laid out, and expended for the use of respondents, in paying for supplies, repairs, and advertising of the steamboat, and numerous other charges, together with commissions on the disbursements, &c.\n\u201cThe court below very properly dismissed the libel, for want of jurisdiction. There is nothing in the nature of a maritime contract in the case. The libel shows nothing but a demand for a balance of accounts between agent and principal, for which an action of assumpsit, in a common law court, is the proper remedy. That the money advanced and paid for respondents was, in whole or in part, to pay bills due by a steamboat for repairs or supplies, will not make the transaction maritime, or give the libellant a remedy in admiralty. Nor does the local law of California, which authorizes an attachment of vessels for supplies or repairs, extend to the balance of accounts between agent and principal, who have never dealt on the credit, pledge, or security of the vessel.\n\u201cThe case is too plain for argument.\u201d 17 How. 477.\nWhile disagreeing over what sorts of agency contracts fall within Minium\u2019s ambit, lower courts have uniformly agreed that Minturn states a per se rule barring at least some classes of agency contracts from admiralty. See n. 4, supra.\nMinturn appears to have rested on two rationales: (1) that the agent\u2019s claim was nothing more than a \u201cdemand for a balance of accounts\u201d which could be remedied at common law through an action of assumpsit; and (2) that the agent had no contractual or legal right to advance monies \u201con the credit, pledge, or security of the vessel.\u201d The first rationale appears to be an application of the then-accepted rule that \u201cthe admiralty has no jurisdiction at all in matters of account between part owners,\u201d The Steamboat Orleans v. Phoebus, 11 Pet. 175, 182 (1837), or in actions in assumpsit for the wrongful withholding of money, see Archawski v. Hanioti, 350 U. S. 532, 534 (1956) (\u201cA line of authorities emerged to the effect that admiralty had no jurisdiction to grant relief in such cases\u201d). The second rationale appears to be premised on the then-accepted rule that a contract would not be deemed maritime absent a \u201chypothecation\u201d or a pledge by the vessel\u2019s owner of the vessel as security for debts created pursuant to the contract. In other words, to sue in admiralty on a contract, the claimant had to have some form of a lien interest in the vessel, even if the action was one in personam. See e. g., Gardner v. The New Jersey, 9 F. Cas. 1192, 1195 (No. 5233) (D. Pa. 1806); see generally, Note, 17 Conn. L. Rev. 595, 597-598 (1985).\nBoth of these rationales have since been discredited. In Archawski, supra, the Court held that an action cognizable as assumpsit would no longer be automatically excluded from admiralty. Rather, \u201cadmiralty has jurisdiction, even where the libel reads like indebitatus assumpsit at common law, provided that the unjust enrichment arose as a result of the breach of a maritime contract.\u201d 350 U. S., at 536. Only 16 years after Minturn was decided, the Court also cast considerable doubt on the \u201chypothecation requirement.\u201d In Insurance Co. v. Dunham, 11 Wall. 1 (1871), the Court explained that, in determining whether a contract falls within admiralty, \u201cthe true criterion is the nature and subject-matter of the contract, as whether it was a maritime contract, having reference to maritime service or maritime transactions.\u201d Id., at 26. Several subsequent cases followed this edict of Dunham and rejected the relevance of the hypothecation requirement to establishing admiralty jurisdiction. See North Pacific S. S. Co. v. Hall Bros. Marine Railway & Shipbuild ing Co., 249 U. S. 119, 126 (1919); Detroit Trust Co. v. The Thomas Barlum, 293 U. S. 21, 47-48 (1934).\nThus, to the extent that Mintum\u2019s theoretical underpinnings can be discerned, those foundations are no longer the law of this Court. Minturifs approach to determining admiralty jurisdiction, moreover, is inconsistent with the principle that the \u201cnature and subject-matter\u201d of the contract at issue should be the crucial consideration in assessing admiralty jurisdiction. Insurance Co. v. Dunham, supra, at 26. While the Mint-urn Court viewed it as irrelevant \u201c[t]hat the money advanced and paid for respondents was, in whole or in part, to pay bills due by a steamboat for repairs or supplies,\u201d the trend in modern admiralty case law, by contrast, is to focus the jurisdictional inquiry upon whether the nature of the transaction was maritime. See e. g., Kossick v. United Fruit Co., 365 U. S. 731, 735-738 (1961). See also Krauss Bros. Lumber Co. v. Dimon S. S. Corp., 290 U. S. 117, 124 (1933) (\u201cAdmiralty is not concerned with the form of the action, but with its substance\u201d).\nFinally, the proposition for which Minturn stands \u2014a per se bar of agency contracts from admiralty\u2014 ill serves the purpose of the grant of admiralty jurisdiction. As noted, the admiralty jurisdiction is designed to protect maritime commerce. See supra, at 608. There is nothing in the nature of an agency relationship that necessarily excludes such relationships from the realm of maritime commerce. Rubrics such as \u201cgeneral agent\u201d and \u201cspecial agent\u201d reveal nothing about whether the services actually performed pursuant to a contract are maritime in nature. It is inappropriate, therefore, to focus on the status of a claimant to determine whether admiralty jurisdiction exists. Cf. Sisson, 497 U. S., at 364, n. 2 (\u201cthe demand for tidy rules can go too far, and when that demand entirely divorces the jurisdictional inquiry from the purposes that support the exercise of jurisdiction, it has gone too far\u201d).\nWe conclude that Minturn is incompatible with current principles of admiralty jurisdiction over contracts and therefore should be overruled. We emphasize that our ruling is a narrow one. We remove only the precedent of Minturn from the body of rules that have developed over what types of contracts are maritime. Rather than apply a rule excluding all or certain agency contracts from the realm of admiralty, lower courts should look to the subject matter of the agency contract and determine whether the services performed under the contract are maritime in nature. See generally Kossick, supra, at 735-738 (analogizing the substance of the contract at issue to established types of \u201cmaritime\u201d obligations and finding the contract within admiralty jurisdiction).\nIll\nThere remains the question whether admiralty jurisdiction extends to Exxon\u2019s claim regarding the delivery of fuel in Jeddah. We conclude that it does. Like the District Court, we believe it is clear that when Exxon directly supplies marine fuels to Waterman\u2019s ships, the arrangement is maritime in nature. See 707 F. Supp., at 161. Cf. The Golden Gate, 52 F. 2d 397 (CA9 1931) (entertaining an action in admiralty for the value of fuel oil furnished to a vessel), cert. denied sub nom. Knutsen v. Associated Oil Co., 284 U. S. 682 (1932). In this case, the only difference between the New York delivery over which the District Court asserted jurisdiction, see n. 2, supra, and the Jeddah delivery was that, in Jeddah, Exxon bought the fuels from a third party and had the third party deliver them to the Hooper. The subject matter of the Jeddah claim, like the New York claim, is the value of the fuel received by the ship. Because the nature and subject-matter of the two transactions are the same as they relate to maritime commerce, if admiralty jurisdiction extends to one, it must extend to the other. Cf. North Pacific, supra, at 128 (\u201c[T]here is no difference in character as to repairs made upon ... a vessel . . . whether they are made while she is afloat, while in dry dock, or while hauled up [on] land. The nature of the service is identical in the several cases, and the admiralty jurisdiction extends to all\u201d). We express no view on whether Exxon is entitled to a maritime lien under the Federal Maritime Lien Act. That issue is not before us, and we leave it to be decided on remand.\nThe judgment of the Court of Appeals is reversed, and the case is remanded for further proceedings consistent with this opinion.\nIt is so ordered.\nThe relevant provision of the Federal Maritime Lien Act has been amended and recodified at 46 U. S. C. \u00a7 31342.\nIn the same action, Exxon also claimed a maritime lien on the Hooper for a separate unpaid fuel bill for approximately 42 tons of gas oil Exxon had supplied directly to the Hooper in New York. The District Court held that because Exxon was the \u201csupplier\u201d rather than an agent with respect to the New York delivery, the claim for $13,242 fell within the court\u2019s admiralty jurisdiction. The court granted summary judgment in Exxon\u2019s favor on this claim. 707 F. Supp., at 161-162. This ruling is not at issue here.\nThe preliminary contract rule, which excludes \u201cpreliminary services\u201d from admiralty, was enunciated in the Second Circuit as early as 1881. See The Thames, 10 F. 848 (SDNY 1881) (\u201cThe distinction between preliminary services leading to a maritime contract and such contracts themselves have [sic] been affirmed in this country from the first, and not yet departed from\u201d). In the Second Circuit, the agency exception to admiralty jurisdiction \u2014 the Minturn rule \u2014 has been fused with the preliminary contract rule. See Cory Bros. & Co. v. United States, 51 F. 2d 1010, 1012 (CA2 1931) (explaining Minturn as involving a preliminary services contract). In denying Exxon\u2019s motion for reconsideration, the District Court declined to \u201cdisentangle\u201d the two rules, asserting that Circuit precedent had established the rule of Minturn \u201cas a subset of the preliminary contract rule.\u201d 717 F. Supp. 1029, 1036 (SDNY 1989).\nCompare E. S. Binnings, Inc. v. MTV Saudi Riyadh, 815 F. 2d 660, 662-665, and n. 4 (CA11 1987) (general agency contracts for performance of preliminary services excluded from admiralty jurisdiction); and Peralta Shipping Corp. v. Smith & Johnson (Shipping) Corp., 739 F. 2d 798 (CA2 1984) (all general agency contracts excluded), cert. denied, 470 U. S. 1031 (1985) with Hinkins Steamship Agency, Inc. v. Freighters. Inc., 498 F. 2d 411, 411-412 (CA9 1974) (per curiam) (looking to the character of the work performed by a \u201chusbanding agent\u2019\u2019 and concluding that the contract was maritime because the services performed were \u201cnecessary for the continuing voyage\u201d); and id., at 412 (arguably limiting Minturn to general agency as opposed to special agency contracts); and Hadjipateras v. Pacifica, S. A., 290 F. 2d 697, 703-704, and n. 15 (CA5 1961) (holding an agency contract for management and operation of a vessel within admiralty jurisdiction and limiting Minturn to actions for \u201can accounting as such\u201d). See also Ameejee Valleejee & Sons v. M/V Victoria U., 661 F. 2d 310, 312 (CA4 1981) (espousing a \u201cgeneral proposition of law\u201d that a general agent may not invoke admiralty jurisdiction while a special agent can).\nAs early as 1870, however, this Court narrowed the reach of Minturn and cast doubt on its validity. See The Kalorama, 10 Wall. 204, 217 (1870) (distinguishing Minturn and allowing agents who had advanced funds for repairs and supplies for a vessel to sue in admiralty where it was \u201cexpressly agreed that the advances should be furnished on the credit of the steamer\u201d).\nThese decisions were part of a larger trend started in the 19th century of eschewing the restrictive prohibitions on admiralty jurisdiction that prevailed in England. See e. g.. Waring v. Clarke. 5 How. 441, 464-459 (1847) (holding that the constitutional grant of admiralty jurisdiction did not adopt the statutory and judicial rules limiting admiralty jurisdiction in England); The Propeller Genesee Chief v. Fitzhugh, 12 How. 443, 456-457 (1852) (rejecting the English tide-water doctrine that \u201cmeasureplj the jurisdiction of the admiralty by the tide\"); Insurance Co. v. Dunham, 11 Wall., at 26 (rejecting the English locality rule on maritime contracts \u201cwhich concedes [admiralty] jurisdiction, with a few exceptions, only to contracts made upon the sea and to be executed thereon\").\nAs noted, the District Court regarded the services performed by Exxon in the Jeddah transaction as \u201cpreliminary\u201d and characterized the rule excluding agency contracts from admiralty as \u201ca subset\u201d of the preliminary contract doctrine. See supra, at 607, and n. 3. This Court has never ruled on .the validity of the preliminary contract doctrine, nor do we reach that question here. However, we emphasize that Mintu rn has been overruled and that courts should focus on the nature of the services performed by the agent in determining whether an agency contract is a maritime contract.",
+        "type": "majority",
+        "author": "Justice Marshall"
+      }
+    ],
+    "attorneys": [
+      "Armand Maurice Par\u00e9, Jr., argued the cause for petitioner. With him on the briefs was Bradley F. Gandrwp, Jr.",
+      "Stephen L. Nightingale argued the cause for the United States as amicus curiae urging reversal. On the brief were Solicitor General Starr, Assistant Attorney General Gerson, Deputy Solicitor General Shapiro, Harriet S. Shapiro, and Richard A. Olderman.",
+      "Francis A. Montbach argued the cause for respondents. With him on the brief was Karin A. Schl\u00f3sser."
+    ],
+    "corrections": "",
+    "head_matter": "EXXON CORP. v. CENTRAL GULF LINES, INC., et al.\nNo. 90-34.\nArgued April 15, 1991\nDecided June 3, 1991\nMarshall, J., delivered the opinion for a unanimous Court.\nArmand Maurice Par\u00e9, Jr., argued the cause for petitioner. With him on the briefs was Bradley F. Gandrwp, Jr.\nStephen L. Nightingale argued the cause for the United States as amicus curiae urging reversal. On the brief were Solicitor General Starr, Assistant Attorney General Gerson, Deputy Solicitor General Shapiro, Harriet S. Shapiro, and Richard A. Olderman.\nFrancis A. Montbach argued the cause for respondents. With him on the brief was Karin A. Schl\u00f3sser."
+  },
+  "file_name": "0603-01",
+  "first_page_order": 657,
+  "last_page_order": 667
+}

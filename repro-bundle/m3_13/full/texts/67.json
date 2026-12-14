@@ -1,0 +1,1134 @@
+{
+  "id": 6204748,
+  "name": "DANIELS v. WILLIAMS",
+  "name_abbreviation": "Daniels v. Williams",
+  "decision_date": "1986-01-21",
+  "docket_number": "No. 84-5872",
+  "first_page": "327",
+  "last_page": "343",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "474 U.S. 327"
+    },
+    {
+      "type": "parallel",
+      "cite": "88 L. Ed. 2d 662"
+    },
+    {
+      "type": "parallel",
+      "cite": "106 S. Ct. 662"
+    },
+    {
+      "type": "vendor",
+      "cite": "1986 U.S. LEXIS 43"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1985-024"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "18 How. 396",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3487227
+      ],
+      "year": 1856,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/59/0396-01"
+      ]
+    },
+    {
+      "cite": "232 U. S. 340",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3672618
+      ],
+      "year": 1914,
+      "pin_cites": [
+        {
+          "page": "354",
+          "parenthetical": "Holmes, J., partially concurring"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/232/0340-01"
+      ]
+    },
+    {
+      "cite": "443 U. S. 137",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6180876
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "146"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/443/0137-01"
+      ]
+    },
+    {
+      "cite": "424 U. S. 693",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12027375
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "701"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/424/0693-01"
+      ]
+    },
+    {
+      "cite": "4 Wheat. 316",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        4702
+      ],
+      "year": 1819,
+      "pin_cites": [
+        {
+          "page": "407",
+          "parenthetical": "emphasis in original"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/17/0316-01"
+      ]
+    },
+    {
+      "cite": "18 How. 272",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3488987
+      ],
+      "year": 1856,
+      "pin_cites": [
+        {
+          "page": "277",
+          "parenthetical": "discussing Due Process Clause of Fifth Amendment"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/59/0272-01"
+      ]
+    },
+    {
+      "cite": "129 U. S. 114",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8299212
+      ],
+      "year": 1889,
+      "pin_cites": [
+        {
+          "page": "123"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/129/0114-01"
+      ]
+    },
+    {
+      "cite": "418 U. S. 539",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6173832
+      ],
+      "weight": 2,
+      "year": 1974,
+      "pin_cites": [
+        {
+          "page": "558",
+          "parenthetical": "\"The touchstone of due process is protection of the individual against arbitrary action of government, Dent v. West Virginia, 129 U. S. 114, 123 (1889)\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/418/0539-01"
+      ]
+    },
+    {
+      "cite": "4 Wheat. 235",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        4712
+      ],
+      "year": 1819,
+      "pin_cites": [
+        {
+          "page": "244"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/17/0235-01"
+      ]
+    },
+    {
+      "cite": "110 U. S. 516",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3503887
+      ],
+      "year": 1884,
+      "pin_cites": [
+        {
+          "page": "527",
+          "parenthetical": "quoting Bank of Columbia v. Okely, 4 Wheat. 235, 244 (1819)"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/110/0516-01"
+      ]
+    },
+    {
+      "cite": "24 Harv. L. Rev. 366",
+      "category": "journals:journal",
+      "reporter": "Harv. L. Rev.",
+      "year": 1911,
+      "pin_cites": [
+        {
+          "page": "368"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "402 U. S. 535",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11734271
+      ],
+      "year": 1971,
+      "pin_cites": [
+        {
+          "parenthetical": "suspension of driver's license"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/402/0535-01"
+      ]
+    },
+    {
+      "cite": "342 U. S. 165",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        640823
+      ],
+      "year": 1952,
+      "pin_cites": [
+        {
+          "parenthetical": "stomach pumping"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/342/0165-01"
+      ]
+    },
+    {
+      "cite": "96 U. S. 97",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3380671
+      ],
+      "year": 1878,
+      "pin_cites": [
+        {
+          "parenthetical": "assessment of real estate"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/96/0097-01"
+      ]
+    },
+    {
+      "cite": "429 U. S. 97",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        7354
+      ],
+      "weight": 2,
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "105",
+          "parenthetical": "\"deliberate indifference\" to prisoner's serious illness or injury sufficient to constitute cruel and unusual punishment under the Eighth Amendment"
+        },
+        {
+          "page": "106"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/429/0097-01"
+      ]
+    },
+    {
+      "cite": "429 U. S. 252",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6951
+      ],
+      "year": 1977,
+      "pin_cites": [
+        {
+          "parenthetical": "invidious discriminatory purpose required for claim of racial discrimination under the Equal Protection Clause"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/429/0252-01"
+      ]
+    },
+    {
+      "cite": "18 U. S. C. \u00a7242",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "534-535"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "469 U. S. 1207",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12103424,
+        12103585,
+        12103457,
+        12103547,
+        12103658,
+        12103405,
+        12103630,
+        12103440,
+        12103511,
+        12103483
+      ],
+      "year": 1985,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/469/1207-02",
+        "/us/469/1207-08",
+        "/us/469/1207-04",
+        "/us/469/1207-07",
+        "/us/469/1207-10",
+        "/us/469/1207-01",
+        "/us/469/1207-09",
+        "/us/469/1207-03",
+        "/us/469/1207-06",
+        "/us/469/1207-05"
+      ]
+    },
+    {
+      "cite": "465 U. S. 1049",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11379344,
+        11379371
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "1050",
+          "parenthetical": "White, J., dissenting from denial of certiorari"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/465/1049-01",
+        "/us/465/1049-02"
+      ]
+    },
+    {
+      "cite": "748 F. 2d 229",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        638546
+      ],
+      "year": 1984,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/748/0229-01"
+      ]
+    },
+    {
+      "cite": "720 F. 2d 792",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1903939
+      ],
+      "year": 1983,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/720/0792-01"
+      ]
+    },
+    {
+      "cite": "468 U. S. 517",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11339213
+      ],
+      "weight": 3,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "534-536"
+        },
+        {
+          "parenthetical": "intentional destruction of inmate's property"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/468/0517-01"
+      ]
+    },
+    {
+      "cite": "430 U. S. 651",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12126861
+      ],
+      "weight": 3,
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "673"
+        },
+        {
+          "parenthetical": "paddling student"
+        },
+        {
+          "page": "672-673"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/430/0651-01"
+      ]
+    },
+    {
+      "cite": "42 U. S. C. \u00a7 1983",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "536-537"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "451 U. S. 527",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6188807
+      ],
+      "weight": 8,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "532"
+        },
+        {
+          "page": "536-537"
+        },
+        {
+          "page": "547"
+        },
+        {
+          "page": "548",
+          "parenthetical": "emphasis in original"
+        },
+        {
+          "page": "548-549"
+        },
+        {
+          "page": "545",
+          "parenthetical": "Stewart, J., concurring"
+        },
+        {
+          "page": "544"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/451/0527-01"
+      ]
+    },
+    {
+      "cite": "415 U. S. 917",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6204672,
+        6203872,
+        6204871,
+        6203627,
+        6205297,
+        6205108,
+        6204469,
+        6204280,
+        6204089
+      ],
+      "year": 1974,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/415/0917-06",
+        "/us/415/0917-02",
+        "/us/415/0917-07",
+        "/us/415/0917-01",
+        "/us/415/0917-09",
+        "/us/415/0917-08",
+        "/us/415/0917-05",
+        "/us/415/0917-04",
+        "/us/415/0917-03"
+      ]
+    },
+    {
+      "cite": "484 F. 2d 602",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        238326
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "607"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/484/0602-01"
+      ]
+    },
+    {
+      "cite": "444 U. S. 277",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11306021
+      ],
+      "weight": 2,
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "284, n. 8"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/444/0277-01"
+      ]
+    },
+    {
+      "cite": "337 U. S. 472",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        572596
+      ],
+      "year": 1949,
+      "pin_cites": [
+        {
+          "page": "486-487"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/337/0472-01"
+      ]
+    },
+    {
+      "cite": "426 U. S. 341",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176818
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "345-347"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/426/0341-01"
+      ]
+    },
+    {
+      "cite": "443 U. S. 173",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6181368
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "181, n. 11"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/443/0173-01"
+      ]
+    },
+    {
+      "cite": "462 U. S. 306",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6187779
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "314, n. 8"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/462/0306-01"
+      ]
+    },
+    {
+      "cite": "414 U. S. 1146",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11852965,
+        11852847,
+        11853008,
+        11852815,
+        11853109,
+        11853047,
+        11852888,
+        11852925,
+        11852798
+      ],
+      "year": 1974,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/414/1146-06",
+        "/us/414/1146-03",
+        "/us/414/1146-07",
+        "/us/414/1146-02",
+        "/us/414/1146-09",
+        "/us/414/1146-08",
+        "/us/414/1146-04",
+        "/us/414/1146-05",
+        "/us/414/1146-01"
+      ]
+    },
+    {
+      "cite": "479 F. 2d 701",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1310439
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "719-721",
+          "parenthetical": "analyzing prison officials' responsibilities to prevent inmate assaults under the Eighth Amendment"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/479/0701-01"
+      ]
+    },
+    {
+      "cite": "455 U. S. 422",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11305924
+      ],
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "436",
+          "parenthetical": "postdeprivation state remedy is inadequate when challenge is to \"the state system itself\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/455/0422-01"
+      ]
+    },
+    {
+      "cite": "419 U. S. 565",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6177671
+      ],
+      "year": 1975,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/419/0565-01"
+      ]
+    },
+    {
+      "cite": "435 U. S. 247",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        2517
+      ],
+      "year": 1978,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/435/0247-01"
+      ]
+    },
+    {
+      "cite": "470 U. S. 532",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11299646
+      ],
+      "year": 1985,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/470/0532-01"
+      ]
+    },
+    {
+      "cite": "410 U. S. 113",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11957048
+      ],
+      "year": 1973,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/410/0113-01"
+      ]
+    },
+    {
+      "cite": "373 U. S. 668",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11719806
+      ],
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "672",
+          "parenthetical": "\u00a7 1983 is \"supplementary to any remedy any State might have\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/373/0668-01"
+      ]
+    },
+    {
+      "cite": "461 U. S. 30",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11298143
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "parenthetical": "\u00a7 1983 action for Eighth Amendment violation"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/461/0030-01"
+      ]
+    },
+    {
+      "cite": "407 U. S. 67",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9136631
+      ],
+      "year": 1972,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/407/0067-01"
+      ]
+    },
+    {
+      "cite": "333 U. S. 257",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6157870
+      ],
+      "year": 1948,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/333/0257-01"
+      ]
+    },
+    {
+      "cite": "404 U. S. 496",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6174898
+      ],
+      "weight": 2,
+      "year": 1972,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/404/0496-01"
+      ]
+    },
+    {
+      "cite": "457 U. S. 307",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6188632
+      ],
+      "year": 1982,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/457/0307-01"
+      ]
+    },
+    {
+      "cite": "431 U. S. 494",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1688
+      ],
+      "year": 1977,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/431/0494-01"
+      ]
+    },
+    {
+      "cite": "391 U. S. 145",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1767723
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "parenthetical": "right to jury trial applies to States"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/391/0145-01"
+      ]
+    },
+    {
+      "cite": "395 U. S. 784",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1771730
+      ],
+      "year": 1969,
+      "pin_cites": [
+        {
+          "parenthetical": "right to protection from double jeopardy applies to States"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/395/0784-01"
+      ]
+    },
+    {
+      "cite": "378 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6164855
+      ],
+      "year": 1964,
+      "pin_cites": [
+        {
+          "parenthetical": "right to protection from compelled self-incrimination applies to States"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/378/0001-01"
+      ]
+    },
+    {
+      "cite": "367 U. S. 643",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1785580
+      ],
+      "year": 1961,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/367/0643-01"
+      ]
+    },
+    {
+      "cite": "370 U. S. 660",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6169863
+      ],
+      "year": 1962,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/370/0660-01"
+      ]
+    },
+    {
+      "cite": "319 U. S. 157",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        366805
+      ],
+      "year": 1943,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/319/0157-01"
+      ]
+    },
+    {
+      "cite": "365 U. S. 167",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6165001
+      ],
+      "weight": 2,
+      "year": 1961,
+      "pin_cites": [
+        {
+          "parenthetical": "\u00a71983 action for Fourth Amendment violation"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/365/0167-01"
+      ]
+    },
+    {
+      "cite": "18 How. 396",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3487227
+      ],
+      "year": 1856,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/59/0396-01"
+      ]
+    },
+    {
+      "cite": "443 U. S. 137",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6180876
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "156",
+          "parenthetical": "Stevens, J., dissenting"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/443/0137-01"
+      ]
+    },
+    {
+      "cite": "748 F. 2d 229",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        638546
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "230, n. 1",
+          "parenthetical": "\"There is no claim of any substantive due process violation\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/748/0229-01"
+      ]
+    },
+    {
+      "cite": "468 U. S. 517",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11339213
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "533",
+          "parenthetical": "\"[W]hen deprivations of property are effected through random and unauthorized conduct of a state employee, predeprivation procedures are simply 'impracticable' since the state cannot know when such deprivations will occur\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/468/0517-01"
+      ]
+    },
+    {
+      "cite": "42 U. S. C. \u00a7 1983",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "451 U. S. 527",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6188807
+      ],
+      "weight": 3,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "545",
+          "parenthetical": "Blackmun, J., concurring"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/451/0527-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1366,
+    "char_count": 33204,
+    "ocr_confidence": 0.711,
+    "pagerank": {
+      "raw": 2.4896582541045723e-05,
+      "percentile": 0.999893043957389
+    },
+    "sha256": "4ce7fa5caa40bf75908144551b3695e74019f3aa076e1caa49d0d79173da08a9",
+    "simhash": "1:2c0dba90bfc3a22c",
+    "word_count": 5393
+  },
+  "last_updated": "2024-02-27T23:58:05.865775+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Rehnquist, J., delivered the opinion of the Court, in which Burger, C. J., and Brennan, White, Powell, and O\u2019Connor, JJ., joined. Marshall, J., concurred in the result. Blackmun, J., post, p. 336, and Stevens, J., post, p. 336, filed opinions concurring in the judgment."
+    ],
+    "parties": [
+      "DANIELS v. WILLIAMS"
+    ],
+    "opinions": [
+      {
+        "text": "Justice Rehnquist\ndelivered the opinion of the Court.\nIn Parrott v. Taylor, 451 U. S. 527 (1981), a state prisoner sued under 42 U. S. C. \u00a7 1983, claiming that prison officials had negligently deprived him of his property without due process of law. After deciding that \u00a7 1983 contains no independent state-of-mind requirement, we concluded that although petitioner had been \u201cdeprived\u201d of property within the meaning of the Due Process Clause of the Fourteenth Amendment, the State\u2019s postdeprivation tort remedy provided the process that was due. Petitioner\u2019s claim in this case, which also rests on an alleged Fourteenth Amendment \u201cdeprivation\u201d caused by the negligent conduct of a prison official, leads us to reconsider our statement in Parrott that \u201cthe alleged loss, even though negligently caused, amounted to a deprivation.\u201d Id., at 536-537. We conclude that the Due Process Clause is simply not implicated by a negligent act of an official causing unintended loss of or injury to life, liberty, or property.\nIn this \u00a7 1983 action, petitioner seeks to recover damages for back and ankle injuries allegedly sustained when he fell on a prison stairway. He claims that, while an inmate at the city jail in Richmond, Virginia, he slipped on a pillow negligently left on the stairs by respondent, a correctional deputy stationed at the jail. Respondent\u2019s negligence, the argument runs, \u201cdeprived\u201d petitioner of his \u201cliberty\u201d interest in freedom from bodily injury, see Ingraham v. Wright, 430 U. S. 651, 673 (1977); because respondent maintains that he is entitled to the defense of sovereign immunity in a state tort suit, petitioner is without an \u201cadequate\u201d state remedy, cf. Hudson v. Palmer, 468 U. S. 517, 534-536 (1984). Accordingly, the deprivation of liberty was without \u201cdue process of law.\u201d\nThe District Court granted respondent\u2019s motion for summary judgment. A panel of the Court of Appeals for the Fourth Circuit affirmed, concluding that even if respondent could make out an immunity defense in state court, petitioner would not be deprived of a meaningful opportunity to present his case. 720 F. 2d 792 (1983). On rehearing, the en banc Court of Appeals affirmed the judgment of the District Court, but under reasoning different from that of the panel. 748 F. 2d 229 (1984). First, a 5-4 majority ruled that negligent infliction of bodily injury, unlike the negligent loss of property in Parratt, does not constitute a deprivation of any interest protected by the Due Process Clause. The majority therefore believed that the postdeprivation process mandated by Parratt for property losses was not required. Second, the en banc court unanimously decided that even if a prisoner is entitled to some remedy for personal injuries attributable to the negligence of state officials, Parratt would bar petitioner\u2019s claim if the State provided an adequate postdeprivation remedy. Finally, a 6-3 majority concluded that petitioner had an adequate remedy in state court, even though respondent asserted that he would rely on sovereign immunity as a defense in a state suit. The majority apparently believed that respondent\u2019s sovereign immunity defense would fail under Virginia law.\nBecause of the inconsistent approaches taken by lower courts in determining when tortious conduct by state officials rises to the level of a constitutional tort, see Jackson v. Joliet, 465 U. S. 1049, 1050 (1984) (White, J., dissenting from denial of certiorari) (collecting cases), and the apparent lack of adequate guidance from this Court, we granted certiorari. 469 U. S. 1207 (1985). We now affirm.\nIn Parratt v. Taylor, we granted certiorari, as we had twice before, \u201cto decide whether mere negligence will support a claim for relief under \u00a71983.\u201d 451 U. S., at 532. After examining the language, legislative history, and prior interpretations of the statute, we concluded that \u00a7 1983, unlike its criminal counterpart, 18 U. S. C. \u00a7242, contains no state-of-mind requirement independent of that necessary to state a violation of the underlying constitutional right. Id., at 534-535. .We adhere to that conclusion. But in any given \u00a7 1983 suit, the plaintiff must still prove a violation of the underlying constitutional right; and depending on the right, merely negligent conduct may not be enough to state a claim. See, e. g., Arlington Heights v. Metropolitan Housing Dev. Corp., 429 U. S. 252 (1977) (invidious discriminatory purpose required for claim of racial discrimination under the Equal Protection Clause); Estelle v. Gamble, 429 U. S. 97, 105 (1976) (\u201cdeliberate indifference\u201d to prisoner\u2019s serious illness or injury sufficient to constitute cruel and unusual punishment under the Eighth Amendment).\nIn Parratt, before concluding that Nebraska\u2019s tort remedy provided all the process that was due, we said that the loss of the prisoner\u2019s hobby kit, \u201ceven though negligently caused, amounted to a deprivation [under the Due Process Clause].\u201d 451 U. S., at 536-537. Justice Powell, concurring in the result, criticized the majority for \u201cpass[ing] over\u201d this important question of the state of mind required to constitute a \u201cdeprivation\u201d of property. Id., at 547. He argued that negligent acts by state officials, though causing loss of property, are not actionable under the Due Process Clause. To Justice Powell, mere negligence could not \u201cwor[k] a deprivation in the constitutional sense.\u201d Id., at 548 (emphasis in original). Not only does the word \u201cdeprive\u201d in the Due Process Clause connote more than a negligent act, but we should not \u201copen the federal courts to lawsuits where there has been no affirmative abuse of power.\u201d Id., at 548-549; see also id., at 545 (Stewart, J., concurring) (\u201cTo hold that this kind of loss is a deprivation of property within the meaning of the Fourteenth Amendment seems not only to trivialize, but grossly to distort the meaning and intent of the Constitution\u201d). Upon reflection, we agree and overrule Parratt to the extent that it states that mere lack of due care by a state official may \u201cdeprive\u201d an individual of life, liberty, or property under the Fourteenth Amendment.\nThe Due Process Clause of the Fourteenth Amendment provides: \u201c[N]or shall any State deprive any person of life, liberty, or property, without due process of law.\u201d Historically, this guarantee of due process has been applied to deliberate decisions of government officials to deprive a person of life, liberty, or property. E. g., Davidson v. New Orleans, 96 U. S. 97 (1878) (assessment of real estate); Rochin v. California, 342 U. S. 165 (1952) (stomach pumping); Bell v. Burson, 402 U. S. 535 (1971) (suspension of driver\u2019s license); Ingraham v. Wright, 430 U. S. 651 (1977) (paddling student); Hudson v. Palmer, 468 U. S. 517 (1984) (intentional destruction of inmate\u2019s property). No decision of this Court before Parratt supported the view that negligent conduct by a state official, even though causing injury, constitutes a deprivation under the Due Process Clause. This history reflects the traditional and common-sense notion that the Due Process Clause, like its forebear in the Magna Carta, see Corwin, The Doctrine of Due Process of Law Before the Civil War, 24 Harv. L. Rev. 366, 368 (1911), was \u201c\u2018intended to secure the individual from the arbitrary exercise of the powers of government,\u2019\u201d Hurtado v. California, 110 U. S. 516, 527 (1884) (quoting Bank of Columbia v. Okely, 4 Wheat. 235, 244 (1819)). See also Wolff v. McDonnell, 418 U. S. 539, 558 (1974) (\u201cThe touchstone of due process is protection of the individual against arbitrary action of government, Dent v. West Virginia, 129 U. S. 114, 123 (1889)\u201d); Parratt, supra, at 549 (Powell, J., concurring in result). By requiring the government to follow appropriate procedures when its agents decide to \u201cdeprive any person of life, liberty, or property,\u201d the Due Process Clause promotes fairness in such decisions. And by barring certain government actions regardless of the fairness of the procedures used to implement them, e. g., Rochin, supra, it serves to prevent governmental power from being \u201cused for purposes of oppression,\u201d Murray\u2019s Les see v. Hoboken Land & Improvement Co., 18 How. 272, 277 (1856) (discussing Due Process Clause of Fifth Amendment).\nWe think that the actions of prison custodians in leaving a pillow on the prison stairs, or mislaying an inmate\u2019s property, are quite remote from the concerns just discussed. Far from an abuse of power, lack of due care suggests no more than a failure to measure up to the conduct of a reasonable person. To hold that injury caused by such conduct is a deprivation within the meaning of the Fourteenth Amendment would trivialize the centuries-old principle of due process of law.\nThe Fourteenth Amendment is a part of a Constitution generally designed to allocate governing authority among the Branches of the Federal Government and between that Government and the States, and to secure certain individual rights against both State and Federal Government. When dealing with a claim that such a document creates a right in prisoners to sue a government official because he negligently created an unsafe condition in the prison, we bear in mind Chief Justice Marshall\u2019s admonition that \u201cwe must never forget, that it is a constitution we are expounding,\u201d McCulloch v. Maryland, 4 Wheat. 316, 407 (1819) (emphasis in original). Our Constitution deals with the large concerns of the governors and the governed, but it does not purport to supplant traditional tort law in laying down rules of conduct to regulate liability for injuries that attend living together in society. We have previously rejected reasoning that \u201c\u2018would make of the Fourteenth Amendment a font of tort law to be superimposed upon whatever systems may already be administered by the States,\u2019\u201d Paul v. Davis, 424 U. S. 693, 701 (1976), quoted in Parratt v. Taylor, 451 U. S., at 544.\nThe only tie between the facts of this case and anything governmental in nature is the fact that respondent was a sheriff\u2019s deputy at the Richmond city jail and petitioner was an inmate confined in that jail. But while the Due Process Clause of the Fourteenth Amendment obviously speaks to some facets of this relationship, see, e. g., Wolff v. McDon nell, swpra, we do not believe its protections are triggered by lack of due care by prison officials. \u201cMedical malpractice does not become a constitutional violation merely because the victim is a prisoner,\u201d Estelle v. Gamble, 429 U. S. 97, 106 (1976), and \u201cfalse imprisonment does not become a violation of the Fourteenth Amendment merely because the defendant is a state official.\u201d Baker v. McCollan, 443 U. S. 137, 146 (1979). Where a government official\u2019s act causing injury to life, liberty, or property is merely negligent, \u201cno procedure for compensation is constitutionally required.\u201d Parratt, swpra, at 548 (Powell, J., concurring in result) (emphasis added).\nThat injuries inflicted by governmental negligence are not addressed by the United States Constitution is not to say that they may not raise significant legal concerns and lead to the creation of protectible legal interests. The enactment of tort claim statutes, for example, reflects the view that injuries caused by such negligence should generally be redressed. It is no reflection on either the breadth of the United States Constitution or the importance of traditional tort law to say that they do not address the same concerns.\nIn support of his claim that negligent conduct can give rise to a due process \u201cdeprivation,\u201d petitioner makes several arguments, none of which we find persuasive. He states, for example, that \u201cit is almost certain that some negligence claims are within \u00a7 1983,\u201d and cites as an example the failure of a State to comply with the procedural requirements of Wolff v. McDonnell, supra, before depriving an inmate of good-time credit. We think the relevant action of the prison officials in that situation is their deliberate decision to deprive the inmate of good-time credit, not their hypothetically negligent failure to accord him the procedural protections of the Due Process Clause. But we need not rule out the possibility that there are other constitutional provisions that would be violated by mere lack of care in order to hold, as we do, that such conduct does not implicate the Due Process Clause of the Fourteenth Amendment.\nPetitioner also suggests that artful litigants, undeterred by a requirement that they plead more than mere negligence, will often be able to allege sufficient facts to support a claim of intentional deprivation. In the instant case, for example, petitioner notes that he could have alleged that the pillow was left on the stairs with the intention of harming him. This invitation to \u201cartful\u201d pleading, petitioner contends, would engender sticky (and needless) disputes over what is fairly pleaded. What\u2019s more, requiring complainants to allege something more than negligence would raise serious questions about what \u201cmore\u201d than negligence \u2014 intent, recklessness, or \u201cgross negligence\u201d \u2014 is required, and indeed about what these elusive terms mean. See Reply Brief for Petitioner 9 (\u201cwhat terms like willful, wanton, reckless or gross negligence mean\u201d has \u201cleft the finest scholars puzzled\u201d). But even if accurate, petitioner\u2019s observations do not carry the day. In the first place, many branches of the law abound in nice distinctions that may be troublesome but have been thought nonetheless necessary:\n\u201cI do not think we need trouble ourselves with the thought that my view depends upon differences of degree. The whole law does so as soon as it is civilized.\u201d LeRoy Fibre Co. v. Chicago, M. & St. P. R. Co., 232 U. S. 340, 354 (1914) (Holmes, J., partially concurring).\nMore important, the difference between one end of the spectrum \u2014 negligence\u2014and the other \u2014 intent\u2014is abundantly clear. See 0. Holmes, The Common Law 3 (1923). In any event, we decline to trivialize the Due Process Clause in an effort to simplify constitutional litigation.\nFinally, citing South v. Maryland, 18 How. 396 (1856), petitioner argues that respondent\u2019s conduct, even if merely negligent, breached a sheriff\u2019s \u201cspecial duty of care\u201d for those in his custody. Reply Brief for Petitioner 14. The Due Process Clause, petitioner notes, \u201cwas intended to give Americans at least the protection against governmental power that they had enjoyed as Englishmen against the power of the crown.\u201d Ingraham v. Wright, 430 U. S., at 672-673. And South v. Maryland suggests that one such protection was the right to recover against a sheriff for breach of his ministerial duty to provide for the safety of prisoners in his custody. 18 How., at 402-403. Due process demands that the State protect those whom it incarcerates by exercising reasonable care to assure their safety and by compensating them for negligently inflicted injury.\nWe disagree. We read South v. Maryland, supra, an action brought under federal diversity jurisdiction on a Maryland sheriff\u2019s bond, as stating no more than what this Court thought to be the principles of common law and Maryland law applicable to that case; it is not cast at all in terms of constitutional law, and indeed could not have been, since at the time it was rendered there was no due process clause applicable to the States. Petitioner\u2019s citation to Ingraham v. Wright does not support the notion that all common-law duties owed by government actors were somehow constitutionalized by the Fourteenth Amendment. Jailers may owe a special duty of care to those in their custody under state tort law, see Restatement (Second) of Torts \u00a7 314A(4) (1965), but for the reasons previously stated we reject the contention that the Due Process Clause of the Fourteenth Amendment embraces such a tort law concept. Petitioner alleges that he was injured by the negligence of respondent, a custodial official at the city jail. Whatever other provisions of state law or general jurisprudence he may rightly invoke, the Fourteenth Amendment to the United States Constitution does not afford him a remedy.\nAffirmed.\nJustice Marshall concurs in the result.\nJustice Blackmun, concurring in the judgment.\nI concur in the judgment. See my opinion in dissent in Davidson v. Cannon, post, p. 349.\nAccordingly, we need not decide whether, as petitioner contends, the possibility of a sovereign immunity defense in a Virginia tort suit would render that remedy \u201cinadequate\u201d under Parratt and Hudson v. Palmer, 468 U. S. 517 (1984).\nSee, e. g., the Virginia Tort Claims Act, Va. Code \u00a78.01-195.1 et seq. (1984), which applies only to actions accruing on or after July 1, 1982, and hence is inapplicable to this case.\nDespite Ms claim about what he might have pleaded, petitioner concedes that respondent was at most negligent. Accordingly, this case affords us no occasion to consider whether something less than intentional conduct, such as recklessness or \u201cgross negligence,\u201d is enough to trigger the protections of the Due Process Clause.",
+        "type": "majority",
+        "author": "Justice Rehnquist"
+      },
+      {
+        "text": "Justice Stevens,\nconcurring in the judgments.\nTwo prisoners raise similar claims in these two cases. Both seek to recover for personal injuries suffered, in part, from what they allege was negligence by state officials. Both characterize their injuries as \u201cdeprivations of liberty\u201d and both invoke 42 U. S. C. \u00a7 1983 as a basis for their claims.\nPrisoner Roy Daniels was injured when he slipped on a newspaper and pillows left on a stairway in the Virginia jail where he is incarcerated; he alleges state negligence in the presence of the objects on the stairs. Prisoner Robert Davidson suffered injury when he was attacked by another inmate in the New Jersey prison where he is incarcerated; he alleges (and proved at trial) state negligence in the failure of prison authorities to prevent the assault after he had written a note expressing apprehension about the inmate who ultimately assaulted him. I agree with the majority that petitioners cannot prevail under \u00a7 1983. I do not agree, however, that it is necessary either to redefine the meaning of \u201cdeprive\u201d in the Fourteenth Amendment, or to repudiate the reasoning of Parratt v. Taylor, 451 U. S. 527 (1981), to support this conclusion.\nWe should begin by identifying the precise constitutional claims that petitioners have advanced. It is not enough to note that they rely on the Due Process Clause of the Fourteenth Amendment, for that Clause is the source of three different kinds of constitutional protection. First, it incorporates specific protections defined in the Bill of Rights. Thus, the State, as well as the Federal Government, must comply with the commands in the First and Eighth Amendments; so too, the State must respect the guarantees in the Fourth, Fifth, and Sixth Amendments. Second, it contains a substantive component, sometimes referred to as \u201csubstantive due process,\u201d which bars certain arbitrary government actions \u201cregardless of the fairness of the procedures used to implement them.\u201d Ante, at 331. Third, it is a guarantee of fair procedure, sometimes referred to as \u201cprocedural due process\u201d: the State may not execute, imprison, or fine a defendant without giving him a fair trial, nor may it take property without providing appropriate procedural safeguards.\nThe type of Fourteenth Amendment interest that is implicated has important effects on the nature of the constitutional claim and the availability of \u00a7 1983 relief. If the claim is in the first category (a violation of one of the specific constitutional guarantees of the Bill of Rights), a plaintiff may invoke \u00a7 1983 regardless of the availability of a state remedy. As explained in Monroe v. Pape, 365 U. S. 167 (1961), this conclusion derives from the fact that the statute \u2014 the Ku Klux Act of 1871 \u2014 was intended to provide a federal remedy for the violation of a federal constitutional right. Thus, when the Fourth Amendment is violated, as in Pape, the provision of an independent federal remedy under \u00a7 1983 is necessary to satisfy the purpose of the statute.\nSimilarly, if the claim is in the second category (a violation of the substantive component of the Due Process Clause), a plaintiff may also invoke \u00a7 1983 regardless of the availability of a state remedy. For, in that category, no less than with the provisions of the Bill of Rights, if the Federal Constitution prohibits a State from taking certain actions \u201cregardless of the fairness of the procedures used to implement them,\u201d the constitutional violation is complete as soon as the prohibited action is taken; the independent federal remedy is then authorized by the language and legislative history of \u00a7 1983.\nA claim in the third category \u2014 a procedural due process claim \u2014 is fundamentally different. In such a case, the deprivation may be entirely legitimate \u2014 a State may have every right to discharge a teacher or punish a student \u2014 but the State may nevertheless violate the Constitution by failing to provide appropriate procedural safeguards. The constitutional duty to provide fair procedures gives the citizen the opportunity to try to prevent the deprivation from happening, but the deprivation itself does not necessarily reflect any \u201cabuse\u201d of state power. Similarly, a deprivation may be the consequence of a mistake or a negligent act, and the State may violate the Constitution by failing to provide an appropriate procedural response. In a procedural due process claim, it is not the deprivation of property or liberty that is unconstitutional; it is the deprivation of property or liberty without due process of \u00bfaw \u2014 without adequate procedures.\nThus, even though the State may have every right to deprive a person of his property or his liberty, the individual may nevertheless be able to allege a valid \u00a7 1983 due process claim, perhaps because a predeprivation hearing must be held, or because the state procedure itself is fundamentally flawed. So too, even though a deprivation may be unauthorized, a procedural due process claim may be raised if it challenges the State\u2019s procedures for preventing or redressing the deprivation. However, a complaint does not state a valid procedural due process objection \u2014 and a valid \u00a71983 claim \u2014 if it does not include a challenge to the fundamental fairness of the State\u2019s procedures. In consequence, when a predeprivation hearing is clearly not feasible, when the regime of state tort law provides a constitutionally unobjectionable system of recovery for the deprivation of property or liberty, and when there is no other challenge to the State\u2019s procedures, a valid \u00a7 1983 claim is not stated. For, unlike cases in the other two categories \u2014those in which the alleged deprivation violates a substantive federal right \u2014 if a procedural due process claim lacks a colorable objection to the validity of the State\u2019s procedures, no constitutional violation has been alleged.\nPetitioners\u2019 claims are not of the first kind. Neither Daniels nor Davidson argues in this Court that the prison authorities\u2019 actions violated specific constitutional guarantees incorporated by the Fourteenth Amendment. Neither now claims, for instance, that his rights under the Eighth Amendment were violated. Similarly, I do not believe petitioners have raised a colorable violation of \u201csubstantive due process.\u201d Rather, their claims are of the third kind: Daniels and Davidson attack the validity of the procedures that Virginia and New Jersey, respectively, provide for prisoners who seek redress for physical injury caused by the negligence of corrections officers.\nI would not reject these claims, as the Court does, by attempting to fashion a new definition of the term \u201cdeprivation\u201d and excluding negligence from its scope. No serious question has been raised about the presence of \u201cstate action\u201d in the allegations of negligence, and the interest in freedom from bodily harm surely qualifies as an interest in \u201cliberty.\u201d Thus, the only question is whether negligence by state actors can result in a deprivation. \u201cDeprivation,\u201d it seems to me, identifies, not the actor\u2019s state of mind, but the victim\u2019s infringement or loss. The harm to a prisoner is the same whether a pillow is left on a stair negligently, recklessly, or intentionally; so too, the harm resulting to a prisoner from an attack is the same whether his request for protection is ignored negligently, recklessly, or deliberately. In each instance, the prisoner is losing-being \u201cdeprived\u201d of \u2014 an aspect of liberty as the result, in part, of a form of state action.\nThus, I would characterize each loss as a \u201cdeprivation\u201d of liberty. Because the cases raise only procedural due process claims, however, it is also necessary to examine the nature of petitioners\u2019 challenges to the state procedures. To prevail, petitioners must demonstrate that the state procedures for redressing injuries of this kind are constitutionally inadequate. Petitioners must show that they contain a defect so serious that we can characterize the procedures as fundamentally unfair, a defect so basic that we are forced to conclude that the deprivation occurred without due process.\nDaniels\u2019 claim is essentially the same as the claim we rejected in Parratt. The Court of Appeals for the Fourth Circuit determined that Daniels had a remedy for the claimed negligence under Virginia law. Although Daniels vigorously argues that sovereign immunity would have defeated his claim, the Fourth Circuit found to the contrary, and it is our settled practice to defer to the Courts of Appeals on questions of state law. It is true that Parratt involved an injury to \u201cproperty\u201d and that Daniels\u2019 case involves an injury to \u201cliberty,\u201d but, in both cases, the plaintiff claimed nothing more than a \u201cprocedural due process\u201d violation. In both cases, a predeprivation hearing was definitionally impossible. And, in both cases, the plaintiff had state remedies that permitted recovery if state negligence was established. Thus, a straightforward application of Parratt defeats Daniels\u2019 claim.\nDavidson\u2019s claim raises a question not specifically addressed in Parratt. According to the Third Circuit, no state remedy was available because a New Jersey statute prohibits prisoner recovery from state employees for injuries inflicted by other prisoners. Thus, Davidson puts the question whether a state policy of noncompensability for certain types of harm, in which state action may play a role, renders a state procedure constitutionally defective. In my judgment, a state policy that defeats recovery does not, in itself, carry that consequence. Those aspects of a State\u2019s tort regime that defeat recovery are not constitutionally invalid, so long as there is no fundamental unfairness in their operation. Thus, defenses such as contributory negligence or statutes of limitations may defeat recovery in particular cases without raising any question about the constitutionality of a State\u2019s procedures for disposing of tort litigation. Similarly, in my judgment, the mere fact that a State elects to provide some of its agents with a sovereign immunity defense in certain cases does not justify the conclusion that its remedial system is constitutionally inadequate. There is no reason to believe that the Due Process Clause of the Fourteenth Amendment and the legislation enacted pursuant to \u00a75 of that Amendment should be construed to suggest that the doctrine of sovereign immunity renders a state procedure fundamentally unfair. Davidson\u2019s challenge has been only to the fact of sovereign immunity; he has not challenged the difference in treatment of a prisoner assaulted by a prisoner and a non-prisoner assaulted by a prisoner, and I express no comment on the fairness of that differentiation.\nThus, although I believe that the harms alleged by Daniels and proved by Davidson qualify as deprivations of liberty, I am not persuaded that either has raised a violation of the Due Process Clause of the Fourteenth Amendment. I therefore concur in the judgments.\n[This opinion applies also to Davidson v. Cannon et al., No. 84-6470, post, p. 344.]\n\u201c[N]or shall any State deprive any person of life, liberty, or property, without due process of law . . . .\u201d U. S. Const., Amdt. 14.\nSee, e. g., Douglas v. Jeannette, 319 U. S. 157 (1943).\nSee, e. g, Robinson v. California, 370 U. S. 660 (1962).\nSee, 0. g., Mapp v. Ohio, 367 U. S. 643 (1961).\nSee, e. g., Malloy v. Hogan, 378 U. S. 1 (1964) (right to protection from compelled self-incrimination applies to States); Benton v. Maryland, 395 U. S. 784 (1969) (right to protection from double jeopardy applies to States).\nSee, e. g., Duncan v. Louisiana, 391 U. S. 145 (1968) (right to jury trial applies to States).\nSee also Moore v. East Cleveland, 431 U. S. 494 (1977); Youngberg v. Romeo, 457 U. S. 307 (1982).\nSee, e. g., Groppi v. Leslie, 404 U. S. 496 (1972); In re Oliver, 333 U. S. 257 (1948).\nSee, e. g., Fuentes v. Shevin, 407 U. S. 67 (1972).\nSee, e. g., Monroe v. Pape, 365 U. S. 167 (1961) (\u00a71983 action for Fourth Amendment violation); Smith v. Wade, 461 U. S. 30 (1983) (\u00a7 1983 action for Eighth Amendment violation). See generally McNeese v. Board of Education, 373 U. S. 668, 672 (1963) (\u00a7 1983 is \u201csupplementary to any remedy any State might have\u201d).\nCf. Parratt v. Taylor, 451 U. S. 527, 545 (1981) (Blackmun, J., concurring); Roe v. Wade, 410 U. S. 113 (1973).\nSee, e. g., Loudermill v. Cleveland Board of Education, 470 U. S. 532 (1985); Carey v. Piphus, 435 U. S. 247 (1978); Goss v. Lopez, 419 U. S. 565 (1975). Cf. Groppi, supra.\nCf. Logan v. Zimmerman Brush Co., 455 U. S. 422, 436 (1982) (postdeprivation state remedy is inadequate when challenge is to \u201cthe state system itself\u201d); Baker v. McCollan, 443 U. S. 137, 156 (1979) (Stevens, J., dissenting).\nSee Hudson v. Palmer, 468 U. S. 517, 533 (1984) (\u201c[W]hen deprivations of property are effected through random and unauthorized conduct of a state employee, predeprivation procedures are simply \u2018impracticable\u2019 since the state cannot know when such deprivations will occur\u201d); Parratt v. Taylor, supra.\nSee id, at 543-544.\nDavidson explicitly disavows a substantive due process claim. See Brief for Petitioner in No. 84-6470, p. 7 (\u201c[P]etitioner frames his claim here purely in terms of procedural due process\u201d). At oral argument, counsel for Daniels did suggest that he was pursuing a substantive due process claim. Tr. of Oral Arg. in No. 84-5872, p. 22. However, the Court of Appeals viewed Daniels\u2019 claim as a procedural due process argument, see 748 F. 2d 229, 230, n. 1 (CA4 1984) (\u201cThere is no claim of any substantive due process violation\u201d), and Daniels did not dispute this characterization in his petition for certiorari or in his brief on the merits.\nIn any event, to the extent that petitioners\u2019 arguments about the special obligations of prison officials may be read as a substantive due process claim, I agree with the Court, ante, at 335-336, that the sheriff\u2019s \u201cspecial duty of care\u201d recognized in South v. Maryland, 18 How. 396 (1856), does not have its source in the Federal Constitution. In these circumstances, it seems to me, the substantive constitutional duties of prison officials to prisoners are defined by the Eighth Amendment, not by substantive due process. Cf. United States ex rel. Miller v. Twomey, 479 F. 2d 701, 719-721 (CA7 1973) (analyzing prison officials\u2019 responsibilities to prevent inmate assaults under the Eighth Amendment), cert, denied sub nom. Gutierrez v. Department of Public Safety of Illinois, 414 U. S. 1146 (1974).\nRespondents in Davidson do raise a state-action objection in one sentence, Brief for Respondents in No. 84-6470, p. 13, n., but that bare reference is inadequate to mount a challenge to the undisturbed District Court finding of state action.\nSee Haring v. Prosise, 462 U. S. 306, 314, n. 8 (1983); Leroy v. Great Western United Corp., 443 U. S. 173, 181, n. 11 (1979); Bishop v. Wood, 426 U. S. 341, 345-347 (1976); Propper v. Clark, 337 U. S. 472, 486-487 (1949).\nIt borders on the absurd to suggest that a State must provide a hearing to determine whether or not a corrections officer should engage in negligent conduct.\nIn Martinez v. California, 444 U. S. 277 (1980), we held that California\u2019s immunity statute did not violate the Due Process Clause simply because it operated to defeat a tort claim arising under state law. The fact that an immunity statute does not give rise to a procedural due process claim does not, of course, mean that a State\u2019s doctrine of sovereign immunity can protect conduct that violates a federal constitutional guarantee; obviously it cannot, see Martinez, supra, at 284, n. 8, quoting Hampton v. Chicago, 484 F. 2d 602, 607 (CA7 1973), cert. denied, 415 U. S. 917 (1974).",
+        "type": "concurrence",
+        "author": "Justice Stevens,"
+      }
+    ],
+    "attorneys": [
+      "Stephen Allan Saltzburg argued the cause and filed briefs for petitioner.",
+      "James Walter Hopper argued the cause and filed a brief for respondent."
+    ],
+    "corrections": "",
+    "head_matter": "DANIELS v. WILLIAMS\nNo. 84-5872.\nArgued November 6, 1985\nDecided January 21, 1986\nRehnquist, J., delivered the opinion of the Court, in which Burger, C. J., and Brennan, White, Powell, and O\u2019Connor, JJ., joined. Marshall, J., concurred in the result. Blackmun, J., post, p. 336, and Stevens, J., post, p. 336, filed opinions concurring in the judgment.\nStephen Allan Saltzburg argued the cause and filed briefs for petitioner.\nJames Walter Hopper argued the cause and filed a brief for respondent."
+  },
+  "file_name": "0327-01",
+  "first_page_order": 465,
+  "last_page_order": 481
+}

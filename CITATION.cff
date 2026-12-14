@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or paper, please cite it as below."
+title: "How Often Does a Pre-Registered Phrase Rule Flag Supreme Court Overrulings? A Test on the Congress.gov Overruled-Decisions List, with One 7B Open-LLM Prompt as Comparator"
+type: software
+authors:
+  - family-names: Marvin
+    given-names: Zachary
+license: MIT
+date-released: "2026-12-14"
+year: 2026
+url: "https://github.com/zacharymarvin12-cmyk/scotus-overruling-phrase-rule"
+repository-code: "https://github.com/zacharymarvin12-cmyk/scotus-overruling-phrase-rule"
+# The paper text and figures are licensed CC BY 4.0 (see LICENSE-paper); this file records the software licence (MIT).

@@ -1,0 +1,1292 @@
+{
+ "status": "PROVISIONAL - PENDING CRITIC STAGE-2 REVIEW",
+ "generated": "2026-12-13 14:20:31 UTC",
+ "seed": 20261210,
+ "B": 2000,
+ "hashes": {
+  "PREREG_M3_13.md": "7e00ef83514511e829b1bb3bfba6f9257c011bbd1e83af1b37ff97fdd284e844",
+  "PHRASE_RULES_M3_13.md": "6170d8003b51afc4c228f98b4f8c050db8282a4c2ec7738eb8ba882560c03e0e",
+  "rules/rules_m3_13.py": "0f4f4b4ddaa47c626dd6677cba8a204c102e6ad70db9286a12a3b7a0677e1fa2",
+  "rules/llm_prompt_m3_13.txt": "176912bbe15355681c9e34eb2537006f5eafbaa50c9a6c6d261976168e692b87",
+  "rules/yesno.gbnf": "da661176bba59a1d0a277b4c80fd2a20c84457bb4e58ff20255f61877260a354",
+  "AMENDMENTS.md": "63186a3728b5ec1bc548e8ac4675f93ca739ee8fadfddedc6a0a5ada3d829283",
+  "full/full_pairs.jsonl": "b8d91b224d4a68565e5401d04b8042172ba59d736f942accf5bb77a4f3306ae0",
+  "full/GATES_FULL.json": "ba34fc0873fda26243e4e665a52cd9a551ffa70c419c1b17127e2ade86b7e178",
+  "full/decide_full.py": "2158e4efc2f9fee55a138082747544ddcfba7db35814fb4a536d7fed8b9bb6ea",
+  "full/llm_full_results.jsonl": "e645e64e9019d3b54e31c0b80825bf5bbe1cbb221819c9d17a1f878ab953b85f",
+  "full/TEXTS_FULL.sha256": "000fac60fe589e74523a83b83e10cf907c393ede241d7db9b50a380fb265ac51"
+ },
+ "llm_completeness": {
+  "manifest_lines": 1306,
+  "result_lines": 1306,
+  "unique_result_ids": 1306,
+  "missing": 0,
+  "extra": 0,
+  "duplicates": 0,
+  "parse_errors": 0,
+  "unparsed_answers": 0
+ },
+ "llm_timing": {
+  "n": 1306,
+  "total_secs": 37396,
+  "median_secs": 10.8,
+  "items_over_150s": 9
+ },
+ "pilot_consistency_pairs_checked": 155,
+ "coverage": {
+  "T": 220,
+  "missing_rows": [
+   46
+  ],
+  "B0": 0.990909090909091,
+  "B0_wilson95": [
+   0.9675,
+   0.9975
+  ],
+  "n_pos_pairs": 271,
+  "n_neg_pairs": 1035,
+  "pos_pairs_zero_spans": 4,
+  "neg_pairs_zero_spans": 0,
+  "zero_span_positive_ids": [
+   "227-POS-OVERRULED_1",
+   "233-POS-OVERRULED_1",
+   "235-POS-OVERRULED_1",
+   "236-POS-OVERRULED_1"
+  ]
+ },
+ "decision_level": {
+  "B0": {
+   "k": 218,
+   "n": 220,
+   "p": 0.990909090909091,
+   "wilson95": [
+    0.9675,
+    0.9975
+   ]
+  },
+  "R1": {
+   "k": 122,
+   "n": 220,
+   "p": 0.5545454545454546,
+   "wilson95": [
+    0.4885,
+    0.6187
+   ]
+  },
+  "R2": {
+   "k": 108,
+   "n": 220,
+   "p": 0.4909090909090909,
+   "wilson95": [
+    0.4256,
+    0.5566
+   ]
+  },
+  "R3": {
+   "k": 143,
+   "n": 220,
+   "p": 0.65,
+   "wilson95": [
+    0.5849,
+    0.71
+   ]
+  },
+  "R1_cite_only": {
+   "k": 38,
+   "n": 220,
+   "p": 0.17272727272727273,
+   "wilson95": [
+    0.1285,
+    0.2282
+   ]
+  },
+  "R1_noabandon": {
+   "k": 119,
+   "n": 220,
+   "p": 0.5409090909090909,
+   "wilson95": [
+    0.4749,
+    0.6055
+   ]
+  },
+  "LLM": {
+   "k": 81,
+   "n": 220,
+   "p": 0.36818181818181817,
+   "wilson95": [
+    0.3072,
+    0.4337
+   ]
+  },
+  "R1_A": {
+   "k": 144,
+   "n": 220,
+   "p": 0.6545454545454545,
+   "wilson95": [
+    0.5895,
+    0.7142
+   ]
+  },
+  "R1_B": {
+   "k": 152,
+   "n": 220,
+   "p": 0.6909090909090909,
+   "wilson95": [
+    0.627,
+    0.7483
+   ]
+  },
+  "R2_A": {
+   "k": 129,
+   "n": 220,
+   "p": 0.5863636363636363,
+   "wilson95": [
+    0.5203,
+    0.6494
+   ]
+  },
+  "R3_A": {
+   "k": 161,
+   "n": 220,
+   "p": 0.7318181818181818,
+   "wilson95": [
+    0.6697,
+    0.786
+   ]
+  }
+ },
+ "pair_level": {
+  "B0": {
+   "k": 267,
+   "n": 271,
+   "estimate": 0.985239852398524,
+   "lo": 0.9704797047970479,
+   "hi": 0.9964539007092199,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "R1": {
+   "k": 145,
+   "n": 271,
+   "estimate": 0.5350553505535055,
+   "lo": 0.46519504480759094,
+   "hi": 0.6037735849056604,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "R2": {
+   "k": 125,
+   "n": 271,
+   "estimate": 0.4612546125461255,
+   "lo": 0.39050653949474945,
+   "hi": 0.5302545313077972,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "Lab_R3": {
+   "k": 169,
+   "n": 271,
+   "estimate": 0.6236162361623616,
+   "lo": 0.5567669172932331,
+   "hi": 0.6886507936507936,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "R1_cite_only": {
+   "k": 44,
+   "n": 271,
+   "estimate": 0.16236162361623616,
+   "lo": 0.11676436603443903,
+   "hi": 0.20956896326146113,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "LLM": {
+   "k": 84,
+   "n": 271,
+   "estimate": 0.30996309963099633,
+   "lo": 0.25274626095925734,
+   "hi": 0.3716475095785441,
+   "B": 2000,
+   "seed": 20261210
+  }
+ },
+ "all_listed": {
+  "R1": {
+   "k": 119,
+   "n": 220,
+   "p": 0.5409090909090909,
+   "wilson95": [
+    0.4749,
+    0.6055
+   ]
+  },
+  "R2": {
+   "k": 103,
+   "n": 220,
+   "p": 0.4681818181818182,
+   "wilson95": [
+    0.4034,
+    0.5341
+   ]
+  },
+  "Lab_R3": {
+   "k": 139,
+   "n": 220,
+   "p": 0.6318181818181818,
+   "wilson95": [
+    0.5663,
+    0.6928
+   ]
+  },
+  "LLM": {
+   "k": 70,
+   "n": 220,
+   "p": 0.3181818181818182,
+   "wilson95": [
+    0.2602,
+    0.3824
+   ]
+  }
+ },
+ "fpr_raw": {
+  "B0": {
+   "k": 1035,
+   "n": 1035,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "R1": {
+   "k": 104,
+   "n": 1035,
+   "estimate": 0.10048309178743961,
+   "lo": 0.07752508707113856,
+   "hi": 0.12669623651312598,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "R2": {
+   "k": 67,
+   "n": 1035,
+   "estimate": 0.0647342995169082,
+   "lo": 0.045363520574059554,
+   "hi": 0.08751319972911858,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "Lab_R3": {
+   "k": 163,
+   "n": 1035,
+   "estimate": 0.157487922705314,
+   "lo": 0.1301779128595039,
+   "hi": 0.18695684358575762,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "R1_cite_only": {
+   "k": 74,
+   "n": 1035,
+   "estimate": 0.07149758454106281,
+   "lo": 0.05140573247408362,
+   "hi": 0.09329543245869776,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "LLM": {
+   "k": 46,
+   "n": 1035,
+   "estimate": 0.044444444444444446,
+   "lo": 0.030798486628250944,
+   "hi": 0.05994384708293922,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "R1_noabandon": {
+   "k": 95,
+   "n": 1035,
+   "estimate": 0.09178743961352658,
+   "lo": 0.06933330829326922,
+   "hi": 0.1158717864414067,
+   "B": 2000,
+   "seed": 20261210
+  }
+ },
+ "fpr_corrected": {
+  "R1": {
+   "n_neg": 1035,
+   "raw_k": 104,
+   "raw": {
+    "estimate": 0.10048309178743961,
+    "lo": 0.07752508707113856,
+    "hi": 0.12669623651312598,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "lower_k": 18,
+   "lower": {
+    "estimate": 0.017391304347826087,
+    "lo": 0.006661658311495957,
+    "hi": 0.030770712909441226,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "upper_k": 104,
+   "upper": {
+    "estimate": 0.10048309178743961,
+    "lo": 0.07752508707113856,
+    "hi": 0.12669623651312598,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "adjudicated_true": 0,
+   "unresolved": 86,
+   "n_unadjudicated": 86,
+   "n_coded_unresolved": 0,
+   "note": "adjudicated-true negatives are list omissions, reported, never moved into positives (PREREG E); flagged negatives with no code count as unresolved"
+  },
+  "R2": {
+   "n_neg": 1035,
+   "raw_k": 67,
+   "raw": {
+    "estimate": 0.0647342995169082,
+    "lo": 0.045363520574059554,
+    "hi": 0.08751319972911858,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "lower_k": 12,
+   "lower": {
+    "estimate": 0.011594202898550725,
+    "lo": 0.0028706079476971402,
+    "hi": 0.023946360153256706,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "upper_k": 67,
+   "upper": {
+    "estimate": 0.0647342995169082,
+    "lo": 0.045363520574059554,
+    "hi": 0.08751319972911858,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "adjudicated_true": 0,
+   "unresolved": 55,
+   "n_unadjudicated": 55,
+   "n_coded_unresolved": 0,
+   "note": "adjudicated-true negatives are list omissions, reported, never moved into positives (PREREG E); flagged negatives with no code count as unresolved"
+  },
+  "Lab_R3": {
+   "n_neg": 1035,
+   "raw_k": 163,
+   "raw": {
+    "estimate": 0.157487922705314,
+    "lo": 0.1301779128595039,
+    "hi": 0.18695684358575762,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "lower_k": 28,
+   "lower": {
+    "estimate": 0.02705314009661836,
+    "lo": 0.01158273233972366,
+    "hi": 0.044508148706327556,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "upper_k": 162,
+   "upper": {
+    "estimate": 0.1565217391304348,
+    "lo": 0.12921345240645113,
+    "hi": 0.1865426441837732,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "adjudicated_true": 1,
+   "unresolved": 134,
+   "n_unadjudicated": 134,
+   "n_coded_unresolved": 0,
+   "note": "adjudicated-true negatives are list omissions, reported, never moved into positives (PREREG E); flagged negatives with no code count as unresolved"
+  },
+  "R1_cite_only": {
+   "n_neg": 1035,
+   "raw_k": 74,
+   "raw": {
+    "estimate": 0.07149758454106281,
+    "lo": 0.05140573247408362,
+    "hi": 0.09329543245869776,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "lower_k": 14,
+   "lower": {
+    "estimate": 0.01352657004830918,
+    "lo": 0.0038571877154159307,
+    "hi": 0.025049378445332195,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "upper_k": 74,
+   "upper": {
+    "estimate": 0.07149758454106281,
+    "lo": 0.05140573247408362,
+    "hi": 0.09329543245869776,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "adjudicated_true": 0,
+   "unresolved": 60,
+   "n_unadjudicated": 60,
+   "n_coded_unresolved": 0,
+   "note": "adjudicated-true negatives are list omissions, reported, never moved into positives (PREREG E); flagged negatives with no code count as unresolved"
+  }
+ },
+ "fpr_by_span_type": {
+  "US-cite": {
+   "k": 1,
+   "n": 16
+  },
+  "US-cite+name": {
+   "k": 96,
+   "n": 783
+  },
+  "other-cite": {
+   "k": 5,
+   "n": 223
+  },
+  "other-cite+name": {
+   "k": 2,
+   "n": 13
+  }
+ },
+ "paired_decision": {
+  "R1_vs_R2": {
+   "table": {
+    "both": 108,
+    "only_first": 14,
+    "only_second": 0,
+    "neither": 98
+   },
+   "diff": 0.06363636363636363,
+   "newcombe_paired_ci95": [
+    0.030181546397153335,
+    0.09655298691238534
+   ],
+   "mcnemar_exact_p": 0.0001220703125
+  },
+  "R1_vs_Lab_R3": {
+   "table": {
+    "both": 120,
+    "only_first": 2,
+    "only_second": 23,
+    "neither": 75
+   },
+   "diff": -0.09545454545454546,
+   "newcombe_paired_ci95": [
+    -0.1384971971312852,
+    -0.05167721024913379
+   ],
+   "mcnemar_exact_p": 1.9431114196777344e-05
+  },
+  "R1_vs_LLM": {
+   "table": {
+    "both": 58,
+    "only_first": 64,
+    "only_second": 23,
+    "neither": 75
+   },
+   "diff": 0.18636363636363637,
+   "newcombe_paired_ci95": [
+    0.1052001358183389,
+    0.2636206420682605
+   ],
+   "mcnemar_exact_p": 1.2653512115621953e-05
+  },
+  "R1_vs_B0": {
+   "table": {
+    "both": 122,
+    "only_first": 0,
+    "only_second": 96,
+    "neither": 2
+   },
+   "diff": -0.43636363636363634,
+   "newcombe_paired_ci95": [
+    -0.5023586261846025,
+    -0.36934007252927914
+   ],
+   "mcnemar_exact_p": 2.524354896707238e-29
+  }
+ },
+ "paired_fpr": {
+  "R1_minus_LLM": {
+   "diff": 0.05603864734299517,
+   "lo": 0.0370713889017448,
+   "hi": 0.07684918347742556,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "R1_minus_R2": {
+   "diff": 0.035748792270531404,
+   "lo": 0.02119460500963391,
+   "hi": 0.05024166488184479,
+   "B": 2000,
+   "seed": 20261210
+  },
+  "R1_minus_Lab_R3": {
+   "diff": -0.057004830917874394,
+   "lo": -0.07745834047904876,
+   "hi": -0.038535645472061654,
+   "B": 2000,
+   "seed": 20261210
+  }
+ },
+ "precision_at_prevalence": {
+  "R1": {
+   "0.01": 0.052801926912799675,
+   "0.04": 0.1869586461155777,
+   "0.1": 0.3801137903007315
+  },
+  "R2": {
+   "0.01": 0.07115032080659946,
+   "0.04": 0.2401082613738884,
+   "0.1": 0.45729013254786455
+  },
+  "Lab_R3": {
+   "0.01": 0.04002141614241735,
+   "0.04": 0.14673646327498777,
+   "0.1": 0.31440588853838064
+  },
+  "LLM": {
+   "0.01": 0.07721639656816015,
+   "0.04": 0.2565997888067582,
+   "0.1": 0.4792899408284024
+  }
+ },
+ "split_CITE118_NAME103": {
+  "B0": {
+   "CITE118": {
+    "k": 117,
+    "n": 117,
+    "p": 1.0,
+    "wilson95": [
+     0.9682,
+     1.0
+    ]
+   },
+   "NAME103": {
+    "k": 101,
+    "n": 103,
+    "p": 0.9805825242718447,
+    "wilson95": [
+     0.9319,
+     0.9947
+    ]
+   },
+   "diff": {
+    "p1": 1.0,
+    "p2": 0.9805825242718447,
+    "diff": 0.01941747572815533,
+    "ci95": [
+     -0.015348843700980351,
+     0.06805218312034744
+    ],
+    "gap": 0.01941747572815533,
+    "match_sensitive": false,
+    "ci_method": "unpooled two-proportion (Newcombe method 10, independent)"
+   }
+  },
+  "R1": {
+   "CITE118": {
+    "k": 66,
+    "n": 117,
+    "p": 0.5641025641025641,
+    "wilson95": [
+     0.4736,
+     0.6505
+    ]
+   },
+   "NAME103": {
+    "k": 56,
+    "n": 103,
+    "p": 0.5436893203883495,
+    "wilson95": [
+     0.4477,
+     0.6366
+    ]
+   },
+   "diff": {
+    "p1": 0.5641025641025641,
+    "p2": 0.5436893203883495,
+    "diff": 0.0204132437142146,
+    "ci95": [
+     -0.10925420935445457,
+     0.14958879538193473
+    ],
+    "gap": 0.0204132437142146,
+    "match_sensitive": false,
+    "ci_method": "unpooled two-proportion (Newcombe method 10, independent)"
+   }
+  },
+  "R2": {
+   "CITE118": {
+    "k": 60,
+    "n": 117,
+    "p": 0.5128205128205128,
+    "wilson95": [
+     0.4233,
+     0.6015
+    ]
+   },
+   "NAME103": {
+    "k": 48,
+    "n": 103,
+    "p": 0.46601941747572817,
+    "wilson95": [
+     0.3726,
+     0.5618
+    ]
+   },
+   "diff": {
+    "p1": 0.5128205128205128,
+    "p2": 0.46601941747572817,
+    "diff": 0.046801095344784605,
+    "ci95": [
+     -0.08433383719882342,
+     0.1755985489186621
+    ],
+    "gap": 0.046801095344784605,
+    "match_sensitive": false,
+    "ci_method": "unpooled two-proportion (Newcombe method 10, independent)"
+   }
+  },
+  "R3": {
+   "CITE118": {
+    "k": 79,
+    "n": 117,
+    "p": 0.6752136752136753,
+    "wilson95": [
+     0.586,
+     0.7533
+    ]
+   },
+   "NAME103": {
+    "k": 64,
+    "n": 103,
+    "p": 0.6213592233009708,
+    "wilson95": [
+     0.5249,
+     0.7091
+    ]
+   },
+   "diff": {
+    "p1": 0.6752136752136753,
+    "p2": 0.6213592233009708,
+    "diff": 0.05385445191270444,
+    "ci95": [
+     -0.07128266761399712,
+     0.17795932938776776
+    ],
+    "gap": 0.05385445191270444,
+    "match_sensitive": false,
+    "ci_method": "unpooled two-proportion (Newcombe method 10, independent)"
+   }
+  },
+  "LLM": {
+   "CITE118": {
+    "k": 43,
+    "n": 117,
+    "p": 0.36752136752136755,
+    "wilson95": [
+     0.2857,
+     0.4578
+    ]
+   },
+   "NAME103": {
+    "k": 38,
+    "n": 103,
+    "p": 0.36893203883495146,
+    "wilson95": [
+     0.282,
+     0.4653
+    ]
+   },
+   "diff": {
+    "p1": 0.36752136752136755,
+    "p2": 0.36893203883495146,
+    "diff": -0.001410671313583911,
+    "ci95": [
+     -0.12781824398023744,
+     0.12389592202241578
+    ],
+    "gap": 0.001410671313583911,
+    "match_sensitive": false,
+    "ci_method": "unpooled two-proportion (Newcombe method 10, independent)"
+   }
+  }
+ },
+ "sensitivities": {
+  "H2_R1_cite_only": {
+   "k": 38,
+   "n": 220,
+   "p": 0.17272727272727273,
+   "wilson95": [
+    0.1285,
+    0.2282
+   ]
+  },
+  "H3_scopeA": {
+   "R1": {
+    "k": 144,
+    "n": 220,
+    "p": 0.6545454545454545,
+    "wilson95": [
+     0.5895,
+     0.7142
+    ]
+   },
+   "R2": {
+    "k": 129,
+    "n": 220,
+    "p": 0.5863636363636363,
+    "wilson95": [
+     0.5203,
+     0.6494
+    ]
+   },
+   "Lab_R3": {
+    "k": 161,
+    "n": 220,
+    "p": 0.7318181818181818,
+    "wilson95": [
+     0.6697,
+     0.786
+    ]
+   }
+  },
+  "H4_scopeB": {
+   "k": 152,
+   "n": 220,
+   "p": 0.6909090909090909,
+   "wilson95": [
+    0.627,
+    0.7483
+   ]
+  },
+  "H5_pair_level": {
+   "B0": {
+    "k": 267,
+    "n": 271,
+    "estimate": 0.985239852398524,
+    "lo": 0.9704797047970479,
+    "hi": 0.9964539007092199,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "R1": {
+    "k": 145,
+    "n": 271,
+    "estimate": 0.5350553505535055,
+    "lo": 0.46519504480759094,
+    "hi": 0.6037735849056604,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "R2": {
+    "k": 125,
+    "n": 271,
+    "estimate": 0.4612546125461255,
+    "lo": 0.39050653949474945,
+    "hi": 0.5302545313077972,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "Lab_R3": {
+    "k": 169,
+    "n": 271,
+    "estimate": 0.6236162361623616,
+    "lo": 0.5567669172932331,
+    "hi": 0.6886507936507936,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "R1_cite_only": {
+    "k": 44,
+    "n": 271,
+    "estimate": 0.16236162361623616,
+    "lo": 0.11676436603443903,
+    "hi": 0.20956896326146113,
+    "B": 2000,
+    "seed": 20261210
+   },
+   "LLM": {
+    "k": 84,
+    "n": 271,
+    "estimate": 0.30996309963099633,
+    "lo": 0.25274626095925734,
+    "hi": 0.3716475095785441,
+    "B": 2000,
+    "seed": 20261210
+   }
+  },
+  "H5_all_listed": {
+   "R1": {
+    "k": 119,
+    "n": 220,
+    "p": 0.5409090909090909,
+    "wilson95": [
+     0.4749,
+     0.6055
+    ]
+   },
+   "R2": {
+    "k": 103,
+    "n": 220,
+    "p": 0.4681818181818182,
+    "wilson95": [
+     0.4034,
+     0.5341
+    ]
+   },
+   "Lab_R3": {
+    "k": 139,
+    "n": 220,
+    "p": 0.6318181818181818,
+    "wilson95": [
+     0.5663,
+     0.6928
+    ]
+   },
+   "LLM": {
+    "k": 70,
+    "n": 220,
+    "p": 0.3181818181818182,
+    "wilson95": [
+     0.2602,
+     0.3824
+    ]
+   }
+  },
+  "H6_era": {
+   "<=1937": {
+    "B0": {
+     "k": 40,
+     "n": 42,
+     "p": 0.9523809523809523,
+     "wilson95": [
+      0.8421,
+      0.9868
+     ]
+    },
+    "R1": {
+     "k": 18,
+     "n": 42,
+     "p": 0.42857142857142855,
+     "wilson95": [
+      0.2912,
+      0.5779
+     ]
+    },
+    "R2": {
+     "k": 14,
+     "n": 42,
+     "p": 0.3333333333333333,
+     "wilson95": [
+      0.2101,
+      0.4845
+     ]
+    },
+    "R3": {
+     "k": 20,
+     "n": 42,
+     "p": 0.47619047619047616,
+     "wilson95": [
+      0.3336,
+      0.6228
+     ]
+    },
+    "LLM": {
+     "k": 16,
+     "n": 42,
+     "p": 0.38095238095238093,
+     "wilson95": [
+      0.25,
+      0.5319
+     ]
+    }
+   },
+   "1938-2014": {
+    "B0": {
+     "k": 178,
+     "n": 178,
+     "p": 1.0,
+     "wilson95": [
+      0.9789,
+      1.0
+     ]
+    },
+    "R1": {
+     "k": 104,
+     "n": 178,
+     "p": 0.5842696629213483,
+     "wilson95": [
+      0.5108,
+      0.6541
+     ]
+    },
+    "R2": {
+     "k": 94,
+     "n": 178,
+     "p": 0.5280898876404494,
+     "wilson95": [
+      0.4549,
+      0.6001
+     ]
+    },
+    "R3": {
+     "k": 123,
+     "n": 178,
+     "p": 0.6910112359550562,
+     "wilson95": [
+      0.6197,
+      0.7543
+     ]
+    },
+    "LLM": {
+     "k": 65,
+     "n": 178,
+     "p": 0.3651685393258427,
+     "wilson95": [
+      0.298,
+      0.4381
+     ]
+    }
+   }
+  },
+  "H6_era_R1_unpooled_diff": {
+   "p1": 0.42857142857142855,
+   "p2": 0.5842696629213483,
+   "diff": -0.15569823434991975,
+   "ci95": [
+    -0.30984066074155814,
+    0.01074403096625029
+   ],
+   "gap": 0.15569823434991975,
+   "match_sensitive": true,
+   "ci_method": "unpooled two-proportion (Newcombe method 10, independent)"
+  },
+  "H7_name_only_rows_excluded": {
+   "n_rows_excluded": 0,
+   "rows": [],
+   "R1": {
+    "k": 122,
+    "n": 220,
+    "p": 0.5545454545454546,
+    "wilson95": [
+     0.4885,
+     0.6187
+    ]
+   },
+   "B0": {
+    "k": 218,
+    "n": 220,
+    "p": 0.990909090909091,
+    "wilson95": [
+     0.9675,
+     0.9975
+    ]
+   },
+   "pair_level_R1_name_only_pairs": {
+    "k": 0,
+    "n": 0
+   },
+   "pair_level_R1_cite_pairs": {
+    "k": 145,
+    "n": 271
+   }
+  },
+  "H8_pilot_excluded": {
+   "B0": {
+    "k": 193,
+    "n": 195,
+    "p": 0.9897435897435898,
+    "wilson95": [
+     0.9634,
+     0.9972
+    ]
+   },
+   "R1": {
+    "k": 110,
+    "n": 195,
+    "p": 0.5641025641025641,
+    "wilson95": [
+     0.4939,
+     0.6318
+    ]
+   },
+   "R2": {
+    "k": 98,
+    "n": 195,
+    "p": 0.5025641025641026,
+    "wilson95": [
+     0.433,
+     0.572
+    ]
+   },
+   "R3": {
+    "k": 128,
+    "n": 195,
+    "p": 0.6564102564102564,
+    "wilson95": [
+     0.5873,
+     0.7195
+    ]
+   },
+   "LLM": {
+    "k": 68,
+    "n": 195,
+    "p": 0.3487179487179487,
+    "wilson95": [
+     0.2853,
+     0.4179
+    ]
+   }
+  },
+  "H8_pilot_only_R1": {
+   "k": 12,
+   "n": 25,
+   "p": 0.48,
+   "wilson95": [
+    0.3003,
+    0.665
+   ]
+  },
+  "H13_R1_without_abandon": {
+   "recall": {
+    "k": 119,
+    "n": 220,
+    "p": 0.5409090909090909,
+    "wilson95": [
+     0.4749,
+     0.6055
+    ]
+   },
+   "rows_detected_only_through_abandon": 3,
+   "FPR": {
+    "k": 95,
+    "n": 1035,
+    "estimate": 0.09178743961352658,
+    "lo": 0.06933330829326922,
+    "hi": 0.1158717864414067,
+    "B": 2000,
+    "seed": 20261210
+   }
+  },
+  "H14_exposed_rows_excluded": {
+   "rows": [
+    33,
+    36,
+    65,
+    75,
+    82
+   ],
+   "B0": {
+    "k": 213,
+    "n": 215,
+    "p": 0.9906976744186047,
+    "wilson95": [
+     0.9667,
+     0.9974
+    ]
+   },
+   "R1": {
+    "k": 118,
+    "n": 215,
+    "p": 0.5488372093023256,
+    "wilson95": [
+     0.482,
+     0.6139
+    ]
+   },
+   "FPR_R1": {
+    "estimate": 0.09900990099009901,
+    "lo": 0.07600997194265476,
+    "hi": 0.12314143696295556,
+    "B": 2000,
+    "seed": 20261210
+   }
+  },
+  "H12_post2014_secondary": "not attempted (requires all 16 slip-opinion texts; no fetch was made)"
+ },
+ "decide_inputs": {
+  "T": 220,
+  "B0": 0.990909090909091,
+  "k": 122,
+  "U": 0,
+  "f4_k": 110,
+  "f4_n": 195,
+  "fpr_raw_hi": 0.12669623651312598,
+  "subsets": [
+   66,
+   117,
+   56,
+   103
+  ],
+  "missing_rows": [
+   46
+  ],
+  "cl_bulk_covers_row46": false
+ },
+ "decide": {
+  "T": 220,
+  "B0": 0.990909090909091,
+  "k": 122,
+  "U": 0,
+  "missing_rows": [
+   46
+  ],
+  "flags": [],
+  "notes": [
+   "row 46 (United States v. Dixon) missing text: CL bulk covers it = False; it enters the missing-text bounds",
+   "terminal = AM8.1 label without wording flags; recorded_call adds the 'missingness-sensitive' wording (m8)"
+  ],
+  "inherited_defects": [
+   {
+    "id": "row169_mislink",
+    "text": "Row 169: the linkage chose Leeds & Catlin No. 1 (213 U.S. 301) where the table lists No. 2 (213 U.S. 325); found by Scout in the pilot; B0 cannot see it. AM7 spent the one linkage rerun: no fix.",
+    "handling": "kept in the primary as registered; no exclusion; reported as a disclosed linkage defect",
+    "provenance": "Not in PREREG 7e00ef83 or AMENDMENTS b02557df. Source: pilot adjudication by Scout, recorded in PILOT_M3_13.md (final, 66f0b15c) and pilot/pilot_final.json (d7f023a5)."
+   },
+   {
+    "id": "short_name_span_defect",
+    "text": "Generic short-name span defect on 7 pilot positive pairs (items 14, 25, 26, 36, 37, 41, 60): the linkage short name did not match how the opinion names the case; it can only remove spans.",
+    "handling": "kept as registered; no exclusion; reported as a disclosed span defect (R1_cite_only sensitivity is registered separately)",
+    "provenance": "Not in PREREG 7e00ef83 or AMENDMENTS b02557df. Source: pilot adjudication by Scout, recorded in PILOT_M3_13.md (final, 66f0b15c)."
+   }
+  ],
+  "seed": 20261210,
+  "B_default": 2000,
+  "labels": [
+   "recall point estimate <= 0.75 (Wilson upper bound < 0.85)",
+   "LLM-or-manual zone",
+   "under majority-opinion scope"
+  ],
+  "f3_call": "GO",
+  "recall": {
+   "k": 122,
+   "n": 220,
+   "p": 0.5545454545454546,
+   "wilson95": [
+    0.48849258258675454,
+    0.6187261611010488
+   ]
+  },
+  "f4_call": "GO",
+  "f4": {
+   "k": 110,
+   "n": 195
+  },
+  "scopeA": 0.6545454545454545,
+  "scopeB": 0.6909090909090909,
+  "missing_bounds": {
+   "missing": 1,
+   "all_miss": {
+    "k": 122,
+    "n": 221,
+    "call": "GO",
+    "wilson95": [
+     0.48614080522648234,
+     0.6161534963700127
+    ]
+   },
+   "all_hit": {
+    "k": 123,
+    "n": 221,
+    "call": "GO",
+    "wilson95": [
+     0.4906518857591769,
+     0.620537572497883
+    ]
+   }
+  },
+  "subsets": {
+   "CITE118 vs NAME103": {
+    "p1": 0.5641025641025641,
+    "p2": 0.5436893203883495,
+    "diff": 0.0204132437142146,
+    "ci95": [
+     -0.10925420935445457,
+     0.14958879538193473
+    ],
+    "gap": 0.0204132437142146,
+    "match_sensitive": false,
+    "ci_method": "unpooled two-proportion (Newcombe method 10, independent)"
+   }
+  },
+  "terminal": "GO",
+  "recorded_call": "GO"
+ },
+ "adjudication_need": {
+  "R1_flagged_negatives_total": 104,
+  "R1_flagged_already_adjudicated_pilot": 18,
+  "R1_flagged_unadjudicated": 86,
+  "kill_sublabel_needs_adjudication": false,
+  "registered_sample_size": 50,
+  "sample_ids_seed_20261210": [
+   "102-NEG-362663",
+   "102-NEG-6169325",
+   "106-NEG-11335884",
+   "111-NEG-2172945",
+   "119-NEG-1767365",
+   "131-NEG-6158398",
+   "137-NEG-1276199",
+   "160-NEG-434085",
+   "163-NEG-3677920",
+   "175-NEG-6141099",
+   "178-NEG-6140141",
+   "184-NEG-1497894",
+   "184-NEG-3922861",
+   "184-NEG-6143553",
+   "19-NEG-11340969",
+   "19-NEG-6204292",
+   "191-NEG-6138393",
+   "197-NEG-3563870",
+   "198-NEG-8286162",
+   "199-NEG-3317609",
+   "204-NEG-3584048",
+   "207-NEG-3560080",
+   "207-NEG-3563870",
+   "21-NEG-5984933",
+   "220-NEG-5678586",
+   "221-NEG-6133669",
+   "222-NEG-3426266",
+   "225-NEG-973816",
+   "235-NEG-1446291",
+   "29-NEG-6211653",
+   "30-NEG-3689766",
+   "31-NEG-13162",
+   "32-NEG-6200100",
+   "38-NEG-1590",
+   "38-NEG-915883",
+   "42-NEG-11334479",
+   "42-NEG-6166312",
+   "42-NEG-6176512",
+   "45-NEG-6182780",
+   "58-NEG-6160710",
+   "61-NEG-10722",
+   "65-NEG-3612274",
+   "65-NEG-6179827",
+   "71-NEG-2264",
+   "78-NEG-353664",
+   "83-NEG-1429870",
+   "84-NEG-1446283",
+   "88-NEG-3316942",
+   "88-NEG-6139133",
+   "96-NEG-1429870"
+  ],
+  "note": "Reading of PREREG E.i: 50 drawn without replacement (default_rng(20261210).choice) from the sorted ids of R1-flagged full-run negatives not adjudicated in the pilot. Ids only; no text opened; nothing sent to Scout."
+ },
+ "runtime_seconds": 66
+}

@@ -1,0 +1,1307 @@
+{
+  "id": 11132975,
+  "name": "MINNESOTA et al. v. MILLE LACS BAND OF CHIPPEWA INDIANS et al.",
+  "name_abbreviation": "Minnesota v. Mille Lacs Band of Chippewa Indians",
+  "decision_date": "1999-03-24",
+  "docket_number": "No. 97-1337",
+  "first_page": "172",
+  "last_page": "226",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "526 U.S. 172"
+    },
+    {
+      "type": "parallel",
+      "cite": "143 L. Ed. 2d 270"
+    },
+    {
+      "type": "parallel",
+      "cite": "119 S. Ct. 1187"
+    },
+    {
+      "type": "vendor",
+      "cite": "1999 U.S. LEXIS 2190"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1998-038"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "7 Stat. 543",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "pin_cites": [
+        {
+          "parenthetical": "specifically ceding \"all the right to locate, for hunting or other purposes, on the land ceded in the first article of the treaty of July 15th 1830\""
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "9 Stat. 878",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "pin_cites": [
+        {
+          "parenthetical": "Government agrees to pay Winnebago Indians $40,000 \"for release of hunting privileges, on the lands adjacent to their present home\""
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Stat. 544",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Stat. 541",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "pin_cites": [
+        {
+          "parenthetical": "\"The Sacs and Foxes agree to remove from the tract ceded, with the exception of Keokuek's village, possession of which may be retained for two years, within eight months from the ratification of this treaty\""
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Stat. 533",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Stat. 530",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "pin_cites": [
+        {
+          "parenthetical": "\"The said tribe agrees to remove from the State of Michigan, as soon as a proper location can be obtained\""
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "234 U. S. 422",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        675087
+      ],
+      "year": 1914,
+      "pin_cites": [
+        {
+          "page": "439-440"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/234/0422-01"
+      ]
+    },
+    {
+      "cite": "201 U. S. 202",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        344927
+      ],
+      "year": 1906,
+      "pin_cites": [
+        {
+          "page": "213-214"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/201/0202-01"
+      ]
+    },
+    {
+      "cite": "391 U. S. 392",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1767401
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "398"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/391/0392-01"
+      ]
+    },
+    {
+      "cite": "93 U. S. 188",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        5646625
+      ],
+      "year": 1876,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/93/0188-01"
+      ]
+    },
+    {
+      "cite": "426 U. S. 529",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6180093
+      ],
+      "year": 1976,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/426/0529-01"
+      ]
+    },
+    {
+      "cite": "252 U. S. 416",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        551477
+      ],
+      "year": 1920,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/252/0416-01"
+      ]
+    },
+    {
+      "cite": "420 U. S. 194",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11643179
+      ],
+      "year": 1975,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/420/0194-01"
+      ]
+    },
+    {
+      "cite": "221 U. S. 559",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3658714
+      ],
+      "weight": 2,
+      "year": 1911,
+      "pin_cites": [
+        {
+          "page": "573"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/221/0559-01"
+      ]
+    },
+    {
+      "cite": "391 U. S. 404",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1767718
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "413"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/391/0404-01"
+      ]
+    },
+    {
+      "cite": "476 U. S. 734",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12416
+      ],
+      "weight": 2,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "738-740"
+        },
+        {
+          "page": "740"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/476/0734-01"
+      ]
+    },
+    {
+      "cite": "502 U. S. 251",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6224802
+      ],
+      "weight": 2,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "269"
+        },
+        {
+          "page": "269"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/502/0251-01"
+      ]
+    },
+    {
+      "cite": "207 U.S. 564",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3641367
+      ],
+      "weight": 3,
+      "year": 1908,
+      "pin_cites": [
+        {
+          "page": "576-577"
+        },
+        {
+          "page": "576-577"
+        },
+        {
+          "page": "576-577"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/207/0564-01"
+      ]
+    },
+    {
+      "cite": "10 Stat. 598",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "198 U. S. 371",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1499507
+      ],
+      "weight": 3,
+      "year": 1905,
+      "pin_cites": [
+        {
+          "page": "380-381"
+        },
+        {
+          "page": "382-384"
+        },
+        {
+          "page": "382-384"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/198/0371-01"
+      ]
+    },
+    {
+      "cite": "443 U. S. 658",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6184874
+      ],
+      "weight": 6,
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "675-676"
+        },
+        {
+          "page": "675-676"
+        },
+        {
+          "page": "690"
+        },
+        {
+          "page": "682"
+        },
+        {
+          "page": "675-676"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/443/0658-01"
+      ]
+    },
+    {
+      "cite": "525 U. S. 155",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11076427
+      ],
+      "weight": 2,
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "167"
+        },
+        {
+          "page": "167"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/525/0155-01"
+      ]
+    },
+    {
+      "cite": "318 U. S. 423",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        364184
+      ],
+      "weight": 2,
+      "year": 1943,
+      "pin_cites": [
+        {
+          "page": "432"
+        },
+        {
+          "page": "432"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/318/0423-01"
+      ]
+    },
+    {
+      "cite": "397 U. S. 620",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12057427
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "631",
+          "parenthetical": "rejecting argument that language in Treaty had special meaning when United States was competent to state that meaning more clearly"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/397/0620-01"
+      ]
+    },
+    {
+      "cite": "11 Stat. 631",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "pin_cites": [
+        {
+          "parenthetical": "\"The said Chippewa Indians surrender to the United States the right of fishing at the falls of St. Mary's ... secured to them by the treaty of June 16, 1820\""
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Stat. 1166",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "480 U. S. 678",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1131466
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "684"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/480/0678-01"
+      ]
+    },
+    {
+      "cite": "286 U. S. 210",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3917670
+      ],
+      "year": 1932,
+      "pin_cites": [
+        {
+          "page": "234"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/286/0210-01"
+      ]
+    },
+    {
+      "cite": "468 U. S. 641",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11339762
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "653",
+          "parenthetical": "plurality opinion"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/468/0641-01"
+      ]
+    },
+    {
+      "cite": "910 F. 2d 611",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10537084
+      ],
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "613"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/910/0611-01"
+      ]
+    },
+    {
+      "cite": "4 Stat. 411",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "412"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "343 U. S. 579",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11341177
+      ],
+      "year": 1952,
+      "pin_cites": [
+        {
+          "page": "585"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/343/0579-01"
+      ]
+    },
+    {
+      "cite": "524 U. S. 915",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11190784,
+        11190754,
+        11190616,
+        11190575,
+        11190480,
+        11190703,
+        11190451,
+        11190520,
+        11190649
+      ],
+      "year": 1998,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/524/0915-09",
+        "/us/524/0915-08",
+        "/us/524/0915-05",
+        "/us/524/0915-04",
+        "/us/524/0915-02",
+        "/us/524/0915-07",
+        "/us/524/0915-01",
+        "/us/524/0915-03",
+        "/us/524/0915-06"
+      ]
+    },
+    {
+      "cite": "464 U. S. 805",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6212674,
+        6212355,
+        6211716,
+        6211056,
+        6211478,
+        6212087,
+        6211288
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "parenthetical": "Brennan, Marshall, and Stevens, JJ., would affirm"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/464/0805-07",
+        "/us/464/0805-06",
+        "/us/464/0805-04",
+        "/us/464/0805-01",
+        "/us/464/0805-03",
+        "/us/464/0805-05",
+        "/us/464/0805-02"
+      ]
+    },
+    {
+      "cite": "700 F. 2d 341",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1844648
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "parenthetical": "Brennan, Marshall, and Stevens, JJ., would affirm"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/700/0341-01"
+      ]
+    },
+    {
+      "cite": "163 U. S. 504",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        468279
+      ],
+      "weight": 10,
+      "year": 1896,
+      "pin_cites": [
+        {
+          "page": "507",
+          "parenthetical": "quoting Art. 4 of the Treaty"
+        },
+        {
+          "page": "515"
+        },
+        {
+          "page": "514"
+        },
+        {
+          "page": "514-515"
+        },
+        {
+          "page": "510"
+        },
+        {
+          "page": "514-515"
+        },
+        {
+          "page": "509"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/163/0504-01"
+      ]
+    },
+    {
+      "cite": "473 U. S. 753",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6206037
+      ],
+      "weight": 11,
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "755"
+        },
+        {
+          "page": "760"
+        },
+        {
+          "page": "766-767"
+        },
+        {
+          "page": "767"
+        },
+        {
+          "page": "769-770"
+        },
+        {
+          "page": "772-773"
+        },
+        {
+          "page": "765, n. 16"
+        },
+        {
+          "page": "773, n. 23"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/473/0753-01"
+      ]
+    },
+    {
+      "cite": "124 F. 3d 904",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        7345620,
+        11907455
+      ],
+      "weight": 14,
+      "year": 1997,
+      "pin_cites": [
+        {
+          "page": "914-918"
+        },
+        {
+          "page": "919-921"
+        },
+        {
+          "page": "920"
+        },
+        {
+          "page": "921"
+        },
+        {
+          "page": "926-929"
+        },
+        {
+          "page": "929"
+        },
+        {
+          "page": "926-927"
+        },
+        {
+          "page": "915"
+        },
+        {
+          "page": "915-916"
+        },
+        {
+          "page": "916-917"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/am-tribal-law/1/0904-01",
+        "/f3d/124/0904-01"
+      ]
+    },
+    {
+      "cite": "952 F. Supp. 1362",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        7801990
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/952/1362-01"
+      ]
+    },
+    {
+      "cite": "853 F. Supp. 1118",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        7405585
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "parenthetical": "Murphy, C. J."
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/853/1118-01"
+      ]
+    },
+    {
+      "cite": "11 Stat. 285",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Stat. 1165",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "1166-1167"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Stat. 1109",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "weight": 3,
+      "opinion_index": 0
+    },
+    {
+      "cite": "861 F. Supp. 784",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        3897792
+      ],
+      "weight": 9,
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "803"
+        },
+        {
+          "page": "822-835"
+        },
+        {
+          "page": "823-826"
+        },
+        {
+          "page": "829-830"
+        },
+        {
+          "page": "830-835"
+        },
+        {
+          "page": "805",
+          "parenthetical": "describing circular"
+        },
+        {
+          "page": "816-817"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/861/0784-01"
+      ]
+    },
+    {
+      "cite": "7 Stat. 592",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Stat. 591",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "592"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Stat. 537",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "236 U. S. 459",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8288025
+      ],
+      "year": 1915,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/236/0459-01"
+      ]
+    },
+    {
+      "cite": "301 U. S. 324",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        547737
+      ],
+      "year": 1937,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/301/0324-01"
+      ]
+    },
+    {
+      "cite": "453 U. S. 654",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11723350
+      ],
+      "weight": 3,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "680"
+        },
+        {
+          "page": "668"
+        },
+        {
+          "page": "668"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/453/0654-01"
+      ]
+    },
+    {
+      "cite": "7 Stat. 536",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "502 U. S. 251",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6224802
+      ],
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "269"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/502/0251-01"
+      ]
+    },
+    {
+      "cite": "207 U.S. 564",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3641367
+      ],
+      "year": 1908,
+      "pin_cites": [
+        {
+          "page": "567-577"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/207/0564-01"
+      ]
+    },
+    {
+      "cite": "443 U. S. 658",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6184874
+      ],
+      "weight": 2,
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "677"
+        },
+        {
+          "page": "675-676"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/443/0658-01"
+      ]
+    },
+    {
+      "cite": "10 Stat. 1166",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "343 U. S. 579",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11341177
+      ],
+      "weight": 2,
+      "year": 1952,
+      "pin_cites": [
+        {
+          "page": "585"
+        },
+        {
+          "page": "637",
+          "parenthetical": "Jackson, J., concurring"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/343/0579-01"
+      ]
+    },
+    {
+      "cite": "163 U. S. 504",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        468279
+      ],
+      "weight": 3,
+      "year": 1896,
+      "pin_cites": [
+        {
+          "page": "515"
+        },
+        {
+          "page": "515"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/163/0504-01"
+      ]
+    },
+    {
+      "cite": "473 U. S. 753",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6206037
+      ],
+      "year": 1985,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/473/0753-01"
+      ]
+    },
+    {
+      "cite": "7 Stat. 537",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "weight": 2,
+      "opinion_index": 1
+    },
+    {
+      "cite": "16 Envtl. L. 207",
+      "category": "journals:journal",
+      "reporter": "Envtl. L.",
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "236-238"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "411 U. S. 145",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        10182
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "148-149",
+          "parenthetical": "State of New Mexico permitted to tax off-reservation activities of Tribe as they would any non-Indians"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/411/0145-01"
+      ]
+    },
+    {
+      "cite": "7 Stat. 602",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "pin_cites": [
+        {
+          "parenthetical": "emphasis added"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "891 U. S. 392",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "395, 397",
+          "parenthetical": "involving treaty language almost identical to that at issue in United States v. Winans, 198 U. S. 371 (1905), and Tulee, supra"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "12 Stat. 953",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 2
+    },
+    {
+      "cite": "315 U. S. 681",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        374819
+      ],
+      "weight": 4,
+      "year": 1942,
+      "pin_cites": [
+        {
+          "page": "683"
+        },
+        {
+          "page": "684",
+          "parenthetical": "emphasis added"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/315/0681-01"
+      ]
+    },
+    {
+      "cite": "462 U. S. 324",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6187972
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "335, n. 18"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/462/0324-01"
+      ]
+    },
+    {
+      "cite": "420 U. S. 194",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11643179
+      ],
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "206",
+          "parenthetical": "favorably comparing the somewhat different language of the agreement at issue with the language of the Treaties at issue in Winans and Puyallup"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/420/0194-01"
+      ]
+    },
+    {
+      "cite": "198 U. S. 371",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1499507
+      ],
+      "weight": 3,
+      "year": 1905,
+      "pin_cites": [
+        {
+          "page": "381-382"
+        },
+        {
+          "page": "384",
+          "parenthetical": "emphasis added"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/198/0371-01"
+      ]
+    },
+    {
+      "cite": "443 U. S. 658",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6184874
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "665-669, 674-685",
+          "parenthetical": "recognizing that the Court had construed the same Treaty language several times before, and emphasizing the historical background against which the Treaty at issue was signed"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/443/0658-01"
+      ]
+    },
+    {
+      "cite": "473 U. S. 753",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6206037
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "765, n. 16"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/473/0753-01"
+      ]
+    },
+    {
+      "cite": "7 Stat. 537",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "pin_cites": [
+        {
+          "parenthetical": "emphasis added"
+        }
+      ],
+      "opinion_index": 2
+    }
+  ],
+  "analysis": {
+    "cardinality": 2568,
+    "char_count": 105117,
+    "ocr_confidence": 0.503,
+    "pagerank": {
+      "raw": 9.091790959339569e-07,
+      "percentile": 0.979259408560113
+    },
+    "sha256": "c15fd235ddaf83e5ea0f93a8375998194284450be5fb16f65c11efa8437d0017",
+    "simhash": "1:abbbcd6069c432cf",
+    "word_count": 17153
+  },
+  "last_updated": "2024-02-27T19:06:14.312220+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "O\u2019Connor, J., delivered the opinion of the Court, in which Stevens, Souter, Ginsburg, and Breyer, JJ., joined. Rehnquist, C. J., filed a dissenting opinion, in which Scalia, Kennedy, and Thomas, JJ., joined, post, p. 208. Thomas, J., filed a dissenting opinion, post, p. 220."
+    ],
+    "parties": [
+      "MINNESOTA et al. v. MILLE LACS BAND OF CHIPPEWA INDIANS et al."
+    ],
+    "opinions": [
+      {
+        "text": "Justice O\u2019Connor\ndelivered the opinion of the Court.\nIn 1837, the United States entered into a Treaty with several Bands of Chippewa Indians. Under the terms of this Treaty, the Indians ceded land in present-day Wisconsin and Minnesota to the United States, and the United States guaranteed to the Indians certain hunting, fishing, and gathering rights on the ceded land. We must decide whether the Chippewa Indians retain these usufructuary rights today. The State of Minnesota argues that the Indians lost these rights through an Executive Order in 1850, an 1855 Treaty, and the admission of Minnesota into the Union in 1858. After an examination of the historical record, we conclude that the Chippewa retain the usufructuary rights guaranteed to them under the 1837 Treaty.\nl \u2014 l\nIn 1837, several Chippewa Bands, including the respondent Bands here, were summoned to Fort Snelling (near present-day St. Paul, Minnesota) for the negotiation of a treaty with the United States. The United States representative at the negotiations, Wisconsin Territorial Governor Henry Dodge, told the assembled Indians that the United States wanted to purchase certain Chippewa lands east of the Mississippi River, lands located in present-day Wisconsin and Minnesota. App. 46 (1837 Journal of Treaty Negotiations). The Chippewa agreed to sell the land to the United States, but they insisted on preserving their right to hunt, fish, and gather in the ceded territory. See, e. g., id., at 70, 75-76. In response to this request, Governor Dodge stated that he would \u201cmake known to your Great Father, your request to be permitted to make sugar, on the lands; and you will be allowed, during his pleasure, to hunt and fish on them.\u201d Id., at 78. To these ends, the parties signed a treaty on July 29,1837. In the first two articles of the 1837 Treaty, the Chippewa ceded land to the United States in return for 20 annual payments of money and goods. The United States also, in the fifth article of the Treaty, guaranteed to the Chippewa the right to hunt, fish, and gather on the ceded lands:\n\u201cThe privilege of hunting, fishing, and gathering the wild rice, upon the lands, the rivers and the lakes included in the territory ceded, is guarantied [sic] to the Indians, during the pleasure of the President of the United States.\u201d 1837 Treaty with the Chippewa, 7 Stat. 537.\nIn 1842, many of the same Chippewa Bands entered into another Treaty with the United States, again ceding additional lands to the Federal Government in return for annuity payments of goods and money, while reserving usufructuary rights on the ceded lands. 1842 Treaty with the Chippewa, 7 Stat. 591. This Treaty, however, also contained a provision providing that the Indians would be \u201csubject to removal therefrom at the pleasure of the President of the United States.\u201d Art, 6, id., at 592.\nIn the late 1840\u2019s, pressure mounted to remove the Chippewa to their unceded lands in the Minnesota Territory. On September 4, 1849, Minnesota Territorial Governor Alexander Ramsey urged the Territorial Legislature to ask the President to remove the Chippewa from the ceded land. App. 878 (Report and Direct Testimony of Dr. Bruce M. White) (hereinafter White Report). The Territorial Legislature complied by passing, in October 1849, \u201cJoint Resolutions relative to the removal of the Chippewa Indians from the ceded lands within the Territory of Minnesota.\u201d App. to Pet. for Cert. 567 (hereinafter Joint Resolution). The Joint Resolution urged:\n\u201c[T]o ensure the security and tranquility of the white settlements in an extensive and valuable district of this Territory, the Chippewa Indians should be removed from all lands within the Territory to which the Indian Title has been extinguished, and that the privileges given to them by Article Fifth [of the 1837 Treaty] and Article Second [of the 1842 Treaty] be revoked.\u201d Ibid.\nThe Territorial Legislature directed its resolution to Congress, but it eventually made its way to President Zachary Taylor. App. 674 (Report and Direct Testimony of Professor Charles E. Cleland) (hereinafter Cleland Report). It is unclear why the Territorial Legislature directed this resolution to Congress and not to the President. One possible explanation is that, although the 1842 Treaty gave the President authority to remove the Chippewa from that land area, see 1842 Treaty with the Chippewa, Art. 6, 7 Stat. 592, the 1837 Treaty did not confer such authority on the President. Therefore, any action to remove the Chippewa from the 1837 ceded lands would require congressional approval. See App. 674 (Cleland Report).\nThe historical record provides some clues into the impetus behind this push to remove the Chippewa. In his statement to the Territorial Legislature, Governor Ramsey asserted that the Chippewa needed to be removed because the white settlers in the Sauk Rapids and Swan River area were complaining about the privileges given to the Chippewa Indians. Id., at 878 (White Report). Similarly, the Territorial Legislature urged removal of the Chippewa \u201cto ensure the security and tranquility of the white settlements\u201d in the area. App. to Pet. for Cert. 567 (Joint Resolution). The historical evidence suggests, however, that the white settlers were complaining about the Winnebago Indians, not the Chippewa, in the Sauk Rapids area. See App. 671-672 (Cleland Report). There is also evidence that Minnesotans wanted Indians moved from Wisconsin and Michigan to Minnesota because a large Indian presence brought economic benefits with it. Specifically, an Indian presence provided opportunities to trade with Indians in exchange for their annuity payments, and to build and operate Indian agencies, schools, and farms in exchange for money. The presence of these facilities in an area also opened opportunities for patronage jobs to staff these facilities. See id., at 668-671; id., at 1095 (White Report). See also id., at 149-150 (letter from Rice to Ramsey, Dec. 1,1849) (\u201cMinnesota would reap the benefit [from the Chippewa\u2019s removal] \u2014 whereas now their annuities pass via Detroit and not one dollar do our inhabitants get\u201d). The District Court concluded in this case that \u201cMinnesota politicians, including Ramsey, advocated removal of the Wisconsin Chippewa to Minnesota because they wanted to obtain more of the economic benefits generated by having a large number of Indians residing in their territory.\u201d 861 F. Supp. 784, 803 (Minn. 1994).\nWhatever the impetus behind the removal effort, President Taylor responded to this pressure by issuing an Executive Order on February 6,1850. The order provided:\n\u201cThe privileges granted temporarily to the Chippewa Indians of the Mississippi, by the Fifth Article of the Treaty made with them on the 29th of July 1837, \u2018of hunting, fishing and gathering the wild rice, upon the lands, the rivers and the lakes included in the territory ceded\u2019 by that treaty to the United States; and the right granted to the Chippewa Indians of the Mississippi and Lake Superior, by the Second Article of the treaty with them of October 4th 1842, of hunting on the territory which they ceded by that treaty, 'with the other usual privileges of occupancy until required to remove by the President of the United States,\u2019 are hereby revoked; and all of the said Indians remaining on the lands ceded as aforesaid, are required to remove to their uneeded lands.\u201d App. to Pet. for Cert. 565.\nThe officials charged with implementing this order understood it primarily as a removal order, and they proceeded to implement it accordingly. See Record, Doe. Np. 311, Plaintiffs\u2019 Exh. 88 (letter from Brown to Ramsey, Feb. 6, 1850); App. 161 (letter from Ramsey to Livermore, Mar. 4, 1850). See also 861F. Supp., at 805 (citing Plaintiffs\u2019 Exh. 201 (letter from Livermore to Ramsey, Apr. 2,1850)) (describing circular prepared to notify Indians of Executive Order); App. 1101-1102 (White Report) (describing circular and stating that \u201cthe entire thrust\u201d of the circular had to do with removal).\nThe Government hoped to entice to Minnesota by changing the location where the annuity payments \u2014 the payments for the land cessions \u2014 would be made. The Chippewa were to be told that their annuity payments would no longer be made at La Pointe, Wisconsin (within the Chippewa\u2019s ceded lands), but, rather, would be made at Sandy Lake, on unceded lands, in the Minnesota Territory. The Government\u2019s first annuity payment under this plan, however, ended in disaster. The Chippewa were told they had to be at Sandy Lake by October 25 to receive their 1850- annuity payment. See B. White, The Regional Context of the Removal Order of 1850, \u00a7 6, pp. 6-9 to 6-10 (Mar. 1994). By November 10, almost 4,000 Chippewa had assembled at Sandy Lake to receive the payment, but the annuity goods were not completely distributed until December 2. id, at 6-10. In the meantime, around 150 Chippewa died in an outbreak of measles and dysentery; another 230 Chippewas died on the winter trip home to Wisconsin. App. 228-229 (letter from Buffalo to Lea, Nov. 6,1851).\nThe Sandy Lake annuity experience to the removal order among the Chippewa as well as among non-Inclian residents of the area. See id, at 206-207 (letter from Warren to Ramsey, Jan. 21, 1851); id, at 214 (letter from Lea to Stuart, June 3, 1851) (describing opposition to the order). See also Record, Doe. No. 311, Plaintiffs\u2019 Exh. 93 (Michigan and Wisconsin citizens voice their objections to the order to the President). In the face of this opposition, Commissioner of Indian Affairs Luke Lea wrote to the Secretary of the Interior recommending that the President\u2019s 1850 order be modified to allow the Chippewa \u201cto remain for the present in the country they now occupy.\u201d App. 215 (letter from Lea to Stuart, June 3, 1851). According to Commissioner Lea, removal of the Wisconsin Bands \u201cis not required by the interests of the citizens or Government of the United States and would in its consequences in all probability be disastrous to the Indians.\u201d Ibid. Three months later, the Acting Commissioner of Indian Affairs wrote to the Secretary to inform him that 1,000 Chippewa were assembled at La Pointe, but that they could not be removed from the area without the use of force. He sought the Secretary\u2019s approval \u201cto suspend the removal of these Indians until the determination of the President upon the recommendation of the commissioner is made known to this office.\u201d Id., at 223-224 (letter from Mix to Graham, Aug. 23, 1851). Two days later, the Secretary of the Interior issued the requested authorization, instructing the Commissioner \u201cto suspend the removal of the Chippeway [sic] Indians until the final determination of the President.\u201d Id., at 225 (letter from Abraham to Lea, Aug. 25, 1851). Commissioner Lea immediately telegraphed the local officials with instructions to \u201c[sjuspend action with reference to the removal of Lake Superior Chippewas for further orders.\u201d Ibid, (telegram from Lea to Watrous, Aug. 25, 1851). As the State\u2019s own expert historian testified, \u201c[fjederal efforts to remove the Lake Superior Chippewa to the Mississippi River effectively ended in the summer of 1851.\u201d Id., at 986 (Report of Alan S. Newell).\nAlthough Governor Ramsey still hoped to entice the Chippewa to remove by limiting annuity payments to only those Indians who removed to uneeded lands, see id., at 235-236 (letter from Ramsey to Lea, Dec. 26, 1851), this plan, too, was quickly abandoned. In 1853, Franklin Pierce became President, and he appointed George Manypenny as Commissioner of Indian Affairs. The new administration reversed Governor Ramsey\u2019s policy, and in 1853, annuity payments were once again made within the ceded territory. See, e. g., Record, Doc. No. 311, Plaintiffs\u2019 Exh. 119, p. 2 (letter from Gorman to Manypenny, Oct. 8,1853); Plaintiffs\u2019 Exh. 122 (letter from Herriman to Gorman, Nov. 10,1853); see also Plaintiffs\u2019 Exh. 120 (letter from Wheeler to Parents, Oct. 20,1853). As Indian Agent Henry Gilbert explained, the earlier \u201cchange from La Pointe to [Sandy Lake] was only an incident of the order for removal,\u201d thus suggesting that the resumption of the payments at La Pointe was appropriate because the 1850 removal order had been abandoned. App. 243 (letter from Gilbert to Manypenny, Dec. 14,1853).\nIn 1849, white lumbermen built a dam on the Rum River (within the Minnesota portion of the 1837 ceded Territory), and the Mille Lacs Band of Chippewa protested that the dam interfered with its wild rice harvest. This dispute erupted in 1855 when violence broke out between the Chippewa and the lumbermen, necessitating a call for federal troops. In February 1855, the Governor of the Minnesota Territory, Willis Gorman, who also served as the ex officio superintendent of Indian affairs for the Territory, wrote to Commissioner Manypenny about this dispute. In his letter, he noted that \u201c[t]he lands occupied by the timbermen have been surveyed and sold by the United States and the Indians have no other treaty interests except hunting and fishing.\u201d Id., at 295-296 (letter of Feb. 16, 1855) (emphasis added). There is no indication that Commissioner Manypenny disagreed with Governor Gorman\u2019s characterization of Chippewa treaty rights. In June of the same year, Governor Gorman wrote to Mille Lacs Chief Little Hill that even if the dam was located within the Mille Lacs Reservation under the 1855 Treaty, the dam \u201cwas put there long before you had any rights there except to hunt and fish.\u201d Record, Doc. No. 163, Plaintiffs\u2019 Exh. 19 (letter of June 4,1855). Thus, as of 1855, the federal official responsible for Indian affairs in the Minnesota Territory acknowledged and recognized Chippewa rights to hunt and fish in the 1837 ceded Territory.\nOn the other hand, there are statements by federal officials in the late 19th century and the first half of the 20th century that suggest that the Federal Government no longer recognized Chippewa usufructuary rights under the 1837 Treaty. See, e. g., App. 536-539 (letter from Acting Commissioner of Indian Affairs to Heatwole, Dec. 16, 1898); id., at 547-548 (letter from Commissioner of Indian Affairs Collier to Reynolds, Apr. 30, 1934); App. to Pet. for Cert. 575-578 (letter from President Roosevelt to Whitebird, Mar. 1, 1938). But see, e. g., App. 541 (letter from Meritt to Hammitt, Dee. 14, 1925) (Office of Indian Affairs noting that \u201c[apparently,... there is merit in the claims of the Indians\u201d that they have hunting and fishing rights under the 1837 Treaty); Additional Brief for United States in United States v. Thomas, O. T. 1893, No. 668, pp. 2-3 (with respect to the 1842 Treaty, arguing that no Executive Order requiring Chippewa removal had ever been made).\nAlthough the United States abandoned its removal policy, it did not abandon its attempts to acquire more Chippewa land. To this end, in the spring of 1854, Congress began considering legislation to authorize additional treaties for the purchase of Chippewa lands. The House of Representatives debated a bill \u201cto provide for the extinguishment of the title of the Chippewa Indians to the lands owned and claimed by them in the Territory of Minnesota and State of Wisconsin.\u201d Cong. Globe, 33d Cong., 1st Sess., 1032 (1854). This bill did not require the removal of the Indians, but instead provided for the establishment of reservations within the ceded territories on which the Indians could remain.\nThe treaty authorization bill stalled in the Senate during 1854, but Commissioner of Indian Affairs George Manypenny began to implement it nonetheless. On August 11, he instructed Indian Agent Henry Gilbert to begin treaty negotiations to acquire more land from the Chippewa. Specifically, he instructed Gilbert to acquire \u201call the country\u2019' the Chippewa own or claim in the Minnesota Territory and the State of Wisconsin, except for some land that would be set aside for reservations. App. 264. Gilbert negotiated such a Treaty with several Chippewa Bands, 1854 Treaty with the Chippewa, 10 Stat. 1109, although for reasons now lost to history, the Mille Lacs Band of Chippewa was not a party to this Treaty. The signatory Chippewa Bands ceded additional land to the United States, and certain lands were set aside as reservations for the Bands. Id., Art. 2. In addition, the 1854 Treaty established new hunting and fishing rights in the territory ceded by the Treaty. Id., Art. 11.\nWhen the Senate finally passed in December 1854, Minnesota\u2019s territorial delegate to Congress recommended to Commissioner Manypenny that he negotiate a treaty with the Mississippi, Pillager, and Lake Winnibigoshish Bands of Chippewa Indians. App. 286-287 (letter from Rice to Manypenny, Dec. 17, 1854). Commissioner Manypenny summoned representatives of those Bands to Washington, D. C., for the treaty negotiations, which were held in February 1855. See id., at 288 (letter from Manypenny to Gorman, Jan. 4,1855). The purpose and result of these negotiations was the sale of Chippewa lands to the United States. To this end, the first article of the 1855 Treaty contains two sentences:\n\u201cThe Mississippi, Pillager, and Lake Winnibigoshish bands of Chippewa Indians hereby cede, sell, and convey to the United States all their right, title, and interest in, and to, the lands now owned and claimed by them, in the Territory of Minnesota, and included within the following boundaries, viz;: [describing territorial boundaries]. And the said Indians do further fully and entirely relinquish and convey to the United States, any and all right, title, and interest, of whatsoever nature the same may be, which they may now have in, and to any other lands in the Territory of Minnesota or elsewhere.\u201d 10 Stat. 1165-1166.\nArticle 2 set aside lands in the area as reservations for the signatory tribes. Id., at 1166-1167. The Treaty, however, makes no mention of hunting and fishing rights, whether to reserve new usufructuary rights or to abolish rights guaranteed by previous treaties. The Treaty Journal also reveals no discussion of hunting and fishing rights. App. 297-356 (Documents Relating to the Negotiation of the Treaty of Feb. 22,1855) (hereinafter 1855 Treaty Journal)).\nover years the 1855 Treaty was signed, Minnesota was admitted to the Union. See Act of May 11, 1858,11 Stat. 285. The admission Act is silent with respect to Indian treaty rights.\nB\nIn 1990, the Mille Lacs Band of Chippewa Indians and several of its members filed suit in the Federal District Court for the District of Minnesota against the State of Minnesota, the Minnesota Department of Natural Resources, and various state officers (collectively State), seeking, among other things, a declaratory judgment that they retained their usu-fructuary rights under the 1837 Treaty and an injunction to prevent the State\u2019s interference with those rights. The United States intervened as a plaintiff in the suit; nine counties and six private landowners intervened as defendants. The District Court bifurcated the case into two phases. Phase I of the litigation would determine whether, and to what extent, the Mille Lacs Band retained any usufructuary rights under the 1837 Treaty, while Phase II would determine the validity of particular state measures regulating any retained rights.\nIn the first decision on the Phase I issues, the District Court rejected numerous defenses posed by the defendants and set the matter for trial. 853 F. Supp. 1118 (Minn. 1994) (Murphy, C. J.). After a bench trial on the Phase I issues, the District Court concluded that the Mille Lacs Band retained its usufructuary rights as guaranteed by the 1837 Treaty. 861 F. Supp. 784 (1994). Specifically, as relevant here, the court rejected the State\u2019s arguments that the 1837 Treaty rights were extinguished by the 1850 Executive Order or by the 1855 Treaty with the Chippewa. Id., at 822-835. With respect to the 1850 Executive Order, the District Court held, in relevant part, that the order was unlawful because the President had no authority to order removal of the Chippewa without their consent. Id., at 823-826. The District Court also concluded that the United States ultimately abandoned and repealed the removal policy embodied in the 1850 order. Id., at 829-830. With respect to the 1855 Treaty, the District Court reviewed the historical record and found that the parties to that agreement did not intend to abrogate the usufructuary privileges guaranteed by the 1837 Treaty. Id., at 830-835.\nAt this point in the case, the District Court several Wisconsin Bands of Chippewa to intervene as plaintiffs and allowed the defendants to interpose new defenses. As is relevant here, the defendants asserted for the first time that the Bands\u2019 usufructuary rights were extinguished by Minnesota\u2019s admission to the Union in 1858. The District Court rejected this new defense. No. 3-94-1226 (D. Minn., Mar. 29,1996) (Davis, J.), App. to Pet. for Cert. 182-189.\nSimultaneously of Chippewa Indians and several of its members filed a separate suit against Minnesota state officials, seeking a declaration that they retained their rights to hunt, fish, and gather pursuant to the 1837 and 1854 Treaties. Two Minnesota landowners intervened as defendants, and the District Court issued an order, like the order in the Mille Laos Band ease, bifurcating the litigation into two phases. In March 1996, the District Court held that the Fond du Lac Band retained its hunting and fishing rights. Fond du Lac Band of Chippewa, Indians v. Carlson, Civ. No. 5-92-159 (D. Minn., Mar. 18, 1996) (Kyle, J.), App. to Pet. for Cert. 419.\nCourt consolidated that part of the Fond du Lac litigation concerning the 1837 Treaty rights with the Mille Lacs litigation for Phase II. In Phase II, the State and the Bands agreed to a Conservation Code and Management Plan to regulate hunting, fishing, and gathering in the Minnesota portion of the territory ceded in the 1837 Treaty. Even after this agreement, however, several resource allocation and regulation issues remained unresolved; the District Court resolved these issues in a final order issued in 1997. See 952 F. Supp. 1362 (Minn.) (Davis, J.).\nof Appeals for the Eighth Circuit affirmed. 124 F. 3d 904 (1997). Three parts of the Eighth Circuit\u2019s decision are relevant here. First, the Eighth Circuit rejected the State\u2019s argument that President Taylor\u2019s 1850 Executive Order abrogated the Indians\u2019 hunting, fishing, and gathering rights as guaranteed by the 1837 Treaty. The Court of Appeals concluded that President Taylor did not have the authority to issue the removal order and that the invalid removal order was inseverable from the portion of the order purporting to abrogate Chippewa usufructuary rights. Id., at 914-918.\nCourt of Appeals concluded that the 1855 Treaty did not extinguish the Mille Lacs Band\u2019s usufructuary privileges. Id., at 919-921. The court noted that the revocation of hunting and fishing rights was neither discussed during the Treaty negotiations nor mentioned in the Treaty itself. Id., at 920. The court also rejected the State\u2019s argument that this Court\u2019s decision in Oregon Dept. of Fish and Wildlife v. Klamath Tribe, 473 U. S. 753 (1985), required a different result. 124 F. 3d, at 921. Third, the court rejected the State\u2019s argument that, under the \u201cequal footing doctrine,\u201d Minnesota\u2019s entrance into the Union extinguished any Indian treaty rights. Id., at 926-929. Specifically, the Court of Appeals found no evidence of congressional intent in enacting the Minnesota statehood Act to abrogate Chippewa usufructuary rights, id., at 929, and it rejected the argument that Ward v. Race Horse, 163 U. S. 504 (1896), controlled the resolution of this issue, 124 F. 3d, at 926-927.\nIn sum, the Court of tained their usufructuary rights under the 1837 Treaty with respect to land located in the State of Minnesota. This conclusion is consistent with the Court of Appeals for the Seventh Circuit\u2019s earlier decision holding that the Chippewa retained those same rights with respect to the ceded land located in Wisconsin. Lac Courte Oreilles Band of Lake Superior Chippewa Indians v. Voigt, 700 F. 2d 341, appeal dism\u2019d and cert, denied sub nom. Besadny v. Lac Courte Oreilles Band of Lake Superior Chippewa Indians, 464 U. S. 805 (1983) (Brennan, Marshall, and Stevens, JJ., would affirm). The Court of Appeals for the Eighth Circuit denied a petition for rehearing and a suggestion for rehearing en banc. The State of Minnesota, the landowners, and the counties all filed petitions for writs of certiorari, and we granted the State\u2019s petition. 524 U. S. 915 (1998).\n1 \u2014 4 HH\nWe are first asked to decide whether President Taylor\u2019s Executive Order of February 6, 1850, terminated Chippewa hunting, fishing, and gathering rights under the 1837 Treaty. The Court of Appeals began its analysis of this question with a statement of black letter law: \u201c \u2018The President\u2019s power, if any, to issue the order must stem either from an act of Congress or from the Constitution itself.\u2019\u201d 124 F. 3d, at 915 (quoting Youngstown Sheet & Tube Co. v. Sawyer, 343 U. S. 579, 585 (1952)). The court considered whether the President had authority to issue the removal order under the 1830 Removal Act (hereinafter Removal Act), 4 Stat. 411. The Removal Act authorized the President to convey land west of the Mississippi to Indian tribes that chose to \u201cexchange the lands where they now reside, and remove there.\u201d Id., at 412. According to the Court of Appeals, the Removal Act only allowed the removal of Indians who had consented to removal. 124 F. 3d, at 915-916. Because the Chippewa had not consented to removal, according to the court, the Removal Act could not provide authority for the President\u2019s 1850 removal order. Id., at 916-917.\nIn this Court, no party challenges the Court of Appeals\u2019 conclusion that the Removal Act did not authorize the President\u2019s removal order. The landowners argue that the Removal Act was irrelevant because it applied only to land exchanges, and that even if it required consent for such land exchanges, it did not prohibit other means of removing Indians. See Brief for Respondent Thompson et al. 22-23. We agree that the Removal Act did not forbid the President\u2019s removal order, but as noted by the Court of Appeals, it also did not authorize that order.\nBecause the Removal Act did not authorize the 1850 removal order, we must look elsewhere for a constitutional or statutory authorization for the order. In this Court, only the landowners argue for an alternative source of authority; they argue that the President\u2019s removal order was authorized by the 1837 Treaty itself. See ibid. There is no support for this proposition, however. The Treaty makes no mention of removal, and there was no discussion of removal during the Treaty negotiations. Although the United States could have negotiated a treaty in 1837 providing for removal of the Chippewa \u2014 and it negotiated several such removal treaties with Indian tribes in 1837 \u2014 the 1837 Treaty with the Chippewa did not contain any provisions authorizing a removal order. The silence in the Treaty, in fact, is consistent with the United States\u2019 objectives in negotiating it. Commissioner of Indian Affairs Harris explained the United States\u2019 goals for the 1837 Treaty in a letter to Governor Dodge on May 13,1837. App. 42. In this letter, Harris explained that through this Treaty, the United States wanted to purchase Chippewa land for the pinewoods located on it; the letter contains no reference to removal of the Chippewa. Ibid. Based on the record before us, the proposition that the 1837 Treaty authorized the President\u2019s 1850 removal order is unfounded. Because the parties have pointed to no colorable source of authority for the President\u2019s removal order, we agree with the Court of Appeals\u2019 conclusion that the 1850 removal order was unauthorized.\nThe State argues that even if the removal portion order was invalid, the 1837 Treaty privileges were nevertheless revoked because the invalid removal order was sev-erable from the portion of the order revoking Chippewa usufructuary rights. Although this Court has often considered the severability of statutes, we have never addressed whether Executive Orders can be severed into valid and invalid parts, and if so, what standard should govern the inquiry. In this case, the Court of Appeals assumed that Executive Orders are severable, and that the standards applicable in statutory cases apply without modification in the context of Executive Orders. 124 F. 3d, at 917 (citing In re Reyes, 910 F. 2d 611, 613 (CA9 1990)). Because no party before this Court challenges the applicability of these standards, for purposes of this ease we shall assume, arguendo, that the severability standard for statutes also applies to Executive Orders.\nThe inquiry into whether a statute is severable is essentially an inquiry into legislative intent. Regan v. Time, Inc., 468 U. S. 641, 653 (1984) (plurality opinion). We stated the traditional test for severability over 65 years ago: \u201cUnless it is evident that the legislature would not have enacted those provisions which are within its power, independently of that which is not, the invalid part may be dropped if what is left is fully operative as a law.\u201d Champlin Refining Co. v. Corporation Comm\u2019n of Okla., 286 U. S. 210, 234 (1932). See also Alaska Airlines, Inc. v. Brock, 480 U. S. 678, 684 (1987); Regan v. Time, Inc., supra, at 653. Translated to the present context, we must determine whether the President would not have revoked the 1837 Treaty privileges if he could not issue the removal order.\nTaylor intended the 1850 order to stand or fall as a whole. The 1850 order embodied a single, coherent policy, the predominant purpose of which was removal of the Chippewa from the lands that they had ceded to the United States. The federal officials charged with implementing the order certainly understood it as such. As soon as the Commissioner of Indian Affairs received a copy of the order, he sent it to Governor Ramsey and placed him in charge of its implementation. The Commission er\u2019s letter to Ramsey noted in revoked the Chippewa\u2019s usufructuary privileges, but it did not discuss implementation of that part of the order. Rather, the letter addressed the mechanics of implementing the removal order. Record, Doc. No. 311, Plaintiffs\u2019 Exh. 88 (letter from Brown to Ramsey, Feb. 6, 1850). Governor Ramsey immediately wrote to his subagent at La Pointe (on Lake Superior), noting that he had enclosed a \u201ccopy of the order of the President for the removal of the Chippewas, from the lands they have ceded.\u201d App. 161 (letter from Ramsey to Livermore, Mar. 4,1850) (emphasis added). This letter made no mention of the revocation of Indian hunting and fishing rights. Id., at 161-163. The La Pointe sub-agent, in turn, prepared a circular to notify the Wisconsin Bands of the Executive Order, but this circular, too, focused on removal of the Chippewa. See 861 F. Supp., at 805 (describing circular). a re-\nWhen the 1850 moval policy, the portion of the order revoking Chippewa usufructuary rights is seen to perform an integral function in this policy. The order tells the Indians to \u201cgo,\u201d and also tells them not to return to the ceded lands to hunt and fish. The State suggests that President Taylor might also have revoked Chippewa usufructuary rights as a kind of \u201cincentive program\u201d to encourage the Indians to remove had he known that he could not order their removal directly. The State points to no evidence, however, that the President or his aides ever considered the abrogation of hunting and fishing rights as an \u201cincentive program.\u201d Moreover, the State does not explain how this incentive was to operate. As the State characterizes Chippewa Treaty rights, the revocation of those rights would not have prevented the Chippewa from hunting, fishing, and gathering on the ceded territory; the revocation of treaty rights would merely have subjected Chippewa hunters, fishers, and gatherers to territorial, and, later, state regulation. Brief for Petitioners 47, n. 21. The State does not explain how, if the Chippewa were still permitted to hunt, fish, and gather on the ceded territory, the revocation of the treaty rights would have encouraged the Chippewa to remove to their uneeded lands.\nno that the treaty privileges themselves \u2014 as opposed to the presence of the Indians \u2014 caused any problems necessitating the revocation of those privileges. In other words, there is little historical evidence that the treaty privileges would have been revoked for some other purpose. The only evidence in this regard is Governor Ramsey\u2019s statement to the Minnesota Territorial Legislature that settlers in the Sauk Rapids and Swan River area were complaining about the Chippewa Treaty privileges. But the historical record suggests that the settlers were complaining about the Winnebago Indians, and not the Chippewa, in that area. See App. 671-672 (Gleland Report). When Governor Ramsey was put in charge of enforcing the 1850 Executive Order, he made no efforts to remove the Chippewa from the Sauk Rapids area or to restrict hunting and fishing privileges there. In fact, his attempts to enforce the order consisted primarily of efforts to move the Chippewa from the Wisconsin and Michigan areas to Minnesota \u2014 closer to the Sauk Rapids and Swan River settlements. App. 1099-1100 (White Report); id., at 677-678, 1025-1027 (Cleland Report). More importantly, Governor Ramsey and the Minnesota Territorial Legislature explicitly tied revocation of the treaty privileges to removal. Common sense explains the logic of this strategy: If the legislature was concerned with ensuring \u201cthe security and tranquility of the white settlements,\u201d App. to Pet. for Cert. 567 (Joint Resolution), this concern was not addressed by merely revoking Indian treaty rights; the Indians had to be removed.\nWe conclude that President Taylor\u2019s 1850 Executive Order was ineffective to terminate Chippewa usufructuary rights under the 1837 Treaty. The State has pointed to no statutory or constitutional authority for the President\u2019s removal order, and the Executive Order, embodying as it did one coherent policy, is inseverable. We do not mean to suggest that a President, now or in the future, cannot revoke Chippewa usufructuary rights in accordance with the terms of the 1837 Treaty. All we conclude today is that the President\u2019s 1850 Executive Order was insufficient to accomplish this revocation because it was not severable from the invalid removal order.\nIll\nThe State argues that the Mille Lacs Band of Chippewa Indians relinquished its usufructuary rights under the 1855 Treaty with the Chippewa. Specifically, the State argues that the Band unambiguously relinquished its usufructuary rights by agreeing to the second sentence of Article 1 in that Treaty:\n\u201cAnd the said Indians do further fully and entirely relinquish and convey to the United States, any and all right, title, and interest, of whatsoever nature the same may be, which they may now have in, and to any other lands in the Territory of Minnesota or elsewhere.\u201d 10 Stat. 1166.\nThis sentence, however, does not mention the 1837 Treaty, and it does not mention hunting, fishing, and gathering rights. The entire 1855 Treaty, in fact, is devoid of any language expressly mentioning \u2014 much less abrogating \u2014 usu-fructuary rights. Similarly, the Treaty contains no language providing money for the abrogation of previously held rights. These omissions are telling because the United States treaty drafters had the sophistication and experience to use express language for the abrogation of treaty rights. In fact, just a few months after Commissioner Manypenny completed the 1855 Treaty, he negotiated a Treaty with the Chippewa of Sault Ste. Marie that expressly revoked fishing rights that had been reserved in an earlier Treaty. See Treaty with the Chippewa of Sault Ste. Marie, Art, 1, 11 Stat. 631 (\u201cThe said Chippewa Indians surrender to the United States the right of fishing at the falls of St. Mary\u2019s ... secured to them by the treaty of June 16, 1820\u201d). See, e. g., Choctaw Nation v. Oklahoma, 397 U. S. 620, 631 (1970) (rejecting argument that language in Treaty had special meaning when United States was competent to state that meaning more clearly).\nThe State argues that any 1837 Treaty rights, or to usufructuary rights more generally, the second sentence of Article 1 nevertheless abrogates those rights. But to determine whether this language abrogates Chippewa Treaty rights, we look beyond the written words to the larger context that frames the Treaty, including \u201cthe history of the treaty, the negotiations, and the practical construction adopted by the parties.\u201d Choctaw Nation v. United States, 318 U. S. 423, 432 (1943); see also El Al Israel Airlines, Ltd. v. Tsui Yuan Tseng, 525 U. S. 155, 167 (1999). In this case, an examination of the historical record provides insight into how the parties to the Treaty understood the terms of the agreement. This insight is especially helpful to the extent that it sheds light on how the Chippewa signatories to the Treaty understood the agreement because we interpret Indian treaties to give effect to the terms as the Indians themselves would have understood them. See Washington v. Washington State Commercial Passenger Fishing Vessel Assn., 443 U. S. 658, 675-676 (1979); United States v. Winans, 198 U. S. 371, 380-381 (1905).\nThe 1855 was pewa land to the United States, not to terminate Chippewa usufructuary rights. It was negotiated under the authority of the Act of December 19,1854. This Act authorized treaty negotiations with the Chippewa \u201cfor the extinguishment of their title to all the lands owned and claimed by them in the Territory of Minnesota and State of Wisconsin.\u201d Ch. 7, 10 Stat. 598. The Act is silent with respect to authorizing agreements to terminate Indian usufructuary privileges, and this silence was likely not accidental. During Senate debate on the Act, Senator Sebastian, the chairman of the Committee on Indian Affairs, stated that the treaties to be negotiated under the Act would \u201creserv[e] to them [i e., the Chippewa] those rights which are secured by former treaties.\u201d Cong. Globe, 33d Cong., 1st Sess., 1404 (1854).\nsummoned several Chippewa chiefs to Washington, D. C., to begin negotiations over the sale of Chippewa land in Minnesota to the United States. See App. 288 (letter from Many-penny to Gorman, Jan. 4,1855). The negotiations ran from February 12 through February 22. Commissioner Many-penny opened the negotiations by telling the Chippewa chiefs that his goal for the negotiations was to buy a portion of their land, id., at 304 (1855 Treaty Journal), and he stayed firm to this proposed course throughout the talks, focusing the discussions on the purchase of Chippewa land. Indeed all of the participants in the negotiations, including the Indians, understood that the purpose of the negotiations was to transfer Indian land to the United States. The Chief of the Pillager Band of Chippewa stated: \u201cIt appears to me that I understand what you want, and your views from the few words I have heard you speak. You want land.\u201d Id., at 309 (1855 Treaty Journal) (statement of Flat Mouth). Commissioner Manypenny confirmed that the chief correctly understood the purpose of the negotiations:\n\u201cHe appears to understand the object of the interview. His people had more land than they wanted or could use, and stood in need of money; and I have more money than I need, but want more land.\u201d Ibid.\nSee also id., at 304 (statement of Hole-in-the-Day, the principal negotiator for the Chippewa: 'Tour words strike us in this way. They are very short. T want to buy your land/ These words are very expressive \u2014 very curt\u201d).\ncording the course of the negotiations themselves, is silent with respect to usufructuary rights. The journal records no discussion of the 1837 Treaty, of hunting, fishing, and gathering rights, or of the abrogation of those rights. Id., at 297-356. This silence suggests that the Chippewa did not understand the proposed Treaty to abrogate their usufructu-ary rights as guaranteed by other treaties. It is difficult to believe that in 1855, the Chippewa would have agreed to relinquish the usufructuary rights they had fought to preserve in 1837 without at least a passing word about the relinquishment.\nit to the Senate for ratification, along with an accompanying memorandum from Commissioner Manypenny describing the Treaty he had just negotiated. Like the Treaty and the Treaty Journal, this report is silent-about hunting, fishing, and gathering rights. Id., at 290-294 (message of the President of the United States communicating a treaty made with the Mississippi, the Pillager, and the Lake Winnibigoshish Bands of Chippewa Indians).\nTreaty is illuminating not only for what it did not say, but also for what it did say: The report suggests a purpose for the second sentence of Article 1. According to the Commissioner\u2019s report, the Treaty provided for the purchase of between 11 and 14 million acres of Chippewa land within the boundaries defined by the first article. In addition to this defined tract of land, the Commissioner continued, \u201cthose Indians (and especially the Pillager and Lake Winnibigoshish bands) have some right of interest in a large extent of other lands in common with other Indians in Minnesota, and which right or interest... is also ceded to the United States.\u201d Id., at 292. This part of the Commissioner\u2019s report suggests that the second sentence of Article 1 was designed not to extinguish usufructuary rights, but rather to extinguish remaining Chippewa land claims. The \u201cother lands\u201d do not appear to be the lands ceded by the 1837 Treaty. The Pillager and Lake Winnibigoshish Bands did not occupy lands in the 1837 ceded territory, so it is unlikely that the Commissioner would have described the usufructuary rights guaranteed by the 1837 Treaty as belonging \u201cespecially\u201d to those Bands. Moreover, the 1837 Treaty privileges were held in common largely with Chippewa bands in Wisconsin, not with \u201cother Indians in Minnesota.\u201d In other words, the second sentence of Article 1 did not extinguish usufructuary privileges, but rather it extinguished Chippewa land claims that Commissioner Manypenny could not describe precisely. See e. g., id., at 317-318 (1855 Treaty Journal) (Pillager negotiator declines to \u201cstate precisely what our bands claim as a right\u201d). See also 861 F. Supp., at 816-817.\npart of the historical record also suggests that the 1855 Treaty was a land purchase treaty and not a treaty that also terminated usufructuary rights: the 1854 Treaty with the Chippewa. Most of the Chippewa Bands that resided within the territory ceded by the 1837 Treaty were signatories to the 1854 Treaty; only the Mille Lacs Band was a party to the 1855 Treaty. If the United States had intended to abrogate Chippewa usufructuary rights under the 1837 Treaty, it almost certainly would have included a provision to that effect in the 1854 Treaty, yet that Treaty contains no such provision. To the contrary, it expressly secures new usufructuary rights to the signatory Bands on the newly ceded territory. The State proposes no explanation\u2014 compelling or otherwise \u2014 for why the United States would have wanted to abrogate the Mille Lacs Band\u2019s hunting and fishing rights, while leaving intact the other Bands\u2019 rights to hunt and fish on the same territory.\nTo summarize, the historical record provides no support for the theory that the second sentence of Article 1 was designed to abrogate the usufructuary privileges guaranteed under the 1837 Treaty, but it does support the theory that the Treaty, and Article 1 in particular, was designed to transfer Chippewa land to the United States. At the very least, the historical record refutes the State\u2019s assertion that the 1855 Treaty \u201cunambiguously\u2019 abrogated the 1837 hunting, fishing, and gathering privileges. Given this plausible ambiguity, we cannot agree with the State that the 1855 Treaty abrogated Chippewa usufructuary rights. We have held that Indian treaties are to be interpreted liberally in favor of the Indians, Washington v. Washington State Commercial Passenger Fishing Vessel Assn., 443 U. S., at 675-676; Choctaw Nation v. United States, 318 U. S., at 432, and that any ambiguities are to be resolved in their favor, Winters v. United States, 207 U.S. 564, 576-577 (1908). See also County of Yakima v. Confederated Tribes and Bands of Yakima Nation, 502 U. S. 251, 269 (1992).\nTo attack the conclusion that the 1855 Treaty rogate the usufructuary rights guaranteed under the 1837 Treaty, the State relies primarily on our decision in Oregon Dept. of Fish and Wildlife v. Klamath Tribe, 473 U. S. 753 (1985). Klamath required this Court to interpret two agreements. In the first agreement, an 1864 Treaty between the United States and several Indian Tribes now collectively known as the Klamath Indian Tribe, the Indians conveyed their remaining lands to the United States, and a portion of this land was set aside as a reservation. Id., at 755. The 1864 Treaty provided that the Tribe had the \u201c \u2018exclusive right of taking fish in the streams and lakes, included in said reservation, and of gathering edible roots, seeds, and berries within its limits,\u2019\u201d but it provided for no off-reservation usufructuary rights. Ibid, (quoting Treaty of Oct. 14, 1864). Due to a surveying error, the reservation excluded land that, under the terms of the Treaty, should have been included within the reservation. Thus, in 1901, the United States and the Tribe entered into a second agreement, in which the United States agreed to compensate the Tribe for those lands, and the Tribe agreed to \u201c \u2018cede, surrender, grant, and convey to the United States all their claim, right, title and interest in and to\u2019\u201d the lands erroneously excluded from the reservation. Id., at 760. The Tribe contended that the 1901 agreement had not abrogated its usufructuary rights under the 1864 Treaty with respect to those lands.\nWe rejected the Tribe\u2019s argument and held that it had in fact relinquished its usufructuary rights to the lands at issue. We recognized that the 1864 Treaty had secured certain usu-fructuary rights to the Tribe, but we also recognized, based on an analysis of the specific terms of the Treaty, that the 1864 Treaty restricted those rights to the lands within the reservation. Id., at 766-767. Because the rights were characterized as \u201cexclusive,\u201d this \u201cforeclose[d] the possibility that they were intended to have existence outside of the reservation.\u201d Id., at 767. In other words, \u201cbecause the right to hunt and fish reserved in the 1864 Treaty was an exclusive right to be exercised within the reservation, that right could not consistently survive off the reservation\u201d on the lands the Tribe had sold. Id., at 769-770. This understanding of the Tribe\u2019s usufructuary rights under the 1864 Treaty \u2014 that those rights were exclusive, on-reservation rights \u2014 informed our conclusion that the Klamath Tribe did not retain any usufructuary rights on the land that it ceded in the 1901 agreement, land that was not part of the reservation. In addition, we noted that there was nothing in the historical record of the 1901 agreement that suggested that the parties intended to change the background understanding of the scope of the usufructuary rights. Id., at 772-773.\ncase. First, the Chippewa\u2019s usufructuary rights under the 1837 Treaty existed independently of land ownership; they were neither tied to a reservation nor exclusive. In contrast to Klamath, there is no background understanding of the rights to suggest that they are extinguished when title to the land is extinguished. Without this background understanding, there is no reason to believe that the Chippewa would have understood a cession of a particular tract of land to relinquish hunting and fishing privileges on another tract of land. More importantly, however, the State\u2019s argument that similar language in two Treaties involving different parties has precisely the same meaning reveals a fundamental misunderstanding of basic principles of treaty construction. Our holding in Kla-math was not based solely on the bare language of the 1901 agreement. Rather, to reach our conclusion about the meaning of that language, we examined the historical record and considered the context of the treaty negotiations to discern what the parties intended by their choice of words. This review of the history and the negotiations of the agreements is central to the interpretation of treaties. El Al Israel Airlines, Ltd. v. Tsui Yuan Tseng, 525 U. S., at 167. As we described above, an analysis of the history, purpose, and negotiations of this Treaty leads us to conclude that the Mille Lacs Band did not relinquish their 1837 Treaty rights in the 1855 Treaty.\nIV\nFinally, the State argues that the Chippewa\u2019s usufructuary rights under the 1837 Treaty were extinguished when Minnesota was admitted to the Union in 1858. In making this argument, the State faces an uphill battle. Congress may abrogate Indian treaty rights, but it must clearly express its intent to do so. United States v. Dion, 476 U. S. 734, 738-740 (1986); see also Washington v. Washington State Commercial Passenger Fishing Vessel Assn., 443 U. S., at 690; Menominee Tribe v. United States, 391 U. S. 404, 413 (1968). There must be \u201cclear evidence that Congress actually considered the conflict between its intended action on the one hand and Indian treaty rights on the other, and chose to resolve that conflict by abrogating the treaty.\u201d United States v. Dion, supra, at 740. There is no such \u201cclear evidence\u201d of congressional intent to abrogate the Chippewa Treaty rights here. The relevant statute \u2014 Minnesota\u2019s enabling Act \u2014 provides in relevant part:\n\u201c[T]he State of Minnesota shall be one, and is hereby declared to be one, of the United States of America, and admitted into the Union on an equal footing with the original States in all respects whatever.\u201d Act of May 11,1858,11 Stat. 285.\nThis language, like the rest of the Act, makes no mention of Indian treaty rights; it provides no clue that Congress considered the reserved rights of the Chippewa and decided to abrogate those rights when it passed the Act. The State concedes that the Act is silent in this regard, Brief for Petitioners 36, and the State does not point to any legislative history describing the effect of the Act on Indian treaty rights.\nWith no direct support for its argument, the State relies principally on this Court\u2019s decision in Ward v. Race Horse, 163 U. S. 504 (1896). In Race Horse, we held that a Treaty reserving to a Tribe \u201c \u2018the right to hunt on the unoccupied lands of the United States, so long as game may be found thereon, and so long as peace subsists among the whites and Indians on the borders of the hunting districts\u2019 \u201d terminated when Wyoming became a State in 1890. Id., at 507 (quoting Art. 4 of the Treaty). This case does not bear the weight the State places on it, however, because it has been qualified by later decisions of this Court.\nThe first part of the holding in Race Horse was based on the \u201cequal footing doctrine,\u201d the constitutional principle that all States are admitted to the Union with the sanie attributes of sovereignty (i. e., on equal footing) as the original 13 States. See Coyle v. Smith, 221 U. S. 559 (1911). As relevant here, it prevents the Federal Government from impairing fimdamental attributes of state sovereignty when it admits new States into the Union. Id., at 573. According to the Race Horse Court, because the treaty rights conflicted irreconcilably with state regulation of natural resources\u2014 \u201can essential attribute of its governmental existence,\u201d 163 U. S., at 516 \u2014 the treaty rights were held an invalid impairment of Wyoming\u2019s sovereignty. Thus, those rights could not survive Wyoming\u2019s admission to the Union on \u201cequal footing\u201d with the original States.\nBut Race Horse rested on a subsequent eases have made clear, an Indian tribe\u2019s treaty rights to hunt, fish, and gather on state land are not irreconcilable with a State\u2019s sovereignty over the natural resources in the State. See, e.g., Washington v. Washington State Commercial Passenger Fishing Vessel Assn., supra; see also Antoine v. Washington, 420 U. S. 194 (1975). Rather, Indian treaty rights can coexist with state management of natural resources. Although States have important interests in regulating wildlife and natural resources within their borders, this authority is shared with the Federal Government when the Federal Government exercises one of its enumerated constitutional powers, such as treaty making. U. S. Const., Art. VI, cl. 2. See, e. g., Missouri v. Holland, 252 U. S. 416 (1920); Kleppe v. New Mexico, 426 U. S. 529 (1976); United States v. Winans, 198 U. S., at 382-384; United States v. Forty-three Gallons of Whiskey, 93 U. S. 188 (1876). See also Menominee Tribe v. United States, supra, at 411, n. 12. Here, the 1837 Treaty gave the Chippewa the right to hunt, fish, and gather in the ceded territory free of territorial, and later state, regulation, a privilege that others did not enjoy. Today, this freedom from state regulation curtails the State\u2019s ability to regulate hunting, fishing, and gathering by the Chippewa in the ceded lands. But this Court\u2019s cases have also recognized that Indian treaty-based usufructuary rights do not guarantee the Indians \u201cabsolute freedom\u201d from state regulation. Oregon Dept. of Fish and Wildlife v. Klamath Tribe, 473 U. S., at 765, n. 16. We have repeatedly reaffirmed state authority to impose reasonable and necessary nondiscriminatory regulations on Indian hunting, fishing, and gathering rights in the interest of conservation. See Puyallup Tribe v. Department of Game of Wash., 391 U. S. 392, 398 (1968); Washington v. Washington State Commercial Passenger Fishing Vessel Assn., 443 U. S., at 682; Antoine v. Washington, supra, at 207-208. This \u201cconservation necessity\u201d standard accommodates both the State\u2019s interest in management of its natural resources and the Chippewa\u2019s federally guaranteed treaty rights. Thus, because treaty rights are reconcilable with state sovereignty over natural resources, statehood by itself is insufficient to extinguish Indian treaty rights to hunt, fish, and gather on land within state boundaries.\nWe do not understand Justice Thomas to disagree with this fundamental conclusion. Race Horse rested on the premise that treaty rights are irreconcilable with state sovereignty. It is this conclusion \u2014 the conclusion undergirding the Race Horse Court\u2019s equal footing holding \u2014 that we have consistently rejected over the years. Justice Thomas\u2019 only disagreement is as to the scope of state regulatory authority. His disagreement is premised on a purported distinction between \u201crights\u201d and \u201cprivileges.\u201d This Court has never used a distinction between rights and privileges to justify any differences in state regulatory authority. Moreover, as Justice Thomas acknowledges, -post, at 223 (dissenting opinion), the starting point for any analysis of these questions is the treaty language itself. The Treaty must be interpreted in light of the parties\u2019 intentions, with any ambiguities resolved in favor of the Indians. Winters v. United States, 207 U. S., at 576-577. There is no evidence that the Chippewa understood any fine legal distinctions between rights and privileges. Moreover, under Justice Thomas\u2019 view of the 1837 Treaty, the guarantee of hunting, fishing, and gathering privileges was essentially an empty promise because it gave the Chippewa nothing that they did not already have.\nThe equal footing was in Race Horse, however. We also announced an alternative holding: The treaty rights at issue were not intended to survive Wyoming\u2019s statehood. We acknowledged that Congress, in the exercise of its authority over territorial lands, has the power to secure off-reservation usufructuary rights to Indian tribes through a treaty, and that \u201cit would be also within the power of Congress to continue them in the State, on its admission into the Union.\u201d 163 U. S., at 515. We also acknowledged that if Congress intended the rights to survive statehood, there was no need for Congress to preserve those rights explicitly in the statehood Act. We concluded, however, that the particular rights in the Treaty at issue there\u2014 \u201cthe right to hunt on the unoccupied lands of the United States\u201d \u2014 were not intended to survive statehood. Id., at 514; see id., at 514-515.\nThe CHIEF Justice reads Race Horse to a that \u201ctemporary and precarious\u201d treaty rights, as opposed to treaty rights \u201cwhich were \u2018of such a nature as to imply their perpetuity,\u2019\u201d are not intended to survive statehood. Post, at 219. But the \u201ctemporary and precarious\u201d language in Race Horse is too broad to be useful in distinguishing rights that survive statehood from those that do not. In Race Horse, the Court concluded that the right to hunt on federal lands was temporary because Congress could terminate the right at any time by selling the lands. 163 U. S., at 510. Under this line of reasoning, any right created by operation of federal law could be described as \u201ctemporary and precarious,\u201d because Congress could eliminate the right whenever it wished. In other words, the line suggested by Race Horse is simply too broad to be useful as a guide to whether treaty rights were intended to survive statehood.\nRace Horse inquiry is whether Congress (more precisely, because this is a treaty, the Senate) intended the rights secured by the 1837 Treaty to survive statehood. Id., at 514-515. The 1837 Treaty itself defines the circumstances under which the rights would terminate: when the exercise of those rights was no longer the \u201cpleasure of the President.\u201d There is no suggestion in the Treaty that the President would have to conclude that the privileges should end when a State was established in the area. Moreover, unlike the rights at issue in Race Horse, there is no fixed termination point to the 1837 Treaty rights. The Treaty in Race Horse contemplated that the rights would continue only so long as the hunting grounds remained unoccupied and owned by the United States; the happening of these conditions was \u201cclearly contemplated\u201d when the Treaty was ratified. Id., at 509. By contrast, the 1837 Treaty does not tie the duration of the rights to the occurrence of some clearly contemplated event. Finally, we note that there is nothing inherent in the nature of reserved treaty rights to suggest that they can be extinguished by implication at statehood. Treaty rights are not impliedly terminated upon statehood. Wisconsin v. Hitchcock, 201 U. S. 202, 213-214 (1906); Johnson v. Gearlds, 234 U. S. 422, 439-440 (1914). The Race Horse Court\u2019s decision to the contrary \u2014 that Indian treaty rights were impliedly repealed by Wyoming\u2019s statehood Act \u2014 was informed by that Court\u2019s conclusion that the Indian treaty rights were inconsistent with state sovereignty over natural resources and thus that Congress (the Senate) could not have intended the rights to survive statehood. But as we described above, Indian treaty-based usufructu-ary rights are not inconsistent with state sovereignty over natural resources. See supra, at 204-205. Thus, contrary to the State\u2019s contentions, Race Horse does not compel the conclusion that Minnesota\u2019s admission to the Union extinguished Chippewa usufructuary rights guaranteed by the 1837 Treaty.\nAccordingly, the judgment of the Appeals for the Eighth Circuit is affirmed.\nIt is so ordered.\nThe intervening comities are Aitkin, Benton, Crow 'Wing, Isanti, Kana-bec, Mille Lacs, Morrison, Pine, and Sherburne. The intervening landowners are John W. Thompson, Jenny Thompson, Joseph N. Karpen, LeRoy Burling, Glenn E. Thompson, and Gary M. Kiedrowski.\nThe Wisconsin Bands are also respondents in this Court: St. Croix Chippewa Indians of Wisconsin, Lac du Flambeau Band of Lake Superior Chippewas, Bad River Band of Lake Superior Chippewa Indians, Lac Courte Oreilles Band of Lake Superior Chippewa Indians of Wisconsin, Sokaogan Chippewa Community, and Red Cliff Band of Lake Superior Chippewa.\nThe landowners who intervened in this are and Michael Sheff These landowners, along with the six landowners who intervened in the Mille Lacs Band suit, have filed briefs in this Court in support of the State. The counties, too, have filed briefs in support of the State.\nSee 1887 Treaty with the Saganaw Chippewa, Art. 6,7 Stat. 530 (\u201cThe said tribe agrees to remove from the State of Michigan, as soon as a proper location can be obtained\u201d); 1837 Treaty with the Potawatomie, Art. 1, 7 Stat. 533 (\u201cAnd the chiefs and head men above named, for themselves and their bands, do hereby cede to the United States all their interest in said lands, and agree to remove to a country that may be provided for them by the President of the United States, southwest of the Missouri river, within two years from the ratification of this treaty\u201d); 1837 Treaty with the Sacs and Foxes, Art. 4, 7 Stat. 541 (\u201cThe Sacs and Foxes agree to remove from the tract ceded, with the exception of Keokuek\u2019s village, possession of which may be retained for two years, within eight months from the ratification of this treaty\u201d); 1837 Treaty with the Winnebago, Art. 3,7 Stat. 544-545 (\u201cThe said Indians agree to remove within eight months from the ratification of this treaty, to that portion of the neutral ground west of the Mississippi, which was conveyed to them in the second article of the treaty of September 21st, 1832, and the United States agree that the said Indians may hunt upon the western part of said neutral ground until they shall procure a permanent settlement\u201d).\nThe Chief Justice disagrees with this conclusion primarily because he understands the removal order to be a mechanism for enforcing the revocation of usufructuary rights. Post, at 213-214 (dissenting opinion). The implicit premise of this argument is that the President had the inherent power to order the removal of the Chippewa from public lands; this premise is flawed. The Chippewa were on the land long before the United States acquired title to it. The 1837 Treaty does not speak to the right of the United States to order them off the land upon acquisition of title, and in fact, the usufructuary rights guaranteed by the Treaty presumed that the Chippewa would continue to be on the land. Although the revocation of the rights might have justified measures to make sure that the Chippewa were not hunting, fishing, or gathering, it does not follow that revocation of the usufructuary rights permitted the United States to remove the Chippewa from the land completely. The Chief Justice\u2019s suggestion that the removal order was merely a measure to enforce the revocation of the usufructuary rights is thus unwarranted. It cannot be presumed that the ends justified the means; it cannot be presumed that the rights of the United States under the Treaty included the right to order removal in defense of the revocation of usufructuary rights. The Treaty, the statutory law, and the Constitution were silent on this matter, and to presume the existence of such Presidential power would run counter to the principles that treaties are to be interpreted liberally in favor of the Indians, Washington v. Washington State Commercial Passenger Fishing Vessel Assn., 443 U. S. 658, 675-676 (1979), and treaty ambiguities to be resolved in their favor, Winters v. United States, 207 U. S. 564, 576-577 (1908).\nThe Chief Justice also argues that the severable from the part of the order purporting to extinguish Chippewa usufructuary rights because of the strong presumption supporting the legality of executive action that has been authorized expressly or by implication. Post, at 215-216. Presumably, The Chief Justice understands the 1837 Treaty to authorize the executive action in question. In this context, however, any general presumption about the legality of executive action runs into the principle that treaty ambiguities are to be resolved in favor of the Indians. Winters v. United States, supra, at 576-577; see also County of Yakima v. Confederated Tribes and Bands of Yakima Nation, 502 U. S. 251, 269 (1992). We do not think the general presumption relied upon by The Chief Justice carries the same weight when balanced against the counterpresumption specific to Indian treaties.\nSee also, e. g., 1846 Treaty with the Winnebago, Art. IV, 9 Stat. 878 (Government agrees to pay Winnebago Indians $40,000 \u201cfor release of hunting privileges, on the lands adjacent to their present home\u201d); 1837 Treaty with the Sacs and Foxes, Art. 2,7 Stat. 543 (specifically ceding \u201call the right to locate, for hunting or other purposes, on the land ceded in the first article of the treaty of July 15th 1830\u201d).\nThe Chief Justice asserts that our criticism of Race Horse is inappropriate given our recent \u201creaf6rm[ation]\u201d of that case in Oregon Dept. of Fish and Wildlife v. Klamath Tribe, 473 U. S. 753 (1985). Post, at 219. Although we cited Race Horse in Klamath, we did not in so doing reaffirm the equal footing doctrine as a bar to the continuation of Indian treaty-based usufructuary rights. Klamath did not involve the equal footing doctrine. Rather, we cited Race Horse for the second part of its holding, discussed in the text, infra, at 206-208. See 473 U. S., at 773, n. 23. In any event, the Race Horse Gourt\u2019s reliance on the equal footing doctrine to terminate Indian treaty rights rested on foundations that were rejected by this Court within nine years of that decision. See United States v. Winans, 198 U. S. 371, 382-384 (1905).",
+        "type": "majority",
+        "author": "Justice O\u2019Connor"
+      },
+      {
+        "text": "ChieF Justice Rehnquist,\nwith whom Justice Scalia, Justice Kennedy, and Justice Thomas join, dissenting.\nThe Court holds that the various Bands of Chippewa Indians retain a usufructuary right granted to them in an 1837 Treaty. To reach this result, the Court must successively conclude that: (1) an 1850 Executive Order explicitly revoking the privilege as authorized by the 1837 Treaty was unlawful; (2) an 1855 Treaty under which certain Chippewa Bands ceded \u201call\u201d interests to the land does not include the treaty right to come onto the land and hunt; and (3) the admission of Minnesota into the Union in 1858 did not terminate the discretionary hunting privilege, despite established precedent of this Court to the contrary. Because I believe that each one of these three conclusions is demonstrably wrong, I dissent.\nI\nI begin with the text of the Treaty negotiated in 1837. In that Treaty, the Chippewa ceded land to the United States in exchange for specified consideration. Article 1 of the Treaty describes the land ceded by the Chippewa to the United States. Article 2 of the 1837 Treaty provides:\n\u201cIn consideration of the cession aforesaid, the United States agree to make to the Chippewa nation, annually, for the term of twenty years, from the date of the ratification of this treaty, the following payments.\n\u201c1. Nine thousand five hundred dollars, to be paid in money.\n\u201c2. Nineteen thousand dollars, to be delivered in goods.\n\u201c3. Three thousand dollars for establishing three blacksmiths shops, supporting the blacksmiths, and furnishing them with iron and steel.\n\u201c4. One thousand dollars for farmers, and for supplying them and the Indians, with implements of labor, with grain or seed; and whatever else may be necessary to enable them to carry on their agricultural pursuits.\n\u201c5. Two thousand dollars in provisions.\n\u201c6. Five hundred dollars in tobacco.\n\u201cThe provisions and tobacco to be delivered at the same time with the goods, and the money to be paid; which time or times, as well as the place or places where they are to be delivered, shall be fixed upon under the direction of the President of the United States.\n\u201cThe blacksmiths shops to be placed at such points in the Chippewa country as shall be designated by the Superintendent of Indian Affairs, or under his direction.\none or more years the Indians should prefer to receive goods, instead of the nine thousand dollars agreed to be paid to them in money, they shall be at liberty to do so. Or, should they conclude to appropriate a portion of that annuity to the establishment and support of a school or schools among them, this shall be granted them.\u201d 7 Stat. 536-537.\nThus, in exchange for the land cessions, the Chippewa agreed to receive an annuity payment of money, goods, and the implements necessary for creating blacksmith\u2019s shops and farms, for a limited duration of 20 years.\nArticles 3 and 4 of the Treaty deal with cash payments to persons not parties to this suit, but Article 5 is involved here. As the Court notes, there was some discussion during the treaty negotiations that the Chippewa wished to preserve some right to hunt in the ceded territory. See ante, at 176. The United States agreed to this request to some extent, and the agreement of the parties was embodied in Article 5 of the Treaty, which provides that:\n\u201cThe privilege of hunting, fishing, and gathering wild rice, upon the lands, the rivers and the lakes included in the territory ceded, is guarantied to the Indians, during the pleasure of the President of the United States.\u201d 7 Stat. 537.\nAs the Court also notes, the Chippewa were aware that their right to come onto the ceded land was not absolute\u2014 the Court quotes the statement of Governor Dodge to the Chippewa that he would \u201c'make known to your Great Father, your request to be permitted to make sugar, on the lands; and you will be allowed, during his pleasure, to hunt and fish on them.\u2019 \u201d Ante, at 176; App. 46 (1837 Journal of Treaty Negotiations).\nThus, the Treaty by its own quid pro quo: Land was ceded in exchange for a 20-year annuity of money and goods. Additionally, the United States granted the Chippewa a quite limited \u201cprivilege\u201d to hunt and fish, \u201cguarantied . .. during the pleasure of the President.\u201d Art. 5, 7 Stat. 537.\nII\nIn 1850, President Taylor expressly terminated the 1837 Treaty privilege by Executive Order. The Executive Order provides:\n\u201cThe privileges granted temporarily to the Chippewa Indians of the Mississippi by the Fifth Article of the Treaty made with them on the 29th of July 1837, 'of hunting, fishing and gathering the wild rice, upon the lands, the rivers and the lakes included in the territory ceded\u2019 by that treaty to the United States... are hereby revoked; and all of the said Indians remaining on the lands ceded as aforesaid, are required to remove to their unceded lands.\u201d App. to Pet. for Cert. 565.\nIn deciding that this seemingly ironclad revocation was not effective as a matter of law, the Court rests its analysis on four findings. First, the Court notes that the President\u2019s power to issue the order must stem either from an Act of Congress or the Constitution itself. Second, the Court determines that the Executive Order was a \u201cremoval order.\u201d Third, the Court finds no authority for the President to order the Chippewa to remove from the ceded lands. And fourth, the Court holds that the portion of the Executive Order extinguishing the hunting and fishing rights is not severable from the \u201cremoval order\u201d and thus also was illegal. I shall address each of these dubious findings in turn.\nCourt\u2019s first proposition is the seemingly innocuous statement that a President\u2019s Executive Order must be authorized by law in order to have any legal effect. In so doing, the Court quotes our decision in Youngstown Sheet & Tube Co. v. Sawyer, 343 U. S. 579, 585 (1952), which held that President Truman\u2019s seizure of the steel mills by Executive Order during the Korean War was unlawful. However, the Court neglects to note that treaties, every bit as much as statutes, are sources of law and may also authorize Executive actions. See Dames & Moore v. Regan, 453 U. S. 654, 680 (1981). In Dames & Moore, we noted that where the President acts with the implied consent of Congress in his Executive actions, \u201che exercises not only his own powers but also those delegated by Congress,\u201d and that such an action was entitled to high deference as to its legality. Id., at 668. This case involves an even stronger case for deference to Executive power than Dames & Moore, in which Presidential power under an Executive agreement was impliedly authorized by Congress, because the Executive Order in this ease was issued pursuant to a Treaty ratified by the advice and consent of the Senate, and thus became the supreme law of the land. See U. S. Const., Art. VI; United States v. Belmont, 301 U. S. 324 (1937). The Court\u2019s contrary conclusion is simply wrong.\nThe Court\u2019s Order was a \u201cremoval order\u201d \u2014 that its primary purpose was the removal of the Chippewa. This assumption rests upon scattered historical evidence that, in the Court\u2019s view, \u201c[t]he officials charged with implementing this order understood it primarily as a removal order, and they proceeded to implement it accordingly.\u201d Ante, at 179. Regardless of what the President\u2019s remote frontier agents may have thought, the plain meaning of the text of President Taylor\u2019s order can only support the opposite conclusion. The structure of the Executive Order is not that of a removal order, with the revocation of the hunting privileges added merely as an afterthought. Instead, the first part of the order (not to mention the bulk of its text) deals with the extinguishment of the Indians\u2019 privilege to enter onto the lands ceded to the United States and hunt. Only then (and then only in its final five words) does the Executive Order require the Indians to \u201cremove to their unceded lands.\u201d App. to Pet. for Cert. 565 (Exec. Order, Feb. 6,1850).\nIf the structure tive Order reveal that the order was primarily a revocation of the privilege to hunt during the President\u2019s pleasure, what then should we make of the fact that the officials charged with \u201cimplementing\u201d the order viewed their task as primarily effecting removal? The answer is simple. First, the bulk of the Executive Order that terminates the hunting privilege was self-executing. Second, while the President could terminate the legal right (i e., the privilege to enter onto the ceded lands and hunt) without taking enforcement action, a removal order would require actual implementation. The historical evidence cited by the Court is best understood thus as an implementation of President Taylor\u2019s unequivocal (and legally effective) termination of the usu-fructuary privileges. But while the removal portion may have required implementation to be effective, this cannot turn the Executive Order into a \u201cremoval order.\u201d And even if the President\u2019s agents viewed the order as a removal order (a proposition for which the historical evidence is far more ambiguous than the Court admits), their interpretation is not binding on this Court; nor should it be, since the agents had nothing to do with the bulk of the order which terminated the treaty privileges.\nThe Court\u2019s third finding is that the removal portion of the order is invalid because President Taylor had no authority to order removal. Although the Court sensibly concludes that the Removal Act of 1830 is inapplicable to this ease, it then curiously rejects the notion that the 1837 Treaty authorizes removal, largely on the grounds that \u201c[t]he Treaty makes no mention of removal.\u201d Ante, at 189. The Court is correct that the Treaty does not mention removal, but this is because the Treaty was essentially a deed of conveyance\u2014 it transferred land to the United States in exchange for goods and money. After the Treaty was executed and ratified, the ceded lands belonged to the United States, and the only real property interest in the land remaining to the Indians was the privilege to come onto it and hunt during the pleasure of the President. When the President terminated that privilege (a legal act that the Court appears to concede he had a right to make, ante, at 193-194), he terminated the Indians\u2019 right to come onto the ceded lands and hunt. The Indians had no legal right to remain on the ceded lands for that purpose, and the removal portion of the order should be viewed in this context. Indeed, the Indians then had no legal rights at all with respect to the ceded lands, in which all title was vested in the United States. And this Court has long held that the President has the implied power to administer the public lands. See, e. g., United States v. Mid west Oil Co., 236 U. S. 459 (1915). Dealing with persons whose legal right to come onto the lands and hunt had been extinguished would appear to fall squarely under this power. Whether the President chose to enforce his revocation through an order to leave the land or the ambiguous lesser \u201cmeasures to make sure that the Chippewa were not hunting, fishing, or gathering\u201d proposed by the Court, ante, at 194, n. 5, is not ours to second-guess a century and a half later. Indeed, although the Court appears to concede that the President had the power to enforce the revocation order, it is difficult to imagine what steps he could have taken to prevent hunting other than ordering the Chippewa not to come onto the land for that purpose. The ceded lands were not a national park, nor did the President have an army of park rangers available to guard Minnesota\u2019s wildlife from Chippewa poachers. Removal was the only viable option in enforcing his power under the Treaty to terminate the hunting privilege. Thus, in my view, the final part of the Executive Order discussing removal was lawful.\nThe fourth element essential to today\u2019s holding is the conclusion that if the final part of the Executive Order requiring removal were not authorized, the bulk of the order would fail as not severable. Because this is the first time we have had occasion to consider the severability of Executive Orders, the Court first assumes that the standards for sever-ability of statutes also apply to the severability of Executive Orders. Next, the Court determines to seek the \u201clegislative intent\u201d of President Taylor in issuing the order. Ante, at 191. And finally, the Court concludes that President Taylor would not have issued the Executive Order in the absence of a removal provision, because the 1850 order embodied a coherent policy of Indian removal. As noted above, this approach to the Executive Order stands it on its head\u2014 the order first extinguishes the hunting privilege and only then \u2014 in its last five words \u2014 orders removal.\neven if I were to assume that the President were without authority to order removal, I would conclude that the removal provision is severable from that terminating the treaty privileges. There is no dispute that the President had authority under the 1837 Treaty to terminate the treaty privileges. We have long held that \u201c[wjhen the President acts pursuant to an express or implied authorization from Congress, . . . the executive action \u2018would be supported by the strongest of presumptions and the widest latitude of judicial interpretation, and the burden of persuasion would rest heavily upon any who might attack it.\u2019\u201d Dames & Moore v. Regan, 453 U. S., at 668 (quoting Youngstown Sheet & Tube Co. v. Sawyer, 343 U. S., at 637 (Jackson, J., concurring)). Against this deferential standard, the Court musters little more than conjecture and inference, reinforced by its upside-down reading of the Executive Order\u2019s plain text. Not only does the Court invert the plain meaning of the Executive Order, it inverts the proper standard of review. Given the deference we are to accord this valid action made pursuant to a treaty, the order\u2019s termination of the treaty privileges should be sustained unless the Chippewa are able to clearly demonstrate that President Taylor would not have terminated them without a removal order. But there is no such evidence, and in the absence of evidence challenging the \u201cstrongest of presumptions and the widest latitude of judicial interpretation\u201d that we are required to afford President Taylor\u2019s actions, we have only the Court\u2019s misguided excursion into historiographical clairvoyance. Accordingly, I would conclude, if necessary, that the termination portion of the Executive Order is severable.\nRather than engage the Court, I would instead hold that the Executive Order constituted a valid revocation of the Chippewa\u2019s hunting and fishing privileges. Pursuant to a Treaty, the President terminated the Indians\u2019 hunting and fishing privileges in an Executive Order which stated, in effect, that the privilege to come onto federal lands and hunt was terminated, and that the Indians move themselves from those lands.\nNo party has questioned power nate the hunting privilege; indeed, the only other evidence in the record of a President\u2019s intent regarding the Executive Order is a 1938 letter from President Franklin Roosevelt to one of the Chippewa, in which he stated his understanding that the Indians had \u201ctemporarily\u201d enjoyed \u201cthe right to hunt and fish on the area ceded by them until such right was revoked by the President\u201d in the 1850 Executive Order. App. to Pet. for Cert. 575 (letter from President Roosevelt to Whitebird, Mar. 1, 1938). President Roosevelt went on to add that since the right to hunt and fish was terminated in 1850, the Chippewa \u201cnow have no greater right to hunt or fish on the ceded area . . . than do the other citizens of the State. Therefore, the Indians who hunt or fish .. . are amenable to the State game laws and are subject to arrest and conviction [f]or violation thereof.\u201d Id., at 576.\nPresident Roosevelt\u2019s letter reflects the settled expectations of the President, in whose office the discretion to terminate the privilege granted in Article 5 of the 1837 Treaty was vested, that the 1850 Executive Order was a valid termination of the treaty privileges. And because the 1837 Treaty, in conjunction with the Presidential power over public lands, gave the President the power to order removal in conjunction with his termination of the hunting rights, the Court\u2019s severability analysis is unnecessary. In sum, there is simply no principled reason to invalidate the 150-year-old Executive Order, particularly in view of the heightened deference and wide latitude that we are required to give orders of this sort.\nIll\nAlthough I believe that the clear meaning of the Executive Order is sufficient to resolve this case, and that it is unnecessary to address the Court\u2019s treatment of the 1855 Treaty and the 1858 admission of Minnesota to the Union, I shall briefly express my strong disagreement with the Court\u2019s analysis on these issues also.\nAs the Court notes, in 1855, several of the Chippewa Bands agreed, in exchange for further annuity payments of money and goods, to \u201cfully and entirely relinquish and convey to the United States, any and all right, title, and interest, of whatsoever nature the same may be, which they now have in, and to any other lands in the Territory of Minnesota or elsewhere.\u201d 10 Stat. 1166. The plain meaning of this provision is a relinquishment of the Indians of \u201call\u201d rights to the land. The Court, however, interprets this provision in a manner contrary to its plain meaning by first noting that the provision does not mention \u201cusufructuary\u201d rights. It argues, citing examples, that since the United States \u201chad the sophistication and experience to use express language for the abrogation of treaty rights,\u201d ante, at 195, but did not mention the 1837 Treaty rights in drafting this language, it perhaps did not intend to extinguish those rights, thus creating an interpretation at odds with the Treaty's language. Then, using our canons of construction that ambiguities in treaties are often resolved in favor of the Indians, it concludes that the Treaty did not apply to the hunting rights.\nI think guage of the Treaty is so broad as to encompass \u201call\u201d interests in land possessed or claimed by the Indians. Second, while it is important to the Court that the Treaty \u201cis devoid of any language expressly mentioning \u2014 much less abrogating \u2014 usufructuary rights,\u201d ibid., the definition of \u201cusufructu-ary rights\u201d explains further why this is so. Usufructuary rights are \u201ca real right of limited duration on the property of another.\u201d See Black's Law Dictionary 1544 (6th ed. 1990). It seems to me that such a right would fall clearly under the sweeping language of the Treaty under any reasonable interpretation, and that this is not a case where \u201ceven learned lawyers' of the day would probably have offered differing interpretations of the [treaty language].\u201d Cf. Washington v. Washington State Commercial Passenger Fishing Vessel Assn., 443 U. S. 658, 677 (1979). And third, although the Court notes that in other treaties the United States sometimes expressly mentioned cessions of usufructuary rights, there was no need to do so in this ease, because the settled expectation of the United States was that the 1850 Executive Order had terminated the hunting rights of the Chippewa. Thus, rather than applying the plain and unequivocal language of the 1855 Treaty, the Court holds that \u201call\u201d does not in fact mean \u201call.\u201d\nIV\nFinally, I note my disagreement with the Court\u2019s treatment of the equal footing doctrine, and its apparent overruling stib silentio of a precedent of 103 years\u2019 vintage. In Ward v. Race Horse, 163 U. S. 504 (1896), we held that a Treaty granting the Indians \u201cthe right to hunt on the unoccupied lands of the United States, so long as game may be found thereon, and so long as peace subsists among the whites and the Indians on the borders of the hunting districts,\u201d did not survive the admission of Wyoming to the Union since the treaty right was \u201ctemporary and precarious.\u201d Id., at 515.\nBut the Court, in a feat of jurisprudential legerdemain, effectively overrules Race Horse sub silentio. First, the Court notes that Congress may only abrogate Indian treaty rights if it clearly expresses its intent to do so. Next, it asserts that Indian hunting rights are not irreconcilable with state sovereignty, and determines that \u201cbecause treaty rights are reconcilable with state sovereignty over natural resources, statehood by itself is insufficient to extinguish Indian treaty rights to hunt, fish, and gather on land within state boundaries.\u201d Ante, at 205. And finally, the Court hints that Race Horse rested on an incorrect premise \u2014 that Indian rights were inconsistent with state sovereignty.\nso, bait-and-switch effectively overrules Race Horse, a ease which we reaffirmed as recently as 1985 in Oregon Dept. of Fish and Wildlife v. Klamath Tribe, 473 U. S. 753 (1985). Race Horse held merely that treaty rights which were only \u201ctemporary and precarious,\u201d as opposed to those which were \u201cof such a nature as to imply their perpetuity,\u201d do not survive statehood. 163 U. S., at 515. Here, the hunting privileges were clearly, like those invalidated in Race Horse, temporary and precarious: The privilege was only guaranteed \u201cduring the pleasure of the President\u201d; the legally enforceable annuity payments themselves were to terminate after 20 years; and the Indians were on actual notice that the President might end the rights in the future, App. 78 (1887 Journal of Treaty Negotiations).\nPerhaps the strongest of the treaty rights is presented unwittingly by the Court in its repeated (and correct) characterizations of the rights as \u201cusufructuary.\u201d As noted supra, at 218, usufructuary rights are by definition \u201cof limited duration.\u201d Black\u2019s Law Dictionary, supra, at 1544. Thus, even if the Executive Order is invalid; and even if the 1855 Treaty did not cover the usu-fructuary rights: Under Race Horse, the temporary and precarious treaty privileges were eliminated by the admission of Minnesota to the Union on an equal footing in 1858. Today the Court appears to invalidate (or at least substantially limit) Race Horse, without offering any principled reason to do so.\nV\nThe Court today invalidates for no principled reason a 149-year-old Executive Order, ignores the plain meaning of a 144-year-old treaty provision, and overrules sub silentio a 103-year-old precedent of this Court. I dissent.\nThe Court\u2019s assumption that \u201cany general presumption about the legality of executive action runs into the principle that treaty ambiguities are to be resolved in favor of the Indians,\u201d ante, at 194, n. 5, illogically con-fiases the difference between executive authority and a principle of treaty construction. The principle of Winters v. United States, 207 U. S. 564, 567-577 (1908), and County of Yakima v. Confederated Tribes and Bands of Yakima Nation, 502 U. S. 251, 269 (1992), that ambiguities in treaties are to be resolved in favor of the Indians, is only relevant to determining the intent of the parties to a treaty (that is the United States and the Indian tribe), and stems from the idea that in determining the intent of the parties, Indian tribes should be given the benefit of the doubt as against the United States in cases of ambiguous treaty provisions because the United States was presumptively a more sophisticated bargainer. See Washington v. Washington State Commercial Passenger Fishing Vessel Assn., 443 U. S. 658, 675-676 (1979). But the determination of whether the President has power to enforce his revocation by removal is irrelevant to the intent of the parties to the treaty (the United States and the Chippewa in this case) and presents instead an issue of separation of powers (between the President and the Congress).\nOne notices the irony that where the President chose to explicitly eliminate the 1887 Treaty rights, the Court finds this specificity subsumed in the 'Removal order,\u201d and invalidates it as well.\nThe Court maintains that this reading of Race Horse is overbroad and would render any right created by operation of federal law \u201ctemporary and precarious.\u201d Ante, at206. Nothing could be further from the truth. The outer limit of what constitutes a \u201ctemporary and precarious\u201d right is not before the Court (nor, since Race Horse is apparently overruled, will it ever be), but the hunting privileges granted in Race Horse and by the 1837 Treaty in this case reveal themselves to be \"temporary and precarious\u201d by their plain text: The privilege in Race Horse ended upon occupation of the hunting districts or the outbreak of hostilities, while the privilege in this case lasted only during the pleasure of the President. Both rights were temporary and precarious, as neither was guaranteed, either expressly or impliedly, in perpetuity.",
+        "type": "dissent",
+        "author": "ChieF Justice Rehnquist,"
+      },
+      {
+        "text": "Justice Thomas,\ndissenting.\nI join The CHIEF Justice\u2019s dissent, but also write separately because contrary to the majority\u2019s assertion, in dicta, ante, at 204, our prior eases do not dictate the conclusion that the 1837 Treaty curtails Minnesota\u2019s regulatory authority.\nAs the Court has ruled today that the Chippewa retain the privilege to hunt, fish, and gather on the land they ceded in the 1837 Treaty, the question of the scope of the State\u2019s regulatory power over the Chippewas\u2019 exercise of those privileges assumes great significance \u2014 any limitations that the Federal Treaty may impose upon Minnesota\u2019s sovereign authority over its natural resources exact serious federalism costs. The questions presented, however, do not require the Court to decide whether the 1837 Treaty limits the State\u2019s regulatory authority in any way. All that they require is a judgment as to whether the usufructuary privileges at issue survive three potentially extinguishing events: President Taylor\u2019s 1850 Executive Order, the 1855 Treaty, and Minnesota\u2019s admission to the Union in 1858.\nThe Court nevertheless offers the following observation:\n\u201cHere, the 1837 Treaty gave the Chippewa the right to hunt, fish, and gather in the ceded territory free of territorial, and later state, regulation, a privilege that others did not enjoy. Today, this freedom from state regulation curtails the State\u2019s ability to regulate hunting, fishing, and gathering by the Chippewa in the ceded lands.\u201d Ante, at 204 (emphases added).\nIn light of the importance of this federalism question, the Court should not pass on it, even in dicta, without the benefit of the parties\u2019 briefing and argument. But as the Court has done so, I think it important to explain my disagreement with the italicized propositions.\nThe plain language of the 1837 Treaty says nothing about territorial, let alone future state, regulation. The historical evidence that the Court reviews, ante, at 176-178, to the extent that it is relevant, is likewise silent as to whether the Chippewa expected to be subject to any form of regulation in the exercise of their reserved treaty privileges. The historical evidence certainly indicates that the Chippewa desired the privilege of access to the land they were ceding. But the 1837 Journal of Treaty Negotiations does not show that the Chippewa demanded access to the land on any particular terms. See App. 70-78.\nIndeed, the Court retreats from Treaty gave the Chippewa an unlimited right to hunt, fish, and gather free from regulation when it states: \u201cWe have repeatedly reaffirmed state authority to impose reasonable and necessary nondiscriminatory regulations on Indian hunting, fishing, and gathering rights in the interest of conservation.\u201d Ante, at 205. If the 1837 Treaty gives the Chippewa a right to be free from state regulation, why may Minnesota impose any regulations, reasonable and necessary or otherwise? The Court\u2019s answer to that question is that our prior decisions have established that Indians never have \u201c\u2018absolute freedom,\u2019 \u201d ante, at 204, from state regulation, no matter what a treaty might say; rather, Indians\u2019 hunting, fishing, and gathering activities are limited by those state regulations which are necessary for ensuring the conservation of natural resources.\nTo be sure, Indians do not have absolute freedom from state regulation of their off-reservation activities. Indeed, the general rule is that the off-reservation activities of Indians are subject to a State\u2019s nondiscriminatory laws, absent express federal law to the contrary. See, e. g., Oregon Dept. of Fish and Wildlife v. Klamath Tribe, 473 U. S. 753, 765, n. 16 (1985); New Mexico v. Mescalero Apache Tribe, 462 U. S. 324, 335, n. 18 (1983). The majority, however, overlooks the fact that the scope of a State\u2019s regulatory authority depends upon the language of the treaty in question. At a minimum, States may issue and enforce those regulations of Indians\u2019 off-reservation usufructuary activities that are necessary in the interest of conservation. Our decisions suggest that state regulatory authority is so limited when, with the treaty in question, the Indians reserved a right to fish, hunt, or gather on ceded lands. But it is doubtful that the so-called \u201cconservation necessity5\u2019 standard applies in eases, such as this one, where Indians reserved no more than a 'privilege to hunt, fish, and gather.\nThe conservation necessity standard appears to have its origin in Tulee v. Washington, 315 U. S. 681 (1942). In the 1859 Treaty with the Yakima Indians, the Yakima reserved \u201cThe right of taking fish at all usual and accustomed places, in common with citizens of the Territory.\u2019 \u201d Id., at 683 (quoting 12 Stat. 953). The Court held that Washington State had the \u201cpower to impose on Indians, equally with others, such restrictions of a purely regulatory nature concerning the time and manner of fishing outside the reservation as are necessary for the conservation offish,\u201d but that the Treaty foreclosed \u201cthe state from charging the Indians a fee of the kind in question.\u201d 315 U. S., at 684 (emphasis added). Its conclusion was driven by the language of the Treaty as well as the report of the treaty negotiations and what it revealed to be the Yakimas\u2019 understanding of the Treaty \u2014 to preserve their right \u201cto hunt and fish in accordance with the immemorial customs of their tribes.\u201d Ibid, (emphasis added). Subsequent decisions evaluating state regulation by the conservation necessity standard similarly focused upon the language of the Treaty or agreement at issue and the Indians\u2019 understanding of the Treaty as revealed by the historical evidence. See Washington v. Washington State Commercial Passenger Fishing Assn., 443 U. S. 658, 665-669, 674-685 (1979) (recognizing that the Court had construed the same Treaty language several times before, and emphasizing the historical background against which the Treaty at issue was signed); Puyallup Tribe v. Department of Game of Wash., 891 U. S. 392, 395, 397 (1968) (involving treaty language almost identical to that at issue in United States v. Winans, 198 U. S. 371 (1905), and Tulee, supra); see also Antoine v. Washington, 420 U. S. 194, 206 (1975) (favorably comparing the somewhat different language of the agreement at issue with the language of the Treaties at issue in Winans and Puyallup). Most important, all the cases that the majority cites in support of the proposition that States may enforce against Indians in their exercise of off-reservation usufructuary activities only those regulations necessary for purposes of conservation, ante, at 204-205, involved the same or substantially similar treaty language reserving a right to hunt or fish. And all but Antoine also provided that the Indians could exercise their reserved rights at the usual and accustomed places.\nIn New York ex rel. Kennedy v. (1916), the Court considered significantly different language. The Big Tree Treaty of 1797, as the agreement was known, provided that the Seneca were to retain \u201cthe privilege of fishing and hunting on the said tract of land\u201d conveyed by the agreement. 7 Stat. 602 (emphasis added); see also 241 U. S., at 562 (quoting the reservation clause). The Court characterized the Senecas\u2019 claim as one \u201csought to be maintained in derogation of the sovereignty of the State.\u201d Ibid. In rejecting such a claim, it stated:\n\u201c[I]t can hardly be supposed that the thought of the Indians was concerned with the necessary exercise of inherent power under modern conditions for the preservation of wild life. But the existence of the sovereignty of the State was well understood, and this conception involved all that was necessarily implied in that sovereignty, whether fully appreciated or not. We do not think that it is a proper construction of the reservation in the conveyance to regard it as an attempt either to reserve sovereign prerogative or so to divide the inherent power of preservation as to make its competent exercise impossible. Rather we are of the opinion that the clause is fully satisfied by considering it a reservation of a privilege of fishing and hunting upon the granted lands in common with the grantees, and others to whom the privilege might be extended, but subject nevertheless to that necessary power of appropriate regulation, as to all those privileged, which inhered in the sovereignty of the State over the lands where the privilege was exercised.\u201d Id., at 563-564 (emphasis added).\nThe only fair reading of Kennedy is that the Treaty reserved for the Seneca a privilege in common with all persons to whom the State chose to extend fishing and hunting privileges. The Court did not indicate that the Treaty limited New York\u2019s regulatory authority with respect to the Seneca in any way. See id., at 564 (the treaty privilege was subject to \u201cthat necessary power of appropriate regulation, as to all those privileged, which inhered in the sovereignty of the State over the lands where the privilege was exercised\u201d (emphasis added)). Of course, then, what was \u201cappropriate\u201d state regulation as applied to non-Indians was \u201cappropriate\u201d regulation as applied to the Seneca. Cf. Puyallup Tribe, supra, at 402, n. 14 (\u201cThe measure of the legal propriety of [regulations that are to be measured by the conservation necessity standard] is ... distinct from the federal constitutional standard concerning the scope of the police power of a State\u201d).\nThe 1837 Treaty at issue here did not reserve \"the right of taking fish at all usual and accustomed places, in common with citizens of the Territory\u201d like those involved in Tulee and Puyallup Tribe. Rather, it provided:\n\u201cThe privilege of hunting, wild rice, upon the lands, the rivers and the lakes included in the territory ceded, is guarantied to the Indians, during the pleasure of the President of the United States.\u201d 1887 Treaty with the Chippewa, 7 Stat. 537 (emphasis added).\nThis language more closely resembles the language of the Big Tree Treaty at issue in Kennedy. Although Minnesota\u2019s regulatory authority is not at issue here, in the appropriate ease we must explain whether reserved treaty privileges limit States\u2019 ability to regulate Indians\u2019 off-reservation usu-fructuary activities in the same way as a treaty reserving rights. This is especially true with respect to the privileges reserved by the Chippewa in the 1837 Treaty, which, as The CHIEF Justice explains, ante, at 219-220 (dissenting opinion), were clearly of a temporary and precarious nature.\nA prior ease interpreting the same 1859 Treaty held that the language fixed in the land an easement for the Yakima so that they could cross private property to fish in the Columbia River. United States v. Winans, 198 U. S. 371, 381-382 (1905). But the Court also wrote that the Treaty did not \u201crestrain the State unreasonably, if at all, in the regulation of the right.\u201d Id., at 384 (emphasis added).\nAs already noted, supra, at 222, the Court has said that \u201cja]bsent express federal law to the contrary, Indians going beyond reservation boundaries have generally been held subject to nondiscriminatory state law otherwise applicable to all citizens of the State.\u201d Mescalero Apache Tribe v. Jones, 411 U. S. 145, 148-149 (1973) (State of New Mexico permitted to tax off-reservation activities of Tribe as they would any non-Indians). In support of that proposition in Mesealero, the Court cited the Puyallup Tribe and Tulee decisions, but not Kennedy. A possible explanation is that the Treaties at issue in Puyallup Tribe and Tulee provided express federal law to the contrary, while the Treaty in Kennedy did not.\nVarious representatives position that treaty rights are \u201cmore substantial vested rights than treaty reserved privileges.\" Holt, Can Indians Hunt in National Parks?, 16 Envtl. L. 207,236-238 (1986) (citing letters from the Department of Agriculture, Department of the Interior, and the Department of Justice to that effect).",
+        "type": "dissent",
+        "author": "Justice Thomas,"
+      }
+    ],
+    "attorneys": [
+      "John L. Kirwin, Assistant Attorney General of Minnesota, argued the cause for petitioners. With him on the brief were Hubert H. Humphrey III, Attorney General, and Peter L. Tester and Michelle E. Beeman, Assistant Attorneys General. Randy V. Thompson argued the cause for Thompson et al., respondents under this Court\u2019s Rule 12.6 in support of petitioners. With him on the briefs were Gary E. Persian and Stephen G. Froehle. James Martin Johnson, Michael Jesse, and Jennifer Fahey filed briefs in support of petitioners for Aitkin County et al., respondents under this Court\u2019s Rule 12.6.",
+      "Marc D. Slonim argued the cause for respondents Mille Lacs Band of Chippewa Indians et al. With him on the brief were John B. Arum, Charles J. Cooper, and Alan K. Palmer. Barbara McDowell argued the cause for the United States. With her on the brief were Solicitor General Waxman, Assistant Attorney General Schiffer, Deputy Solicitor General Kneedler, and Elizabeth Ann Peterson. James M. Jannetta and Carol Brown Biermeier filed a brief for respondents Bad River Band of Lake Superior Chippewa Indians et al. William R. Perry, Anne D. Noto, Henry M. Buffalo, Jr., Dennis J. Peterson, and Milton Rosenberg filed a brief for respondents Fond du Lac Band of Lake Superior Chippewa Indians et al. Howard J. Bichler and M. Joan Warren filed a brief for respondents St. Croix Chippewa Indians of Wisconsin et al."
+    ],
+    "corrections": "",
+    "head_matter": "MINNESOTA et al. v. MILLE LACS BAND OF CHIPPEWA INDIANS et al.\nNo. 97-1337.\nArgued December 2, 1998\nDecided March 24, 1999\nO\u2019Connor, J., delivered the opinion of the Court, in which Stevens, Souter, Ginsburg, and Breyer, JJ., joined. Rehnquist, C. J., filed a dissenting opinion, in which Scalia, Kennedy, and Thomas, JJ., joined, post, p. 208. Thomas, J., filed a dissenting opinion, post, p. 220.\nJohn L. Kirwin, Assistant Attorney General of Minnesota, argued the cause for petitioners. With him on the brief were Hubert H. Humphrey III, Attorney General, and Peter L. Tester and Michelle E. Beeman, Assistant Attorneys General. Randy V. Thompson argued the cause for Thompson et al., respondents under this Court\u2019s Rule 12.6 in support of petitioners. With him on the briefs were Gary E. Persian and Stephen G. Froehle. James Martin Johnson, Michael Jesse, and Jennifer Fahey filed briefs in support of petitioners for Aitkin County et al., respondents under this Court\u2019s Rule 12.6.\nMarc D. Slonim argued the cause for respondents Mille Lacs Band of Chippewa Indians et al. With him on the brief were John B. Arum, Charles J. Cooper, and Alan K. Palmer. Barbara McDowell argued the cause for the United States. With her on the brief were Solicitor General Waxman, Assistant Attorney General Schiffer, Deputy Solicitor General Kneedler, and Elizabeth Ann Peterson. James M. Jannetta and Carol Brown Biermeier filed a brief for respondents Bad River Band of Lake Superior Chippewa Indians et al. William R. Perry, Anne D. Noto, Henry M. Buffalo, Jr., Dennis J. Peterson, and Milton Rosenberg filed a brief for respondents Fond du Lac Band of Lake Superior Chippewa Indians et al. Howard J. Bichler and M. Joan Warren filed a brief for respondents St. Croix Chippewa Indians of Wisconsin et al.\nBriefs of amici curiae urging reversal were filed for the State of California et al. by Daniel E. Lungren, Attorney General of California, Roderick E. Walston, Chief Assistant Attorney General, Richard M. Frank and Jan S. Stevens, Assistant Attorneys General, and Joel S. Jacobs, Deputy Attorney General, and by the Attorneys General for their respective States as follows: Frank J. Kelley of Michigan, Joseph P. Mazurek of Montana, Mark Barnett of South Dakota, Jan Graham of Utah, James E. Doyle of Wisconsin, and William U. Hill of Wyoming; and for the Pacific Legal Foundation by Brent D. Boger and Robin L. Rivett.\nA. Seitz, and John Bell filed a brief for the National Congress of American Indians et al. as amici curiae urging affirmance.\nDouglas Y. Freeman filed a brief for the Citizens Equal Rights Alliance as amicus curiae."
+  },
+  "file_name": "0172-01",
+  "first_page_order": 282,
+  "last_page_order": 336
+}

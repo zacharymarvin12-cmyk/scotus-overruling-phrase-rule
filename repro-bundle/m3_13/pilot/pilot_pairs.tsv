@@ -1,0 +1,156 @@
+B0_A	B0_B	B0_P	R1_A	R1_B	R1_P	R1_cite_only_A	R1_cite_only_B	R1_cite_only_P	R2_A	R2_B	R2_P	R3_A	R3_B	R3_P	cap_id	cite_spans	comp	kind	name_span	neg_cite	row	span_type
+True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	9313023	2	OVERRULED_1	POS	True		20	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1229739	1	NEG	NEG	True	323 U. S. 101	20	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	9235778	1	NEG	NEG	False	373 F. 3d 952	20	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	11164879	1	NEG	NEG	False	237 F. 3d 881	20	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	11207468	1	NEG	NEG	False	215 F. 3d 90	20	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	12027206	1	NEG	NEG	True	403 U. S. 388	20	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	3656614	3	OVERRULED_1	POS	True		22	cite+name
+True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	13771	1	NEG	NEG	True	485 U. S. 717	22	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6167411	1	NEG	NEG	True	390 U. S. 145	22	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6168585	1	NEG	NEG	True	388 U. S. 365	22	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6188843	1	NEG	NEG	True	457 U. S. 332	22	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	6207619	1	NEG	NEG	True	467 U. S. 752	22	US-cite+name
+True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	6204722	1	OVERRULED_1	POS	True		26	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	13076	1	NEG	NEG	True	268 U. S. 510	26	US-cite+name
+True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	1108176	1	NEG	NEG	True	501 U. S. 808	26	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	1513763	2	NEG	NEG	False	349 Ark. 600	26	other-cite
+True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	6137841	1	NEG	NEG	True	309 U. S. 106	26	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	10004304	2	NEG	NEG	False	842 S. W. 2d 487	26	other-cite
+True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	6200100	3	OVERRULED_1	POS	True		36	cite+name
+True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	6199682	1	OVERRULED_2	POS	True		36	cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	1480969	1	NEG	NEG	True	505 U. S. 833	36	US-cite+name
+True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	1564297	1	NEG	NEG	True	515 U. S. 200	36	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6197411	1	NEG	NEG	False	460 U. S. 605	36	US-cite
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	7654905	1	NEG	NEG	False	942 F. Supp. 842	36	other-cite
+True	True	True	True	True	False	False	False	False	False	False	False	True	True	True	11343282	1	NEG	NEG	True	413 U. S. 756	36	US-cite+name
+True	True	True	True	True	False	False	False	False	False	False	False	True	True	True	605295	2	OVERRULED_1	POS	True		37	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	468219	1	NEG	NEG	True	163 U. S. 228	37	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1730053	1	NEG	NEG	True	518 U. S. 267	37	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	1787659	1	NEG	NEG	True	448 U. S. 242	37	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6166718	1	NEG	NEG	True	363 U. S. 603	37	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	11338131	1	NEG	NEG	True	343 U. S. 169	37	US-cite+name
+True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	6210086	1	OVERRULED_1	POS	True		41	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	430003	1	NEG	NEG	True	292 U. S. 313	41	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3612274	1	NEG	NEG	True	178 U. S. 436	41	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	6198928	2	NEG	NEG	True	473 U. S. 234	41	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	8288600	4	NEG	NEG	True	209 U. S. 123	41	US-cite+name
+True	True	True	True	True	False	False	False	False	False	False	False	True	True	False	11730243	1	NEG	NEG	True	6 Wheat. 264	41	US-cite+name
+True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	12915	1	OVERRULED_1	POS	True		48	cite+name
+True	True	True	True	True	True	True	True	True	True	True	False	True	True	True	6189391	2	OVERRULED_2	POS	True		48	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	365087	1	NEG	NEG	True	332 U. S. 46	48	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	640823	2	NEG	NEG	True	342 U. S. 165	48	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1928739	1	NEG	NEG	False	70 N. J. 10	48	other-cite
+True	True	True	True	True	False	False	False	False	True	True	False	True	True	False	6217149	1	NEG	NEG	True	497 U. S. 502	48	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	10531803	1	NEG	NEG	False	880 F. 2d 305	48	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	False	6183430	2	OVERRULED_1	POS	True		49	cite+name
+True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	377335	1	NEG	NEG	True	328 U. S. 408	49	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1421263	1	NEG	NEG	True	9 Wheat. 1	49	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6174723	1	NEG	NEG	True	409 U. S. 275	49	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6205101	1	NEG	NEG	True	471 U. S. 462	49	US-cite+name
+True	True	True	True	True	False	True	True	False	True	True	False	True	True	False	6209320	2	NEG	NEG	True	486 U. S. 24	49	US-cite+name
+True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	5678343	2	OVERRULED_1	POS	True		52	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1992068	1	NEG	NEG	False	290 F. 2d 697	52	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3365982	1	NEG	NEG	True	12 How. 443	52	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6170595	1	NEG	NEG	True	365 U. S. 731	52	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6554246	1	NEG	NEG	True	498 U. S. 1045	52	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	12034084	1	NEG	NEG	True	350 U. S. 532	52	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	605301	3	OVERRULED_1	POS	True		53	cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6216766	3	OVERRULED_2	POS	True		53	cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	1532109	1	NEG	NEG	True	442 U. S. 753	53	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	1780381	1	NEG	NEG	True	441 U. S. 322	53	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6165107	1	NEG	NEG	True	378 U. S. 108	53	US-cite+name
+True	True	True	True	True	True	True	True	True	True	True	True	True	True	True	6166312	1	NEG	NEG	True	369 U. S. 153	53	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	False	9991675	2	NEG	NEG	False	791 S. W. 2d 10	53	other-cite
+True	True	True	True	True	False	True	True	False	True	True	False	True	True	False	12041690	2	OVERRULED_1	POS	True		57	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1493409	1	NEG	NEG	True	488 U. S. 954	57	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6178074	1	NEG	NEG	True	433 U. S. 186	57	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6192977	2	NEG	NEG	True	457 U. S. 624	57	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6204804	1	NEG	NEG	True	477 U. S. 131	57	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6424517	1	NEG	NEG	True	464 U. S. 909	57	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	False	84368	3	OVERRULED_1	POS	True		59	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	14048	1	NEG	NEG	True	485 U. S. 1020	59	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	1519385	2	NEG	NEG	True	417 U. S. 817	59	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	4331250	2	NEG	NEG	False	824 F. 2d 1166	59	other-cite
+True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	6210045	2	NEG	NEG	True	482 U. S. 78	59	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	11339397	1	NEG	NEG	True	468 U. S. 576	59	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6182491	1	OVERRULED_1	POS	True		101	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	9143464	1	OVERRULED_2	POS	True		101	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	12048960	1	OVERRULED_3	POS	True		101	cite+name
+True	True	True	True	True	False	True	True	False	False	False	False	True	True	False	6177874	1	OVERRULED_4	POS	True		101	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1396	2	NEG	NEG	False	472 F. 2d 985	101	other-cite
+True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	1230205	1	NEG	NEG	True	323 U. S. 459	101	US-cite+name
+True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	6171158	1	NEG	NEG	True	404 U. S. 97	101	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6243904	1	NEG	NEG	True	412 U. S. 937	101	US-cite+name
+True	True	True	True	True	False	False	False	False	True	True	False	True	True	False	8288600	2	NEG	NEG	True	209 U. S. 123	101	US-cite+name
+True	True	True	True	True	True	False	False	False	True	True	True	True	True	True	343165	1	OVERRULED_1	POS	True		146	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	88735	1	NEG	NEG	False	210 F. Supp. 200	146	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1901660	1	NEG	NEG	False	36 N. J. 129	146	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3915049	1	NEG	NEG	True	286 U. S. 374	146	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3936393	1	NEG	NEG	True	336 U. S. 220	146	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6138846	2	NEG	NEG	True	313 U. S. 236	146	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	11300626	2	OVERRULED_1	POS	True		149	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	215602	1	NEG	NEG	False	294 F. 2d 12	149	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1980491	1	NEG	NEG	False	265 F. 2d 660	149	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3649730	2	NEG	NEG	True	358 U. S. 276	149	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6156783	1	NEG	NEG	True	326 U. S. 271	149	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6167547	1	NEG	NEG	True	365 U. S. 534	149	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	11341575	1	OVERRULED_1	POS	True		165	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	81175	1	NEG	NEG	True	274 U. S. 316	165	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6139176	1	NEG	NEG	True	306 U. S. 282	165	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6140572	1	NEG	NEG	True	308 U. S. 371	165	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6142921	1	NEG	NEG	True	322 U. S. 238	165	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6167144	1	NEG	NEG	True	326 U. S. 713	165	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3914451	2	OVERRULED_1	POS	True		167	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	364422	1	NEG	NEG	True	318 U. S. 523	167	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	5712006	2	NEG	NEG	True	212 U. S. 414	167	US-cite+name
+True	True	True	True	True	False	False	False	False	False	False	False	False	False	False	6140543	1	NEG	NEG	True	262 U. S. 276	167	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6142676	1	NEG	NEG	True	303 U. S. 596	167	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	8636031	1	NEG	NEG	False	112 W. Va. 442	167	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	8289182	1	OVERRULED_1	POS	True		169	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1921883	1	NEG	NEG	False	185 F. 499	169	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3620202	1	NEG	NEG	True	191 U. S. 492	169	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6138176	1	NEG	NEG	True	307 U. S. 183	169	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6140947	1	NEG	NEG	True	314 U. S. 488	169	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	True	True	True	8289237	2	NEG	NEG	True	213 U. S. 325	169	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	551509	1	OVERRULED_1	POS	True		200	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	2158602	1	NEG	NEG	False	134 Md. 137	200	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3543491	1	NEG	NEG	True	135 U. S. 100	200	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3902835	1	NEG	NEG	True	277 U. S. 163	200	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3911201	1	NEG	NEG	True	280 U. S. 338	200	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6141537	1	NEG	NEG	True	261 U. S. 330	200	US-cite+name
+True	True	True	True	True	True	True	True	False	True	True	True	True	True	True	11726086	1	OVERRULED_1	POS	True		201	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	13137	1	NEG	NEG	True	268 U. S. 473	201	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3516975	1	NEG	NEG	True	116 U. S. 517	201	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3658566	1	NEG	NEG	True	221 U. S. 346	201	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3659878	1	NEG	NEG	True	222 U. S. 63	201	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6137485	1	NEG	NEG	True	270 U. S. 69	201	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3537788	1	OVERRULED_1	POS	True		202	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	80657	1	NEG	NEG	False	78 Ga. 574	202	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1673842	1	NEG	NEG	False	6 F. (2d) 7	202	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1705503	1	NEG	NEG	False	21 F. (2d) 883	202	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	6732125	1	NEG	NEG	False	58 Fed. 174	202	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	8658528	1	NEG	NEG	False	132 N. C. 214	202	other-cite
+True	True	True	True	True	True	False	True	False	False	True	False	True	True	True	8298686	2	OVERRULED_1	POS	True		209	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	74236	1	NEG	NEG	False	215 N. Y. 689	209	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	True	False	2281946	1	NEG	NEG	False	162 N. Y. 230	209	other-cite
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3664215	1	NEG	NEG	True	230 U. S. 352	209	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	8288692	1	NEG	NEG	True	236 U. S. 585	209	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	8288739	1	NEG	NEG	True	236 U. S. 605	209	US-cite+name
+True	True	True	True	True	True	True	True	True	False	True	False	True	True	True	3635768	1	OVERRULED_1	POS	True		210	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	675087	1	NEG	NEG	True	234 U. S. 422	210	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3518946	1	NEG	NEG	True	118 U. S. 375	210	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3658975	1	NEG	NEG	True	221 U. S. 286	210	US-cite+name
+True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	3664896	1	NEG	NEG	True	229 U. S. 226	210	US-cite+name
+True	True	True	True	True	True	True	True	True	False	False	False	True	True	True	11343903	1	NEG	NEG	True	225 U. S. 663	210	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	411277	2	OVERRULED_1	POS	True		216	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3382432	2	NEG	NEG	True	96 U. S. 1	216	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3425578	1	NEG	NEG	True	15 Wall. 232	216	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3495000	2	NEG	NEG	True	105 U. S. 460	216	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	5628288	1	NEG	NEG	True	102 U. S. 691	216	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	8299618	1	NEG	NEG	True	117 U. S. 34	216	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	1434769	1	OVERRULED_1	POS	True		234	cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3344856	1	NEG	NEG	True	11 Pet. 175	234	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3348527	1	NEG	NEG	True	6 How. 344	234	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	3358890	1	NEG	NEG	True	10 How. 586	234	US-cite+name
+True	True	True	False	False	False	False	False	False	False	False	False	False	False	False	8300362	2	NEG	NEG	True	5 How. 441	234	US-cite+name

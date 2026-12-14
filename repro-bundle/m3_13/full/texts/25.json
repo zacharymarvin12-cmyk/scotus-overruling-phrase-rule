@@ -1,0 +1,1941 @@
+{
+  "id": 5873383,
+  "name": "CRAWFORD v. WASHINGTON",
+  "name_abbreviation": "Crawford v. Washington",
+  "decision_date": "2004-03-08",
+  "docket_number": "No. 02-9410",
+  "first_page": "36",
+  "last_page": "76",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "541 U.S. 36"
+    },
+    {
+      "type": "parallel",
+      "cite": "158 L. Ed. 2d 177"
+    },
+    {
+      "type": "parallel",
+      "cite": "124 S. Ct. 1354"
+    },
+    {
+      "type": "vendor",
+      "cite": "2004 U.S. LEXIS 1838"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 2003-040"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "540 U. S. 807",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8900576,
+        8900712,
+        8900883,
+        8901015,
+        8901176,
+        8900794,
+        8901087
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/540/0807-01",
+        "/us/540/0807-02",
+        "/us/540/0807-04",
+        "/us/540/0807-05",
+        "/us/540/0807-07",
+        "/us/540/0807-03",
+        "/us/540/0807-06"
+      ]
+    },
+    {
+      "cite": "539 U. S. 914",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8908000,
+        8907936,
+        8907274,
+        8907314,
+        8907449,
+        8907668,
+        8907572,
+        8907380,
+        8907863,
+        8907801,
+        8907517
+      ],
+      "year": 2003,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/539/0914-11",
+        "/us/539/0914-10",
+        "/us/539/0914-01",
+        "/us/539/0914-02",
+        "/us/539/0914-04",
+        "/us/539/0914-07",
+        "/us/539/0914-06",
+        "/us/539/0914-03",
+        "/us/539/0914-09",
+        "/us/539/0914-08",
+        "/us/539/0914-05"
+      ]
+    },
+    {
+      "cite": "2002 WI App. 204",
+      "category": "reporters:neutral",
+      "reporter": "WI App",
+      "case_ids": [
+        9133037
+      ],
+      "weight": 9,
+      "pin_cites": [
+        {
+          "page": "\u00b6 13"
+        },
+        {
+          "page": "\u00b613"
+        },
+        {
+          "page": "\u00b613"
+        },
+        {
+          "page": "\u00b6\u00b67-14"
+        },
+        {
+          "page": "183-188"
+        },
+        {
+          "page": "916-918"
+        },
+        {
+          "page": "\u00b6\u00b6 15-22"
+        },
+        {
+          "page": "188-191"
+        },
+        {
+          "page": "918-920",
+          "parenthetical": "prior trial testimony"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wis-2d/257/0177-01"
+      ]
+    },
+    {
+      "cite": "471 U. S. 409",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6203741
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "414"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/471/0409-01"
+      ]
+    },
+    {
+      "cite": "475 U. S. 387",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6203799
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "395"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/475/0387-01"
+      ]
+    },
+    {
+      "cite": "25 F. Cas. 187",
+      "category": "reporters:federal",
+      "reporter": "F. Cas.",
+      "case_ids": [
+        6580056
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "193"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-cas/25/0187-01"
+      ]
+    },
+    {
+      "cite": "446 U. S. 291",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6182222
+      ],
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "300-301"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/446/0291-01"
+      ]
+    },
+    {
+      "cite": "536 U. S. 584",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1254507
+      ],
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "611-612",
+          "parenthetical": "Scalia, J., concurring"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/536/0584-01"
+      ]
+    },
+    {
+      "cite": "587 S. E. 2d 518",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.2d",
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "523-524",
+          "parenthetical": "same"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "140 N. C. App. 450",
+      "category": "reporters:state",
+      "reporter": "N.C. App.",
+      "case_ids": [
+        12128889
+      ],
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "457-460",
+          "parenthetical": "same"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nc-app/140/0450-01"
+      ]
+    },
+    {
+      "cite": "30 Fed. Appx. 277",
+      "category": "reporters:federal",
+      "reporter": "Fed. Appx.",
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "279",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "212 F. 3d 1112",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        1747496
+      ],
+      "weight": 2,
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "1118-1120",
+          "parenthetical": "grand jury testimony"
+        },
+        {
+          "page": "1120",
+          "parenthetical": "grand jury testimony"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/212/1112-01"
+      ]
+    },
+    {
+      "cite": "191 F. 3d 156",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        11576239
+      ],
+      "weight": 2,
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "166-168",
+          "parenthetical": "same"
+        },
+        {
+          "page": "168",
+          "parenthetical": "plea allocution"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/191/0156-01"
+      ]
+    },
+    {
+      "cite": "215 F. 3d 265",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        11210170
+      ],
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "268-269",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/215/0265-01"
+      ]
+    },
+    {
+      "cite": "237 F. 3d 119",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        11158932
+      ],
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "122-123",
+          "parenthetical": "same"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/237/0119-01"
+      ]
+    },
+    {
+      "cite": "245 F. 3d 98",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        11113112
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "104-105",
+          "parenthetical": "same"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/245/0098-01"
+      ]
+    },
+    {
+      "cite": "265 F. 3d 518",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9482708
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "527-530",
+          "parenthetical": "same"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/265/0518-01"
+      ]
+    },
+    {
+      "cite": "295 F. 3d 1018",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9413630
+      ],
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "1021-1023",
+          "parenthetical": "plea allocution showing existence of a conspiracy"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/295/1018-01"
+      ]
+    },
+    {
+      "cite": "53 Syracuse L. Rev. 87",
+      "category": "journals:journal",
+      "reporter": "Syracuse L. Rev.",
+      "year": 2003,
+      "pin_cites": [
+        {
+          "page": "105"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "721 N. E. 2d 1225",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "1230",
+          "parenthetical": "same"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "309 Ill. App. 3d 423",
+      "category": "reporters:state",
+      "reporter": "Ill. App. 3d",
+      "case_ids": [
+        349612
+      ],
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "431-432",
+          "parenthetical": "same"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill-app-3d/309/0423-01"
+      ]
+    },
+    {
+      "cite": "730 N. E. 2d 618",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "625-626"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "313 Ill. App. 3d 998",
+      "category": "reporters:state",
+      "reporter": "Ill. App. 3d",
+      "case_ids": [
+        186524
+      ],
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "1005-1007"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill-app-3d/313/0998-01"
+      ]
+    },
+    {
+      "cite": "613 N. W. 2d 370",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "376-377"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "240 Mich. App. 713",
+      "category": "reporters:state",
+      "reporter": "Mich. App.",
+      "case_ids": [
+        150298
+      ],
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "718-721"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich-app/240/0713-01"
+      ]
+    },
+    {
+      "cite": "737 N. E. 2d 1005",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "1009"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "136 Ohio App. 3d 742",
+      "category": "reporters:state",
+      "reporter": "Ohio App. 3d",
+      "case_ids": [
+        168050
+      ],
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "747-748"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ohio-app-3d/136/0742-01"
+      ]
+    },
+    {
+      "cite": "171 Ore. App. 375",
+      "category": "reporters:state",
+      "reporter": "Or. App.",
+      "case_ids": [
+        537435
+      ],
+      "weight": 2,
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "387-391"
+        },
+        {
+          "page": "623-625"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/or-app/171/0375-01"
+      ]
+    },
+    {
+      "cite": "55 P. 3d 155",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "case_ids": [
+        11345016
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "160-161"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/p3d/55/0155-01"
+      ]
+    },
+    {
+      "cite": "2002 WL 31895118",
+      "category": "reporters:specialty_west",
+      "reporter": "WL",
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "\u00b6\u00b6 34-37, *6"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "63 S. W. 3d 151",
+      "category": "reporters:state_regional",
+      "reporter": "S.W.3d",
+      "case_ids": [
+        9449682
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "166-168"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/sw3d/63/0151-01"
+      ]
+    },
+    {
+      "cite": "29 P. 3d 305",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "case_ids": [
+        9489681
+      ],
+      "weight": 2,
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "316"
+        },
+        {
+          "page": "314-318"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/p3d/29/0305-01"
+      ]
+    },
+    {
+      "cite": "40 Va. App. 327",
+      "category": "reporters:state",
+      "reporter": "Va. App.",
+      "case_ids": [
+        737549
+      ],
+      "weight": 5,
+      "year": 2003,
+      "pin_cites": [
+        {
+          "page": "335-338"
+        },
+        {
+          "page": "371-372"
+        },
+        {
+          "page": "335-338"
+        },
+        {
+          "page": "371-372",
+          "parenthetical": "witness confessed to a related crime"
+        },
+        {
+          "page": "371-372"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/va-app/40/0327-01"
+      ]
+    },
+    {
+      "cite": "259 F. 3d 229",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9498547
+      ],
+      "weight": 2,
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "245"
+        },
+        {
+          "page": "245-246"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/259/0229-01"
+      ]
+    },
+    {
+      "cite": "34 P. 3d 401",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "case_ids": [
+        9459463
+      ],
+      "weight": 4,
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "406-407",
+          "parenthetical": "eight-factor test"
+        },
+        {
+          "page": "407"
+        },
+        {
+          "page": "407"
+        },
+        {
+          "page": "406-408"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/p3d/34/0401-01"
+      ]
+    },
+    {
+      "cite": "98 U. S. 145",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11293
+      ],
+      "year": 1879,
+      "pin_cites": [
+        {
+          "page": "158-159"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/98/0145-01"
+      ]
+    },
+    {
+      "cite": "86 Geo. L. J. 1011",
+      "category": "journals:journal",
+      "reporter": "Geo. L.J.",
+      "year": 1998,
+      "opinion_index": 0
+    },
+    {
+      "cite": "481 U. S. 186",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6212322
+      ],
+      "year": 1987,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/481/0186-01"
+      ]
+    },
+    {
+      "cite": "442 U. S. 62",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1532150
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "69-76",
+          "parenthetical": "plurality opinion"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/442/0062-01"
+      ]
+    },
+    {
+      "cite": "476 U. S. 530",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12807
+      ],
+      "weight": 2,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "545"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/476/0530-01"
+      ]
+    },
+    {
+      "cite": "483 U. S. 171",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        28364
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "181-184"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/483/0171-01"
+      ]
+    },
+    {
+      "cite": "380 U. S. 415",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1525326
+      ],
+      "year": 1965,
+      "pin_cites": [
+        {
+          "page": "418-420"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/380/0415-01"
+      ]
+    },
+    {
+      "cite": "391 U. S. 123",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1767670
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "126-128"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/391/0123-01"
+      ]
+    },
+    {
+      "cite": "392 U. S. 293",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6169495
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "294-295",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/392/0293-01"
+      ]
+    },
+    {
+      "cite": "178 U. S. 458",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3612117
+      ],
+      "year": 1900,
+      "pin_cites": [
+        {
+          "page": "470-471"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/178/0458-01"
+      ]
+    },
+    {
+      "cite": "390 U. S. 719",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6177892
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "722-725"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/390/0719-01"
+      ]
+    },
+    {
+      "cite": "174 U. S. 47",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3606829
+      ],
+      "weight": 3,
+      "year": 1899,
+      "pin_cites": [
+        {
+          "page": "55-61"
+        },
+        {
+          "page": "55-61"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/174/0047-01"
+      ]
+    },
+    {
+      "cite": "399 U. S. 149",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6168934
+      ],
+      "weight": 2,
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "165-168"
+        },
+        {
+          "page": "162"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/399/0149-01"
+      ]
+    },
+    {
+      "cite": "408 U. S. 204",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1782725
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "213-216"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/408/0204-01"
+      ]
+    },
+    {
+      "cite": "527 U. S. 116",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1248251
+      ],
+      "weight": 4,
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "134",
+          "parenthetical": "plurality opinion"
+        },
+        {
+          "page": "140-143",
+          "parenthetical": "Breyer, J., concurring"
+        },
+        {
+          "page": "137"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/527/0116-01"
+      ]
+    },
+    {
+      "cite": "156 U. S. 237",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1488083
+      ],
+      "weight": 6,
+      "year": 1895,
+      "pin_cites": [
+        {
+          "page": "243"
+        },
+        {
+          "page": "244"
+        },
+        {
+          "page": "243-244"
+        },
+        {
+          "page": "242-244"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/156/0237-01"
+      ]
+    },
+    {
+      "cite": "502 U. S. 346",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6226656
+      ],
+      "weight": 7,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "365",
+          "parenthetical": "Thomas, J., joined by Scalia, J., concurring in part and concurring in judgment"
+        },
+        {
+          "page": "366",
+          "parenthetical": "Thomas, J., joined by & alia, J., concurring in part and concurring in judgment"
+        },
+        {
+          "page": "352-353"
+        },
+        {
+          "page": "349-351"
+        },
+        {
+          "page": "348-349"
+        },
+        {
+          "page": "351, n. 4"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/502/0346-01"
+      ]
+    },
+    {
+      "cite": "400 U. S. 74",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12046557
+      ],
+      "weight": 3,
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "94",
+          "parenthetical": "Harlan, J., concurring in result"
+        },
+        {
+          "page": "87-89",
+          "parenthetical": "plurality opinion"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/400/0074-01"
+      ]
+    },
+    {
+      "cite": "10 Tenn. 58",
+      "category": "reporters:state",
+      "reporter": "Tenn.",
+      "case_ids": [
+        11265654
+      ],
+      "year": 1821,
+      "pin_cites": [
+        {
+          "page": "59"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/tenn/10/0058-01"
+      ]
+    },
+    {
+      "cite": "20 S. C. L. 607",
+      "category": "reporters:state",
+      "reporter": "S.C.L.",
+      "case_ids": [
+        11255550
+      ],
+      "year": 1835,
+      "pin_cites": [
+        {
+          "page": "608-610"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/scl/20/0607-01"
+      ]
+    },
+    {
+      "cite": "35 Mass. 434",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        2025445
+      ],
+      "year": 1837,
+      "pin_cites": [
+        {
+          "page": "437"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/35/0434-01"
+      ]
+    },
+    {
+      "cite": "22 Tenn. 344",
+      "category": "reporters:state",
+      "reporter": "Tenn.",
+      "case_ids": [
+        8543222
+      ],
+      "year": 1842,
+      "pin_cites": [
+        {
+          "page": "345-346"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/tenn/22/0344-01"
+      ]
+    },
+    {
+      "cite": "29 Tenn. 479",
+      "category": "reporters:state",
+      "reporter": "Tenn.",
+      "case_ids": [
+        11268079
+      ],
+      "year": 1850,
+      "pin_cites": [
+        {
+          "page": "485-488"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/tenn/29/0479-01"
+      ]
+    },
+    {
+      "cite": "26 Mo. 431",
+      "category": "reporters:state",
+      "reporter": "Mo.",
+      "case_ids": [
+        8856016
+      ],
+      "weight": 4,
+      "year": 1858,
+      "pin_cites": [
+        {
+          "page": "435-436"
+        },
+        {
+          "page": "433-435"
+        },
+        {
+          "page": "436",
+          "parenthetical": "\"there may be a few cases . . . but the authority of such cases is questioned, even in [England], by their ablest writers on common law\""
+        },
+        {
+          "page": "436"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mo/26/0431-01"
+      ]
+    },
+    {
+      "cite": "26 F. Cas. 1132",
+      "category": "reporters:federal",
+      "reporter": "F. Cas.",
+      "case_ids": [
+        12116859,
+        12116853,
+        12116855
+      ],
+      "pin_cites": [
+        {
+          "page": "1133"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-cas/26/1132-03",
+        "/f-cas/26/1132-01",
+        "/f-cas/26/1132-02"
+      ]
+    },
+    {
+      "cite": "1 Tenn. 229",
+      "category": "reporters:state",
+      "reporter": "Tenn.",
+      "case_ids": [
+        12136558
+      ],
+      "year": 1807,
+      "pin_cites": [
+        {
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/tenn/1/0229-01"
+      ]
+    },
+    {
+      "cite": "26 Va. 701",
+      "category": "reporters:state",
+      "reporter": "Va.",
+      "case_ids": [
+        6733851
+      ],
+      "year": 1827,
+      "pin_cites": [
+        {
+          "page": "708"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/va/26/0568-01"
+      ]
+    },
+    {
+      "cite": "30 S. C. L. 124",
+      "category": "reporters:state",
+      "reporter": "S.C.L.",
+      "case_ids": [
+        8486354
+      ],
+      "weight": 5,
+      "year": 1844,
+      "pin_cites": [
+        {
+          "page": "125"
+        },
+        {
+          "page": "130"
+        },
+        {
+          "page": "130",
+          "parenthetical": "point \"has not. . . been plainly adjudged, even in the English cases\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/scl/30/0124-01"
+      ]
+    },
+    {
+      "cite": "2 N. C. 103",
+      "category": "reporters:state",
+      "reporter": "N.C.",
+      "weight": 2,
+      "year": 1794,
+      "pin_cites": [
+        {
+          "parenthetical": "per curiam"
+        },
+        {
+          "page": "104"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "529 U. S. 513",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9508846
+      ],
+      "weight": 2,
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "526-530"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/529/0513-01"
+      ]
+    },
+    {
+      "cite": "34 Va. J. Int'l L. 481",
+      "category": "journals:journal",
+      "reporter": "Va. J. Int'l L.",
+      "weight": 2,
+      "year": 1994,
+      "opinion_index": 0
+    },
+    {
+      "cite": "487 U. S. 1012",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1774862
+      ],
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "1015"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/487/1012-01"
+      ]
+    },
+    {
+      "cite": "3 Miss. 655",
+      "category": "reporters:state",
+      "reporter": "Miss.",
+      "case_ids": [
+        8839752
+      ],
+      "year": 1837,
+      "pin_cites": [
+        {
+          "page": "664-665"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/miss/3/0655-01"
+      ]
+    },
+    {
+      "cite": "380 U. S. 400",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1525264
+      ],
+      "weight": 2,
+      "year": 1965,
+      "pin_cites": [
+        {
+          "page": "406"
+        },
+        {
+          "page": "406-408"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/380/0400-01"
+      ]
+    },
+    {
+      "cite": "844 P. 2d 416",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "427"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "120 Wash. 2d 549",
+      "category": "reporters:state",
+      "reporter": "Wash. 2d",
+      "case_ids": [
+        1368201
+      ],
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "570"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-2d/120/0549-01"
+      ]
+    },
+    {
+      "cite": "54 P. 3d 656",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "weight": 3,
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "663",
+          "parenthetical": "quoting State v. Rice, 120 Wash. 2d 549, 570, 844 P. 2d 416, 427 (1993)"
+        },
+        {
+          "page": "664",
+          "parenthetical": "internal quotation marks omitted"
+        },
+        {
+          "page": "660"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "147 Wash. 2d 424",
+      "category": "reporters:state",
+      "reporter": "Wash. 2d",
+      "case_ids": [
+        103699
+      ],
+      "weight": 3,
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "437",
+          "parenthetical": "quoting State v. Rice, 120 Wash. 2d 549, 570, 844 P. 2d 416, 427 (1993)"
+        },
+        {
+          "page": "438-439"
+        },
+        {
+          "page": "432"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-2d/147/0424-01"
+      ]
+    },
+    {
+      "cite": "448 U. S. 56",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1787607
+      ],
+      "weight": 6,
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "66"
+        },
+        {
+          "page": "66"
+        },
+        {
+          "page": "67-70"
+        },
+        {
+          "page": "66"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/448/0056-01"
+      ]
+    },
+    {
+      "cite": "841 P. 2d 758",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "761"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "120 Wash. 2d 371",
+      "category": "reporters:state",
+      "reporter": "Wash. 2d",
+      "case_ids": [
+        1368170
+      ],
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "377"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-2d/120/0371-01"
+      ]
+    },
+    {
+      "cite": "Wash. Rev. Code \u00a75.60.060",
+      "category": "laws:leg_statute",
+      "reporter": "Wash. Rev. Code",
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "(1)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 U. Chi. L. Rev. 263",
+      "category": "journals:journal",
+      "reporter": "U. Chi. L. Rev.",
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "291-293"
+        }
+      ],
+      "opinion_index": 1
+    },
+    {
+      "cite": "75 Cornell L. Rev. 497",
+      "category": "journals:journal",
+      "reporter": "Cornell L. Rev.",
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "506",
+          "parenthetical": "describing late 17th-century sentiments"
+        }
+      ],
+      "opinion_index": 1
+    },
+    {
+      "cite": "1993 U. Ill. L. Rev. 691",
+      "category": "journals:journal",
+      "reporter": "U. Ill. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "738-746"
+        }
+      ],
+      "opinion_index": 1
+    },
+    {
+      "cite": "84 Iowa L. Rev. 499",
+      "category": "journals:journal",
+      "reporter": "Iowa L. Rev.",
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "534-535"
+        }
+      ],
+      "opinion_index": 1
+    },
+    {
+      "cite": "497 U. S. 805",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6219632
+      ],
+      "weight": 2,
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "820-824"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/497/0805-01"
+      ]
+    },
+    {
+      "cite": "501 U. S. 808",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1108176
+      ],
+      "weight": 2,
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "828"
+        },
+        {
+          "page": "827"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/501/0808-01"
+      ]
+    },
+    {
+      "cite": "272 U. S. 542",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1501268
+      ],
+      "year": 1926,
+      "pin_cites": [
+        {
+          "page": "548"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/272/0542-01"
+      ]
+    },
+    {
+      "cite": "497 U. S. 836",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6220020
+      ],
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "845",
+          "parenthetical": "\"The central concern of the Confrontation Clause is to ensure the reliability of the evidence against a criminal defendant by subjecting it to rigorous testing in the context of an adversary proceeding before the trier of fact\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/497/0836-01"
+      ]
+    },
+    {
+      "cite": "482 U. S. 730",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6219896
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "737",
+          "parenthetical": "\"The right to cross-examination, protected by the Confrontation Clause, thus is essentially a 'functional' right designed to promote reliability in the truth-finding functions of a criminal trial\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/482/0730-01"
+      ]
+    },
+    {
+      "cite": "471 U. S. 409",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6203741
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "415",
+          "parenthetical": "some internal quotation marks omitted"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/471/0409-01"
+      ]
+    },
+    {
+      "cite": "475 U. S. 387",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6203799
+      ],
+      "weight": 2,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "395"
+        },
+        {
+          "page": "396"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/475/0387-01"
+      ]
+    },
+    {
+      "cite": "25 F. Cas. 187",
+      "category": "reporters:federal",
+      "reporter": "F. Cas.",
+      "case_ids": [
+        6580056
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "193"
+        },
+        {
+          "page": "193"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f-cas/25/0187-01"
+      ]
+    },
+    {
+      "cite": "476 U. S. 530",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12807
+      ],
+      "year": 1986,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/476/0530-01"
+      ]
+    },
+    {
+      "cite": "174 U. S. 47",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3606829
+      ],
+      "weight": 2,
+      "year": 1899,
+      "pin_cites": [
+        {
+          "page": "54-57"
+        },
+        {
+          "page": "61"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/174/0047-01"
+      ]
+    },
+    {
+      "cite": "527 U. S. 116",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1248251
+      ],
+      "year": 1999,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/527/0116-01"
+      ]
+    },
+    {
+      "cite": "156 U. S. 237",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1488083
+      ],
+      "weight": 2,
+      "year": 1895,
+      "pin_cites": [
+        {
+          "page": "243-244"
+        },
+        {
+          "page": "243"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/156/0237-01"
+      ]
+    },
+    {
+      "cite": "502 U. S. 346",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6226656
+      ],
+      "weight": 2,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "352-353"
+        },
+        {
+          "page": "356"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/502/0346-01"
+      ]
+    },
+    {
+      "cite": "1 Tenn. 229",
+      "category": "reporters:state",
+      "reporter": "Tenn.",
+      "case_ids": [
+        12136558
+      ],
+      "weight": 2,
+      "year": 1807,
+      "pin_cites": [
+        {
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/tenn/1/0229-01"
+      ]
+    },
+    {
+      "cite": "26 Va. 701",
+      "category": "reporters:state",
+      "reporter": "Va.",
+      "case_ids": [
+        6733851
+      ],
+      "year": 1827,
+      "pin_cites": [
+        {
+          "page": "708"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/va/26/0568-01"
+      ]
+    },
+    {
+      "cite": "448 U. S. 56",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1787607
+      ],
+      "weight": 2,
+      "year": 1980,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/448/0056-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 2854,
+    "char_count": 82258,
+    "ocr_confidence": 0.727,
+    "pagerank": {
+      "raw": 7.454033096322917e-05,
+      "percentile": 0.9999774118104955
+    },
+    "sha256": "c3fae1745aff30c9ad2705cc65b50b315000b47af842c8ae7ccb9825b0c540f8",
+    "simhash": "1:9e3ed0fa778f1068",
+    "word_count": 13304
+  },
+  "last_updated": "2024-02-27T19:07:10.355551+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "with whom Justice O\u2019Con-nor joins,"
+    ],
+    "parties": [
+      "CRAWFORD v. WASHINGTON"
+    ],
+    "opinions": [
+      {
+        "text": "Justice Scalia\ndelivered the opinion of the Court.\nPetitioner Michael Crawford stabbed a man who allegedly tried to rape his wife, Sylvia. At his trial, the State played for the jury Sylvia\u2019s tape-recorded statement to the police describing the stabbing, even though he had no opportunity for cross-examination. The Washington Supreme Court upheld petitioner\u2019s conviction after determining that Sylvia\u2019s statement was reliable. The question presented is whether this procedure complied with the Sixth Amendment\u2019s guarantee that, \u201c[i]n all criminal prosecutions, the accused shall enjoy the right ... to be confronted with the witnesses against him.\u201d\nI\nOn August 5,1999, Kenneth Lee was stabbed at his apartment. Police arrested petitioner later that night. After giving petitioner and his wife Miranda warnings, detectives interrogated each of them twice. Petitioner eventually confessed that he and Sylvia had gone in search of Lee because he was upset over an earlier incident in which Lee had tried to rape her. The two had found Lee at his apartment, and a fight ensued in which Lee was stabbed in the torso and petitioner\u2019s hand was cut.\nPetitioner gave the following account of the fight:\n\u201cQ. Okay. Did you ever see anything in [Lee\u2019s] hands?\n\u201cA. I think so, but I\u2019m not positive.\n\u201cQ. Okay, when you think so, what do you mean by that?\n\u201cA. I could a swore I seen him goin\u2019 for somethin\u2019 before, right before everything happened. He was like reaching fiddlin\u2019 around down here and stuff . . . and I just... I don\u2019t know, I think, this is just a possibility, but I think, I think that he pulled somethin\u2019 out and I grabbed for it and that\u2019s how I got cut. . . but I\u2019m not positive. I, I, my mind goes blank when things like this happen. I mean, I just, I remember things wrong, I remember things that just doesn\u2019t, don\u2019t make sense to me later.\u201d App. 155 (punctuation added).\nSylvia generally corroborated petitioner\u2019s story about the events leading up to the fight, but her account of the fight itself was arguably different \u2014 particularly with respect to whether Lee had drawn a weapon before petitioner assaulted him:\n\u201cQ. Did Kenny do anything to fight back from this assault?\n\u201cA. (pausing) I know he reached into his pocket ... or somethin\u2019... I don\u2019t know what.\n\u201cQ. After he was stabbed?\n\u201cA. He saw Michael coming up. He lifted his hand . . . his chest open, he might [have] went to go strike his hand out or something and then (inaudible).\n\u201cQ. Okay, you, you gotta speak up.\n\u201cA. Okay, he lifted his hand over his head maybe to strike Michael\u2019s hand down or something and then he put his hands in his . . . put his right hand in his right pocket . . . took a step back . . . Michael proceeded to stab him . . . then his hands were like . . . how do you explain this . . . open arms . . . with his hands open and he fell down . . . and we ran (describing subject holding hands open, palms toward assailant).\n\u201cQ. Okay, when he\u2019s standing there with his open hands, you\u2019re talking about Kenny, correct?\n\u201cA. Yeah, after, after the fact, yes.\n\u201cQ. Did you see anything in his hands at that point?\n\u201cA. (pausing) um um (no).\u201d Id., at 137 (punctuation added).\nThe State charged petitioner with assault and attempted murder. At trial, he claimed self-defense. Sylvia did not testify because of the state marital privilege, which generally bars a spouse from testifying without the other spouse\u2019s consent. See Wash. Rev. Code \u00a75.60.060(1) (1994). In Washington, this privilege does not extend to a spouse\u2019s out-of-court statements admissible under a hearsay exception, see State v. Burden, 120 Wash. 2d 371, 377, 841 P. 2d 758, 761 (1992), so the State sought to introduce Sylvia\u2019s tape-recorded statements to the police as evidence that the stabbing was not in self-defense. Noting that Sylvia had admitted she led petitioner to Lee\u2019s apartment and thus had facilitated the assault, the State invoked the hearsay exception for statements against penal interest, Wash. Rule Evid. 804(b)(3) (2003).\nPetitioner countered that, state law notwithstanding, admitting the evidence would violate his federal constitutional right to be \u201cconfronted with the witnesses against him.\u201d Arndt. 6. According to our description of that right in Ohio v. Roberts, 448 U. S. 56 (1980), it does not bar admission of an unavailable witness\u2019s statement against a criminal defendant if the statement bears \u201cadequate \u2018indicia of reliability.\u2019\u201d Id., at 66. To meet that test, evidence must either fall within a \u201cfirmly rooted hearsay exception\u201d or bear \u201cparticularized guarantees of trustworthiness.\u201d Ibid. The trial court here admitted the statement on the latter ground, offering several reasons why it was trustworthy: Sylvia was not shifting blame but rather corroborating her husband\u2019s story that he acted in self-defense or \u201cjustified reprisal\u201d; she had direct knowledge as an eyewitness; she was describing recent events; and she was being questioned by a \u201cneutral\u201d law enforcement officer. App. 76-77. The prosecution played the tape for the jury and relied on it in closing, arguing that it was \u201cdamning evidence\u201d that \u201ccompletely refutes [petitioner\u2019s] claim of self-defense.\u201d Tr. 468 (Oct. 21, 1999). The jury convicted petitioner of assault.\nThe Washington Court of Appeals reversed. It applied a nine-factor test to determine whether Sylvia\u2019s statement bore particularized guarantees of trustworthiness, and noted several reasons why it did not: The statement contradicted one she had previously given; it was made in response to specific questions; and at one point she admitted she had shut her eyes during the stabbing. The court considered and rejected the State\u2019s argument that Sylvia\u2019s statement was reliable because it coincided with petitioner\u2019s to such a degree that the two \u201cinterlocked.\u201d The court determined that, although the two statements agreed about the events leading up to the stabbing, they differed on the issue crucial to petitioner\u2019s self-defense claim: \u201c[Petitioner\u2019s] version asserts that Lee may have had something in his hand when he stabbed him; but Sylvia\u2019s version has Lee grabbing for something only after he has been stabbed.\u201d App. 32.\nThe Washington Supreme Court reinstated the conviction, unanimously concluding that, although Sylvia\u2019s statement did not fall under a firmly rooted hearsay exception, it bore guarantees of trustworthiness: \u201c\u2018[Wjhen a codefendant\u2019s confession is virtually identical [to, i. e., interlocks with,] that of a defendant, it may be deemed reliable.\u2019 \u201d 147 Wash. 2d 424, 437, 54 P. 3d 656, 663 (2002) (quoting State v. Rice, 120 Wash. 2d 549, 570, 844 P. 2d 416, 427 (1993)). The court explained:\n\u201cAlthough the Court of Appeals concluded that the statements were contradictory, upon closer inspection they appear to overlap. . ..\n\u201c[B]oth of the Crawfords\u2019 statements indicate that Lee was possibly grabbing for a weapon, but they are equally unsure when this event may have taken place. They are also equally unsure how Michael received the cut on his hand, leading the court to question when, if ever, Lee possessed a weapon. In this respect they overlap. . . .\n\u201c[N.jeither Michael nor Sylvia clearly stated that Lee had a weapon in hand from which Michael was simply defending himself. And it is this omission by both that interlocks the statements and makes Sylvia\u2019s statement reliable.\u201d 147 Wash. 2d, at 438-439, 54 P. 3d, at 664 (internal quotation marks omitted).\nWe granted certiorari to determine whether the State\u2019s use of Sylvia\u2019s statement violated the Confrontation Clause. 539 U. S. 914 (2003).\nII\nThe Sixth Amendment\u2019s Confrontation Clause provides that, \u201c[i]n all criminal prosecutions, the accused shall enjoy the right ... to be confronted with the witnesses against him.\u201d We have held that this bedrock procedural guarantee applies to both federal and state prosecutions. Pointer v. Texas, 380 U. S. 400, 406 (1965). As noted above, Roberts says that an unavailable witness\u2019s out-of-court statement may be admitted so long as it has adequate indicia of reliability \u2014 i. e., falls within a \u201cfirmly rooted hearsay exception\u201d or bears \u201cparticularized guarantees of trustworthiness.\u201d 448 U. S., at 66. Petitioner argues that this test strays from the original meaning of the Confrontation Clause and urges us to reconsider it.\nA\nThe Constitution\u2019s text does not alone resolve this case. One could plausibly read \u201cwitnesses against\u201d a defendant to mean those who actually testify at trial, cf. Woodsides v. State, 3 Miss. 655, 664-665 (1837), those whose statements are offered at trial, see 3 J. Wigmore, Evidence \u00a7 1397, p. 104 (2d ed. 1923) (hereinafter Wigmore), or something in-between, see infra, at 52-53. We must therefore turn to the historical background of the Clause to understand its meaning.\nThe right to confront one\u2019s accusers is a concept that dates back to Roman times. See Coy v. Iowa, 487 U. S. 1012, 1015 (1988); Herrmann & Speer, Facing the Accuser: Ancient and Medieval Precursors of the Confrontation Clause, 34 Va. J. Int\u2019l L. 481 (1994). The founding generation\u2019s immediate source of the concept, however, was the common law. English common law has long differed from continental civil law in regard to the manner in which witnesses give testimony in criminal trials. The common-law tradition is one of live testimony in court subject to adversarial testing, while the civil law condones examination in private by judicial officers. See 3 W. Blackstone, Commentaries on the Laws of England 373-374 (1768).\nNonetheless, England at times adopted elements of the civil-law practice. Justices of the peace or other officials examined suspects and witnesses before trial. These examinations were sometimes read in court in lieu of live testimony, a practice that \u201coccasioned frequent demands by the prisoner to have his \u2018accusers,\u2019 i. e. the witnesses against him, brought before him face to face.\u201d 1 J. Stephen, History of the Criminal Law of England 326 (1883). In some cases, these demands were refused. See 9 W. Holdsworth, History of English Law 216-217, 228 (3d ed. 1944); e. g., Raleigh\u2019s Case, 2 How. St. Tr. 1, 15-16, 24 (1603); Throckmorton\u2019s Case, 1 How. St. Tr. 869, 875-876 (1554); cf. Lilburn\u2019s Case, 3 How. St. Tr. 1315, 1318-1322, 1329 (Star Chamber 1637).\nPretrial examinations became routine under two statutes passed during the reign of Queen Mary in the 16th century, 1 & 2 Phil. & M., c. 13 (1554), and 2 & 3 id., c. 10 (1555). These Marian bail and committal statutes required justices of the peace to examine suspects and witnesses in felony cases and to certify the results to the court. It is doubtful that the original purpose of the examinations was to produce evidence admissible at trial. See J. Langbein, Prosecuting Crime in the Renaissance 21-34 (1974). Whatever the original purpose, however, they came to be used as evidence in some cases, see 2 M. Hale, Pleas of the Crown 284 (1736), resulting in an adoption of continental procedure. See 4 Holdsworth, supra, at 528-530.\nThe most notorious instances of civil-law examination occurred in the great political trials of the 16th and 17th centuries. One such was the 1603 trial of Sir Walter Raleigh for treason. Lord Cobham, Raleigh\u2019s alleged accomplice, had implicated him in an examination before the Privy Council and in a letter. At Raleigh\u2019s trial, these were read to the jury. Raleigh argued that Cobham had lied to save himself: \u201cCobham is absolutely in the King\u2019s mercy; to excuse me cannot avail him; by accusing me he may hope for favour.\u201d 1 D. Jardine, Criminal Trials 435 (1832). Suspecting that Cobham would recant, Raleigh demanded that the judges call him to appear, arguing that \u201c[t]he Proof of the Common Law is by witness and jury: let Cobham be here, let him speak it. Call my accuser before my face . . . .\u201d 2 How. St. Tr., at 15-16. The judges refused, id., at 24, and, despite Raleigh\u2019s protestations that he was being tried \u201cby the Spanish Inquisition,\u201d id., at 15, the jury convicted, and Raleigh was sentenced to death.\nOne of Raleigh\u2019s trial judges later lamented that \u201c/the justice of England has never been so degraded and injured as by the condemnation of Sir Walter Raleigh.\u2019\u201d 1 Jardine, supra, at 520. Through a series of statutory and judicial reforms, English law developed a right of confrontation that limited these abuses. For example, treason statutes required witnesses to confront the accused \u201cface to face\u201d at his arraignment. E.g., 13 Car. 2, c. 1, \u00a75 (1661); see 1 Hale, supra, at 306. Courts, meanwhile, developed relatively strict rules of unavailability, admitting examinations only if the witness was demonstrably unable to testify in person. See Lord Morley\u2019s Case, 6 How. St. Tr. 769, 770-771 (H. L. 1666); 2 Hale, supra, at 284; 1 Stephen, supra, at 358. Several authorities also stated that a suspect\u2019s confession could be admitted only against himself, and not against others he implicated. See 2 W. Hawkins, Pleas of the Crown, ch. 46, \u00a7 3, pp. 603-604 (T. Leach 6th ed. 1787); 1 Hale, supra, at 585, n. (k); 1 G. Gilbert, Evidence 216 (C. Lofft ed. 1791); cf. Tong\u2019s Case, Kel. J. 17, 18, 84 Eng. Rep. 1061, 1062 (1662) (treason). But see King v. Westbeer, 1 Leach 12, 168 Eng. Rep. 108, 109 (1739).\nOne recurring question was whether the admissibility of an unavailable witness\u2019s pretrial examination depended on whether the defendant had had an opportunity to cross-examine him. In 1696, the Court of King\u2019s Bench answered this question in the affirmative, in the widely reported misdemeanor libel case of King v. Paine, 5 Mod. 163, 87 Eng. Rep. 584. The court ruled that, even though a witness was dead, his examination was not admissible where \u201cthe defendant not being present when [it was] taken before the mayor . .. had lost the benefit of a cross-examination.\u201d Id., at 165, 87 Eng. Rep., at 585. The question was also debated at length during the infamous proceedings against Sir John Fenwick on a bill of attainder. Fenwick\u2019s counsel objected to admitting the examination of a witness who had been spirited away, on the ground that Fenwick had had no opportunity to cross-examine. See Fenwick\u2019s Case, 13 How. St. Tr. 537, 591-592 (H. C. 1696) (Powys) (\u201c[T]hat which they would offer is something that Mr. Goodman hath sworn when he was examined . . . ; sir J. F. not being present or privy, and no opportunity given to cross-examine the person; and I conceive that cannot be offered as evidence . . .\u201d); id., at 592 (Shower) (\u201c[N]o deposition of a person can be read, though beyond sea, unless in cases where the party it is to be read against was privy to the examination, and might have cross-examined him .... [Q]ur constitution is, that the person shall see his accuser\u201d). The examination was nonetheless admitted on a closely divided vote after several of those present opined that the common-law rules of procedure did not apply to parliamentary attainder proceedings \u2014 one speaker even admitting that the evidence would normally be inadmissible. See id., at 603-604 (Williamson); id., at 604-605 (Chancellor of the Exchequer); id., at 607; 3 Wigmore \u00a71364, at 22-23, n. 54. Fenwick was condemned, but the proceedings \u201cmust have burned into the general consciousness the vital importance of the rule securing the right of cross-examination.\u201d Id., \u00a7 1364, at 22; cf. Carmell v. Texas, 529 U. S. 513, 526-530 (2000).\nPaine had settled the rule requiring a prior opportunity for cross-examination as a matter of common law, but some doubts remained over whether the Marian statutes 'prescribed an exception to it in felony cases. The statutes did not identify the circumstances under which examinations were admissible, see 1 & 2 Phil. & M., c. 13 (1554); 2 & 3 id., c. 10 (1555), and some inferred that no prior opportunity for cross-examination was required. See Westbeer, supra, at 12, 168 Eng. Rep., at 109; compare Fenwick\u2019s Case, 13 How. St. Tr., at 596 (Sloane), with id., at 602 (Musgrave). Many who expressed this view acknowledged that it meant the statutes were in derogation of the common law. See King v. Eriswell, 3 T. R. 707, 710, 100 Eng. Rep. 815, 817 (K. B. 1790) (Grose, J.) (dicta); id., at 722-723, 100 Eng. Rep., at 823-824 (Kenyon, C. J.) (same); compare 1 Gilbert, Evidence, at 215 (admissible only \u201cby Force \u2018of the Statute\u2019\u201d), with id., at 65. Nevertheless, by 1791 (the year the Sixth Amendment was ratified), courts were applying the cross-examination rule even to examinations by justices of the peace in felony cases. See King v. Dingler, 2 Leach 561, 562-563, 168 Eng. Rep. 383, 383-384 (1791); King v. Woodcock, 1 Leach 500, 502-504, 168 Eng. Rep. 352, 353 (1789); cf. King v. Radbourne, 1 Leach 457, 459-461, 168 Eng. Rep. 330, 331-332 (1787); 3 Wigmore \u00a7 1364, at 23. Early 19th-century treatises confirm that requirement. See 1 T. Starkie, Evidence 95 (1826); 2 id., at 484-492; T. Peake, Evidence 63-64 (3d ed. 1808). When Parliament amended the statutes in 1848 to make the requirement explicit, see 11 & 12 Vict., c. 42, \u00a7 17, the change merely \u201cintroduced in terms\u201d what was already afforded the defendant \u201cby the equitable construction of the law.\u201d Queen v. Beeston, 29 Eng. L. & Eq. R. 527, 529 (Ct. Crim. App. 1854) (Jervis, C. J.).\nB\nControversial examination practices were also used in the Colonies. Early in the 18th century, for example, the Virginia Council protested against the Governor for having \u201cprivately issued several commissions to examine witnesses against particular men ex parte,\u201d complaining that \u201cthe person accused is not admitted to be confronted with, or defend himself against his defamers.\u201d A Memorial Concerning the Maladministrations of His Excellency Francis Nicholson, reprinted in 9 English Historical Documents 253, 257 (D. Douglas ed. 1955). A decade before the Revolution, England gave jurisdiction over Stamp Act offenses to the admiralty courts, which followed civil-law rather than common-law procedures and thus routinely took testimony by deposition or private judicial examination. See 5 Geo. 3, c. 12, \u00a757 (1765); Pollitt, The Right of Confrontation: Its History and Modern Dress, 8 J. Pub. L. 381, 396-397 (1959). Colonial representatives protested that the Act subverted their rights \u201cby extending the jurisdiction of the courts of admiralty beyond its ancient limits.\u201d Resolutions of the Stamp Act Congress \u00a78th (Oct. 19, 1765), reprinted in Sources of Our Liberties 270, 271 (R. Perry & J. Cooper eds. 1959). John Adams, defending a merchant in a high-profile admiralty case, argued: \u201cExaminations of witnesses upon Interrogatories, are only by the Civil Law. Interrogatories are unknown at common Law, and Englishmen and common Lawyers have an aversion to them if not an Abhorrence of them.\u201d Draft of Argument in Sewall v. Hancock (Oct. 1768-Mar. 1769), in 2 Legal Papers of John Adams 194, 207 (L. Wroth & H. Zobel eds. 1965).\nMany declarations of rights adopted around the time of the Revolution guaranteed a right of confrontation. See Virginia Declaration of Rights \u00a7 8 (1776); Pennsylvania Declaration of Rights \u00a7 IX (1776); Delaware Declaration of Rights \u00a714 (1776); Maryland Declaration of Rights \u00a7XIX (1776); North Carolina Declaration of Rights \u00a7 VII (1776); Vermont Declaration of Rights Ch. I, \u00a7 X (1777); Massachusetts Declaration of Rights \u00a7 XII (1780); New Hampshire Bill of Rights \u00a7XV (1783), all reprinted in 1 B. Schwartz, The Bill of Rights: A Documentary History .235, 265, 278, 282, 287, 323, 342, 377 (1971). The proposed Federal Constitution, however, did not. At the Massachusetts ratifying convention, Abraham Holmes objected to this omission precisely on the ground that it would lead to civil-law practices: \u201cThe mode of trial is altogether indetermined;... whether [the defendant] is to be allowed to confront the witnesses, and have the advantage of cross-examination, we are not yet told----[W]e shall find Congress possessed of powers enabling them to institute judicatories little less inauspicious than a certain tribunal in Spain, . . . the Inquisition.\u201d 2 Debates on the Federal Constitution 110-111 (J. Elliot 2d ed. 1863). Similarly, a prominent Antifederalist writing under the pseudonym Federal Farmer criticized the use of \u201cwritten evidence\u201d while objecting to the omission of a vicinage right: \u201cNothing can be more essential than the cross examining [of] witnesses, and generally before the triers of the facts in question. . . . [W]ritten evidence . . . [is] almost useless; it must be frequently taken ex parte, and but very seldom leads to the proper discovery of truth.\u201d R. Lee, Letter IV by the Federal Farmer (Oct. 15, 1787), reprinted in 1 Schwartz, supra, at 469, 473. The First Congress responded by including the Confrontation Clause in the proposal that became the Sixth Amendment.\nEarly state decisions shed light upon the original understanding of the common-law right. State v. Webb, 2 N. C. 103 (Super. L. & Eq. 1794) (per curiam), decided a mere three years after the adoption of the Sixth Amendment, held that depositions could be read against an accused only if they were taken in his presence. Rejecting a broader reading of the English authorities, the court held: \u201c[I]t is a rule of the common law, founded on natural justice, that no man shall be prejudiced by evidence which he had not the liberty to cross examine.\u201d Id., at 104.\nSimilarly, in State v. Campbell, 30 S. C. L. 124 (App. L. 1844), South Carolina\u2019s highest law court excluded a deposition taken by a coroner in the absence of the accused. It held: \u201c[I]f we are to decide the question by the established rules of the common law, there could not be a dissenting voice. For, notwithstanding the death of the witness, and whatever the respectability of the court taking the depositions, the solemnity of the occasion and the weight of the testimony, such depositions are ex parte, and, therefore, utterly incompetent.\u201d Id., at 125. The court said that one of the \u201cindispensable conditions\u201d implicitly guaranteed by the State Constitution was that \u201cprosecutions be carried on to the conviction of the accused, by witnesses confronted by him, and subjected to his personal examination.\u201d Ibid.\nMany other decisions are to the same effect. Some early cases went so far as to hold that prior testimony was inadmissible in criminal cases even if the accused had a previous opportunity to cross-examine. See Finn v. Commonwealth, 26 Va. 701, 708 (1827); State v. Atkins, 1 Tenn. 229 (Super. L. & Eq. 1807) (per curiam). Most , courts rejected that view, but only after reaffirming that admissibility depended on a prior opportunity for cross-examination. See United States v. Macomb, 26 F. Cas. 1132, 1133 (No. 15,702) (CC Ill. 1851); State v. Houser, 26 Mo. 431, 435-436 (1858); Kendrick v. State, 29 Tenn. 479, 485-488 (1850); Bostick v. State, 22 Tenn. 344, 345-346 (1842); Commonwealth v. Richards, 35 Mass. 434, 437 (1837); State v. Hill, 20 S. C. L. 607, 608-610 (App. 1835); Johnston v. State, 10 Tenn. 58, 59 (Err. & App. 1821). Nineteenth-century treatises confirm the rule. See 1 J. Bishop, Criminal Procedure \u00a7 1093, p. 689 (2d ed. 1872); T. Cooley, Constitutional Limitations *318.\nIll\nThis history supports two inferences about the meaning of the Sixth Amendment.\nA\nFirst, the principal evil at which*the Confrontation Clause was directed was the civil-law mode of criminal procedure, and particularly its use of ex parte examinations as evidence against the accused. It was these practices that the Crown deployed in notorious treason cases like Raleigh\u2019s; that the Marian statutes invited; that English law\u2019s assertion of a right to confrontation was meant to prohibit; and that the founding-era rhetoric decried. The Sixth Amendment must be interpreted with this focus in mind.\nAccordingly, we once again reject the view that the Confrontation Clause applies of its own force only to in-court testimony, and that its application to out-of-court statements introduced at trial depends upon \u201cthe law of Evidence for the time being.\u201d 3 Wigmore \u00a7 1397, at 101; accord, Dutton v. Evans, 400 U. S. 74, 94 (1970) (Harlan, J., concurring in result). Leaving the regulation of out-of-court statements to the law of evidence would render the Confrontation Clause powerless to prevent even the most flagrant inquisitorial practices. Raleigh was, after all, perfectly free to confront those who read Cobham\u2019s confession in court.\nThis focus also suggests that not all hearsay implicates the Sixth Amendment\u2019s core concerns. An off-hand, overheard remark might be unreliable evidence and thus a good candidate for exclusion under hearsay rules, but it bears little resemblance to the civil-law abuses the Confrontation Clause targeted. On the other hand, ex parte examinations might sometimes be admissible under modern hearsay rules, but the Framers certainly would not have condoned them.\nThe text of the Confrontation Clause reflects this focus. It applies to \u201cwitnesses\u201d against the accused \u2014 in other words, those who \u201cbear testimony.\u201d 2 N. Webster, An American Dictionary of the English Language (1828). \u201cTestimony,\u201d in turn, is typically \u201c[a] solemn declaration or affirmation made for the purpose of establishing or proving some fact.\u201d Ibid. An accuser who makes a formal statement to government officers bears testimony in a sense that a person who makes a casual remark to an acquaintance does not. The constitutional text, like the history underlying the common-law right of confrontation, thus reflects an especially acute concern with a specific type of out-of-court statement.\nVarious formulations of this core class of \u201ctestimonial\u201d statements exist: \u201cex parte in-court testimony or its functional equivalent \u2014 that is, material such as affidavits, custodial examinations, prior testimony that the defendant was unable to cross-examine, or similar pretrial statements that declarants would reasonably expect to be used proseeuto-rially,\u201d Brief for Petitioner 23; \u201cextrajudicial statements . . . contained in formalized testimonial materials, such as affidavits, depositions, prior testimony, or confessions,\u201d White v. Illinois, 502 U. S. 346, 365 (1992) (Thomas, J., joined by Scalia, J., concurring in part and concurring in judgment); \u201cstatements that were made under circumstances which would lead an objective witness reasonably to believe that the statement would be available for use at a later trial,\u201d Brief for National Association of Criminal Defense Lawyers et al. as Amici Curiae 3. These formulations all share a common nucleus and then define the Clause\u2019s coverage at various levels of abstraction around it. Regardless of the precise articulation, some statements qualify under any definition \u2014 for example, ex parte testimony at a preliminary hearing.\nStatements taken by police officers in the course of interrogations are also testimonial under even a narrow standard. Police interrogations bear a striking resemblance to examinations by justices of the peace in England. The statements are not sworn testimony, but the absence of oath was not dispositive. Cobham\u2019s examination was unsworn, see 1 Jardine, Criminal Trials, at 430, yet Raleigh\u2019s trial has long been thought a paradigmatic confrontation violation, see, e. g., Campbell, 30 S. C. L., at 130. Under the Marian statutes, witnesses were typically put on oath, but suspects were not. See 2 Hale, Pleas of the Crown, at 52. Yet Hawkins and others went out of their way to caution that such un-sworn confessions were not admissible against anyone but the confessor. See supra, at 45.\nThat interrogators are police officers rather than magistrates does not change the picture either. Justices of the peace conducting examinations under the Marian statutes were not magistrates as we understand that office today, but had an essentially investigative and prosecutorial function. See 1 Stephen, Criminal Law of England, at 221; Langbein, Prosecuting Crime in the Renaissance, at 34-45. England did not have a professional police force until the 19th century, see 1 Stephen, supra, at 194-200, so it is not surprising that other government officers performed the investigative functions now associated primarily with the police. The involvement of government officers in the production of testimonial evidence presents the same risk, whether the officers are police or justices of the peace.\nIn sum, even if the Sixth Amendment is not solely concerned with testimonial hearsay, that is its primary object, and interrogations by law enforcement officers fall squarely within that class.\nB\nThe historical record also supports a second proposition: that the Framers would not have allowed admission of testimonial statements of a witness who did not appear at trial unless he was unavailable to testify, and the defendant had had a prior opportunity for cross-examination. The text of the Sixth Amendment does not suggest any open-ended exceptions from the confrontation requirement to be developed by the courts. Rather, the \u201cright... to be confronted with the witnesses against him,\u201d Amdt. 6, is most naturally read as a reference to the right of confrontation at common law, admitting only those exceptions established at the time of the founding. See Mattox v. United States, 156 U. S. 237, 243 (1895); cf. Houser, 26 Mo., at 433-435. As the English authorities above reveal, the common law in 1791 conditioned admissibility of an absent witness\u2019s examination on unavailability and a prior opportunity to cross-examine. The Sixth Amendment therefore incorporates those limitations. The numerous early state decisions applying the same test confirm that these principles were received as part of the common law in this country.\nWe do not read the historical sources to say that a prior opportunity to cross-examine was merely a sufficient, rather than a necessary, condition for admissibility of testimonial statements. They suggest that this requirement was dis-positive, and not merely one of several ways to establish reliability. This is not to deny, as The Chief Justice notes, that \u201c[t]here were always exceptions to the general rule of exclusion\u201d of hearsay evidence. Post, at 73. Several had become well established by 1791. See 3 Wigmore \u00a7 1397, at 101; Brief for United States as Amicus Curiae 13, n. 5. But there is scant evidence that exceptions were invoked to admit testimonial statements against the accused in a criminal case. Most of the hearsay exceptions covered statements that by their nature were not testimonial \u2014 for example, business records or statements in furtherance of a conspiracy. We do not infer from these that the Framers thought exceptions would apply even to prior testimony. Cf. Lilly v. Virginia, 527 U. S. 116, 134 (1999) (plurality opinion) (\u201c[Accomplices\u2019 confessions that inculpate a criminal defendant are not within a firmly rooted exception to the hearsay rule\u201d).\nIV\nOur case law has been largely consistent with these two principles. Our leading early decision, for example, involved a deceased witness\u2019s prior trial testimony. Mattox v. United States, 156 U. S. 237 (1895). In allowing the statement to be admitted, we relied on the fact that the defendant had had, at the first trial, an adequate opportunity to confront the witness: \u201cThe substance of the constitutional protection is preserved to the prisoner in the advantage he has once had of seeing the witness face to face, and of subjecting him to the ordeal of a cross-examination. This, the law says, he shall under no circumstances be deprived of. . . .\u201d Id., at 244.\nOur later cases conform to Mattox's holding that prior trial or preliminary hearing testimony is admissible only if the defendant had an adequate opportunity to cross-examine. See Mancusi v. Stubbs, 408 U. S. 204, 213-216 (1972); California v. Green, 399 U. S. 149, 165-168 (1970); Pointer v. Texas, 380 U. S., at 406-408; cf. Kirby v. United States, 174 U. S. 47, 55-61 (1899). Even where the defendant had such an opportunity, we excluded the testimony where the government had not established unavailability of the witness. See Barber v. Page, 390 U. S. 719, 722-725 (1968); cf. Motes v. United States, 178 U. S. 458, 470-471 (1900). We similarly excluded accomplice confessions where the defendant had no opportunity to cross-examine. See Roberts v. Russell, 392 U. S. 293, 294-295 (1968) (per curiam); Bruton v. United States, 391 U. S. 123, 126-128 (1968); Douglas v. Alabama, 380 U. S. 415, 418-420 (1965). In contrast, we considered reliability factors beyond prior opportunity for cross-examination when the hearsay statement at issue was not testimonial. See Dutton v. Evans, 400 U. S., at 87-89 (plurality opinion).\nEven our recent cases, in their outcomes, hew closely to the traditional line. Ohio v. Roberts, 448 U. S., at 67-70, admitted testimony from a preliminary hearing at which the defendant had examined the witness. Lilly v. Virginia, supra, excluded testimonial statements that the defendant had had no opportunity to test by cross-examination. And Bourjaily v. United States, 483 U. S. 171, 181-184 (1987), admitted statements made unwittingly to a Federal Bureau of Investigation informant after applying a more general test that did not make prior cross-examination an indispensable requirement.\nLee v. Illinois, 476 U. S. 530 (1986), on which the State relies, is not to the contrary. There, we rejected the State\u2019s attempt to admit an accomplice confession. The State had argued that the confession was admissible because it \u201cinterlocked\u201d with the defendant\u2019s. We dealt with the argument by rejecting its premise, holding that \u201cwhen the discrepancies between the statements are not insignificant, the codefendant\u2019s confession may not be admitted.\u201d Id., at 545. Respondent argues that \u201c[t]he logical inference of this statement is that when the discrepancies between the statements are insignificant, then the codefendant\u2019s statement may be admitted.\u201d Brief for Respondent 6. But this is merely a possible inference, not an inevitable one, and we do not draw it here. If Lee had meant authoritatively to announce an exception \u2014 previously unknown to this Court\u2019s jurisprudence \u2014 for interlocking confessions, it would not have done so in such an oblique manner. Our only precedent on interlocking confessions had addressed the entirely different question whether a limiting instruction cured prejudice to codefendants from admitting a defendant\u2019s own confession against him in a joint trial. See Parker v. Randolph, 442 U. S. 62, 69-76 (1979) (plurality opinion), abrogated by Cruz v. New York, 481 U. S. 186 (1987).\nOur cases have thus remained faithful to the Framers\u2019 understanding: Testimonial statements of witnesses absent from trial have been admitted only where the declarant is unavailable, and only where the defendant has had a prior opportunity to cross-examine.\nV\nAlthough the results of our decisions have generally been faithful to the original meaning of the Confrontation Clause, the same cannot be said of our rationales. Roberts conditions the admissibility of all hearsay evidence on whether it falls under a \u201cfirmly rooted hearsay exception\u201d or bears \u201cparticularized guarantees of trustworthiness.\u201d 448 U. S., at 66. This test departs from the historical principles identified above in two respects. First, it is too broad: It applies the same mode of analysis whether or not the hearsay consists of ex parte testimony. This often results in close constitutional scrutiny in cases that are far removed from the core concerns of the Clause. At the same time, however, the test is too narrow: It admits statements that do consist of ex parte testimony upon a mere finding of reliability. This malleable standard often fails to protect against paradigmatic confrontation violations.\nMembers of this Court and academics have suggested that we revise our doctrine to reflect more accurately the original understanding of the Clause. See, e. g., Lilly, 527 U. S., at 140-143 (Breyer, J., concurring); White, 502 U. S., at 366 (Thomas, J., joined by & alia, J., concurring in part and concurring in judgment); A. Amar, The Constitution and Criminal Procedure 125-131 (1997); Friedman, Confrontation: The Search for Basic Principles, 86 Geo. L. J. 1011 (1998). They offer two proposals: First, that we apply the Confrontation Clause only to testimonial statements, leaving the remainder to regulation by hearsay law \u2014 thus eliminating the over-breadth referred to above. Second, that we impose an absolute bar to statements that are testimonial, absent a prior opportunity to cross-examine \u2014 thus eliminating the excessive narrowness referred to above.\nIn White, we considered the first proposal and rejected it. 502 U. S., at 352-353. Although our analysis in this case easts doubt on that holding, we need not definitively resolve whether it survives our decision today, because Sylvia Crawford\u2019s statement is testimonial under any definition. This case does, however, squarely implicate the second proposal.\nA\nWhere testimonial statements are involved, we do not think the Framers meant to leave the Sixth Amendment\u2019s protection to the vagaries of the rules of evidence, much less to amorphous notions of \u201creliability.\u201d Certainly none of the authorities discussed above acknowledges any general reliability exception to the common-law rule. Admitting statements deemed reliable by a judge is fundamentally at odds with the right of confrontation. To be sure, the Clause\u2019s. ultimate goal is to ensure reliability of evidence, but it is a procedural rather than a substantive guarantee. It commands, not that evidence be reliable, but that reliability be assessed in a particular manner: by testing in the crucible of cross-examination. The Clause thus reflects a judgment, not only about the desirability of reliable evidence (a point on which there could be little dissent), but about how reliability can best be determined. Cf. 3 Blaekstone, Commentaries, at 373 (\u201cThis open examination of witnesses ... is much more conducive to the clearing up of truth\u201d); M. Hale, History and Analysis of the Common Law of England 258 (1713) (adversarial testing \u201cbeats and bolts out the Truth much better\u201d).\nThe Roberts test allows a jury to hear evidence, untested by the adversary process, based on a mere judicial determination of reliability. It thus replaces the constitutionally prescribed method of assessing reliability with a wholly foreign one. In this respect, it is very different from exceptions to the Confrontation Clause that make no claim to be a surrogate means of assessing reliability. For example, the rule of forfeiture by wrongdoing (which we accept) extinguishes confrontation claims on essentially equitable grounds; it does not purport to be an alternative means of determining reliability. See Reynolds v. United States, 98 U. S. 145, 158-159 (1879).\nThe Raleigh trial itself involved the very sorts of reliability determinations that Roberts authorizes. In the face of Raleigh\u2019s repeated demands for confrontation, the prosecution responded with many of the arguments a court applying Roberts might invoke today: that Cobham\u2019s statements were self-inculpatory, 2 How. St. Tr., at 19, that they were not made in the heat of passion, id., at 14, and that they were not \u201cextracted from [him] upon any hopes or promise of Pardon,\u201d id., at 29. It is not plausible that the Framers\u2019 only objection to the trial was that Raleigh\u2019s judges did not properly weigh these factors before sentencing him to death. Rather, the problem was that the judges refused to allow Raleigh to confront Cobham in court, where he could cross-examine him and try to expose his accusation as a lie.\nDispensing with confrontation because testimony is obviously reliable is akin to dispensing with jury trial because a defendant is obviously guilty. This is not what the Sixth Amendment prescribes.\nB\nThe legacy of Roberts in other courts vindicates the Framers\u2019 wisdom in rejecting a general reliability exception. The framework is so unpredictable that it fails to provide meaningful protection from even core confrontation violations.\nReliability is an amorphous, if not entirely subjective, concept. There are countless factors bearing on whether a statement is reliable; the nine-factor balancing test applied by the Court of Appeals below is representative. See, e. g., People v. Farrell, 34 P. 3d 401, 406-407 (Colo. 2001) (eight-factor test). Whether a statement is deemed reliable depends heavily on which factors the judge considers and how much weight he accords each of them. Some courts wind up attaching the same significance to opposite facts. For example, the Colorado Supreme Court held a statement more reliable because its inculpation of the defendant was \u201cdetailed,\u201d id., at 407, while the Fourth Circuit found a statement more reliable because the portion implicating another was \u201cfleeting,\u201d United States v. Photogrammetric Data Servs., Inc., 259 F. 3d 229, 245 (2001). The Virginia Court of Appeals found a statement more reliable because the witness was in custody and charged with a crime (thus making the statement more obviously against her penal interest), see Nowlin v. Commonwealth, 40 Va. App. 327, 335-338, 579 S. E. 2d 367, 371-372 (2003), while the Wisconsin Court of Appeals found a statement more reliable because the witness was not in custody and not a suspect, see State v. Bintz, 2002 WI App. 204, \u00b6 13, 257 Wis. 2d 177, \u00b613, 650 N. W. 2d 913, \u00b613. Finally, the Colorado Supreme Court in one case found a statement more reliable because it was given \u201cimmediately after\u201d the events at issue, Farrell, supra, at 407, while that same court, in another case, found a statement more reliable because two years had elapsed, Stevens v. People, 29 P. 3d 305, 316 (2001).\nThe unpardonable vice of the Roberts test, however, is not its unpredictability, but its demonstrated capacity to admit core testimonial statements that the Confrontation Clause plainly meant to exclude. Despite the plurality\u2019s speculation in Lilly, 527 U. S., at 137, that it was \u201chighly unlikely\u201d that accomplice confessions implicating the accused could survive Roberts, courts continue routinely to admit them. See Photogrammetric Data Servs., supra, at 245-246; Farrell, supra, at 406-408; Stevens, supra, at 314-318; Taylor v. Commonwealth, 63 S. W. 3d 151, 166-168 (Ky. 2001); State v. Hawkins, No. 2001-P-0060, 2002 WL 31895118, \u00b6\u00b6 34-37, *6 (Ohio App., Dec. 31, 2002); Bintz, supra, \u00b6\u00b67-14, 257 Wis. 2d, at 183-188, 650 N. W. 2d, at 916-918; People v. Lawrence, 55 P. 3d 155, 160-161 (Colo. App. 2001); State v. Jones, 171 Ore. App. 375, 387-391, 15 P. 3d 616, 623-625 (2000); State v. Marshall, 136 Ohio App. 3d 742, 747-748, 737 N. E. 2d 1005, 1009 (2000); People v. Schutte, 240 Mich. App. 713, 718-721, 613 N. W. 2d 370, 376-377 (2000); People v. Thomas, 313 Ill. App. 3d 998, 1005-1007, 730 N. E. 2d 618, 625-626 (2000); cf. Nowlin, supra, at 335-338, 579 S. E. 2d, at 371-372 (witness confessed to a related crime); People v. Campbell, 309 Ill. App. 3d 423, 431-432, 721 N. E. 2d 1225, 1230 (1999) (same). One recent study found that, after Lilly, appellate courts admitted accomplice statements to the authorities in 25 out of 70 cases \u2014 more than one-third of the time. Kirst, Appellate Court Answers to the Confrontation Questions in Lilly v. Virginia, 53 Syracuse L. Rev. 87, 105 (2003). Courts have invoked Roberts to admit other sorts of plainly testimonial statements despite the absence of any opportunity to cross-examine. See United States v. Aguilar, 295 F. 3d 1018, 1021-1023 (CA9 2002) (plea allocution showing existence of a conspiracy); United States v. Centracchio, 265 F. 3d 518, 527-530 (CA7 2001) (same); United States v. Dolah, 245 F. 3d 98, 104-105 (CA2 2001) (same); United States v. Petrillo, 237 F. 3d 119, 122-123 (CA2 2000) (same); United States v. Moskowitz, 215 F. 3d 265, 268-269 (CA2 2000) (per curiam) (same); United States v. Gallego, 191 F. 3d 156, 166-168 (CA2 1999) (same); United States v. Papajohn, 212 F. 3d 1112, 1118-1120 (CA8 2000) (grand jury testimony); United States v. Thomas, 30 Fed. Appx. 277, 279 (CA4 2002) (per curiam) (same); Bintz, supra, \u00b6\u00b6 15-22, 257 Wis. 2d, at 188-191, 650 N. W. 2d, at 918-920 (prior trial testimony); State v. McNeill, 140 N. C. App. 450, 457-460, 587 S. E. 2d 518, 523-524 (2000) (same).\nTo add insult to injury, some of the courts that admit untested testimonial statements find reliability in the very factors that make the statements testimonial. As noted earlier, one court relied on the fact that the witness\u2019s statement was made to police while in custody on pending charges \u2014 the theory being that this made the statement more clearly against penal interest and thus more reliable. Nowlin, supra, at 335-338, 579 S. E. 2d, at 371-372. Other courts routinely rely on the fact that a prior statement is given under oath in judicial proceedings. E.g., Gallego, supra, at 168 (plea allocution); Papajohn, supra, at 1120 (grand jury testimony). That inculpating statements are given in a testimonial setting is not an antidote to the confrontation problem, but rather the trigger that makes the Clause\u2019s demands most urgent. It is not enough to point out that most of the usual safeguards of the adversary process attend the statement, when the single safeguard missing is the one the Confrontation Clause demands.\nC\nRoberts\u2019 failings were on full display in the proceedings below. Sylvia Crawford made her statement while in police custody, herself a potential suspect in the case. Indeed, she had been told that whether she would be released \u201cdepended] on how the investigation continues.\u201d App. 81. In response to often leading questions from police detectives, she implicated her husband in Lee\u2019s stabbing and at least arguably undermined his self-defense claim. Despite all this, the trial court admitted her statement, listing several reasons why it was reliable. In its opinion reversing, the Court of Appeals listed several other reasons why the statement was not reliable. Finally, the State Supreme Court relied exclusively on the interlocking character of the statement and disregarded every other factor the lower courts had considered. The case is thus a self-contained demonstration of Roberts' unpredictable and inconsistent application.\nEach of the courts also made assumptions that cross-examination might well have undermined. The trial court, for example, stated that Sylvia Crawford\u2019s statement was reliable because she was an eyewitness with direct knowledge of the events. But Sylvia at one point told the police that she had \u201cshut [her] eyes and . . . didn\u2019t really watch\u201d part of the fight, and that she was \u201cin shock.\u201d App. 134. The trial court also buttressed its reliability finding by claiming that Sylvia was \u201cbeing questioned by law enforcement, and, thus, the [questioner] is ... neutral to her and not someone who would be inclined to advance her interests and shade her version of the truth unfavorably toward the defendant.\u201d Id., at 77. The Framers would be astounded to learn that ex parte testimony .could be admitted against a criminal defendant because it was elicited by \u201cneutral\u201d government officers. But even if the court\u2019s assessment of the officer\u2019s motives was accurate, it says nothing about Sylvia\u2019s perception of her situation. Only cross-examination could reveal that.\nThe State Supreme Court gave dispositive weight to the interlocking nature of the two statements \u2014 that they were both ambiguous as to when and whether Lee had a weapon. The court\u2019s claim that the two statements were equally ambiguous is hard to accept. Petitioner\u2019s statement is ambiguous only in the sense that he had lingering doubts about his recollection: \u201cA. I could a swore I seen him goin\u2019 for somethin\u2019 before, right before everything happened----[B]ut I\u2019m not positive.\u201d Id., at 155. Sylvia\u2019s statement, on the other hand, is truly inscrutable, since the key timing detail was simply assumed in the leading question she was asked: \u201cQ. Bid Kenny do anything to fight back from this assault?\u201d Id., at 137 (punctuation added). Moreover, Sylvia specifically said Lee had nothing in his hands after he was stabbed, while petitioner was not asked about that.\nThe prosecutor obviously did not share the court\u2019s view that Sylvia\u2019s statement was ambiguous \u2014 he called it \u201cdamning evidence\u201d that \u201ccompletely refutes [petitioner\u2019s] claim of self-defense.\u201d Tr. 468 (Oct. 21, 1999). We have no way of knowing whether the jury agreed with the prosecutor or the court. Far from obviating the need for cross-examination, the \u201cinterlocking\u201d ambiguity of the two statements made it all the more imperative that they be tested to tease out the truth.\nWe readily concede that we could resolve this case by simply reweighing the \u201creliability factors\u201d under Roberts and finding that Sylvia Crawford\u2019s statement falls short. But we view this as one of those rare cases in which the result below is so improbable that it reveals a fundamental failure on our part to interpret the Constitution in a way that secures its intended constraint on judicial discretion. Moreover, to reverse the Washington Supreme Court\u2019s decision after conducting our own reliability analysis would perpetuate, not avoid, what the Sixth Amendment condemns. The Constitution prescribes a procedure for determining the reliability of testimony in criminal trials, and we, no less than the state courts, lack authority to replace it with one of our own devising.\nWe have no doubt that the courts below were acting in utmost good faith when they found reliability. The Framers, however, would not have been content to indulge this assumption. They knew that judges, like other government officers, could not always be trusted to safeguard the rights of the people; the likes of the dread Lord Jeffreys were not yet too distant a memory. They were loath to leave too much discretion in judicial hands. Cf. U. S. Const., Arndt. 6 (criminal jury trial); Arndt. 7 (civil jury trial); Ring v. Arizona, 536 U. S. 584, 611-612 (2002) (Scalia, J., concurring). By replacing categorical constitutional guarantees with open-ended balancing tests, we do violence to their design. Vague standards are manipulable, and, while that might be a small concern in run-of-the-mill assault prosecutions like this one, the Framers had an eye toward politically charged cases like Raleigh\u2019s \u2014 great state trials where the impartiality of even those at the highest levels of the judiciary might not be so clear. It is difficult to imagine Roberts\u2019 providing any meaningful protection in those circumstances.\nWhere nontestimonial hearsay is at issue, it is wholly consistent with the Framers\u2019 design to afford the States flexibility in their development of hearsay law \u2014 as does Roberts, and as would an approach that exempted such statements from Confrontation Clause scrutiny altogether. Where testimonial evidence is at issue, however, the Sixth Amendment demands what the common law required: unavailability and a prior opportunity for cross-examination. We leave for another day any effort to spell out a comprehensive definition of \u201ctestimonial.\u201d Whatever else the term covers, it applies at a minimum to prior testimony at a preliminary hearing, before a grand jury, or at a former trial; and to police interrogations. These are the modern practices with closest kinship to the abuses at which the Confrontation Clause was directed.\nIn this ease, the State admitted Sylvia\u2019s testimonial statement against petitioner, despite the fact that he had no opportunity to cross-examine her. That alone is sufficient to make out a violation of the Sixth Amendment. Roberts notwithstanding, we decline to mine the record in search of indicia of reliability. Where testimonial statements are at issue, the only indicium of reliability sufficient to satisfy constitutional demands is the one the Constitution actually prescribes: confrontation.\nThe judgment of the Washington Supreme Court is reversed, and the case is remanded for further proceedings not inconsistent with this opinion.\nIt is so ordered.\nThe court rejected the State\u2019s argument that guarantees of trustworthiness were unnecessary since petitioner waived his confrontation rights by invoking the marital privilege. It reasoned that \u201cforcing the defendant to choose between the marital privilege and confronting his spouse presents an untenable Hobson\u2019s choice.\u201d 147 Wash. 2d, at 432, 54 P. 3d, at 660. The State has not challenged this holding here. The State also has not challenged the Court of Appeals\u2019 conclusion (not reached by the State Supreme Court) that the confrontation violation, if it occurred, was not harmless. We express no opinion on these matters.\nThere is some question whether the requirement of a prior opportunity for cross-examination applied as well to statements taken by a coroner, which were also authorized by the Marian statutes. See 3 Wigmore \u00a7 1364, at 23 (requirement \u201cnever came to be conceded at all in England\u201d); T. Peake, Evidence 64, n. (m) (3d ed. 1808) (not finding the point \u201cexpressly decided in any reported case\u201d); State v. Houser, 26 Mo. 431, 436 (1858) (\u201cthere may be a few cases . . . but the authority of such cases is questioned, even in [England], by their ablest writers on common law\u201d); State v. Campbell, 30 S. C. L. 124, 130 (App. L. 1844) (point \u201chas not. . . been plainly adjudged, even in the English cases\u201d). Whatever the English rule, several early American authorities flatly rejected any special status for coroner statements. See Houser, supra, at 436; Campbell, supra, at 130; T. Cooley, Constitutional Limitations *318.\nThese sources \u2014 especially Raleigh\u2019s trial \u2014 refute The Chief Justice\u2019s assertion, post, at 71 (opinion concurring in judgment),, that the right of confrontation was not particularly concerned with unsworn testimonial statements. But even if, as he claims, a general bar on unsworn hearsay made application of the Confrontation Clause to unsworn testimonial statements a moot point, that would merely change our. focus from direct evidence of original meaning of the Sixth Amendment to reasonable inference. We find it implausible that a provision which concededly condemned trial by sworn ex parte affidavit thought trial by unsworn ex parte affidavit perfectly OK. (The claim that unsworn testimony was self-regulating because jurors would disbelieve it, cf. post, at 69-70, n. 1, is belied by the very existence of a general bar on unsworn testimony.) Any attempt to determine the application of a constitutional provision to a phenomenon that did not exist at the time of its adoption (here, allegedly, admissible unsworn testimony) involves some degree of estimation \u2014 what The Chief Justice calls use of a \u201cproxy,\u201d post, at 71 \u2014 but that is hardly a reason not to make the estimation as accurate as possible. Even if, as The Chief Justice mistakenly asserts, there were no direct evidence of how the Sixth Amendment originally applied to unsworn testimony, there is no doubt what its application would have been.\nWe use the term \u201cinterrogation\u201d in its colloquial, rather than any technical legal, sense. Cf. Rhode Island v. Innis, 446 U. S. 291, 300-301 (1980). Just as various definitions of \u201ctestimonial\u201d exist, one can imagine various definitions of \u201cinterrogation,\u201d and we need not select among them in this case. Sylvia\u2019s recorded statement, knowingly given in response to structured police questioning, qualifies under any conceivable definition.\nThe Chief Justice claims that English law\u2019s treatment of testimonial statements was inconsistent at the time of the framing, post, at 72-73, but the examples he cites relate to examinations under the Marian statutes. As we have explained, to the extent Marian examinations were admissible, it was only because the statutes derogated from the common law. See supra, at 46-47. Moreover, by 1791 even the statutory-derogation view had been rejected with respect to justice-of-the-peace examinations \u2014 explicitly in King v. Woodcock, 1 Leach 500, 502-504, 168 Eng. Rep. 352, 353 (1789), and King v. Dingler, 2 Leach 561, 562-563, 168 Eng. Rep. 383, 383-384 (1791), and by implication in King v. Radbourne, 1 Leach 457, 459-461, 168 Eng. Rep. 330, 331-332 (1787).\nNone of The Chief Justice\u2019s citations proves otherwise. King v. Westbeer, 1 Leach 12, 168 Eng. Rep. 108 (1739), was decided a half century earlier and cannot be taken as an accurate statement of the law in 1791 given the directly contrary holdings of Woodcock and Dingier. Hale\u2019s treatise is older still, and far more ambiguous on this point, see 1 M. Hale, Pleas of the Crown 585-586 (1736); some who espoused the requirement of a prior opportunity for cross-examination thought it entirely consistent with Hale\u2019s views. See Fenwick\u2019s Case, 13 How. St. Tr. 537, 602 (H. C. 1696) (Musgrave). The only timely authority The Chief Justice cites is King v. Eriswell, 3 T. R. 707, 100 Eng. Rep. 815 (K. B. 1790), but even that decision provides no substantial support. Eriswell was not a criminal ease at all, but a Crown suit against the inhabitants of a town to charge them with care of an insane pauper. Id., at 707-708, 100 Eng. Rep., at 815-816. It is relevant only because the judges discuss the Marian statutes in dicta. One of them, Buller, J., defended admission of the pauper\u2019s statement of residence on the basis of authorities that purportedly held ex parte Marian examinations admissible. Id., at 713-714, 100 Eng. Rep., at 819. As evidence writers were quick to point out, however, his authorities said no such thing. See Peake, Evidence, at 64, n. (m) (\u201cMr. J. Buller is reported to have said that it was so settled in 1 Lev. 180, and Kel. 55; certainly nothing of the kind appears in those books\u201d); 2 T. Starkie, Evidence 487-488, n. (c) (1826) (\u201cBuller, J.... refers to Radbourne\u2019s case ...; but in that case the deposition was taken in the hearing of the prisoner, and of course the question did not arise\u201d (citation omitted)). Two other judges, Grose, J., and Kenyon, C. J., responded to Buller\u2019s argument by distinguishing Marian examinations as a statutory exception to the common-law rule, but the context and tenor of their remarks suggest they merely assumed the accuracy of Buller\u2019s premise without independent consideration, at least with respect to examinations by justices of the peace. See 3 T. R., at 710, 100 Eng. Rep., at 817 (Grose, J.); id., at 722-723, 100 Eng. Rep., at 823-824 (Kenyon, C. J.). In fact, the case reporter specifically notes in a footnote that their assumption was erroneous. See id., at 710, n. (c), 100 Eng. Rep., at 817, n. (c). Notably, Buller\u2019s position on pauper examinations was resoundingly rejected only a decade later in King v. Ferry Frystone, 2 East 54, 55, 102 Eng. Rep. 289 (K. B. 1801) (\u201cThe point... has been since considered to be so clear against the admissibility of the evidence . . . that it was abandoned by the counsel . . . without argument\u201d), further suggesting that his views on evidence were not mainstream at the time of the framing.\nIn short, none of The Chief Justice\u2019s sources shows that the law in 1791 was unsettled even as to examinations by justices of the peace under the Marian statutes. More importantly, however, even if the statutory rule in 1791 were in doubt, the numerous early state-court decisions make abundantly clear that the Sixth Amendment incorporated the common-law right of confrontation and not any exceptions the Marian statutes supposedly carved out from it. See supra, at 49-50; see also supra, at 47, n. 2 (coroner statements). .The common-law rule had been settled since Paine in 1696. See King v. Paine, 5 Mod. 163, 165, 87 Eng. Rep. 584, 585 (K. B.).\nThe one deviation we have found involves dying declarations. The existence of that exception as a general rule of criminal hearsay law cannot be disputed. See, e. g., Mattox v. United States, 156 U. S. 237, 243-244 (1895); King v. Reason, 16 How. St. Tr. 1, 24-38 (K. B. 1722); 1 D. Jardine, Criminal Trials 435 (1832); Cooley, Constitutional Limitations, at *318; 1 G. Gilbert, Evidence 211 (C. Lofft ed. 1791); see also F. Heller, The Sixth Amendment 105 (1951) (asserting that this was the only recognized criminal hearsay exception at common law). Although many dying declarations may not be testimonial, there is authority for admitting even those that clearly are. See Woodcock, supra, at 501-504, 168 Eng. Rep., at 353-354; Reason, supra, at 24-38; Peake, supra, at 64; cf. Radbourne, supra, at 460-462, 168 Eng. Rep., at 332-333. We need not decide in this case whether the Sixth Amendment incorporates an exception for testimonial dying declarations. If this exception must be accepted on historical grounds, it is sui generis.\nWe cannot agree with The Chief Justice that the fact \u201c[t]hat a statement might be testimonial does nothing to undermine the wisdom of one of these [hearsay] exceptions.\u201d Post, at 74. Involvement of government officers in the production of testimony with an eye toward trial presents unique potential for prosecutorial abuse \u2014 a fact borne out time and again throughout a history with which the Framers were keenly familiar. This consideration does not evaporate when testimony happens to fall within some broad, modern hearsay exception, even if that exception might be justifiable in other circumstances.\nOne case arguably in tension with the rule requiring a prior opportunity for cross-examination when the proffered statement is testimonial is White v. Illinois, 502 U. S. 346 (1992), which involved, inter alia, statements of a child victim to an investigating police officer admitted as spontaneous declarations. Id., at 349-351. It is questionable whether testimonial statements would ever have been admissible on that ground in 1791; to the extent the hearsay exception for spontaneous declarations existed at all, it required that the statements be made \u201cimmediately] upon the hurt received, and before [the declarant] had time to devise or contrive any thing for her own advantage.\u201d Thompson v. Trevanion, Skin. 402, 90 Eng. Rep. 179 (K. B. 1693). In any case, the only question presented in White was whether the Confrontation Clause imposed an unavailability requirement on the types of hearsay at issue. See 502 U. S., at 348-349. The holding did not address the question whether certain of the statements, because they were testimonial, had to be excluded even if the witness was unavailable. We \u201c[took] as a given . . . that the testimony properly falls within the relevant hearsay exceptions.\u201d Id., at 351, n. 4.\nThe Chief Justice complains that our prior decisions have \u201cnever drawn a distinction\u201d like the one we now draw, citing in particular Mattox v. United States, 156 U. S. 237 (1895), Kirby v. United States, 174 U. S. 47 (1899), and United States v. Burr, 25 F. Cas. 187 (No. 14,694) (CC Va. 1807) (Marshall, C. J.). Post, at 71-72. But nothing in these cases contradicts our holding in any way. Mattox and Kirby allowed or excluded evidence depending on whether the defendant had had an opportunity for cross-examination. Mattox, supra, at 242-244; Kirby, supra, at 55-61. That the two cases did not extrapolate a more general class of evidence to which that criterion applied does not prevent us from doing so now. As to Burr, we disagree with The Chief Justice\u2019s reading of the case. Although Chief Justice Marshall made one passing reference to the Confrontation Clause, the case was fundamentally about the hearsay rules governing statements in furtherance of a conspiracy. The \u201cprinciple so truly important\u201d on which \u201cinroad[s]\u201d had been introduced was the \u201crule of evidence which rejects mere hearsay testimony.\u201d See 25 F. Cas., at 193. Nothing in the opinion concedes exceptions to the Confrontation Clause\u2019s exclusion of testimonial statements as w\u00e9 use the term. The Chief Justice fails to identify a single case (aside from one minor, arguable exception, see supra, at 58, n. 8), where we have admitted testimonial statements based on indicia of reliability other than a prior opportunity for cross-examination. If nothing else, the test we announce is an empirically accurate explanation of the results our cases have reached.\nFinally, we reiterate that, when the declarant appears for cross-examination at trial, the Confrontation Clause places no constraints at all on the use of his prior testimonial statements. See California v. Green, 399 U. S. 149, 162 (1970). It is therefore irrelevant that the reliability of some out-of-court statements \u201c \u2018cannot be replicated, even if the declarant testifies to the same matters in court.\u2019\u201d Post, at 74 (quoting United States v. Inadi, 475 U. S. 387, 395 (1986)). The Clause does not bar admission of a statement so long as the declarant is present at trial to defend or explain it. (The Clause also does not bar the use of testimonial statements for purposes other than establishing the truth of the matter asserted. See Tennessee v. Street, 471 U. S. 409, 414 (1985).)\nWe acknowledge The Chief Justice\u2019s objection, post, at 75-76, that our refusal to articulate a comprehensive definition in this case will cause interim uncertainty. But it can hardly be any worse than the status quo. See supra, at 63-67, and cases cited. The difference is that the Roberts test is inherently, and therefore permanently, unpredictable.",
+        "type": "majority",
+        "author": "Justice Scalia"
+      },
+      {
+        "text": "Chief Justice Rehnquist,\nwith whom Justice O\u2019Con-nor joins,\nconcurring in the judgment.\nI dissent from the Court\u2019s decision to overrule Ohio v. Roberts, 448 U. S. 56 (1980). I believe that the Court\u2019s adoption of a new interpretation of the Confrontation Clause is not backed by sufficiently persuasive reasoning to overrule long-established precedent. Its decision casts a mantle of uncertainty over future criminal trials in both federal and state courts, and is by no means necessary to decide the present case.\nThe Court\u2019s distinction between testimonial and nontesti-monial statements, contrary to its claim, is no better rooted in history than our current doctrine. Under the common law, although the courts were far from consistent, out-of-court statements made by someone other than the accused and not taken under oath, unlike ex parte depositions or affidavits, were generally not considered substantive evidence upon which a conviction could be based. See, e. g., King v. Brasier, 1 Leach 199, 200, 168 Eng. Rep. 202 (K. B. 1779); see also J. Langbein, Origins of Adversary Criminal Trial 285-242 (2003); G. Gilbert, Evidence 152 (3d ed. 1769). Testimonial statements such as accusatory statements to police officers likely would have been disapproved of in the 18th century, not necessarily because they resembled ex parte affidavits or depositions as the Court reasons, but more likely than not because they were not made under oath. See King v. Woodcock, 1 Leach 500, 503, 168 Eng. Rep. 352, 353 (1789) (noting that a statement taken by a justice of the peace may not be admitted into evidence unless taken under oath). Without an oath, one usually did not get to the second step of whether confrontation was required.\nThus, while I agree that the Framers were mainly concerned about sworn affidavits and depositions, it does not follow that they were similarly concerned about the Court\u2019s broader category of testimonial statements. See 2 N. Webster, An American Dictionary of the English Language (1828) (defining \u201cTestimony\u201d as \u201c[a] solemn declaration or affirmation made for the purpose of establishing or proving some fact. Such affirmation in judicial proceedings, may be verbal or written, but must be under oath\u201d (emphasis added)). As far as I can tell, unsworn testimonial statements were treated no differently at common law than were nontestimonial statements, and it seems to me any classification of statements as testimonial beyond that of sworn affidavits and depositions will be somewhat arbitrary, merely a proxy for what the Framers might have intended had such evidence been liberally admitted as substantive evidence like it is today.\nI therefore see no reason why the distinction the Court draws is preferable to our precedent. Starting with Chief Justice Marshall\u2019s interpretation as a Circuit Justice in 1807, 16 years after the ratification of the Sixth Amendment, United States v. Burr, 25 F. Cas. 187, 193 (No. 14,694) (CC Va. 1807), continuing with our cases in the late 19th century, Mattox v. United States, 156 U. S. 237, 243-244 (1895); Kirby v. United States, 174 U. S. 47, 54-57 (1899), and through today, e. g., White v. Illinois, 502 U. S. 346, 352-353 (1992), we have never drawn a distinction between testimonial and nontestimonial statements. And for that matter, neither has any other court of which I am aware. I see little value in trading our precedent for an imprecise approximation at this late date.\nI am also not convinced that the Confrontation Clause categorically requires the exclusion of testimonial statements. Although many States had their own Confrontation Clauses, they were of recent vintage and were not interpreted with any regularity before 1791. State cases that recently followed the ratification of the Sixth Amendment were not uniform; the Court itself cites state cases from the early 19th century that took a more stringent view of the right to confrontation than does the Court, prohibiting former testimony even if the witness was subjected to cross-examination. See ante, at 50 (citing Finn v. Commonwealth, 26 Va. 701, 708 (1827); State v. Atkins, 1 Tenn. 229 (Super. L. & Eq. 1807) (per curiam)).\nNor was the English law at the time of the framing entirely consistent in its treatment of testimonial evidence. Generally ex parte affidavits and depositions were excluded as the Court notes, but even that proposition was not universal. See King v. Eriswell, 3 T. R. 707, 100 Eng. Rep. 815 (K. B. 1790) (affirming by an equally divided court the admission of an ex parte examination because the declarant was unavailable to testify); King v. Westbeer, 1 Leach 12, 13, 168 Eng. Rep. 108, 109 (1739) (noting the admission of an ex parte affidavit); see also 1 M. Hale, Pleas of the Crown 585-586 (1736) (noting that statements of \u201caccusers and witnesses\u201d which were taken under oath could be admitted into evidence if the declarant was \u201cdead or not able to travel\u201d). Wigmore notes that sworn examinations of witnesses before justices of the peace in certain cases would not have been excluded until the end of the 1700\u2019s, 5 Wigmore \u00a7 1364, at 26-27, and sworn statements of witnesses before coroners became excluded only by statute in the 1800\u2019s, see ibid,.; id., \u00a7 1374, at 59. With respect to unsworn testimonial statements, there is no indication that once the hearsay rule was developed courts ever excluded these statements if they otherwise fell within a firmly rooted exception. See, e. g., Eriswell, supra, at 715-719 (Buller, J.), 720 (Ashhurst, J.), 100 Eng. Rep., at 819-822 (concluding that an ex parte examination was admissible as an exception to the hearsay rule because it was a declaration by a party of his state and condition). Dying declarations are one example. See, e.g., Woodcock, supra, at 502-504, 168 Eng. Rep., at 353-354; King v. Reason, 16 How. St. Tr. 1, 22-23 (K. B. 1722).\nBetween 1700 and 1800 the rules regarding the admissibility of out-of-court statements were still being developed. See n. 1, supra. There were always exceptions to the general rule of exclusion, and it is not clear to me that the Framers categorically wanted to eliminate further ones. It is one thing to trace the right of confrontation back to the Roman Empire; it is quite another to conclude that such a right absolutely excludes a large category of evidence. It is an odd conclusion indeed to think that the Framers created a cut- and-dried rule with respect to the admissibility of testimonial statements when the law during their own time was not fully settled.\nTo find exceptions to exclusion under the Clause is not to denigrate it as the Court suggests. Chief Justice Marshall stated of the Confrontation Clause: \u201cI know of no principle in the preservation of which all are more concerned. I know none, by undermining which, life, liberty and property, might be more endangered. It is therefore incumbent on courts to be watchful of every inroad on a principle so truly important.\u201d Burr, 25 F. Cas., at 193. Yet, he recognized that such a right was not absolute, acknowledging that exceptions to the exclusionary component of the hearsay rule, which he considered as an \u201cinroad\u201d on the right to confrontation, had been introduced. See ibid.\nExceptions to confrontation have always been derived from the experience that some out-of-court statements are just as reliable as cross-examined in-court testimony due to the circumstances under which they were made. We have recognized, for example, that co-conspirator statements simply \u201ccannot be replicated, even if the declarant testifies to the same matters in court.\u201d United States v. Inadi, 475 U. S. 387, 395 (1986). Because the statements are made while (he declarant and the accused are partners in an illegal enterprise, the statements are unlikely to be false and their admission \u201cactually furthers the \u2018Confrontation Clause\u2019s very mission\u2019 which is to \u2018advance the accuracy of the truth-determining process in criminal trials.\u2019 \u201d Id., at 396 (quoting Tennessee v. Street, 471 U. S. 409, 415 (1985) (some internal quotation marks omitted)). Similar reasons justify the introduction of spontaneous declarations, see White, 502 U. S., at 356, statements made in the course of procuring medical services, see ibid., dying declarations, see Kirby, supra, at 61, and countless other hearsay exceptions. That a statement might be testimonial does nothing to undermine the wisdom of one of these exceptions.\nIndeed, cross-examination is a tool used to flesh out the truth, not an empty procedure. See Kentucky v. Stincer, 482 U. S. 730, 737 (1987) (\u201cThe right to cross-examination, protected by the Confrontation Clause, thus is essentially a \u2018functional\u2019 right designed to promote reliability in the truth-finding functions of a criminal trial\u201d); see also Maryland v. Craig, 497 U. S. 836, 845 (1990) (\u201cThe central concern of the Confrontation Clause is to ensure the reliability of the evidence against a criminal defendant by subjecting it to rigorous testing in the context of an adversary proceeding before the trier of fact\u201d). \u201c[I]n a given instance [cross-examination may] be superfluous; it may be sufficiently clear, in that instance, that the statement offered is free enough from the risk of inaccuracy and untrustworthiness, so that the test of cross-examination would be a work of supererogation.\u201d 5 Wigmore \u00a71420, at 251. In such a case, as we noted over 100 years ago, \u201cThe law in its wisdom declares that the rights of the public shall not be wholly sacrificed in order that an incidental benefit may be preserved to the accused.\u201d Mattox, 156 U. S., at 243; see also Salinger v. United States, 272 U. S. 542, 548 (1926). By creating an immutable category of excluded evidence, the Court adds little to a trial\u2019s truth-finding function and ignores this longstanding guidance.\nIn choosing the path it does, the Court of course overrules Ohio v. Roberts, 448 U. S. 56 (1980), a case decided nearly a quarter of a century ago. Stare decisis is not an inexorable command in the area of constitutional law, see Payne v. Tennessee, 501 U. S. 808, 828 (1991), but by and large, it \u201cis the preferred course because it promotes the evenhanded, predictable, and consistent development of legal principles, fosters reliance on judicial decisions, and contributes to the actual and perceived integrity of the judicial process,\u201d id., at 827. And in making this appraisal, doubt that the new rule is indeed the \u201cright\u201d one should surely be weighed in the balance. Though there are no vested interests involved, unresolved questions for the future of everyday criminal trials throughout the country surely counsel the same sort of caution. The Court grandly declares that \u201c[w]e leave for another day any. effort to spell out a comprehensive definition of 'testimonial,\u201d\u2019 ante, at 68. But the thousands of federal prosecutors and the tens of thousands of state prosecutors need answers as to what beyond the specific kinds of \u201ctestimony\u201d the Court lists, see ibid., is covered by the new rule. They need them now, not months or years from now. Rules of criminal evidence are applied every day in courts throughout the country, and parties should not be left in the dark in this manner.\nTo its credit, the Court\u2019s analysis of \u201ctestimony\u201d excludes at least some hearsay exceptions, such as business records and official records. See ante, at 56. To hold otherwise would require numerous additional witnesses without any apparent gain in the truth-seeking process. Likewise to the Court\u2019s credit is its implicit recognition that the mistaken application of its new rule by courts which guess wrong as to the scope of the rule is subject to harmless-error analysis. See ante, at 42, n. 1.\nBut these are palliatives to what I believe is a mistaken change of course. It is a change of course not in the least necessary to reverse the judgment of the Supreme Court of Washington in this case. The result the Court reaches follows inexorably from Roberts and its progeny without any need for overruling that line of cases. In Idaho v. Wright, 497 U. S. 805, 820-824 (1990), we held that an out-of-court statement was not admissible simply because the truthfulness of that statement was corroborated by other evidence at trial. As the Court notes, ante, at 66, the Supreme Court of Washington gave decisive weight to the \u201cinterlocking nature of the two statements.\u201d No re-weighing of the \u201creliability factors,\u201d which is hypothesized by the Court, ante, at 67, is required to reverse the judgment here. A citation to Idaho v. Wright, supra, would suffice. For the reasons stated, I believe that this would be a far preferable course for the Court to take here.\nModern scholars have concluded that at the time of the founding the law had yet to fully develop the exclusionary component of the hearsay rule and its attendant exceptions, and thus hearsay was still often heard by the jury. See Gallaras, The Rise of Modem Evidence Law, 84 Iowa L. Rev. 499, 534-535 (1999); Mosteller, Remaking Confrontation Clause and Hearsay Doctrine Under the Challenge of Child Sexual Abuse Prosecutions, 1993 U. Ill. L. Rev. 691, 738-746. In many cases, hearsay alone was generally not considered sufficient to support a conviction; rather, it was used to corroborate sworn witness testimony. See 5 J. Wigmore, Evidence \u00a7 1364, pp. 17, 19-20, 19, n. 33 (J. Chadbourn rev. 1974) (hereinafter Wigmore) (noting in the 1600\u2019s and early 1700\u2019s testimonial and non-testimonial hearsay was permissible to corroborate direct testimony); see also J. Langbein, Origins of Adversary Criminal Trial 238-239 (2003). Even when unsworn hearsay was proffered as substantive evidence, however, because of the predominance of the oath in society, juries were largely skeptical of it. See Landsman, Rise of the Contentious Spirit: Adversary Procedure in Eighteenth Century England, 75 Cornell L. Rev. 497, 506 (1990) (describing late 17th-century sentiments); Langbein, Criminal Trial before the Lawyers, 45 U. Chi. L. Rev. 263, 291-293 (1978). In the 18th century, unsworn hearsay was simply held to be of much lesser value than were sworn affidavits or depositions.\nGilbert\u2019s noted in 1769:\n\u201cHearsay is no Evidence ... though a Person Testify what he hath heard upon Oath, yet the Person who spake it was not upon Oath; and if a Man had been in Court and said the same Thing and had not sworn it, he had not been believed in a Court of Justice; for all Credit being derived from Attestation and Evidence, it can rise no higher than the Fountain from whence it flows, and if the first Speech was without Oath, an Oath that there was such a Speech makes it no more than a bare speaking, and so of no Value in a Court of Justice, where all Things were determined under the Solemnities of an Oath ....\u201d\nConfessions not taken under oath were admissible against a confessor because \u201c \u2018the most obvious Principles of Justice, Policy, and Humanity\u2019 \u201d prohibited an accused from attesting to his statements. 1 G. Gilbert, Evidence 216 (C. Lofft ed. 1791). Still, these unsworn confessions were considered evidence only against the confessor as the Court points out, see ante, at 52, and in cases of treason, were insufficient to support even the conviction of the confessor, 2 W. Hawkins, Pleas of the Crown, ch. 46, \u00a74, p. 604, n. 3 (T. Leach 6th ed. 1787).\nThe fact that the prosecution introduced an unsworn examination in 1603 at Sir Walter Raleigh\u2019s trial, as the Court notes, see ante, at 52, says little about the Court\u2019s distinction between testimonial and nontestimonial statements. Our precedent indicates that unsworn testimonial statements, as do some nontestimonial statements, raise confrontation concerns once admitted into evidence, see, e.g., Lilly v. Virginia, 527 U. S. 116 (1999); Lee v. Illinois, 476 U. S. 530 (1986), and I do not contend otherwise. My point is not that the Confrontation Clause does not reach these statements, but rather that it is far from clear that courts in the late 18th century would have treated unsworn statements, even testimonial ones, the same as sworn statements.",
+        "type": "dissent",
+        "author": "Chief Justice Rehnquist,"
+      }
+    ],
+    "attorneys": [
+      "Jeffrey L. Fisher, by appointment of the Court, 540 U. S. 807, argued the cause for petitioner. With him on the briefs was Bruce E. H. Johnson.",
+      "Steven C. Sherman argued the cause for respondent. With him on the brief was John Michael Jones.",
+      "Deputy Solicitor General Dreeben argued the cause for the United States as amicus curiae urging affirmance. With him on the brief were Solicitor General Olson, Acting Assistant Attorney General Wray, Sri Srinivasan, and Joel M. Gerskowitz"
+    ],
+    "corrections": "",
+    "head_matter": "CRAWFORD v. WASHINGTON\nNo. 02-9410.\nArgued November 10, 2003\nDecided March 8, 2004\nJeffrey L. Fisher, by appointment of the Court, 540 U. S. 807, argued the cause for petitioner. With him on the briefs was Bruce E. H. Johnson.\nSteven C. Sherman argued the cause for respondent. With him on the brief was John Michael Jones.\nDeputy Solicitor General Dreeben argued the cause for the United States as amicus curiae urging affirmance. With him on the brief were Solicitor General Olson, Acting Assistant Attorney General Wray, Sri Srinivasan, and Joel M. Gerskowitz\nBriefs of amici curiae urging reversal were filed for the National Association of Criminal Defense Lawyers et al. by Jeffrey T. Green, David M. Porter, and Steven R. Shapiro; and for Sherman J. Clark et al. by Richard D. Friedman and David A Moran."
+  },
+  "file_name": "0036-01",
+  "first_page_order": 132,
+  "last_page_order": 172
+}

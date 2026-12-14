@@ -1,0 +1,4 @@
+# M3-13 reproducibility bundle: exact runtime pins.
+# Interpreter: CPython 3.13.5 (stock system python3 on Debian 13 trixie; tested with /usr/bin/python3).
+# All other imports are Python standard library (json, re, sys, os, csv, hashlib, math, collections, time, unicodedata, difflib).
+numpy==2.5.5

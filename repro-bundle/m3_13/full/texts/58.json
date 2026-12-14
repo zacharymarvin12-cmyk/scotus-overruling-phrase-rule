@@ -1,0 +1,680 @@
+{
+  "id": 605341,
+  "name": "RODRIGUEZ de QUIJAS et al. v. SHEARSON/AMERICAN EXPRESS, INC.",
+  "name_abbreviation": "de Quijas v. Shearson/American Express, Inc.",
+  "decision_date": "1989-05-15",
+  "docket_number": "No. 88-385",
+  "first_page": "477",
+  "last_page": "487",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "490 U.S. 477"
+    },
+    {
+      "type": "parallel",
+      "cite": "104 L. Ed. 2d 526"
+    },
+    {
+      "type": "parallel",
+      "cite": "109 S. Ct. 1917"
+    },
+    {
+      "type": "vendor",
+      "cite": "1989 U.S. LEXIS 2397"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1988-088"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "404 U. S. 97",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6171158
+      ],
+      "weight": 2,
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "106-107"
+        },
+        {
+          "page": "107"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/404/0097-01"
+      ]
+    },
+    {
+      "cite": "1 Cranch 103",
+      "category": "reporters:scotus_early",
+      "reporter": "Cranch",
+      "case_ids": [
+        6759275,
+        6759260,
+        12121367
+      ],
+      "year": 1801,
+      "pin_cites": [
+        {
+          "page": "109"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/dc/1/0103-02",
+        "/dc/1/0103-01",
+        "/us/5/0103-01"
+      ]
+    },
+    {
+      "cite": "481 U. S. 604",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6218939
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "608"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/481/0604-01"
+      ]
+    },
+    {
+      "cite": "425 U. S. 185",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6175010
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "206"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/425/0185-01"
+      ]
+    },
+    {
+      "cite": "370 U. S. 195",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6166651
+      ],
+      "year": 1962,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/370/0195-01"
+      ]
+    },
+    {
+      "cite": "398 U. S. 235",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6169954
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "240-241",
+          "parenthetical": "overruling Sinclair Refining Co. v. Atkinson, 370 U. S. 195 (1962)"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/398/0235-01"
+      ]
+    },
+    {
+      "cite": "335 U. S. 632",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6160710
+      ],
+      "year": 1949,
+      "pin_cites": [
+        {
+          "page": "649-650"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/335/0632-01"
+      ]
+    },
+    {
+      "cite": "9 U. S. C. \u00a72",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "15 U. S. C. \u00a7 15",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "18 U. S. C. \u00a7 1965",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "460 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6188858
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "24",
+          "parenthetical": "\"[(Questions of arbitrability must be addressed with a healthy regard for the federal policy favoring arbitration\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/460/0001-01"
+      ]
+    },
+    {
+      "cite": "470 U. S. 213",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11299026
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "221",
+          "parenthetical": "federal arbitration statute \"requires that we rigorously enforce agreements to arbitrate\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/470/0213-01"
+      ]
+    },
+    {
+      "cite": "473 U. S. 614",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6204792
+      ],
+      "weight": 3,
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "628"
+        },
+        {
+          "page": "627"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/473/0614-01"
+      ]
+    },
+    {
+      "cite": "482 U. S. 220",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6212026
+      ],
+      "weight": 5,
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "231-234"
+        },
+        {
+          "page": "226-227"
+        },
+        {
+          "page": "233"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/482/0220-01"
+      ]
+    },
+    {
+      "cite": "126 F. 2d 978",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1081521
+      ],
+      "year": 1942,
+      "pin_cites": [
+        {
+          "page": "985"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/126/0978-01"
+      ]
+    },
+    {
+      "cite": "417 U. S. 506",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1519355
+      ],
+      "weight": 2,
+      "year": 1974,
+      "pin_cites": [
+        {
+          "page": "519"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/417/0506-01"
+      ]
+    },
+    {
+      "cite": "484 F. 2d 611",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        238552
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "618, n. 7",
+          "parenthetical": "Stevens, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/484/0611-01"
+      ]
+    },
+    {
+      "cite": "488 U. S. 954",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1493409,
+        1493891,
+        1494308,
+        1493671,
+        1495115,
+        1494229,
+        1495318,
+        1494106
+      ],
+      "year": 1988,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/488/0954-06",
+        "/us/488/0954-01",
+        "/us/488/0954-02",
+        "/us/488/0954-03",
+        "/us/488/0954-05",
+        "/us/488/0954-08",
+        "/us/488/0954-04",
+        "/us/488/0954-07"
+      ]
+    },
+    {
+      "cite": "845 F. 2d 1296",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10550520
+      ],
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "1299"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/845/1296-01"
+      ]
+    },
+    {
+      "cite": "346 U. S. 427",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931436
+      ],
+      "weight": 12,
+      "year": 1953,
+      "pin_cites": [
+        {
+          "page": "438"
+        },
+        {
+          "page": "433"
+        },
+        {
+          "page": "435"
+        },
+        {
+          "page": "432"
+        },
+        {
+          "page": "435"
+        },
+        {
+          "page": "431"
+        },
+        {
+          "page": "431"
+        },
+        {
+          "page": "439"
+        },
+        {
+          "page": "435"
+        },
+        {
+          "page": "438"
+        },
+        {
+          "page": "438-439",
+          "parenthetical": "Jackson, J., concurring"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/346/0427-01"
+      ]
+    },
+    {
+      "cite": "673 F. Supp. 1009",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        6814028
+      ],
+      "year": 1987,
+      "opinion_index": 1,
+      "case_paths": [
+        "/f-supp/673/1009-01"
+      ]
+    },
+    {
+      "cite": "700 F. Supp. 874",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        12025963
+      ],
+      "year": 1987,
+      "opinion_index": 1,
+      "case_paths": [
+        "/f-supp/700/0874-01"
+      ]
+    },
+    {
+      "cite": "695 F. Supp. 1367",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        4025917
+      ],
+      "year": 1987,
+      "opinion_index": 1,
+      "case_paths": [
+        "/f-supp/695/1367-01"
+      ]
+    },
+    {
+      "cite": "675 F. Supp. 1324",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        7402411
+      ],
+      "year": 1987,
+      "opinion_index": 1,
+      "case_paths": [
+        "/f-supp/675/1324-01"
+      ]
+    },
+    {
+      "cite": "680 F. Supp. 205",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        3961871
+      ],
+      "year": 1988,
+      "opinion_index": 1,
+      "case_paths": [
+        "/f-supp/680/0205-01"
+      ]
+    },
+    {
+      "cite": "683 F. Supp. 480",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        7398298
+      ],
+      "year": 1988,
+      "opinion_index": 1,
+      "case_paths": [
+        "/f-supp/683/0480-01"
+      ]
+    },
+    {
+      "cite": "698 F. Supp. 835",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        7400420
+      ],
+      "year": 1988,
+      "opinion_index": 1,
+      "case_paths": [
+        "/f-supp/698/0835-01"
+      ]
+    },
+    {
+      "cite": "487 U. S. 500",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1775177
+      ],
+      "year": 1988,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/487/0500-01"
+      ]
+    },
+    {
+      "cite": "398 U. S. 235",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6169954
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "257-258",
+          "parenthetical": "Black, J., dissenting"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/398/0235-01"
+      ]
+    },
+    {
+      "cite": "482 U. S. 220",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6212026
+      ],
+      "weight": 5,
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "268",
+          "parenthetical": "Stevens, J., concurring in part and dissenting in part"
+        },
+        {
+          "page": "225-238"
+        },
+        {
+          "page": "243-266",
+          "parenthetical": "Blackmun, J., concurring in part and dissenting in part"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/482/0220-01"
+      ]
+    },
+    {
+      "cite": "417 U. S. 506",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1519355
+      ],
+      "year": 1974,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/417/0506-01"
+      ]
+    },
+    {
+      "cite": "484 F. 2d 611",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        238552
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "615-620",
+          "parenthetical": "dissenting opinion"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f2d/484/0611-01"
+      ]
+    },
+    {
+      "cite": "346 U. S. 427",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6931436
+      ],
+      "weight": 3,
+      "year": 1953,
+      "pin_cites": [
+        {
+          "page": "432-438"
+        },
+        {
+          "page": "439-440",
+          "parenthetical": "Frankfurter, J., dissenting"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/346/0427-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1039,
+    "char_count": 19785,
+    "ocr_confidence": 0.709,
+    "pagerank": {
+      "raw": 8.909942424781621e-06,
+      "percentile": 0.999508851674364
+    },
+    "sha256": "ca8f8f35a583968cad28eb96379f5721b3d799a2d2f3f5fca539c13dc85729d2",
+    "simhash": "1:32ffff053ed40447",
+    "word_count": 3199
+  },
+  "last_updated": "2024-02-27T17:24:53.201110+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Kennedy, J., delivered the opinion of the Court, in which Rehnquist, C. J., and White, O\u2019Connor, and Scalia, JJ., joined. Stevens, J., filed a dissenting opinion, in which Brennan, Marshall, and Black-MUN, JJ., joined, post, p. 486.",
+      "with whom Justice Brennan, Justice Marshall, and Justice Blackmun join,"
+    ],
+    "parties": [
+      "RODRIGUEZ de QUIJAS et al. v. SHEARSON/AMERICAN EXPRESS, INC."
+    ],
+    "opinions": [
+      {
+        "text": "Justice Kennedy\ndelivered the opinion of the Court.\nThe question here is whether a predispute agreement to arbitrate claims under the Securities Act of 1933 is unenforceable, requiring resolution of the claims only in a judicial forum.\nI\nPetitioners are individuals who invested about $400,000 in securities. They signed a standard customer agreement with the broker, which included a clause stating that the parties agreed to settle any controversies \u201crelating to [the] accounts\u201d through binding arbitration that complies with specified procedures. The agreement to arbitrate these controversies is unqualified, unless it is found to be unenforceable under federal or state law. Customer\u2019s Agreement \u00b6 13. The investments turned sour, and petitioners eventually sued respondent and its broker-agent in charge of the accounts, alleging that their money was lost in unauthorized and fraudulent transactions. In their complaint they pleaded various violations of federal and state law, including claims under \u00a7 12(2) of the Securities Act of 1933, 15 U. S. C. \u00a7 77l(2), and claims under three sections of the Securities Exchange Act of 1934.\nThe District Court ordered all the claims to be submitted to arbitration except for those raised under \u00a7 12(2) of the Securities Act. It held that the latter claims must proceed in the court action under our clear holding on the point in Wilko v. Sivan, 346 U. S. 427 (1953). The District Court reaffirmed its ruling upon reconsideration and also entered a default judgment against the broker, who is no longer in the case. The Court of Appeals reversed, concluding that the arbitration agreement is enforceable because this Court\u2019s subsequent decisions have reduced Wilko to \u201cobsolescence.\u201d Rodriguez de Quijas v. Shearson/Lehman Bros., Inc., 845 F. 2d 1296, 1299 (CA5 1988). We granted certiorari, 488 U. S. 954 (1988).\nII\nThe Wilko case, decided in 1953, required the Court to determine whether an agreement to arbitrate future controversies constitutes a binding stipulation \u201cto waive compliance with any provision\u201d of the Securities Act, which is nullified by \u00a7 14 of the Act. 15 U. S. C. \u00a7 77n. The Court considered the language, purposes, and legislative history of the Securities Act and concluded that the agreement to arbitrate was void under \u00a714. But the decision was a difficult one in view of the competing legislative policy embodied in the Arbitration Act, which the Court described as \u201cnot easily reconcilable,\u201d and which strongly favors the enforcement of agreements to arbitrate as a means of securing \u201cprompt, economical and adequate solution of controversies.\u201d 346 U. S., at 438.\nIt has been recognized that Wilko was not obviously correct, for \u201cthe language prohibiting waiver of \u2018compliance with any provision of this title\u2019 could easily have been read to relate to substantive provisions of the Act without including the remedy provisions.\u201d Alberto-Culver Co. v. Scherk, 484 F. 2d 611, 618, n. 7 (CA7 1973) (Stevens, J., dissenting), rev\u2019d, 417 U. S. 506 (1974). The Court did not read the language this way in Wilko, however, and gave two reasons. First, the Court rejected the argument that \u201carbitration is merely a form of trial to be used in lieu of a trial at law.\u201d 346 U. S., at 433. The Court found instead that \u00a7 14 does not permit waiver of \u201cthe right to select the judicial forum\u201d in favor of arbitration, id., at 435, because \u201carbitration lacks the certainty of a suit at law under the Act to enforce [the buyer\u2019s] rights,\u201d id., at 432. Second, the Court concluded that the Securities Act was intended to protect buyers of securities, who often do not deal at arm\u2019s length and on equal terms with sellers, by offering them \u201ca wider choice of courts and venue\u201d than is enjoyed by participants in other business transactions, making \u201cthe right to select the judicial forum\u201d a particularly valuable feature of the Securities Act. Id., at 435.\nWe do not think these reasons justify an interpretation of \u00a7 14 that prohibits agreements to arbitrate future disputes relating to the purchase of securities. The Court\u2019s characterization of the arbitration process in Wilko is pervaded by what Judge Jerome Frank called \u201cthe old judicial hostility to arbitration.\u201d Kulukundis Shipping Co. v. Amtorg Trading Corp., 126 F. 2d 978, 985 (CA2 1942). That view has been steadily eroded over the years, beginning in the lower courts. See Scherk, supra, at 616 (Stevens, J., dissenting) (citing cases). The erosion intensified in our most recent decisions upholding agreements to arbitrate federal claims raised under the Securities Exchange Act of 1934, see Shear- son/American Express Inc. v. McMahon, 482 U. S. 220 (1987), under the Racketeer Influenced and Corrupt Organizations (RICO) statutes, see ibid., and under the antitrust laws, see Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc., 473 U. S. 614 (1985). See also Dean Witter Reynolds Inc. v. Byrd, 470 U. S. 213, 221 (1985) (federal arbitration statute \u201crequires that we rigorously enforce agreements to arbitrate\u201d); Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U. S. 1, 24 (1983) (\u201c[(Questions of arbitrability must be addressed with a healthy regard for the federal policy favoring arbitration\u201d). The shift in the Court\u2019s views on arbitration away from those adopted in Wilko is shown by the flat statement in Mitsubishi: \u201cBy agreeing to arbitrate a statutory claim, a party does not forgo the substantive rights afforded by the statute; it only submits to their resolution in an arbitral, rather than a judicial, forum.\u201d 473 U. S., at 628. To the extent that Wilko rested on suspicion of arbitration as a method of weakening the protections afforded in the substantive law to would-be complainants, it has fallen far out of step with our current strong endorsement of the federal statutes favoring this method of resolving disputes.\nOnce the outmoded presumption of disfavoring arbitration proceedings is set to one side, it becomes clear that the right to select the judicial forum and the wider choice of courts are not such essential features of the Securities Act that \u00a7 14 is properly construed to bar any waiver of these provisions. Nor are they so critical that they cannot be waived under the rationale that the Securities Act was intended to place buyers of securities on an equal footing with sellers. Wilko identified two different kinds of provisions in the Securities Act that would advance this objective. Some are substantive, such as the provision placing on the seller the burden of proving lack of scienter when a buyer alleges fraud. See 346 U. S., at 431, citing 15 U. S. C. \u00a777Z(2). Others are procedural. The specific procedural improvements highlighted in Wilko are the statute\u2019s broad venue provisions in the federal courts; the existence of nationwide service of process in the federal courts; the extinction of the amount-in-controversy requirement that had applied to fraud suits when they were brought in federal courts under diversity jurisdiction rather than as a federal cause of action; and the grant of concurrent jurisdiction in the state and federal courts without possility of removal. See 346 U. S., at 431, citing 15 U. S. C. \u00a7 77v(a).\nThere is no sound basis for construing the prohibition in \u00a7 14 on waiving \u201ccompliance with any provision\u201d of the Securities Act to apply to these procedural provisions. Although the first three measures do facilitate suits by buyers of securities, the grant of concurrent jurisdiction constitutes explicit authorization for complainants to waive those protections by filing suit in state court without possibility of removal to federal court. These measures, moreover, are present in other federal statutes which have not been interpreted to prohibit enforcement of predispute agreements to arbitrate. See Shear son/American Express Inc. v. McMahon, supra (construing the Securities Exchange Act of 1934; see 15 U. S. C. \u00a7 78aa); ibid, (construing the RICO statutes; see 18 U. S. C. \u00a7 1965); Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc., supra (construing the antitrust laws; see 15 U. S. C. \u00a7 15).\nIndeed, in McMahon the Court declined to read \u00a7 29(a) of the Securities Exchange Act of 1934, the language of which is in every respect the same as that in \u00a7 14 of the 1933 Act, compare 15 U. S. C. \u00a7 77v(a) with \u00a7 78aa, to prohibit enforcement of predispute agreements to arbitrate. The only conceivable distinction in this regard between the Securities Act and the Securities Exchange Act is that the former statute allows concurrent federal-state jurisdiction over causes of action and the latter statute provides for exclusive federal jurisdiction. But even if this distinction were thought to make any difference at all, it would suggest that arbitration agreements, which are \u201cin effect, a specialized kind of forum-selection clause,\u201d Scherk v. Alberto-Culver Co., 417 U. S. 506, 519 (1974), should not be prohibited under the Securities Act, since they, like the provision for concurrent jurisdiction, serve to advance the objective of allowing buyers of securities a broader right to select the forum for resolving disputes, whether it be judicial or otherwise. And in McMahon we explained at length why we rejected the Wilko Court\u2019s aversion to arbitration as a forum for resolving disputes over securities transactions, especially in light of the relatively recent expansion of the Securities and Exchange Commission\u2019s authority to oversee and to regulate those arbitration procedures. 482 U. S., at 231-234. We need not repeat those arguments here.\nFinally, in McMahon we stressed the strong language of the Arbitration Act, which declares as a matter of federal law that arbitration agreements \u201cshall be valid, irrevocable, and enforceable, save upon such grounds as exist at law or in equity for the revocation of any contract.\u201d 9 U. S. C. \u00a72. Under that statute, the party opposing arbitration carries the burden of showing that Congress intended in a separate statute to preclude a waiver of judicial remedies, or that such a waiver of judicial remedies inherently conflicts with the underlying purposes of that other statute. 482 U. S., at 226-227. But as Justice Frankfurter said in dissent in Wilko, so it is true in this case: \u201cThere is nothing in the record before us, nor in the facts of which we can take judicial notice, to indicate that the arbitral system . . . would not afford the plaintiff the rights to which he is entitled.\u201d 346 U. S., at 439. Petitioners have not carried their burden of showing that arbitration agreements are not enforceable under the Securities Act.\nThe language quoted above from \u00a7 2 of the Arbitration Act also allows the courts to give relief where the party opposing arbitration presents \u201cwell-supported claims that the agreement to arbitrate resulted from the sort of fraud or overwhelming economic power that would provide grounds \u2018for the revocation of any contract.\u2019\u201d Mitsubishi, 473 U. S., at 627. This avenue of relief is in harmony with the Securities Act\u2019s concern to protect buyers of securities by removing \u201cthe disadvantages under which buyers labor\u201d in their dealings with sellers. Wilko, supra, at 435. Although petitioners suggest that the agreement to arbitrate here was adhesive in nature, the record contains no factual showing sufficient to support that suggestion.\nIll\nWe do not suggest that the Court of Appeals on its own authority should have taken the step of renouncing Wilko. If a precedent of this Court has direct application in a case, yet appears to rest on reasons rejected in some other line of decisions, the Court of Appeals should follow the case which directly controls, leaving to this Court the prerogative of overruling its own decisions. We now conclude that Wilko was incorrectly decided and is inconsistent with the prevailing uniform construction of other federal statutes governing arbitration agreements in the setting of business transactions. Although we are normally and properly reluctant to overturn our decisions construing statutes, we have done so to achieve a uniform interpretation of similar statutory language, Commissioner v. Estate of Church, 335 U. S. 632, 649-650 (1949), and to correct a seriously erroneous interpretation of statutory language that would undermine congressional policy as expressed in other legislation, see, e. g., Boys Markets, Inc. v. Retail Clerks, 398 U. S. 235, 240-241 (1970) (overruling Sinclair Refining Co. v. Atkinson, 370 U. S. 195 (1962)). Both purposes would be served here by overruling the Wilko decision.\nIt also would be undesirable for the decisions in Wilko and McMahon to continue to exist side by side. Their inconsistency is at odds with the principle that the 1933 and 1934 Acts should be construed harmoniously because they \u201cconstitute interrelated components of the federal regulatory scheme governing transactions in securities.\u201d Ernst & Ernst v. Hochfelder, 425 U. S. 185, 206 (1976). In this case, for example, petitioners\u2019 claims under the 1934 Act were subjected to arbitration, while their claim under the 1933 Act was not permitted to go to arbitration, but was required to proceed in court. That result makes little sense for similar claims, based on similar facts, which are supposed to arise within a single federal regulatory scheme. In addition, the inconsistency between Wilko and McMahon undermines the essential rationale for a harmonious construction of the two statutes, which is to discourage litigants from manipulating their allegations merely to cast their claims under one of the securities laws rather than another. For all of these reasons, therefore, we overrule the decision in Wilko.\nPetitioners argue finally that if the Court overrules Wilko, it should not apply its ruling retroactively to the facts of this case. We disagree. The general rule of long standing is that the law announced in the Court\u2019s decision controls the case at bar. See, e. g., Saint Francis College v. Al-Khazraji, 481 U. S. 604, 608 (1987); United States v. Schooner Peggy, 1 Cranch 103, 109 (1801). In some civil cases, the Court has restricted its rulings to have prospective application only, where specific circumstances are present. Chevron Oil v. Huson, 404 U. S. 97, 106-107 (1971). Under the Chevron approach, the customary rule of retroactive application is appropriate here. Although our decision to overrule Wilko establishes a new principle of law for arbitration agreements under the Securities Act, this ruling furthers the purposes and effect of the Arbitration Act without undermining those of the Securities Act. Today\u2019s ruling, moreover, does not produce \u201csubstantial inequitable results,\u201d 404 U. S., at 107, for petitioners do not make any serious allegation that they agreed to arbitrate future disputes relating to their investment contracts in reliance on Wilko\u2019s holding that such agreements would be held unenforceable by the courts. Our conclusion is reinforced by our assessment that resort to the arbitration process does not inherently undermine any of the substantive rights afforded to petitioners under the Securities Act.\nThe judgment of the Court of Appeals is\nAffirmed.\nThe Court carefully limited its holding to apply only to arbitration agreements which are made \u201cprior to the existence of a controversy.\u201d 346 U. S., at 438; see id., at 438-439 (Jackson, J., concurring). In contrast, \u201ccourts uniformly have concluded that Wilko does not apply to the submission to arbitration of existing disputes.\u201d Shearson/American Express Inc. v. McMahon, 482 U. S. 220, 233 (1987).",
+        "type": "majority",
+        "author": "Justice Kennedy"
+      },
+      {
+        "text": "Justice Stevens,\nwith whom Justice Brennan, Justice Marshall, and Justice Blackmun join,\ndissenting.\nThe Court of Appeals refused to follow Wilko v. Sivan, 346 U. S. 427 (1953), a controlling precedent of this Court. As the majority correctly acknowledges, ante, at 484, the Court of Appeals therefore engaged in an indefensible brand of judicial activism. We, of course, are not subject to the same restraint when asked to upset one of our own precedents. But when our earlier opinion gives a statutory provision concrete meaning, which Congress elects not to amend during the ensuing 354 decades, our duty to respect Congress\u2019 work product is strikingly similar to the duty of other federal courts to respect our work product.\nIn the final analysis, a Justice\u2019s vote in a case like this depends more on his or her views about the respective lawmaking responsibilities of Congress and this Court than on conflicting policy interests. Judges who have confidence in their own ability to fashion public policy are less hesitant to change the law than those of us who are inclined to give wide latitude to the views of the voters\u2019 representatives on non-constitutional matters. Cf. Boyle v. United Technologies Corp., 487 U. S. 500 (1988). As I pointed out years ago, Alberto-Culver Co. v. Scherk, 484 F. 2d 611, 615-620 (CA7 1973) (dissenting opinion), rev\u2019d, 417 U. S. 506 (1974), there are valid policy and textual arguments on both sides regarding the interrelation of federal securities and arbitration Acts. See ante, at 479-484. None of these arguments, however, carries sufficient weight to tip the balance between judicial and legislative authority and overturn an interpretation of an Act of Congress that has been settled for many years.\nI respectfully dissent.\nAfter the Court decided Shearson/American Express Inc. v. McMahon, 482 U. S. 220 (1987), numerous District Courts also deviated from the rule established in Wilko v. Sivan, and enforced predispute arbitration clauses in suits brought pursuant to the Securities Act of 1933. E. g., Reed v. Bear, Stearns & Co., 698 F. Supp. 835 (Kan. 1988); Ryan v. Liss, Tenner & Goldberg Securities Corp., 683 F. Supp. 480 (NJ 1988); Kavouras v. Visual Products Systems, Inc., 680 F. Supp. 205 (WD Pa. 1988); Aronson v. Dean Witter Reynolds, Inc., 675 F. Supp. 1324 (SD Fla. 1987); DeKuyperv. A. G. Edwards & Sons, Inc., 695 F. Supp. 1367 (Conn. 1987); Rosenblum v. Drexel Burnham Lambert Inc., 700 F. Supp. 874 (ED La. 1987); Staiman v. Merrill Lynch, Pierce, Fenner & Smith, Inc., 673 F. Supp. 1009 (CD Cal. 1987).\nCf. McMahon, 482 U. S., at 268 (Stevens, J., concurring in part and dissenting in part) (\u201c[A]fter a statute has been construed ... by this Court ... it acquires a meaning that should be as clear as if the judicial gloss had been drafted by the Congress itself. This position reflects both respect for Congress\u2019 role, see Boys Market, Inc. v. Retail Clerks, 398 U. S. 235, 257-258 (1970) (Black, J., dissenting), and the compelling need to preserve the courts\u2019 limited resources, see B. Cardozo, The Nature of the Judicial Process 149 (1921)\u201d).\nIndeed the Court first debated some of these arguments in the precedent-setting opinion that the majority now overrules. Compare Wilko, 346 U. S., at 432-438, with id., at 439-440 (Frankfurter, J., dissenting). Most recently they were revisited in McMahon, supra, an action based upon the Securities Exchange Act of 1934. Compare 482 U. S., at 225-238, with id., at 243-266 (Blackmun, J., concurring in part and dissenting in part).",
+        "type": "dissent",
+        "author": "Justice Stevens,"
+      }
+    ],
+    "attorneys": [
+      "Denis A. Downey argued the cause and filed briefs for petitioners.",
+      "Theodore A. Krebsbach argued the cause for respondent. With him on the brief was Jeffrey L. Friedman."
+    ],
+    "corrections": "",
+    "head_matter": "RODRIGUEZ de QUIJAS et al. v. SHEARSON/AMERICAN EXPRESS, INC.\nNo. 88-385.\nArgued March 27, 1989\nDecided May 15, 1989\nKennedy, J., delivered the opinion of the Court, in which Rehnquist, C. J., and White, O\u2019Connor, and Scalia, JJ., joined. Stevens, J., filed a dissenting opinion, in which Brennan, Marshall, and Black-MUN, JJ., joined, post, p. 486.\nDenis A. Downey argued the cause and filed briefs for petitioners.\nTheodore A. Krebsbach argued the cause for respondent. With him on the brief was Jeffrey L. Friedman.\nPaul Windels III filed a brief for the Securities Industry Association et al. as amici curiae urging affirmance."
+  },
+  "file_name": "0477-01",
+  "first_page_order": 563,
+  "last_page_order": 573
+}
